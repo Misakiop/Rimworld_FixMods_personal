@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ThingDef Name="MechBatteryBase" ParentName="ResourceBase" Abstract="True">
+		<thingClass>Meow.Thing_MechBattery</thingClass>
+		<soundInteract>Metal_Drop</soundInteract>
+		<soundDrop>Standard_Drop</soundDrop>
+		<drawerType>MapMeshAndRealTime</drawerType>
+		<stackLimit>1</stackLimit>
+		<healthAffectsPrice>false</healthAffectsPrice>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawOffset>(0,0,0.15)</drawOffset>
+			<drawSize>1</drawSize>
+		</graphicData>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<MarketValue>200</MarketValue>
+			<Mass>1</Mass>
+			<Flammability>0.6</Flammability>
+			<DeteriorationRate>0.2</DeteriorationRate>
+		</statBases>
+		<intricate>true</intricate>
+		<thingCategories>
+			<li>Manufactured</li>
+		</thingCategories>
+		<techHediffsTags>
+			<li>MechBattery</li>
+		</techHediffsTags>
+		<!-- <altitudeLayer>Item</altitudeLayer> -->
+		<altitudeLayer>BuildingOnTop</altitudeLayer>
+	</ThingDef>
+
+	<ThingDef ParentName="MechBatteryBase" Name="MechBatteryBaisc">
+		<defName>Meow_MechBattery</defName>
+		<label>Mech Energy Battery</label>
+		<description>An energy battery, used to continuously supply power to the mechanoid.</description>
+		<graphicData>
+			<texPath>Things/Item/FusionBattery</texPath>
+			<drawSize>0.85</drawSize>
+		</graphicData>
+		<statBases>
+			<WorkToMake>3000</WorkToMake>
+			<Mass>2</Mass>
+		</statBases>
+		<recipeMaker>
+			<researchPrerequisite>Batteries</researchPrerequisite>
+			<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+			<workSkill>Crafting</workSkill>
+			<recipeUsers>
+				<li>SubcoreEncoder</li>
+			</recipeUsers>
+			<mechanitorOnlyRecipe>false</mechanitorOnlyRecipe>
+			<unfinishedThingDef>UnfinishedSubcore</unfinishedThingDef>
+			<soundWorking>SubcoreEncoder_Working</soundWorking>
+		</recipeMaker>
+		<costList>
+			<Plasteel>10</Plasteel>
+			<ComponentIndustrial>2</ComponentIndustrial>
+		</costList>
+		<comps>
+			<li Class="Meow.CompProperties_MechBattery">
+				<compClass>Meow.Comp_MechBattery</compClass>
+				<maxEnergy>100</maxEnergy>
+				<initEnergy>20</initEnergy>
+				<chargeSpeed>0.028</chargeSpeed>
+				<outPutSpeed>0.25</outPutSpeed>
+				<barSize>(0.29, 0.2)</barSize>
+				<barOffset>(0, 0.04, 0.1499)</barOffset>
+				<barMargin>0.01</barMargin>
+				<soundOnUse>DatacoreRead</soundOnUse>
+			</li>
+
+			<li Class="Meow.CompProperties_UsableOnMech">
+				<useJob>UseItem</useJob>
+				<useLabel>Use {0_label}</useLabel>
+				<useDuration>0</useDuration>
+				<showUseGizmo>true</showUseGizmo>
+				<mustBeMech>false</mustBeMech>
+				<canUseWhenLowPower>false</canUseWhenLowPower>
+			</li>
+			<li Class="CompProperties_Targetable">
+				<compClass>Meow.CompTargetable_AddBatteryOn</compClass>
+			</li>
+			<li Class="Meow.CompProperties_TargetEffectAddBattery">
+			</li>
+		</comps>
+
+		<!-- <inspectorTabs>
+			<li>Meow.ITab_MeowDebuger</li>
+		</inspectorTabs> -->
+	</ThingDef>
+
+
+	<ThingDef ParentName="MechBatteryBase" Name="MechBatteryEnhanced">
+		<defName>Meow_MechBatteryEnhanced</defName>
+		<label>Enhanced Mech Energy Battery</label>
+		<description>An energy battery, used to continuously supply power to the mechanoid. This is the enhanced version.</description>
+		<graphicData>
+			<texPath>Things/Item/FusionBattery2</texPath>
+			<drawOffset>(0,0,0.155)</drawOffset>
+			<drawSize>1</drawSize>
+		</graphicData>
+		<statBases>
+			<WorkToMake>5000</WorkToMake>
+			<Mass>3</Mass>
+		</statBases>
+		<recipeMaker>
+      <researchPrerequisites>
+				<li>StandardMechtech</li>
+				<li>Batteries</li>
+      </researchPrerequisites>
+			<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+			<workSkill>Crafting</workSkill>
+			<recipeUsers>
+				<li>SubcoreEncoder</li>
+			</recipeUsers>
+			<mechanitorOnlyRecipe>false</mechanitorOnlyRecipe>
+			<unfinishedThingDef>UnfinishedSubcore</unfinishedThingDef>
+			<soundWorking>SubcoreEncoder_Working</soundWorking>
+		</recipeMaker>
+		<costList>
+			<Plasteel>10</Plasteel>
+			<Uranium>10</Uranium>
+			<ComponentIndustrial>2</ComponentIndustrial>
+		</costList>
+		<comps>
+			<li Class="Meow.CompProperties_MechBattery">
+				<compClass>Meow.Comp_MechBattery</compClass>
+				<maxEnergy>200</maxEnergy>
+				<initEnergy>50</initEnergy>
+				<chargeSpeed>0.036</chargeSpeed>
+				<outPutSpeed>0.35</outPutSpeed>
+				<barSize>(0.3414, 0.2352)</barSize>
+				<barOffset>(0, 0.04, 0.15)</barOffset>
+				<barMargin>0.01</barMargin>
+				<soundOnUse>DatacoreRead</soundOnUse>
+			</li>
+
+			<li Class="Meow.CompProperties_UsableOnMech">
+				<useJob>UseItem</useJob>
+				<useLabel>Use {0_label}</useLabel>
+				<useDuration>0</useDuration>
+				<showUseGizmo>true</showUseGizmo>
+				<mustBeMech>false</mustBeMech>
+				<canUseWhenLowPower>false</canUseWhenLowPower>
+			</li>
+			<li Class="CompProperties_Targetable">
+				<compClass>Meow.CompTargetable_AddBatteryOn</compClass>
+			</li>
+			<li Class="Meow.CompProperties_TargetEffectAddBattery">
+			</li>
+		</comps>
+
+		<!-- <inspectorTabs>
+			<li>Meow.ITab_MeowDebuger</li>
+		</inspectorTabs> -->
+	</ThingDef>
+</Defs>

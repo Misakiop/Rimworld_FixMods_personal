@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+
+
+
+
+
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="KT_Apparel_PE2_Core"]/statBases/ArmorRating_Sharp</xpath>
+    <value><ArmorRating_Sharp>110</ArmorRating_Sharp></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="KT_Apparel_PE2_Core"]/statBases/ArmorRating_Blunt</xpath>
+    <value><ArmorRating_Blunt>230</ArmorRating_Blunt></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="KT_Apparel_PE2_Core"]/statBases/ArmorRating_Heat</xpath>
+    <value><ArmorRating_Heat>1.0</ArmorRating_Heat></value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="KT_Apparel_PE2_Core"]/statBases</xpath>
+    <value>
+      <Bulk>90</Bulk>
+      <WornBulk>6</WornBulk>
+    </value>
+  </Operation>
+
+
+
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="KT_Apparel_PE2_Helmet"]/statBases</xpath>
+    <value>
+      <ArmorRating_Sharp>80</ArmorRating_Sharp>
+      <ArmorRating_Blunt>165</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.9</ArmorRating_Heat>
+      <Bulk>12</Bulk>
+      <WornBulk>2</WornBulk>
+    </value>
+  </Operation>
+
+
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="KTMD_Apparel_ShieldBackpack"]/statBases/EnergyShieldEnergyMax</xpath>
+    <value><EnergyShieldEnergyMax>100</EnergyShieldEnergyMax></value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="KTMD_Apparel_ShieldBackpack"]/statBases/EnergyShieldRechargeRate</xpath>
+    <value><EnergyShieldRechargeRate>2.5</EnergyShieldRechargeRate></value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="KTMD_Apparel_ShieldBackpack"]/statBases</xpath>
+    <value>
+      <Bulk>22</Bulk>
+      <WornBulk>6</WornBulk>
+    </value>
+  </Operation>
+
+
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="KTMD_Apparel_HeavyShield"]/statBases</xpath>
+    <value>
+      <ArmorRating_Sharp>70</ArmorRating_Sharp>
+      <ArmorRating_Blunt>140</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.7</ArmorRating_Heat>
+      <Bulk>28</Bulk>
+      <WornBulk>9</WornBulk>
+    </value>
+  </Operation>
+
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="KTMD_Apparel_RobotictArmBackpack"]/statBases</xpath>
+    <value>
+      <Bulk>30</Bulk>
+      <WornBulk>5</WornBulk>
+    </value>
+  </Operation>
+
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="KTMD_Apparel_25MMAC"]/statBases</xpath>
+    <value>
+      <Bulk>40</Bulk>
+      <WornBulk>6</WornBulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="KTMD_Apparel_80MM"]/statBases</xpath>
+    <value>
+      <Bulk>40</Bulk>
+      <WornBulk>7</WornBulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="KTMD_Apparel_203MM"]/statBases</xpath>
+    <value>
+      <Bulk>150</Bulk>
+      <WornBulk>18</WornBulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="KTMD_Apparel_ApocalypseLauncher"]/statBases</xpath>
+    <value>
+      <Bulk>60</Bulk>
+      <WornBulk>10</WornBulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="KTMD_Apparel_ENERGYSword"]/statBases</xpath>
+    <value>
+      <Bulk>30</Bulk>
+      <WornBulk>5</WornBulk>
+    </value>
+  </Operation>
+
+</Patch>

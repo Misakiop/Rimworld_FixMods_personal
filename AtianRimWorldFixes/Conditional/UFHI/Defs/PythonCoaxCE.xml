@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- ============================================================
+       "Python" KT_LARGEAUTOCANNON coaxial missile, CE version
+       - projectile: UFCE.ProjectileCE_NorthArcTrail (CE + SRA multi-explosion)
+       - ammo item:  Ammo_KT_PythonCoax_CE
+       - recipe:     15 steel + 1 component -> 30 rounds
+       ============================================================ -->
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_KT_PythonCoax_CE</defName>
+    <label>"Python" coaxial missile (CE)</label>
+    <thingClass>UFCE.ProjectileCE_NorthArcTrail</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_KT_missile</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <drawSize>1.5</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>180</damageAmountBase>
+      <armorPenetrationSharp>120</armorPenetrationSharp>
+      <armorPenetrationBlunt>40</armorPenetrationBlunt>
+      <stoppingPower>4</stoppingPower>
+      <speed>70</speed>
+      <flyOverhead>true</flyOverhead>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+      <soundAmbient>MortarRound_Ambient</soundAmbient>
+    </projectile>
+    <modExtensions>
+      <li Class="SRA.MultiExplosiveExtension">
+        <multiexplosions>
+          <li>
+            <radius>3</radius>
+            <damageDef>Bomb</damageDef>
+            <damageAmount>180</damageAmount>
+            <armorPenetration>40</armorPenetration>
+            <explosionSound>Explosion_Bomb</explosionSound>
+            <explosionDamageFalloff>true</explosionDamageFalloff>
+            <onlyAntiHostile>false</onlyAntiHostile>
+          </li>
+        </multiexplosions>
+      </li>
+      <li Class="SRA.TailBulletDef">
+        <tailFlecks>
+          <li>
+            <tailFleckDef>KT_Fleck_Smoke_Tail</tailFleckDef>
+            <fleckMakeFleckTickMax>1</fleckMakeFleckTickMax>
+            <fleckDelayTicks>5</fleckDelayTicks>
+          </li>
+        </tailFlecks>
+      </li>
+      <li Class="SRA.NorthArcModExtension">
+        <northOffsetDistance>0</northOffsetDistance>
+        <curveSteepness>0.4</curveSteepness>
+        <useArcTrajectory>true</useArcTrajectory>
+        <trajectoryHeightPoints>
+          <li><progress>0.0</progress><height>0</height></li>
+          <li><progress>0.2</progress><height>2</height></li>
+          <li><progress>0.4</progress><height>3</height></li>
+          <li><progress>0.8</progress><height>2</height></li>
+          <li><progress>0.9</progress><height>1</height></li>
+          <li><progress>1</progress><height>0</height></li>
+        </trajectoryHeightPoints>
+        <enableTracking>true</enableTracking>
+        <targetSearchRadius>11</targetSearchRadius>
+        <fallbackSearchRadius>11</fallbackSearchRadius>
+        <maxTargetLostDistance>80</maxTargetLostDistance>
+        <lockIndicatorMoteDef>KT_Mote_MissileLocked_yellow_small</lockIndicatorMoteDef>
+        <lockIndicatorScale>1</lockIndicatorScale>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="AmmoBase">
+    <defName>Ammo_KT_PythonCoax_CE</defName>
+    <label>巨蟒同轴副炮弹</label>
+    <description>为「巨蟒」双联25mm弹炮合一系统的同轴副炮装填的专用弹药。弹体直击造成 180 点爆炸伤害，并在命中点 3 格半径内再造成 180 点爆炸伤害，破甲 120，可有效杀伤轻甲步兵与密集队形；由装填台以 15 钢 + 1 零部件制作，一组 30 发。</description>
+    <graphicData>
+      <texPath>Things/Ammo/Missile/PythonCoax</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>0.5</Mass>
+      <Bulk>0.4</Bulk>
+    </statBases>
+    <tradeTags>
+      <li>CE_AmmoInjector</li>
+    </tradeTags>
+    <thingCategories>
+      <li>AmmoUFRocket</li>
+    </thingCategories>
+    <stackLimit>100</stackLimit>
+    <menuHidden>false</menuHidden>
+    <destroyOnDrop>false</destroyOnDrop>
+    <ammoClass>UF_Rocket</ammoClass>
+    <cookOffProjectile>Bullet_KT_PythonCoax_CE</cookOffProjectile>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>Make_Ammo_KT_PythonCoax_CE</defName>
+    <label>制作同轴副炮弹药</label>
+    <description>在装填台或机械加工台制作「巨蟒」同轴副炮弹药。每份消耗 15 钢与 1 零部件，产出 30 发。</description>
+    <jobString>Crafting "Python" coaxial missiles.</jobString>
+    <workAmount>1200</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>15</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <Ammo_KT_PythonCoax_CE>30</Ammo_KT_PythonCoax_CE>
+    </products>
+    <recipeUsers>
+      <li>AmmoBench</li>
+      <li>TableMachining</li>
+    </recipeUsers>
+  </RecipeDef>
+
+
+  <RecipeDef>
+    <defName>Make_Ammo_KT_PythonCoax_CE_Bulk</defName>
+    <label>制作同轴副炮弹药（大批量）</label>
+    <description>在装填台或机械加工台大批量制作「巨蟒」同轴副炮弹药。每份消耗 150 钢与 10 零部件，产出 300 发。</description>
+    <workAmount>12000</workAmount>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>150</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <products>
+      <Ammo_KT_PythonCoax_CE>300</Ammo_KT_PythonCoax_CE>
+    </products>
+    <recipeUsers>
+      <li>AmmoBench</li>
+      <li>TableMachining</li>
+    </recipeUsers>
+  </RecipeDef>
+</Defs>

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>  
+  <KT_MobileDragoon.label>龙骑兵框架</KT_MobileDragoon.label>
+  <KT_MobileDragoon.description>史书记载，该型EXO机甲的原型是联合起源时代早期，某个公约国根据联合舰队面向非舰娘物种开放的游乐设施（某种体验舰娘舰装的模拟装置）仿制而成。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;某种意义上龙骑兵装甲应该也算是一种舰装吧！ ——公约国科学家&lt;/i&gt;&lt;/color&gt;</KT_MobileDragoon.description>
+  
+  <KT_MobileDragoon_equipments.label>龙骑兵装备</KT_MobileDragoon_equipments.label>
+  <KT_MobileDragoon_equipments.description>装备了该型龙骑兵的公约国为其研发了数款装备以加强其战斗力。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;其实有一些装备是我自己DIY出来的。（之后收到了历史学爱好者的辱骂） ——深海提尔比茨&lt;/i&gt;&lt;/color&gt;</KT_MobileDragoon_equipments.description>
+  
+</LanguageData>

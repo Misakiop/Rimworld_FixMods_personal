@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+	<Meow.BatteryContains>电池：</Meow.BatteryContains>
+	<Meow.CantApplyBatteryOn>{PAWN_labelShort}不能安装电池。</Meow.CantApplyBatteryOn>
+	<Meow.NotMech>必须是机械体。</Meow.NotMech>
+	<Meow.MechLowPower>机械体能量不足。</Meow.MechLowPower>
+	<Meow.RemoveHediffBattery>卸除使用中的电池。</Meow.RemoveHediffBattery>
+	<Meow.BatteryInstalled>[0] 已装入，当前 {1} 颗电池，剩余 [2]。</Meow.BatteryInstalled>
+	<Meow.BatteryTotal>合计电量：{0}（总容量占比 {1}）</Meow.BatteryTotal>
+	<Meow.BatteryBackpack>背包内电池</Meow.BatteryBackpack>
+	<Meow.BatteryEmpty>{0} 颗电池电量耗尽，已收进背包（背包内共 {1} 颗）。</Meow.BatteryEmpty>
+</LanguageData>

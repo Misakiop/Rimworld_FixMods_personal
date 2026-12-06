@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- [RH2] Rimmu-Nation² - Security (ws:2563504596) 在 1.6/Defs/ThingDefs_Misc/
+       Buildings_Security_Turrets - 2024 Update.xml:262 给 RN2Gun_M82A1MountedAMR 写了
+       soundCast RNShot50Cal，但这个 SoundDef 只存在于同系列的
+       [RH2] Rimmu-Nation² - Weapons (ws:2563507593，当前未启用)，加载时报
+       "Could not resolve cross-reference: No Verse.SoundDef named RNShot50Cal"。
+
+       处理：用该 mod 自带的音频（Sounds/Sniper/RNShot50Cal.ogg，两个模组的 clipPath 相同）
+       补一个最小定义，但改名为 Atian_RNS_50Cal —— 不同名是为了以后启用 Weapons 时
+       不会两边同名导致 duplicate defName 报错。原 1.6 定义里的 paramMappings/filters
+       曲线是按旧版 SoundDef 写的，这里不照抄，只保留音量与音高。
+       引用改写见 Patches/RNSoundFix.xml。 -->
+  <SoundDef>
+    <defName>Atian_RNS_50Cal</defName>
+    <context>MapOnly</context>
+    <maxSimultaneous>1</maxSimultaneous>
+    <subSounds>
+      <li>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Sniper/RNShot50Cal</clipPath>
+          </li>
+        </grains>
+        <volumeRange>
+          <min>30</min>
+          <max>30</max>
+        </volumeRange>
+        <pitchRange>
+          <min>0.94</min>
+          <max>1.04</max>
+        </pitchRange>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+</Defs>

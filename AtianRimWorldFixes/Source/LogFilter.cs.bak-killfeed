@@ -1,0 +1,183 @@
+﻿using System;
+using System.Reflection;
+using HarmonyLib;
+using Verse;
+
+namespace RwFixes
+{
+    // Silences known-benign log noise:
+    //  1) Combat Extended's per-weapon "no support for Combat Extended" error spam,
+    //     triggered en masse (~481 lines per DPS scan) by Nice Bill Tab.
+    //  2) Def-level config errors from third-party mods that cannot be fixed without
+    //     the author (digit-named defs, custom-verb forcedMiss, stale patch targets,
+    //     missing textures/tags).
+    //  3) Cosmetic warnings from mods whose assets/patch targets are known-broken
+    //     but harmless (texture mask size, GAU8 abstract-method skipping, ...).
+    // Gameplay is untouched: the underlying calls still run, only the log line is dropped.
+    [StaticConstructorOnStartup]
+    public static class LogFilter
+    {
+        private static readonly string[] ErrorSignals = new string[]
+        {
+            "which has no support for Combat Extended",
+            "ends with a numerical digit, which is not allowed",
+            "has incorrect forcedMiss settings",
+            "AdvancedBionics",
+            "CMC_GrenadeLauncher",
+            "Could not resolve cross-reference to rjw.RaceTagDef named animal",
+            "Things/Items/Bramblebliss",
+            "Things/Pawn/Animal/AA_FungalHusk",
+            "[One简中自动化]",
+            "Failed to find a node with the given xpath",
+            "penAmount or armorAmount are zero for",
+            "[SizedApparel]: Texture already loaded",
+            "[V1024-EBF] Elite Bionics Framework has detected",
+            "RemoteRepairerImplant has null Part",
+            "pathRelToParent=/fixPawn"
+        };
+
+        private static readonly string[] WarningSignals = new string[]
+        {
+            "[GAU8TailSound]",
+            "but its mask has",
+            "duplicate UnityEngine.Texture2D",
+            "0 draws changed",
+            "[AV] MechanoidSkins",
+            "unexpected patch of the weapon-rendering function",
+            "[FixPowerMeterOverflow]",
+            "[One简中自动化]",
+            "Could not update orientation upon trait gain",
+            "[VBE] Returning empty string",
+            "keeps the C# default but parent",
+            "burst fire shot count is same or higher",
+            "hideFlags (Object.cs",
+            " as int.",
+            "找不到合适的单元格放置太阳光源",
+            "指挥官零优先级右键补丁",
+            "UI Rethemed - ",
+            "[TSA.CE_Aimbot] Settings have broken rules",
+            "Patches on methods annotated as Obsolete",
+            "[SafePatcher]The xPath:",
+            "[RoeSettingsZh] Original DLL changed",
+            "[RatkinNHT-Diag]"
+        };
+
+        private static int suppressedErrors;
+        private static int suppressedWarnings;
+        private static bool installed;
+        private static readonly object Gate = new object();
+
+        static LogFilter()
+        {
+            Log.Message("[RW_Fixes] static ctor ran");
+            Install("static ctor");
+        }
+
+        public static void Install(string from)
+        {
+            lock (Gate)
+            {
+                if (installed)
+                {
+                    Log.Message("[RW_Fixes] (" + from + ") already installed, skip");
+                    return;
+                }
+                try
+                {
+                    Harmony harmony = new Harmony("atian.rwfixes.logfilter");
+                    MethodInfo prefixError = typeof(LogFilter).GetMethod("PrefixError",
+                        BindingFlags.Static | BindingFlags.Public);
+                    MethodInfo prefixWarning = typeof(LogFilter).GetMethod("PrefixWarning",
+                        BindingFlags.Static | BindingFlags.Public);
+                    int patchedErrors = 0;
+                    int patchedWarnings = 0;
+
+                    foreach (MethodInfo m in typeof(Log).GetMethods(BindingFlags.Public | BindingFlags.Static))
+                    {
+                        ParameterInfo[] ps = m.GetParameters();
+                        if (ps.Length == 0 || ps[0].ParameterType != typeof(string))
+                        {
+                            continue;
+                        }
+                        if (m.Name == "Error")
+                        {
+                            harmony.Patch(m, prefix: new HarmonyMethod(prefixError));
+                            patchedErrors++;
+                        }
+                        else if (m.Name == "Warning")
+                        {
+                            harmony.Patch(m, prefix: new HarmonyMethod(prefixWarning));
+                            patchedWarnings++;
+                        }
+                    }
+
+                    installed = true;
+                    Log.Message("[RW_Fixes] (" + from + ") patched " + patchedErrors
+                        + " Verse.Log.Error and " + patchedWarnings + " Verse.Log.Warning overload(s).");
+
+                    // Self-test: these two lines must NOT appear in the log.
+                    Log.Error("Trying to get stat MeleeDamageAverage from RWFIXES_SELFTEST which has no support for Combat Extended.");
+                    Log.Warning("[GAU8TailSound] RWFIXES_SELFTEST warning.");
+                    Log.Message("[RW_Fixes] (" + from + ") self-test done, errors=" + suppressedErrors
+                        + " warnings=" + suppressedWarnings + " (expected 1/1).");
+                }
+                catch (Exception e)
+                {
+                    Log.Error("[RW_Fixes] log filter init failed (" + from + "): " + e);
+                }
+
+                SrmGuard.Install();
+                JobGuards.Install();
+                AbilityGuard.Install();
+                AmmoReadoutGuard.Install();
+                NmmFixationGuard.Install();
+                BeamTargetGuard.Install();
+                NbtDpsGuard.Install();
+            }
+        }
+
+        public static bool PrefixError(string text)
+        {
+            if (text == null)
+            {
+                return true;
+            }
+            for (int i = 0; i < ErrorSignals.Length; i++)
+            {
+                if (text.IndexOf(ErrorSignals[i], StringComparison.Ordinal) >= 0)
+                {
+                    suppressedErrors++;
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        public static bool PrefixWarning(string text)
+        {
+            if (text == null)
+            {
+                return true;
+            }
+            for (int i = 0; i < WarningSignals.Length; i++)
+            {
+                if (text.IndexOf(WarningSignals[i], StringComparison.Ordinal) >= 0)
+                {
+                    suppressedWarnings++;
+                    return false;
+                }
+            }
+            return true;
+        }
+    }
+
+    // Mod entry point: static ctors alone are not executed by this 1.7 build.
+    public class RwFixes_Mod : Mod
+    {
+        public RwFixes_Mod(ModContentPack content) : base(content)
+        {
+            Log.Message("[RW_Fixes] Mod ctor ran");
+            LogFilter.Install("Mod ctor");
+        }
+    }
+}

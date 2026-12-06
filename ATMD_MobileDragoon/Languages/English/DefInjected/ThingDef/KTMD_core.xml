@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData> 
+  <KT_Module_PE2_Core.label> "Warlord" PE-2 MobileDragoon Core Module</KT_Module_PE2_Core.label>
+<KT_Module_PE2_Core.description> According to historical records, the prototype of this EXO mecha was created by a treaty nation in the early days of the United Origin Era, based on an amusement facility offered to non-shipgirls in the Combined Fleet (a simulator for experiencing shipgirl ship suits). This treaty nation also developed several types of MobileDragoon equipment for it. </KT_Module_PE2_Core.description>
+
+<KT_Apparel_PE2_Core.label> "Warlord" PE-2 MobileDragoon Core</KT_Apparel_PE2_Core.label>
+<KT_Apparel_PE2_Core.description> According to historical records, the prototype of this EXO mecha was created by a treaty nation in the early days of the United Origin Era, based on an amusement facility offered to non-shipgirls in the Combined Fleet (a simulator for experiencing shipgirl ship suits). This treaty nation also developed several types of MobileDragoon equipment for it. </KT_Apparel_PE2_Core.description>
+
+<KT_Module_PE2_Helmet.label> "Warlord" PE-2 MobileDragoon Helmet Module</KT_Module_PE2_Helmet.label>
+<KT_Module_PE2_Helmet.description> According to historical records, the prototype of this EXO mecha was created by a treaty nation in the early days of the United Origin Era, based on an amusement facility offered to non-shipgirls in the Combined Fleet (a simulator for experiencing shipgirl ship suits). This treaty nation also developed several types of MobileDragoon equipment for it. </KT_Module_PE2_Helmet.description>
+
+<KT_Apparel_PE2_Helmet.label> "Warlord" PE-2 MobileDragoon Helmet</KT_Apparel_PE2_Helmet.label>
+<KT_Apparel_PE2_Helmet.description> According to historical records, the prototype of this EXO mecha was created by a treaty nation in the early days of the United Origin Era, based on an amusement facility open to non-shipgirl species in the Combined Fleet (a simulator for experiencing shipgirl ship suits). This treaty nation also developed several types of MobileDragoon equipment for it. </KT_Apparel_PE2_Helmet.description>
+
+<!-- Equipment -->
+<KTMD_Module_HeavyShield.label>"Armor" ESH-1 Heavy Shield Module</KTMD_Module_HeavyShield.label>
+<KTMD_Module_HeavyShield.description>This riot shield, developed for Warlord MobileDragoon, is forged from toy metal imported from the Combined Fleet. It offers a lower movement speed penalty and higher protection than standard shields.</KTMD_Module_HeavyShield.description>
+
+<KTMD_Apparel_HeavyShield.label>"Armor" ESH-1 Heavy Shield</KTMD_Apparel_HeavyShield.label>
+<KTMD_Apparel_HeavyShield.description>This riot shield, developed for Warlord MobileDragoon, is forged from toy metal imported from the Combined Fleet. It offers a lower movement speed penalty and higher protection than standard shields. </KTMD_Apparel_HeavyShield.description>
+
+<KTMD_Module_RobotictArmBackpack.label>"Dexterous Hand" RA-1 Robotic Arm Backpack Module</KTMD_Module_RobotictArmBackpack.label>
+<KTMD_Module_RobotictArmBackpack.description>This backpack, customized for industrial production, features two versatile and dexterous robotic arms that can quickly switch between different head attachments to adapt to various working environments.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;The Warlord-type Dragoon was never historically used for industrial purposes, but our hyperdimensional entity wanted colonists to work while wearing Dragoon suits, hence this backpack was created.&lt;/i&gt;&lt;/color&gt;</KTMD_Module_RobotictArmBackpack.description>
+  
+<KTMD_Apparel_RobotictArmBackpack.label>"Dexterous Hand" RA-1 Robotic Arm Backpack</KTMD_Apparel_RobotictArmBackpack.label>
+<KTMD_Apparel_RobotictArmBackpack.description>This backpack, customized for industrial production, features two versatile and dexterous robotic arms that can quickly switch between different head attachments to adapt to various working environments.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;The Warlord-type Dragoon was never historically used for industrial purposes, but our hyperdimensional entity wanted colonists to work while wearing Dragoon suits, hence this backpack was created.&lt;/i&gt;&lt;/color&gt;</KTMD_Apparel_RobotictArmBackpack.description>
+
+<!-- Weapons -->
+<KTMD_Module_80MM.label>"Trampler" AC-20 Twin 80MM Cannon Module</KTMD_Module_80MM.label>
+<KTMD_Module_80MM.description>Due to the increased payload, Pact mechas can use larger caliber weapons.</KTMD_Module_80MM.description>
+<KTMD_80MM.label>"Trampler" AC-20 Twin 80MM Cannon</KTMD_80MM.label>
+<KTMD_80MM.description>Due to the increased payload, Pact mechas can use larger caliber weapons. </KTMD_80MM.description>
+<Bullet_KTMD_80MM.label> "Trampler" AC-20 Twin 80MM Cannon </Bullet_KTMD_80MM.label>
+<KTMD_Apparel_80MM.label> "Trampler" AC-20 Twin 80MM Cannon Module </KTMD_Apparel_80MM.label>
+<KTMD_Apparel_80MM.description> Due to the increased payload, Pact mechas can use larger caliber weapons. </KTMD_Apparel_80MM.description>
+
+<KTMD_Module_25MMAC.label>"Assaulter" LAC-8 Triple 25MM Autocannon (Plasma Saber) Module</KTMD_Module_25MMAC.label>
+  <KTMD_Module_25MMAC.description>A Dragoon weapon that combines fire suppression and close combat capabilities. The autocannon is underbarrel-mounted with a large plasma saber, though melee speed is relatively slow.</KTMD_Module_25MMAC.description>
+  <KTMD_25MMAC.label>"Assaulter" LAC-8 Triple 25MM Autocannon (Plasma Saber)</KTMD_25MMAC.label>
+  <KTMD_25MMAC.description>A Dragoon weapon that combines fire suppression and close combat capabilities. The autocannon is underbarrel-mounted with a large plasma saber, though melee speed is relatively slow.</KTMD_25MMAC.description>
+  <Bullet_KTMD_25MMAC.label>"Assaulter" LAC-8 Triple 25MM Autocannon</Bullet_KTMD_25MMAC.label>
+  <KTMD_Apparel_25MMAC.label>"Assaulter" LAC-8 Triple 25MM Autocannon (Plasma Saber) Module</KTMD_Apparel_25MMAC.label>
+  <KTMD_Apparel_25MMAC.description>A Dragoon weapon that combines fire suppression and close combat capabilities. The autocannon is underbarrel-mounted with a large plasma saber, though melee speed is relatively slow.</KTMD_Apparel_25MMAC.description>
+  
+  <KTMD_Module_ApocalypseLauncher.label>"Apocalypse" AL-2 Thermonuclear Rocket Launcher Module</KTMD_Module_ApocalypseLauncher.label>
+  <KTMD_Module_ApocalypseLauncher.description>A rocket launcher equipped with multiple micro-nuclear warheads, capable of instantly obliterating a large area. However, its extremely boxy design has been mocked by soldiers as looking like a large cargo container.</KTMD_Module_ApocalypseLauncher.description>
+  <KTMD_ApocalypseLauncher.label>"Apocalypse" AL-2 Thermonuclear Rocket Launcher</KTMD_ApocalypseLauncher.label>
+  <KTMD_ApocalypseLauncher.description>A rocket launcher equipped with multiple micro-nuclear warheads, capable of instantly obliterating a large area. However, its extremely boxy design has been mocked by soldiers as looking like a large cargo container.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Can shoot over walls&lt;/i&gt;&lt;/color&gt;</KTMD_ApocalypseLauncher.description>
+  <Bullet_KTMD_ApocalypseLauncher.label>"Apocalypse" AL-2 Thermonuclear Rocket Launcher</Bullet_KTMD_ApocalypseLauncher.label>
+  <KTMD_Apparel_ApocalypseLauncher.label>"Apocalypse" AL-2 Thermonuclear Rocket Launcher Module</KTMD_Apparel_ApocalypseLauncher.label>
+  <KTMD_Apparel_ApocalypseLauncher.description>A rocket launcher equipped with multiple micro-nuclear warheads, capable of instantly obliterating a large area. However, its extremely boxy design has been mocked by soldiers as looking like a large cargo container.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Can shoot over walls&lt;/i&gt;&lt;/color&gt;</KTMD_Apparel_ApocalypseLauncher.description>
+  
+  <KTMD_Module_203MM.label>"Crusher" HC-1 Heavy 203MM Artillery Module</KTMD_Module_203MM.label>
+  <KTMD_Module_203MM.description>The largest caliber artillery that the Warlord-type Dragoon can carry, designed to utilize the Dragoon's mobility to conduct long-range artillery strikes in locations inaccessible to conventional artillery.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Can shoot over walls&lt;/i&gt;&lt;/color&gt;</KTMD_Module_203MM.description>
+  <KTMD_203MM.label>"Crusher" HC-1 Heavy 203MM Artillery</KTMD_203MM.label>
+  <KTMD_203MM.description>The largest caliber artillery that the Warlord-type Dragoon can carry, designed to utilize the Dragoon's mobility to conduct long-range artillery strikes in locations inaccessible to conventional artillery.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Can shoot over walls&lt;/i&gt;&lt;/color&gt;</KTMD_203MM.description>
+  <Bullet_KTMD_203MM.label>"Crusher" HC-1 Heavy 203MM Artillery</Bullet_KTMD_203MM.label>
+  <KTMD_Apparel_203MM.label>"Crusher" HC-1 Heavy 203MM Artillery</KTMD_Apparel_203MM.label>
+  <KTMD_Apparel_203MM.description>The largest caliber artillery that the Warlord-type Dragoon can carry, designed to utilize the Dragoon's mobility to conduct long-range artillery strikes in locations inaccessible to conventional artillery.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Can shoot over walls&lt;/i&gt;&lt;/color&gt;</KTMD_Apparel_203MM.description>
+  
+  <KTMD_Module_ENERGYSword.label>"Executioner" HES-1 Heavy Plasma Sword Module</KTMD_Module_ENERGYSword.label>
+  <KTMD_Module_ENERGYSword.description>A plasma longsword developed for the Dragoon, lighter and longer than conventional models. Attacks with EMP effects, often used for felling giant and aggressive trees.</KTMD_Module_ENERGYSword.description>
+  <KTMD_ENERGYSword.label>"Executioner" HES-1 Heavy Plasma Sword</KTMD_ENERGYSword.label>
+  <KTMD_ENERGYSword.description>A plasma longsword developed for the Dragoon, lighter and longer than conventional models. Attacks附带EMP effects, often used for felling giant and aggressive trees.</KTMD_ENERGYSword.description>
+  <KTMD_Apparel_ENERGYSword.label>"Executioner" HES-1 Heavy Plasma Sword Module</KTMD_Apparel_ENERGYSword.label>
+  <KTMD_Apparel_ENERGYSword.description>A plasma longsword developed for the Dragoon, lighter and longer than conventional models. Attacks附带EMP effects, often used for felling giant and aggressive trees.</KTMD_Apparel_ENERGYSword.description>
+  
+  <KTMD_Module_ShoulderCannon.label>"Judgment Day" DC-1 Twin 203MM Heavy Cannon (Annihilation Shell) Module</KTMD_Module_ShoulderCannon.label>
+  <KTMD_Module_ShoulderCannon.description>The largest module for the Warlord-type Dragoon, occupying the mech's backpack and both shoulder positions. Capable of firing immensely powerful annihilation shells.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Can shoot over walls&lt;/i&gt;&lt;/color&gt;</KTMD_Module_ShoulderCannon.description>
+  <KTMD_ShoulderCannon.label>"Judgment Day" DC-1 Twin 203MM Heavy Cannon (Annihilation Shell)</KTMD_ShoulderCannon.label>
+  <KTMD_ShoulderCannon.description>The largest module for the Warlord-type Dragoon, occupying the mech's backpack and both shoulder positions. Capable of firing immensely powerful annihilation shells.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Can shoot over walls&lt;/i&gt;&lt;/color&gt;</KTMD_ShoulderCannon.description>
+  <Bullet_KTMD_ShoulderCannon.label>"Judgment Day" DC-1 Twin 203MM Heavy Cannon (Annihilation Shell)</Bullet_KTMD_ShoulderCannon.label>
+  <KTMD_Apparel_ShoulderCannon.label>"Judgment Day" DC-1 Twin 203MM Heavy Cannon (Annihilation Shell)</KTMD_Apparel_ShoulderCannon.label>
+  <KTMD_Apparel_ShoulderCannon.description>The largest module for the Warlord-type Dragoon, occupying the mech's backpack and both shoulder positions. Capable of firing immensely powerful annihilation shells.\n\n&lt;color=#FFAA00&gt;&lt;i&gt;Can shoot over walls&lt;/i&gt;&lt;/color&gt;</KTMD_Apparel_ShoulderCannon.description>
+</LanguageData>

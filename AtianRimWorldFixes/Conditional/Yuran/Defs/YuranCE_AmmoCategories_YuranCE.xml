@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs><CombatExtended.AmmoCategoryDef>
+		<defName>Sakuraball_B</defName>
+		<label>樱花咒弹-灵爆B</label>
+		<labelShort>SB_B</labelShort>
+		<description>轻念祷词，塞入铳膛，进行祝福，而后其巨大的翡翠弹头充满了爆炸性的灵力\n\nReciting the prayer silently, inserting it into the gun barrel, performing the blessing, and then its huge emerald-shaped bullet head was filled with explosive spiritual energy.</description>
+	</CombatExtended.AmmoCategoryDef>
+	
+	<CombatExtended.AmmoCategoryDef>
+		<defName>Sakuraball_T</defName>
+		<label>樱花咒弹-雷击T</label>
+		<labelShort>SB_T</labelShort>
+		<description>以黄金为引，召得天雷之净化\n\nUsing gold as a trigger, summon the purification of the celestial thunder.</description>
+	</CombatExtended.AmmoCategoryDef>
+
+	
+
+	<CombatExtended.AmmoCategoryDef>
+		<defName>Sakuraball_F</defName>
+		<label>樱花咒弹-阳炎S</label>
+		<labelShort>SB_F</labelShort>
+		<description>祝福的绯木与璀璨的黄金，辅以虔诚的祝福，便能迸发出太阳的能量\n\nThe beautiful Sakura wood with the brilliant gold, combined with sincere blessings, can then unleash the power of the sun.</description>
+	</CombatExtended.AmmoCategoryDef>
+
+	<CombatExtended.AmmoCategoryDef>
+		<defName>Yuranarrow_F</defName>
+		<label>悠兰破魔箭(Exorciser)</label>
+		<labelShort>YA_F</labelShort>
+		<description>巫女精心制作的破魔之箭，充满了灵力\n\nThe Miko's meticulously crafted arrow to break the evil spirit is filled with spiritual power.</description>
+	</CombatExtended.AmmoCategoryDef>
+
+	
+
+	<CombatExtended.AmmoCategoryDef>
+		<defName>Yuranarrow_P</defName>
+		<label>悠兰穿甲箭(AP)</label>
+		<labelShort>YA_AP</labelShort>
+		<description>在由悠兰的祝福之弓射出后，这箭矢也充满了祝福的力量得以穿透重甲\n\nAfter being shot by Yuran Blessing Bow, this arrow was also infused with the power of blessings and was able to penetrate the heavy armor.</description>
+	</CombatExtended.AmmoCategoryDef>
+	
+	</Defs>

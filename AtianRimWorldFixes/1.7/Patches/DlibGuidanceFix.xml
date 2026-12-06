@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Atian 修 2026-12-06：[SRC]Miho,Star Ring Corporation 的 BaseSmartBulletSRC 与 Bullet_120AT
+       仍使用 D_FuncAmmoLib.CompProperties_GuidanceCE 已过时的 <KeepTracking>true</KeepTracking>，
+       D_FuncAmmoLib.AutoPatch 运行时会自动转为 GuidanceMode.Active 并打警告。
+       直接在 XML 层迁移为 <GuidanceMode>Active</GuidanceMode>，行为完全一致且从源头消除警告。 -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[@Name="BaseSmartBulletSRC"]/comps/li[@Class="D_FuncAmmoLib.CompProperties_GuidanceCE"]/KeepTracking</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[@Name="BaseSmartBulletSRC"]/comps/li[@Class="D_FuncAmmoLib.CompProperties_GuidanceCE"]/KeepTracking</xpath>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[@Name="BaseSmartBulletSRC"]/comps/li[@Class="D_FuncAmmoLib.CompProperties_GuidanceCE"]/GuidanceMode</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[@Name="BaseSmartBulletSRC"]/comps/li[@Class="D_FuncAmmoLib.CompProperties_GuidanceCE"]</xpath>
+            <value>
+              <GuidanceMode>Active</GuidanceMode>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Bullet_120AT"]/comps/li[@Class="D_FuncAmmoLib.CompProperties_GuidanceCE"]/KeepTracking</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="Bullet_120AT"]/comps/li[@Class="D_FuncAmmoLib.CompProperties_GuidanceCE"]/KeepTracking</xpath>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Bullet_120AT"]/comps/li[@Class="D_FuncAmmoLib.CompProperties_GuidanceCE"]/GuidanceMode</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Bullet_120AT"]/comps/li[@Class="D_FuncAmmoLib.CompProperties_GuidanceCE"]</xpath>
+            <value>
+              <GuidanceMode>Active</GuidanceMode>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

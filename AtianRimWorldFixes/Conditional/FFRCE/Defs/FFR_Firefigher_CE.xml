@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    消防炮塔（FFR, Kindseal.FFR）CE 化：弹药集 + CE 弹丸。
+    数据来源：
+      1) 联合重工 CE 补丁 3748582975 的 Bullet_KT_Firefigher / AmmoSet_KT_Firefigher；
+      2) Combat Extended 本体 Defs/Ammo/Shell/81mmMortar.xml 的 Shell_Firefoam 与 Defs/Ammo/AmmoBases.xml 的 BaseExplosiveBullet。
+    做法：不新增弹药 Def，直接复用 CE 已可制造的 Shell_Firefoam（ammoClass FoamFuel），
+          弹丸换成 CE 版消防火箭弹（父类 BaseExplosiveBullet 已提供 thingClass=BulletCE 与 ProjectilePropertiesCE）。
+    仅在 FFR 与 CE 同时启用时加载（LoadFolders.xml 的 IfModActiveAll）。
+  -->
+
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_FFR_Firefigher</defName>
+    <label>firefighting rockets</label>
+    <ammoTypes>
+      <Shell_Firefoam>Bullet_FFR_Firefigher_CE</Shell_Firefoam>
+    </ammoTypes>
+    <similarTo>AmmoSet_Flamethrower</similarTo>
+  </CombatExtended.AmmoSetDef>
+
+  <ThingDef ParentName="BaseExplosiveBullet">
+    <defName>Bullet_FFR_Firefigher_CE</defName>
+    <label>firefighting rocket</label>
+    <description>消防炮塔发射的泡沫火箭弹。</description>
+    <graphicData>
+      <texPath>Things/Projectile/Mortar/Firefoam</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Extinguish</damageDef>
+      <damageAmountBase>300</damageAmountBase>
+      <speed>80</speed>
+      <explosionRadius>4.5</explosionRadius>
+      <suppressionFactor>0.0</suppressionFactor>
+      <dangerFactor>0.0</dangerFactor>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundExplode>Explosion_EMP</soundExplode>
+      <soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+      <postExplosionSpawnThingDef>Filth_FireFoam</postExplosionSpawnThingDef>
+      <postExplosionSpawnChance>1</postExplosionSpawnChance>
+      <postExplosionSpawnThingCount>3</postExplosionSpawnThingCount>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <explosionEffect>ExtinguisherExplosion</explosionEffect>
+    </projectile>
+  </ThingDef>
+
+</Defs>

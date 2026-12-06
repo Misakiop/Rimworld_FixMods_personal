@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_KTMD_25MMAC</defName>
+    <label>KTMD 25mm AC shell</label>
+    <ammoTypes>
+      <Ammo_30x113mmB_HE>Bullet_KTMD_25MMAC_CE</Ammo_30x113mmB_HE>
+    </ammoTypes>
+    <similarTo>AmmoSet_20x138mmB</similarTo>
+  </CombatExtended.AmmoSetDef>
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_KTMD_80MM</defName>
+    <label>KTMD 80mm shell</label>
+    <ammoTypes>
+      <Ammo_90mmCannonShell_HE>Bullet_KTMD_80MM_CE</Ammo_90mmCannonShell_HE>
+    </ammoTypes>
+    <similarTo>AmmoSet_100x695mmRCannonShell</similarTo>
+  </CombatExtended.AmmoSetDef>
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_KTMD_203MM</defName>
+    <label>KTMD 203mm siege shell</label>
+    <ammoTypes>
+      <Ammo_155mmHowitzerShell_HE>Bullet_KTMD_203MM_CE</Ammo_155mmHowitzerShell_HE>
+    </ammoTypes>
+    <similarTo>AmmoSet_100x695mmRCannonShell</similarTo>
+  </CombatExtended.AmmoSetDef>
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_KTMD_ApocalypseLauncher</defName>
+    <label>KTMD apocalypse rocket</label>
+    <ammoTypes>
+      <Ammo_80mmRocket_HE>Bullet_KTMD_ApocalypseLauncher_CE</Ammo_80mmRocket_HE>
+    </ammoTypes>
+    <similarTo>AmmoSet_RPG7Grenade</similarTo>
+  </CombatExtended.AmmoSetDef>
+</Defs>

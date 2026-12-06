@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- 护盾背包 -->
+  <ThingDef ParentName="KTMD_ModuleItemAttachment">
+    <defName>KTMD_Module_ShieldBackpack</defName>
+    <label>KTMD_Module_ShieldBackpack</label>
+    <description>KTMD_Module_ShieldBackpack</description>
+    <descriptionHyperlinks>
+      <ThingDef>KTMD_Apparel_ShieldBackpack</ThingDef>
+    </descriptionHyperlinks>
+    <thingCategories>
+      <li>DMS_Module_Multi</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>10</MaxHitPoints>
+      <Mass>250</Mass>
+	  <WorkToMake>60000</WorkToMake>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>KT_MobileDragoon_equipments</researchPrerequisite>
+	  <displayPriority>460</displayPriority>
+    </recipeMaker>
+
+    <costList>
+      <Steel>600</Steel>
+      <Plasteel>150</Plasteel>
+	  <Gold>5</Gold>
+      <ComponentIndustrial>10</ComponentIndustrial>
+      <ComponentSpacer>6</ComponentSpacer>
+    </costList>
+    <comps>
+      <li Class="Exosuit.CompProperties_ExosuitModule">
+        <EquipedThingDef>KTMD_Apparel_ShieldBackpack</EquipedThingDef>
+        <occupiedSlots>
+          <li>Attachment</li>
+        </occupiedSlots>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="DMS_ModuleApparelAttachment">
+    <tickerType>Normal</tickerType>
+    <defName>KTMD_Apparel_ShieldBackpack</defName>
+    <label>KTMD_Apparel_ShieldBackpack</label>
+    <description>KTMD_Apparel_ShieldBackpack</description>
+    <descriptionHyperlinks>
+      <ThingDef>KTMD_Module_ShieldBackpack</ThingDef>
+    </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Things/Dragoon/ShieldBackpack/apparel_north</texPath>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>10</MaxHitPoints>
+      <Mass>250</Mass>
+	  <EnergyShieldRechargeRate>1</EnergyShieldRechargeRate>
+	  <EnergyShieldEnergyMax>18.0</EnergyShieldEnergyMax>
+    </statBases>
+    <equippedStatOffsets>
+      <MoveSpeed>-0.30</MoveSpeed>
+    </equippedStatOffsets>
+    <apparel>
+      <wornGraphicPath>Things/Dragoon/ShieldBackpack/apparel</wornGraphicPath>
+	  <useWornGraphicMask>true</useWornGraphicMask>
+      <drawData>
+        <scale>1.6</scale>
+        <dataSouth>
+          <layer>-2</layer>
+          <offset>(0,0,0.9)</offset>
+        </dataSouth>
+        <dataEast>
+          <layer>0</layer>
+          <offset>(-0.9,0,0.5)</offset>
+        </dataEast>
+        <dataWest>
+          <layer>0</layer>
+          <offset>(0.9,0,0.5)</offset>
+        </dataWest>
+        <dataNorth>
+          <layer>10</layer>
+          <offset>(0,0,0.15)</offset>
+        </dataNorth>
+      </drawData>
+    </apparel>
+    <comps>
+      <li Class="Exosuit.CompProperties_ExosuitModule">
+        <ItemDef>KTMD_Module_ShieldBackpack</ItemDef>
+        <occupiedSlots>
+          <li>Attachment</li>
+        </occupiedSlots>
+      </li>
+	  <li Class="CompProperties_Shield">
+        <blocksRangedWeapons>false</blocksRangedWeapons>
+        <maxDrawSize>5</maxDrawSize>
+        <minDrawSize>3</minDrawSize>
+        <energyOnReset>4</energyOnReset>
+		<startingTicksToReset>360</startingTicksToReset>
+		<energyLossPerDamage>0.05</energyLossPerDamage>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

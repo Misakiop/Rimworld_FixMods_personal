@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- ===================================================================
+       Atian 修复合集：新启用模组带进来的交叉引用/配置错误（2026-11-19）
+       每条都指名到 owner，出问题可单独删除对应 Operation。
+       =================================================================== -->
+  <!-- 1) VFE - Power 的四种电池：def 里 staticSunShadowHeight 0.2，而原版
+          ErrorCheck 要求「graphicData 有 shadowInfo 时 staticSunShadowHeight 必须为 0」。
+          与我们对原版 Battery 的处理一致：置 0，只关静态阴影，动态阴影不受影响。 -->
+  <Operation Class="PatchOperationReplace" MayRequire="vanillaexpanded.vfepower">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[defName="VFE_SmallBattery" or defName="VFE_LargeBattery" or defName="VFE_AdvancedBattery" or defName="VFE_LargeAdvancedBattery"]/staticSunShadowHeight</xpath>
+    <value>
+      <staticSunShadowHeight>0</staticSunShadowHeight>
+    </value>
+  </Operation>
+  <!-- 2) Progression: Vehicles 删掉了 Engine Industries 的「重型铸件」
+         (ComponentHeavyCasting)，但没清理别的模组对它的引用。
+         GTek's Navistar MaxxPro 的 M2HB 蓝图 costList 还写着 1 个 → 悬空引用。
+         按 Progression 自己的换算（1 铸件 = 100 钢）替换。 -->
+  <Operation Class="PatchOperationReplace" MayRequire="Killerbot.NavistarMaxxPro">
+    <success>Always</success>
+    <xpath>Defs/*/costList/ComponentHeavyCasting</xpath>
+    <value>
+      <Steel>100</Steel>
+    </value>
+  </Operation>
+  <!-- 3) Progression: Vehicles 删掉了车库门/船坞门的四项研究
+         (GDE_BiggerGarageDoors / GDE_ArmoredDoors / BHD_BoathouseDoors /
+          BHD_ArmoredBoathouseDoors)，但只改写了 ThingDef 上的 researchPrerequisites，
+          Abstract def、其他 ResearchProjectDef 里残留的 <li> 就成了悬空引用。
+         统一改成它自己新增的 Ferny_GarageDoors，保持「需要研究才能造」的门槛。 -->
+  <Operation Class="PatchOperationReplace" MayRequire="ferny.progressionvehicles">
+    <success>Always</success>
+    <xpath>//li[text()="GDE_BiggerGarageDoors" or text()="GDE_ArmoredDoors" or text()="BHD_BoathouseDoors" or text()="BHD_ArmoredBoathouseDoors"]</xpath>
+    <value>
+      <li>Ferny_GarageDoors</li>
+    </value>
+  </Operation>
+  <!-- 4) Progression: Waste 的垃圾车 VehicleDef 里写了 vehicleMovementPermissions，
+         当前 Vehicle Framework 的 VehicleDef 没有这个字段（旧/新版本差异）。
+         该字段缺省即为默认行为，删掉即可。 -->
+  <Operation Class="PatchOperationRemove" MayRequire="ferny.progressionwaste">
+    <success>Always</success>
+    <xpath>Defs/*[defName="GT_GarbageTruckVehicle"]/vehicleMovementPermissions</xpath>
+  </Operation>
+</Patch>

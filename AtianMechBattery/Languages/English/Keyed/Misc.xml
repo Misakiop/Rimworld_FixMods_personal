@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+	<Meow.BatteryContains>Batteries: </Meow.BatteryContains>
+	<Meow.CantApplyBatteryOn>Can't apply battery on {PAWN_labelShort}.</Meow.CantApplyBatteryOn>
+	<Meow.NotMech>Must be Mechanoid.</Meow.NotMech>
+	<Meow.MechLowPower>Mechanoid power is low.</Meow.MechLowPower>
+	<Meow.RemoveHediffBattery>Remove the battery in use.</Meow.RemoveHediffBattery>
+	<Meow.BatteryInstalled>[0] installed. Now holding {1} battery/batteries, [2] remaining.</Meow.BatteryInstalled>
+	<Meow.BatteryTotal>Total energy: {0} ({1} of total capacity)</Meow.BatteryTotal>
+	<Meow.BatteryBackpack>Batteries in backpack</Meow.BatteryBackpack>
+	<Meow.BatteryEmpty>{0} battery/batteries ran out and were stored in the backpack ({1} in backpack).</Meow.BatteryEmpty>
+</LanguageData>

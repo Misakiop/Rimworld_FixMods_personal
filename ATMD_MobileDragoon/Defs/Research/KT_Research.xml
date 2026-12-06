@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--龙骑兵框架-->
+  <ResearchProjectDef>
+    <defName>KT_MobileDragoon</defName>
+    <label>KT_MobileDragoon</label>
+    <description>KT_MobileDragoon</description>
+    <prerequisites>
+      <li>Fabrication</li>
+    </prerequisites>
+    <baseCost>2500</baseCost>
+    <researchViewX>5</researchViewX>
+    <researchViewY>2.8</researchViewY>
+    <tab>Main</tab>
+    <techLevel>Spacer</techLevel>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>KT_MobileDragoon_equipments</defName>
+    <label>KT_MobileDragoon_equipments</label>
+    <description>KT_MobileDragoon_equipments</description>
+    <prerequisites>
+      <li>KT_MobileDragoon</li>
+    </prerequisites>
+    <baseCost>3500</baseCost>
+    <researchViewX>6</researchViewX>
+    <researchViewY>2.8</researchViewY>
+    <tab>Main</tab>
+    <techLevel>Spacer</techLevel>
+  </ResearchProjectDef>
+</Defs>

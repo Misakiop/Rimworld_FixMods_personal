@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Draconis Koelime 5 件服装：原模组只有 StuffEffectMultiplierArmor（布甲倍数），
+     CE 下等于没装甲；这里补 mm 制 ArmorRating_*（乘数保持原样，布料附加的个位数可忽略）。
+     数值档位由 CeValueTiers 按设置覆盖，这里写默认高数值档：除睡裙外均高于 PA-22（100/200），
+     但不超过太多。 -->
+<Patch>
+  <!-- 祖传龙纹旗袍：主战款 -->
+  <Operation Class="PatchOperationAdd" MayRequire="draconis.koelime">
+    <xpath>Defs/ThingDef[defName="Koelime_Apparel_Cheongsam"]/statBases</xpath>
+    <value>
+      <ArmorRating_Sharp>130</ArmorRating_Sharp>
+      <ArmorRating_Blunt>260</ArmorRating_Blunt>
+      <ArmorRating_Heat>20</ArmorRating_Heat>
+      <WornBulk>3</WornBulk>
+    </value>
+  </Operation>
+  <!-- 银纹礼服 -->
+  <Operation Class="PatchOperationAdd" MayRequire="draconis.koelime">
+    <xpath>Defs/ThingDef[defName="Koelime_Apparel_WesternStyleDress"]/statBases</xpath>
+    <value>
+      <ArmorRating_Sharp>110</ArmorRating_Sharp>
+      <ArmorRating_Blunt>220</ArmorRating_Blunt>
+      <ArmorRating_Heat>12</ArmorRating_Heat>
+      <WornBulk>2</WornBulk>
+    </value>
+  </Operation>
+  <!-- 银冠 -->
+  <Operation Class="PatchOperationAdd" MayRequire="draconis.koelime">
+    <xpath>Defs/ThingDef[defName="Koelime_Apparel_SilverHeadwear"]/statBases</xpath>
+    <value>
+      <ArmorRating_Sharp>105</ArmorRating_Sharp>
+      <ArmorRating_Blunt>210</ArmorRating_Blunt>
+      <ArmorRating_Heat>10</ArmorRating_Heat>
+      <WornBulk>0.5</WornBulk>
+    </value>
+  </Operation>
+  <!-- 金冠 -->
+  <Operation Class="PatchOperationAdd" MayRequire="draconis.koelime">
+    <xpath>Defs/ThingDef[defName="Koelime_Apparel_GoldHeadwear"]/statBases</xpath>
+    <value>
+      <ArmorRating_Sharp>112</ArmorRating_Sharp>
+      <ArmorRating_Blunt>224</ArmorRating_Blunt>
+      <ArmorRating_Heat>12</ArmorRating_Heat>
+      <WornBulk>0.5</WornBulk>
+    </value>
+  </Operation>
+  <!-- 丝绸睡裙：按用户要求保持低值，只是睡衣 -->
+  <Operation Class="PatchOperationAdd" MayRequire="draconis.koelime">
+    <xpath>Defs/ThingDef[defName="Koelime_Apparel_Pajamas"]/statBases</xpath>
+    <value>
+      <ArmorRating_Sharp>5</ArmorRating_Sharp>
+      <ArmorRating_Blunt>10</ArmorRating_Blunt>
+      <ArmorRating_Heat>3</ArmorRating_Heat>
+      <WornBulk>0.8</WornBulk>
+    </value>
+  </Operation>
+</Patch>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>[K4G] Detroit: Become Human Police Gear</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="K4G_Apparel_DBHOfficerCap"]/statBases</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/ThingDef[defName="K4G_Apparel_DBHOfficerCap"]/statBases</xpath>
+            <value>
+              <statBases Inherit="False">
+                <MaxHitPoints>80</MaxHitPoints>
+                <Flammability>0.8</Flammability>
+                <DeteriorationRate>2</DeteriorationRate>
+                <Beauty>-3</Beauty>
+                <SellPriceFactor>0.9</SellPriceFactor>
+                <WorkToMake>1800</WorkToMake>
+                <Mass>0.5</Mass>
+                <Insulation_Cold>1.8</Insulation_Cold>
+                <Insulation_Heat>1.8</Insulation_Heat>
+                <EquipDelay>0.8</EquipDelay>
+                <ArmorRating_Sharp>1</ArmorRating_Sharp>
+                <ArmorRating_Blunt>1.5</ArmorRating_Blunt>
+                <ArmorRating_Heat>0.1</ArmorRating_Heat>
+                <ArmorRating_Electric>0.1</ArmorRating_Electric>
+                <Bulk>0.5</Bulk>
+                <WornBulk>0.5</WornBulk>
+              </statBases>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="K4G_Apparel_DBHOfficerCap"]</xpath>
+            <value>
+              <statBases>
+                <MaxHitPoints>80</MaxHitPoints>
+                <Flammability>0.8</Flammability>
+                <DeteriorationRate>2</DeteriorationRate>
+                <Beauty>-3</Beauty>
+                <SellPriceFactor>0.9</SellPriceFactor>
+                <WorkToMake>1800</WorkToMake>
+                <Mass>0.5</Mass>
+                <Insulation_Cold>1.8</Insulation_Cold>
+                <Insulation_Heat>1.8</Insulation_Heat>
+                <EquipDelay>0.8</EquipDelay>
+                <ArmorRating_Sharp>1</ArmorRating_Sharp>
+                <ArmorRating_Blunt>1.5</ArmorRating_Blunt>
+                <ArmorRating_Heat>0.1</ArmorRating_Heat>
+                <ArmorRating_Electric>0.1</ArmorRating_Electric>
+                <Bulk>0.5</Bulk>
+                <WornBulk>0.5</WornBulk>
+              </statBases>
+            </value>
+          </nomatch>
+        </li>
+
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="K4G_Apparel_DBHOfficerCap"]/equippedStatOffsets</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/ThingDef[defName="K4G_Apparel_DBHOfficerCap"]/equippedStatOffsets</xpath>
+            <value>
+              <equippedStatOffsets Inherit="False">
+                <SuppressionPower>0.1</SuppressionPower>
+              </equippedStatOffsets>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="K4G_Apparel_DBHOfficerCap"]</xpath>
+            <value>
+              <equippedStatOffsets>
+                <SuppressionPower>0.1</SuppressionPower>
+              </equippedStatOffsets>
+            </value>
+          </nomatch>
+        </li>
+
+      </operations>
+    </match>
+  </Operation>
+</Patch>

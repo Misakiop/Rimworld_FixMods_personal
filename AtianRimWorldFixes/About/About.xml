@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Atian 的 RimWorld 修复合集</name>
+  <author>atian</author>
+  <packageId>atian.rwfixes</packageId>
+  <description>Atian 的 RimWorld 修复合集（原 RW Fixes (local)）
+
+面向本机 1.7 大型模组列表的兼容修复、CE 补丁与日志降噪。原则：优先用 Patches 覆盖或用 Harmony 兜底，不直接改工坊模组文件；对工坊文件的直接改动都留有 .bak-* 备份。packageId 保持 atian.rwfixes 不变，以兼容已有存档与模组列表。
+
+一、Defs
+· DMS / MobileDragoon 的 CE 兼容内容已移交「失能机关系列 - 专用兼容补丁」（local.dmscompatibility），本模组不再重复提供 40x102mm 弹药等定义，避免 defName 重复与补丁冲突。
+· ResearchStubs.xml —— 补 I_SkillChipPort 与旧名 Cooking 研究 stub，修复 Integrated Implants / MSE2 的交叉引用。
+· RjwAnimalTag.xml —— 补 rjw.RaceTagDef「Animal」。
+· TachyonCE.xml —— 快子光矛的 CE 伤害类型 KT_TachyonBeam_CE（DamageWorker_AddInjury、Sharp、Burn hediff、建筑伤害 ×4/×2）。
+· PythonCoaxCE.xml —— 巨蟒同轴副炮弹药（直击 180 + 命中点 3 格半径 180、破甲 120），30 发与 300 发两组配方，蓝色图标。
+· ReplimatBridge.xml + Textures/…/ReplimatBridge —— 新增「Replimat 营养转换器」：接 Replimat 电网取饲料、转成 VNPE 营养膏，供 Connected Bed / BioRanch 使用。
+· YuranCE_*.xml —— 从 Yuran CE Patch 提取、仅保留原种族用得到的弹药/弹丸/分类与贴图。
+
+二、Patches
+· Fixes.xml —— 移除 YR 箭矢/子弹上非法的 CompProperties_ProjectileEffecter。
+· UFHI_CE_Fixes.xml —— 联合重工系列：快子光矛 CE 化（250/AP120）、巨蟒副炮组件、AmmoHub 允许副炮弹、熄火者灭火伤害 300、哨兵/鹰眼 CE 化、Milira 等修补。
+· YuranCE/ —— 原种族 Yuran 的远程武器全部 CE 化（CE 弹种、AmmoUser、FireModes）。
+· MugirlCE/ —— 雪牛娘原种族武器全部 CE 化。
+
+三、Assemblies/RW_Fixes.dll（Harmony）
+· LogFilter —— 过滤已知良性的 CE / NiceBillTab / One简中 / 纹理类日志噪音。
+· SrmGuard —— SRM 头像材质在 Vulkan 下为 null 时回退原色头像，避免弹窗 NRE。
+· JobGuards —— 无地图 pawn 的 JobGiver/GenClosest 保护。
+· AbilityGuard —— AzWeaponLib 能力追踪 postfix 在 Pawn.PostMake 阶段的空引用保护。
+· AmmoReadoutGuard —— What's That Mod 在 Entry 阶段生成弹药说明时的 NRE 保护。
+· Guards —— NMM 迷恋引用只跳过失效项、SRA 光束允许攻击手动指定的非敌对目标、NiceBillTab DPS 空弹丸兜底。
+· CoaxComp —— CE 炮塔同轴副炮组件（独立弹药、装填、Ammo Artery 补给、弹药条 UI）。
+· ReplimatBridge —— 饲料→营养转换逻辑。
+
+四、随本合集一并修复的外部二进制（不在本模组目录，均已留 .bak）
+· AzWeaponLib.dll：JobDriver_Lovin → JobDriver_Hunt 参数类型笔误。
+· Sexslavecraft.dll：PNA glow Transpiler 改为 no-op，避免 CE 改写 DrawEquipmentAiming 后整包补丁失效。
+· strangeMiliraWeapon.dll：DamageInfo 13 参 → 1.7 的 14 参（preventCascade=false）。
+· SRALib.dll：为旧 38 参 DoExplosion 调用新增兼容重载。
+</description>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>CETeam.CombatExtended</li>
+    <li>Aoba.DeadManSwitch.MobileDragoon</li>
+    <li>3e27.AutoCultivationCabinet2</li>
+    <li>brrainz.harmony</li>
+    <li>ferny.progressionvehicles</li>
+    <li>ferny.progressionwaste</li>
+    <li>Killerbot.NavistarMaxxPro</li>
+    <li>VanillaExpanded.VFEPower</li>
+    <li>NuanKi.GarageDoorsExpanded</li>
+    <li>nuanki.BoatHouse</li>
+    <li>Kindseal.FFR</li>
+  </loadAfter>
+</ModMetaData>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  消防炮塔-Fire figher Rocket（Kindseal.FFR / workshop 3700131379）兼容补丁
+
+  问题（原 def 缺字段，不是数值太低）：
+    1.6\Defs\ThingDefs_defense_Buildings\FFR_Firefigher_rocket.xml
+      <ThingDef>FFR_Firefigher_BULLET</ThingDef> 的 <projectile> 只写了
+      damageDef=Extinguish、explosionRadius=4.5、speed=80 等，**没有 damageAmountBase**。
+    DamageWorker 的灭火量 = damageAmountBase * 0.01，字段缺省为 0 → 命中任何火焰都只炸出
+    0 点“灭火伤害”，炮塔看起来正常开火却一发都灭不掉（和之前联合重工 Bullet_KT_Firefigher
+    是同一个坑，那边补成 300 后正常）。
+
+  本补丁：把 damageAmountBase 补成 300（= 灭火量 3，一次彻底熄灭一格火焰），
+  爆炸半径、firefoam filth、音效、动画一律不动。
+
+  关于 Combat Extended：
+    该弹丸走原版 Projectile_Explosive 管线（没有 ProjectilePropertiesCE），CE 不会接管它，
+    所以 damageAmountBase 在 CE 下同样生效；炮塔本身用 CompProperties_Refuelable +
+    verbs/li/consumeFuelPerShot（原版加油机制）+ Verb_Shoot，CE 下依旧可用，不需要弹药转换。
+    故不提供 AmmoSet/CompAmmoUser —— 保持原模组“加燃料就能打”的玩法。
+-->
+<Patch>
+  <!-- 目标已存在 damageAmountBase 就替换，不存在就补一条（原 def 属于后者） -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="FFR_Firefigher_BULLET"]/projectile/damageAmountBase</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="FFR_Firefigher_BULLET"]/projectile/damageAmountBase</xpath>
+      <value>
+        <damageAmountBase>300</damageAmountBase>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="FFR_Firefigher_BULLET"]/projectile</xpath>
+      <value>
+        <damageAmountBase>300</damageAmountBase>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

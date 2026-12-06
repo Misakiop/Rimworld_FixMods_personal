@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+<!-- 
+  <JobDef>
+    <defName>PickupToHold</defName>
+    <driverClass>JobDriver_PickupToHold</driverClass>
+    <reportString>picking up TargetA.</reportString>
+    <carryThingAfterJob>true</carryThingAfterJob>
+    <dropThingBeforeJob>false</dropThingBeforeJob>
+  </JobDef> -->
+
+  <JobDef>
+    <defName>TakeMechBattery</defName>
+    <driverClass>Meow.JobDriver_PickupBattery</driverClass>
+    <reportString>taking battery to selfcharge.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+    
+  <JobDef>
+    <defName>AddBatteryOn</defName>
+    <driverClass>Meow.JobDriver_ApplyBattery</driverClass>
+    <reportString>apply battery to TargetA.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+</Defs>

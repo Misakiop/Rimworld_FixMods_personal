@@ -1,0 +1,163 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs><DamageDef ParentName="Bomb">
+		<defName>YR_Bomb</defName>
+		<label>咒爆</label>
+		<damageEffecter>Impact_YuranFlower</damageEffecter>
+	</DamageDef>
+
+
+	<ThingDef Name="BaseSakuraballBullet" ParentName="BaseBulletCE" Abstract="true">
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<speed>80</speed>
+			<dropsCasings>true</dropsCasings>
+		</projectile>
+	</ThingDef>
+
+
+	<CombatExtended.AmmoSetDef>
+		<defName>AmmoSet_Sakuraball</defName>
+		<label>樱花咒弹</label>
+		<ammoTypes>
+			<Ammo_Sakuraball_M>Bullet_Sakuraball_M</Ammo_Sakuraball_M>
+			<Ammo_Sakuraball_F>Bullet_Sakuraball_F</Ammo_Sakuraball_F>
+			<Ammo_Sakuraball_L>Bullet_Sakuraball_L</Ammo_Sakuraball_L>				
+		</ammoTypes>
+		<similarTo>AmmoSet_Rifle</similarTo>
+	</CombatExtended.AmmoSetDef>
+
+	
+
+	<ThingDef ParentName="BaseSakuraballBullet">
+		<defName>Bullet_Sakuraball_F</defName>
+		<label>樱花咒弹-阳炎S</label>
+                <graphicData>
+		<texPath>Ammo/Flyball/flysunbullet</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+                                <damageDef>YR_Flame</damageDef>
+                                <damageAmountBase>100</damageAmountBase>
+                                <explosionRadius>1</explosionRadius>
+                                <ai_IsIncendiary>true</ai_IsIncendiary>
+		<soundExplode>MortarIncendiary_Explode</soundExplode>
+		<applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+		</projectile>
+	</ThingDef>
+
+                <DamageDef ParentName="Flame">
+		<defName>YR_Flame</defName>
+		<label>咒燃</label>
+		<damageEffecter>Impact_YuranFlower</damageEffecter>
+	</DamageDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="SakuraballBase">
+		<defName>Ammo_Sakuraball_M</defName>
+		<label>樱花咒弹-灵爆B</label>
+		<graphicData>
+			<texPath>Ammo/Sakuraball/Blast</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>1</MarketValue>
+		</statBases>
+		<ammoClass>Sakuraball_B</ammoClass>
+		<cookOffProjectile>Bullet_Sakuraball_M</cookOffProjectile>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" Name="SakuraballBase" ParentName="SmallAmmoBase" Abstract="True">
+		<description>用蜡密封的纸制子弹，装有圆形的黄金弹丸和绯木粉末，由悠兰族的滑膛枪发射时可以释放咒术的能量.\n\nPaper bullets sealed with wax, containing round gold pellets and rosewood powder, can release the energy of the Spell when fired from the smooth gun of the Yuran</description>
+		<statBases>
+                                                <MaxHitPoints>100</MaxHitPoints>
+			<Beauty>50</Beauty>
+			<Flammability>1</Flammability>
+			<DeteriorationRate>0</DeteriorationRate>
+			<Mass>0.2</Mass>
+			<Bulk>0.2</Bulk>
+		</statBases>
+                                                <stackLimit>100</stackLimit>
+		<tradeTags>
+			<li>CE_AutoEnableTrade</li>
+			<li>CE_AutoEnableCrafting</li>
+		</tradeTags>
+		<thingCategories>
+			<li>AmmoSakuraball</li>
+		</thingCategories>
+	</ThingDef>
+
+	<ThingCategoryDef>
+		<defName>AmmoSakuraball</defName>
+		<label>Sakuraball樱花咒弹</label>
+		<parent>AmmoRifles</parent>
+		<iconPath>UI/Icons/ThingCategories/CaliberRifle</iconPath>
+	</ThingCategoryDef>
+
+	
+
+	<ThingDef ParentName="BaseSakuraballBullet">
+		<defName>Bullet_Sakuraball_M</defName>
+		<label>樱花咒弹-灵爆B</label>
+                <graphicData>
+		<texPath>Ammo/Flyball/flyblabullet</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+		<drawSize>1,1</drawSize>
+	</graphicData>	
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+                                <damageDef>YR_Bomb</damageDef>
+                                <damageAmountBase>20</damageAmountBase>
+                                <explosionRadius>2</explosionRadius>
+                                <stoppingPower>3</stoppingPower>
+                                <ai_IsIncendiary>true</ai_IsIncendiary>
+		<soundExplode>MortarBomb_Explode</soundExplode>
+		<applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="SakuraballBase">
+		<defName>Ammo_Sakuraball_L</defName>
+		<label>樱花咒弹-雷击T</label>
+		<graphicData>
+			<texPath>Ammo/Sakuraball/Thunder</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>10</MarketValue>
+		</statBases>
+		<ammoClass>Sakuraball_T</ammoClass>
+		<cookOffProjectile>Bullet_Sakuraball_L</cookOffProjectile>
+	</ThingDef>
+
+	
+
+	<ThingDef ParentName="BaseSakuraballBullet">
+		<defName>Bullet_Sakuraball_L</defName>
+		<label>樱花咒弹-雷击T</label>
+                <graphicData>
+		<texPath>Ammo/Flyball/flythubullet</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+		<drawSize>1,1</drawSize>
+	        </graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+                                <damageDef>EMP</damageDef>
+                                <damageAmountBase>50</damageAmountBase>
+                                <empShieldBreakChance>0.75</empShieldBreakChance>  
+                                <explosionRadius>1</explosionRadius>
+		</projectile>
+	</ThingDef>
+  
+	
+
+ <ThingDef Class="CombatExtended.AmmoDef" ParentName="SakuraballBase">
+		<defName>Ammo_Sakuraball_F</defName>
+		<label>樱花咒弹-阳炎S</label>
+		<graphicData>
+			<texPath>Ammo/Sakuraball/Sunlight</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>1</MarketValue>
+		</statBases>
+		<ammoClass>Sakuraball_F</ammoClass>
+		<cookOffProjectile>Bullet_Sakuraball_F</cookOffProjectile>
+	</ThingDef>
+
+                </Defs>

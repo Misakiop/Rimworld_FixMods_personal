@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- 多功能机械臂 -->
+  <ThingDef ParentName="KTMD_ModuleItemAttachment">
+    <defName>KTMD_Module_RobotictArmBackpack</defName>
+    <label>KTMD_Module_RobotictArmBackpack</label>
+    <description>KTMD_Module_RobotictArmBackpack</description>
+    <descriptionHyperlinks>
+      <ThingDef>KTMD_Apparel_RobotictArmBackpack</ThingDef>
+    </descriptionHyperlinks>
+    <thingCategories>
+      <li>DMS_Module_Multi</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <Mass>150</Mass>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>KT_MobileDragoon_equipments</researchPrerequisite>
+	  <displayPriority>460</displayPriority>
+    </recipeMaker>
+
+    <costList>
+      <Steel>200</Steel>
+      <ComponentIndustrial>6</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="Exosuit.CompProperties_ExosuitModule">
+        <EquipedThingDef>KTMD_Apparel_RobotictArmBackpack</EquipedThingDef>
+        <occupiedSlots>
+          <li>Attachment</li>
+        </occupiedSlots>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="DMS_ModuleApparelAttachment">
+    <tickerType>Normal</tickerType>
+    <defName>KTMD_Apparel_RobotictArmBackpack</defName>
+    <label>KTMD_Apparel_RobotictArmBackpack</label>
+    <description>KTMD_Apparel_RobotictArmBackpack</description>
+    <descriptionHyperlinks>
+      <ThingDef>KTMD_Module_RobotictArmBackpack</ThingDef>
+    </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Things/Dragoon/RobotictArmBackpack/apparel_north</texPath>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>50</MaxHitPoints>
+      <Mass>150</Mass>
+    </statBases>
+    <equippedStatOffsets>
+      <MoveSpeed>-0.25</MoveSpeed>
+	  <WorkSpeedGlobal>0.25</WorkSpeedGlobal>
+	  <PlantWorkSpeed>0.25</PlantWorkSpeed>
+	  <ResearchSpeed>0.25</ResearchSpeed>
+      <MiningYield>0.25</MiningYield>
+      <MiningSpeed>0.75</MiningSpeed>
+	  <ConstructSuccessChance>0.25</ConstructSuccessChance>
+      <ConstructionSpeedFactor>0.50</ConstructionSpeedFactor>
+      <DeepDrillingSpeed>1.2</DeepDrillingSpeed>
+    </equippedStatOffsets>
+    <apparel>
+      <wornGraphicPath>Things/Dragoon/RobotictArmBackpack/apparel</wornGraphicPath>
+      <drawData>
+        <scale>1.6</scale>
+        <dataSouth>
+          <layer>-2</layer>
+          <offset>(0,0,0.9)</offset>
+        </dataSouth>
+        <dataEast>
+          <layer>0</layer>
+          <offset>(-0.9,0,0.5)</offset>
+        </dataEast>
+        <dataWest>
+          <layer>0</layer>
+          <offset>(0.9,0,0.5)</offset>
+        </dataWest>
+        <dataNorth>
+          <layer>10</layer>
+          <offset>(0,0,0.15)</offset>
+        </dataNorth>
+      </drawData>
+    </apparel>
+    <comps>
+      <li Class="Exosuit.CompProperties_ExosuitModule">
+        <ItemDef>KTMD_Module_RobotictArmBackpack</ItemDef>
+        <occupiedSlots>
+          <li>Attachment</li>
+        </occupiedSlots>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

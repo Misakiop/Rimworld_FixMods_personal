@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<!-- 普通充电底座：只吃普通电池 -->
+	<ThingDef ParentName="BuildingBase">
+		<defName>Meow_MechBatteryCharger</defName>
+		<label>Energy Battery Charger</label>
+		<thingClass>Meow.Building_StorageMachBattery</thingClass>
+		<description>A small charger for mechanoid energy battery.</description>
+		<graphicData>
+			<texPath>Things/Building/FusionCharger</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shadowData>
+				<volume>(0.5,0.2,0.5)</volume>
+			</shadowData>
+			<!-- <drawSize>(1.5, 1.5)</drawSize> -->
+			<drawOffset>(0,0,0.15)</drawOffset>
+		</graphicData>
+		<rotatable>false</rotatable>
+		<!-- <defaultPlacingRot>North</defaultPlacingRot> -->
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>22</pathCost>
+    <blockWind>false</blockWind>
+    <fillPercent>0.25</fillPercent>
+    <canOverlapZones>false</canOverlapZones>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <neverMultiSelect>false</neverMultiSelect>
+		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+		<statBases>
+			<MaxHitPoints>50</MaxHitPoints>
+			<Mass>3</Mass>
+      <WorkToBuild>100</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Beauty>0</Beauty>
+    </statBases>
+		<size>(1,1)</size>
+		<costList>
+			<Plasteel>20</Plasteel>
+			<ComponentSpacer>1</ComponentSpacer>
+			<ComponentIndustrial>1</ComponentIndustrial>
+		</costList>
+    <researchPrerequisites>
+      <li>BasicMechtech</li>
+			<li>Batteries</li>
+    </researchPrerequisites>
+    <designationCategory>Biotech</designationCategory>
+		<thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <uiOrder>100</uiOrder>
+		<building>
+			<destroySound>BuildingDestroyed_Metal_Small</destroySound>
+			<preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+			<ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+			<fixedStorageSettings>
+				<filter>
+					<thingDefs>
+						<li>Meow_MechBattery</li>
+					</thingDefs>
+				</filter>
+			</fixedStorageSettings>
+			<defaultStorageSettings>
+				<priority>Critical</priority>
+				<filter>
+					<thingDefs>
+						<li>Meow_MechBattery</li>
+					</thingDefs>
+				</filter>
+			</defaultStorageSettings>
+		</building>
+		<surfaceType>Item</surfaceType>
+		<inspectorTabs>
+			<li>ITab_Storage</li>
+		</inspectorTabs>
+		<placeWorkers Inherit="False" />
+		<comps>
+			<li Class="CompProperties_Power">
+				<compClass>CompPowerTrader</compClass>
+				<!-- <idlePowerDraw>0</idlePowerDraw> -->
+				<basePowerConsumption>300</basePowerConsumption>
+			</li>
+			<li Class="Meow.CompProperties_MechBatteryCharger">
+				<allowedBatteryDef>Meow_MechBattery</allowedBatteryDef>
+			</li>
+		</comps>
+    <tickerType>Normal</tickerType>
+	</ThingDef>
+
+	<!-- 强化充电底座：只吃强化电池，充得快很多，耗电也高 -->
+	<ThingDef ParentName="BuildingBase">
+		<defName>Meow_MechBatteryChargerAdvanced</defName>
+		<label>Starlight Aether Charging Altar</label>
+		<thingClass>Meow.Building_StorageMachBattery</thingClass>
+		<description>An altar of etched mithril and humming crystal clusters, drawing loose aether out of the air to rekindle a star core. A torrent of aether pours into the cradle — a spent star core is rekindled in a few minutes, still far faster than any mechanoid can burn through one, and the altar drinks power like a starving furnace. It answers only to the resonance of a star core — a common battery set into its cradle stays dark.</description>
+		<graphicData>
+			<texPath>Things/Building/FusionChargerAdvanced</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shadowData>
+				<volume>(0.5,0.2,0.5)</volume>
+			</shadowData>
+			<drawOffset>(0,0,0.15)</drawOffset>
+		</graphicData>
+		<rotatable>false</rotatable>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>22</pathCost>
+    <blockWind>false</blockWind>
+    <fillPercent>0.25</fillPercent>
+    <canOverlapZones>false</canOverlapZones>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <neverMultiSelect>false</neverMultiSelect>
+		<terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+		<statBases>
+			<MaxHitPoints>80</MaxHitPoints>
+			<Mass>4</Mass>
+      <WorkToBuild>900</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Beauty>0</Beauty>
+    </statBases>
+		<size>(1,1)</size>
+		<costList>
+      <Plasteel>150</Plasteel>
+      <Uranium>80</Uranium>
+      <Gold>30</Gold>
+      <ComponentSpacer>8</ComponentSpacer>
+      <ComponentIndustrial>12</ComponentIndustrial>
+    </costList>
+    <researchPrerequisites>
+      <li>StandardMechtech</li>
+			<li>Batteries</li>
+    </researchPrerequisites>
+    <designationCategory>Biotech</designationCategory>
+		<thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <uiOrder>101</uiOrder>
+		<building>
+			<destroySound>BuildingDestroyed_Metal_Small</destroySound>
+			<preventDeteriorationOnTop>true</preventDeteriorationOnTop>
+			<ignoreStoredThingsBeauty>true</ignoreStoredThingsBeauty>
+			<fixedStorageSettings>
+				<filter>
+					<thingDefs>
+						<li>Meow_MechBatteryEnhanced</li>
+					</thingDefs>
+				</filter>
+			</fixedStorageSettings>
+			<defaultStorageSettings>
+				<priority>Critical</priority>
+				<filter>
+					<thingDefs>
+						<li>Meow_MechBatteryEnhanced</li>
+					</thingDefs>
+				</filter>
+			</defaultStorageSettings>
+		</building>
+		<surfaceType>Item</surfaceType>
+		<inspectorTabs>
+			<li>ITab_Storage</li>
+		</inspectorTabs>
+		<placeWorkers Inherit="False" />
+		<comps>
+			<li Class="CompProperties_Power">
+				<compClass>CompPowerTrader</compClass>
+				<basePowerConsumption>900</basePowerConsumption>
+			</li>
+			<li Class="Meow.CompProperties_MechBatteryCharger">
+				<chargeSpeedFactor>20</chargeSpeedFactor>
+				<allowedBatteryDef>Meow_MechBatteryEnhanced</allowedBatteryDef>
+			</li>
+		</comps>
+    <tickerType>Normal</tickerType>
+	</ThingDef>
+
+</Defs>

@@ -1,0 +1,106 @@
+{
+  "Build": "VEF ProfileLite 1.7 v2",
+  "GeneratedAt": "2026-11-21T18:43:51.6685012+08:00",
+  "Profile": "C:\\Misaki\\Game\\RimCrow\\data\\profiles\\3f8bad0ceb2f470c8ae45196dc37efb2",
+  "GameVersion": "1.7.5014 rev1195",
+  "ActiveMods": 612,
+  "RemovedMods": [
+    "sarg.alphaanimals",
+    "vanillaexpanded.vwenl"
+  ],
+  "AssemblyStatistics": [
+    {
+      "Assembly": "0ModSettingsFramework.dll",
+      "OriginalBytes": 31744,
+      "OutputBytes": 31232,
+      "OriginalTypes": 34,
+      "OutputTypes": 33,
+      "Removed": false,
+      "MVID": "1096d4f4-b543-0370-51d8-83927a4b3646",
+      "OutputSHA256": "5B0693EC4A80D12EA91503D0DE1FEAEF84BB1DFB4267CA25E83184AF6E27C959"
+    },
+    {
+      "Assembly": "0PrepatcherAPI.dll",
+      "OriginalBytes": 5120,
+      "OutputBytes": 0,
+      "OriginalTypes": 11,
+      "OutputTypes": 0,
+      "Removed": true,
+      "MVID": null,
+      "OutputSHA256": null
+    },
+    {
+      "Assembly": "KCSG.dll",
+      "OriginalBytes": 178688,
+      "OutputBytes": 168448,
+      "OriginalTypes": 190,
+      "OutputTypes": 177,
+      "Removed": false,
+      "MVID": "644bf8ad-d535-3772-b7fe-f05a9bca942e",
+      "OutputSHA256": "DA5342C747C831DD9D9D91123654F30C24A68868942D34441A47CB8887B57819"
+    },
+    {
+      "Assembly": "MVCF.dll",
+      "OriginalBytes": 231424,
+      "OutputBytes": 221696,
+      "OriginalTypes": 287,
+      "OutputTypes": 271,
+      "Removed": false,
+      "MVID": "e8944f3a-3747-a99b-4cf7-73e8cebc8f37",
+      "OutputSHA256": "A2F638D329A7C8F0F43EA2B8EBFBE1270EB5648BCEBD096CAE47DCF7486D2741"
+    },
+    {
+      "Assembly": "Outposts.dll",
+      "OriginalBytes": 98816,
+      "OutputBytes": 0,
+      "OriginalTypes": 86,
+      "OutputTypes": 0,
+      "Removed": true,
+      "MVID": null,
+      "OutputSHA256": null
+    },
+    {
+      "Assembly": "PipeSystem.dll",
+      "OriginalBytes": 214016,
+      "OutputBytes": 202240,
+      "OriginalTypes": 171,
+      "OutputTypes": 161,
+      "Removed": false,
+      "MVID": "4983ccab-fa3a-0274-bede-4cc7cb7fc1ea",
+      "OutputSHA256": "3DAF75EB45CA5F6E01398FC618E793593B3CE588B81FF61A15A55705028986AB"
+    },
+    {
+      "Assembly": "System.Buffers.dll",
+      "OriginalBytes": 23816,
+      "OutputBytes": 0,
+      "OriginalTypes": 13,
+      "OutputTypes": 0,
+      "Removed": true,
+      "MVID": null,
+      "OutputSHA256": null
+    },
+    {
+      "Assembly": "VEF.dll",
+      "OriginalBytes": 1612288,
+      "OutputBytes": 1255424,
+      "OriginalTypes": 2147,
+      "OutputTypes": 1603,
+      "Removed": false,
+      "MVID": "537b487e-18d3-48aa-f93a-4bda3615f17e",
+      "OutputSHA256": "A4EBA8F55FA32361B178512F0B91EEB7F253E62A0BAE0429137C35E2E5C0A3CB"
+    }
+  ],
+  "RemovedOriginalTypes": 695,
+  "AddedCompatibilityTypes": [
+    {
+      "Assembly": "VEF.dll",
+      "Type": "Outposts.OutpostsMod"
+    }
+  ],
+  "RemovedOriginalFields": 10,
+  "GameTested": false,
+  "RuntimeTest": "Pending",
+  "SourceUpstreamCommit": "6f5c63d0bacb33da8c6464661a2a3bce6c9d58aa",
+  "TargetDirectory": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\VEF-ProfileLite-1.7",
+  "DependencyRemovalScope": "Unified static type graph including active XML, consumer metadata/reflection strings, global automatic entry points, and serialization compatibility; dynamic behavior is tested separately."
+}

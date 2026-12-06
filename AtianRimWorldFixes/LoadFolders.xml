@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<loadFolders>
+  <v1.7>
+    <!-- 默认内容：全部通用修复、UI、研究 stub 等。
+         注意：RimWorld 1.7 (Waylith) 的 <li>/</li> 不再自动扫描 Patches 和 Defs 目录，
+         必须通过 <li>1.7</li> 显式加载版本子目录。Assemblies 仍由 <li>/</li> 加载。 -->
+    <li>/</li>
+    <li>1.7</li>
+    <!-- 依赖第三方模组的内容（Defs + Patches）只在对应模组启用时加载。
+         注意：PatchOperation 没有 MayRequire 字段（Cecil 查过 Verse.PatchOperation 只有
+         sourceFile / neverSucceeded / success），写在 <Operation> 上的 MayRequire 会被静默忽略，
+         所以门控必须靠这里的 IfModActive。 -->
+    <li IfModActive="KindSeal.LOL">Conditional/UFHI</li>
+    <li IfModActive="rjw.sexslavecraft.TieJinVer">Conditional/SSC</li>
+    <li IfModActive="rooandgloomy.yuranracemod">Conditional/Yuran</li>
+    <li IfModActive="draconis.koelime">Conditional/Koelime</li>
+    <li IfModActive="HAR.MugirlRace">Conditional/Mugirl</li>
+    <li IfModActive="Kindseal.FFR">Conditional/FFR</li>
+    <li IfModActive="CP.RimmuNation.2.Security">Conditional/RimmuSecurity</li>
+    <li IfModActive="chaiop.ratkincepatchcollection">Conditional/RatkinCE</li>
+    <li IfModActive="ceteam.combatextended">Conditional/MiliraCE</li>
+    <!-- 消防炮塔 CE 化：内容含 CombatExtended.* 类，必须两个模组同时在线才加载。
+         注意 IfModActive 是「任意一个命中」(OR)，「全部命中」(AND) 要用 IfModActiveAll。 -->
+    <li IfModActiveAll="Kindseal.FFR,ceteam.combatextended">Conditional/FFRCE</li>
+  </v1.7>
+</loadFolders>

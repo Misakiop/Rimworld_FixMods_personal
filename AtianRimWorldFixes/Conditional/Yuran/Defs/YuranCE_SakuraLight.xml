@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs><ThingDef ParentName="BaseSakuraballBullet">
+		<defName>Bullet_SakuraLight</defName>
+		<label>樱光</label>
+                <graphicData>
+		<texPath>Yuran/Weapon/YR_ChargeShot</texPath>
+		<graphicClass>Graphic_Single</graphicClass>
+		<shaderType>TransparentPostLight</shaderType>
+		<drawSize>(1.2,1)</drawSize>
+	</graphicData>	
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+		<speed>120</speed>
+		<dropsCasings>true</dropsCasings>
+                                <damageDef>YR_Bomb</damageDef>
+                                <damageAmountBase>20</damageAmountBase>
+                                <explosionRadius>0.5</explosionRadius>
+                                <stoppingPower>3</stoppingPower>
+                                <ai_IsIncendiary>true</ai_IsIncendiary>
+		<applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+		<soundExplode>YR_WP_Staff</soundExplode>
+                                <secondaryDamage>
+                                <li>
+                                <def>Flame</def>
+                                <amount>50</amount>
+                                </li>
+                                </secondaryDamage>
+		</projectile>
+	</ThingDef>
+
+  
+    
+</Defs>
