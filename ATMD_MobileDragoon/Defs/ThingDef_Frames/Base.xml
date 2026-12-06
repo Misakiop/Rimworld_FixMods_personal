@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="KTMD_ModuleItemBase" ParentName="ModuleItemBase" Abstract="True">
+    <recipeMaker>
+      <recipeUsers>
+        <li>FabricationBench</li>
+      </recipeUsers>
+      <effectWorking>Repair</effectWorking>
+      <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+      <workAmount>15000</workAmount>
+      <workSkill>Crafting</workSkill>
+      <soundWorking>Recipe_Machining</soundWorking>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Things/Item/Module_KTMD</texPath>
+    </graphicData>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <only>(0.7, 0.7, 0.7)</only>
+        </li>
+        <li>
+          <only>(0.5, 0.5, 0.5)</only>
+        </li>
+        <li>
+          <only>(0.6, 0.6, 0.6)</only>
+        </li>
+        <li>
+          <only>(104, 120, 119)</only>
+          <!-- drab dark blue -->
+        </li>
+        <li>
+          <only>(106, 120, 104)</only>
+          <!-- drab dark green -->
+        </li>
+        <li>
+          <only>(128, 116, 84)</only>
+          <!-- light brown -->
+        </li>
+        <li>
+          <only>(107, 94, 64)</only>
+          <!-- mid brown -->
+        </li>
+      </options>
+    </colorGenerator>
+  </ThingDef>
+  <ThingDef Name="KTMD_ModuleItemHead" ParentName="KTMD_ModuleItemBase" Abstract="True">
+    <thingCategories Inherit="False">
+      <li>DMS_Module_Helmet</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Item/Module_KTMD</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef Name="KTMD_ModuleItemArmRight" ParentName="KTMD_ModuleItemBase" Abstract="True">
+    <thingCategories Inherit="False">
+      <li>DMS_Module_Equipment</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Item/Module_KTMD</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef Name="KTMD_ModuleItemArmLeft" ParentName="KTMD_ModuleItemBase" Abstract="True">
+    <thingCategories Inherit="False">
+      <li>DMS_Module_Equipment</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Item/Module_KTMD</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef Name="KTMD_ModuleItemMountRight" ParentName="KTMD_ModuleItemBase" Abstract="True">
+    <thingCategories Inherit="False">
+      <li>DMS_Module_ShoulderRight</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Item/Module_KTMD</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef Name="KTMD_ModuleItemAttachment" ParentName="KTMD_ModuleItemBase" Abstract="True">
+    <thingCategories Inherit="False">
+      <li>DMS_Module_Pack</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Item/Module_KTMD</texPath>
+    </graphicData>
+  </ThingDef>
+</Defs>

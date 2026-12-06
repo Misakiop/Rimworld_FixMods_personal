@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible" MayRequire="rooandgloomy.yuranracemod">
+    <defName>YR_WP_Bow</defName>
+    <statBases>
+      <Mass>3</Mass>
+      <DeteriorationRate>0</DeteriorationRate>
+      <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+      <SightsEfficiency>1</SightsEfficiency>
+      <ShotSpread>0.03</ShotSpread>
+      <SwayFactor>1.0</SwayFactor>
+      <Bulk>10</Bulk>
+      <WorkToMake>8000</WorkToMake>
+    </statBases>
+    <costList>
+      <WoodLog>150</WoodLog>
+    </costList>
+    <Properties>
+      <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Bullet_Yuranarrow_P</defaultProjectile>
+      <warmupTime>2</warmupTime>
+      <range>50</range>
+      <soundCast>Bow_Large</soundCast>
+      <recoilAmount>10</recoilAmount>
+    </Properties>
+    <AmmoUser>
+      <magazineSize>1</magazineSize>
+      <reloadTime>1</reloadTime>
+      <ammoSet>AmmoSet_Yuranarrow</ammoSet>
+    </AmmoUser>
+    <FireModes>
+      <aiAimMode>AimedShot</aiAimMode>
+    </FireModes>
+    <weaponTags Inherit="false">
+      <li>YR_WP_Bow</li>
+    </weaponTags>
+  </Operation>
+</Patch>

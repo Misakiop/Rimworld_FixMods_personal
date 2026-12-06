@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Milira Race（ws:3256974620）的 MiliraBullet_HeavyPlasmaCannon 在 1.6/Defs/Apparel/
+       Apparel_ConceptWeaponry.xml:228 里是原版 <projectile>（没有 Class），但 CE 侧的补丁会往
+       这个节点里塞 armorPenetrationSharp / armorPenetrationBlunt，回写时按 ProjectileProperties
+       解析，于是每次启动两条：
+         XML error: <armorPenetrationSharp>0</...> doesn't correspond to any field in type ProjectileProperties
+       把节点改成 CE 的 ProjectilePropertiesCE 后这两个字段就合法了；其余字段（speed、
+       explosionRadius、damageAmountBase、armorPenetrationBase、stoppingPower）都是父类
+       ProjectileProperties 的，继承后照样有效，数值不变。
+       只在 CE 在列时执行：用 LoadFolders 的 IfModActive 门控整个目录，而不是在 <Operation>
+       上写 MayRequire —— Verse.PatchOperation 没有这个字段，写了会被静默忽略。 -->
+  <Operation Class="PatchOperationAttributeSet">
+    <xpath>Defs/ThingDef[defName="MiliraBullet_HeavyPlasmaCannon"]/projectile</xpath>
+    <attribute>Class</attribute>
+    <value>CombatExtended.ProjectilePropertiesCE</value>
+  </Operation>
+</Patch>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<!-- RJW 1.7 core no longer defines the "animal" race tag, but RJW content and
+	     animation defs still reference it (wanter=tags). Restore it here. -->
+	<rjw.RaceTagDef>
+		<defName>Animal</defName>
+	</rjw.RaceTagDef>
+</Defs>

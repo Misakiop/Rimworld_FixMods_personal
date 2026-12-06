@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>I_SkillChipPort</defName>
+    <label>skill chip port</label>
+    <description>Restores the research project referenced by Integrated Implants' skill chip hediffs (the module that defined it is disabled when MSE2 is active).</description>
+    <baseCost>300</baseCost>
+    <techLevel>Spacer</techLevel>
+    <tab>Main</tab>
+    <researchViewX>15</researchViewX>
+    <researchViewY>9</researchViewY>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Cooking</defName>
+    <label>cooking</label>
+    <description>Legacy research name referenced by a mod recipe; the 1.7 tree renamed it.</description>
+    <baseCost>200</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>Main</tab>
+    <researchViewX>15</researchViewX>
+    <researchViewY>8</researchViewY>
+  </ResearchProjectDef>
+</Defs>

@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 星怒工艺（RJW-星怒工艺）纳米催情液武器 —— CE 弹药与弹丸层。
+     设计：伤害保持模组原本的低值（靠 SSC_Damage_Pna* 的 hediff 投送生效），
+     AP 走 CE 的 mm 制，用来决定能否穿过 CE 护甲后投送药液。
+     数值档位（原版档 / 高数值档）由 AtianRimWorldFixes 的 CeValueTiers 在启动时按设置覆盖，
+     这里的数值＝默认的高数值档。 -->
+<Defs>
+
+  <!-- ===================== 弹丸 ===================== -->
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_SSC_PnaDart_CE</defName>
+    <label>纳米催情液吹箭</label>
+    <graphicData>
+      <texPath>Things/Projectile/SSC_PnaDart</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.5,0.5)</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <speed>35</speed>
+      <damageDef>SSC_Damage_PnaDartStab</damageDef>
+      <damageAmountBase>3</damageAmountBase>
+      <armorPenetrationSharp>5</armorPenetrationSharp>
+      <armorPenetrationBlunt>2</armorPenetrationBlunt>
+      <stoppingPower>0.3</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_SSC_PnaBolt_CE</defName>
+    <label>纳米催情液弩矢</label>
+    <graphicData>
+      <texPath>Things/Projectile/SSC_PnaBolt</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.6,0.6)</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <speed>55</speed>
+      <damageDef>SSC_Damage_PnaBolt</damageDef>
+      <damageAmountBase>8</damageAmountBase>
+      <armorPenetrationSharp>11</armorPenetrationSharp>
+      <armorPenetrationBlunt>4</armorPenetrationBlunt>
+      <stoppingPower>0.5</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_SSC_PnaRepeaterNeedle_CE</defName>
+    <label>纳米催情液速射针</label>
+    <graphicData>
+      <texPath>Things/Projectile/SSC_PnaRepeaterNeedle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.4,0.4)</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <speed>70</speed>
+      <damageDef>SSC_Damage_PnaRepeaterNeedle</damageDef>
+      <damageAmountBase>3</damageAmountBase>
+      <armorPenetrationSharp>15</armorPenetrationSharp>
+      <armorPenetrationBlunt>5</armorPenetrationBlunt>
+      <stoppingPower>0.4</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_SSC_PnaRifleNeedle_CE</defName>
+    <label>纳米催情液精确针</label>
+    <graphicData>
+      <texPath>Things/Projectile/SSC_PnaRifleNeedle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(0.4,0.4)</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <speed>90</speed>
+      <damageDef>SSC_Damage_PnaRifleNeedle</damageDef>
+      <damageAmountBase>6</damageAmountBase>
+      <armorPenetrationSharp>22</armorPenetrationSharp>
+      <armorPenetrationBlunt>7</armorPenetrationBlunt>
+      <stoppingPower>0.6</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_SSC_PnaPulse_CE</defName>
+    <label>纳米催情液脉冲集群</label>
+    <graphicData>
+      <texPath>Things/Projectile/Charge_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(0.78,0.30,1,1)</color>
+      <drawSize>(0.4,0.4)</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <speed>90</speed>
+      <damageDef>SSC_Damage_PnaPulse</damageDef>
+      <damageAmountBase>2</damageAmountBase>
+      <armorPenetrationSharp>30</armorPenetrationSharp>
+      <armorPenetrationBlunt>10</armorPenetrationBlunt>
+      <stoppingPower>0.4</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_SSC_PnaProjection_CE</defName>
+    <label>纳米催情液投射集群</label>
+    <graphicData>
+      <texPath>Things/Projectile/Charge_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(0.78,0.30,1,1)</color>
+      <drawSize>(0.4,0.4)</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <speed>120</speed>
+      <damageDef>SSC_Damage_PnaProjection</damageDef>
+      <damageAmountBase>2</damageAmountBase>
+      <armorPenetrationSharp>40</armorPenetrationSharp>
+      <armorPenetrationBlunt>13</armorPenetrationBlunt>
+      <stoppingPower>0.6</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <!-- ===================== 弹药 ===================== -->
+
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="AmmoBase">
+    <defName>Ammo_SSC_PnaDart_CE</defName>
+    <label>纳米催情液吹箭</label>
+    <description>淬过纳米催情液的细吹箭，配吹箭筒使用。</description>
+    <statBases>
+      <Mass>0.01</Mass>
+      <Bulk>0.005</Bulk>
+    </statBases>
+    <stackLimit>300</stackLimit>
+    <menuHidden>false</menuHidden>
+    <destroyOnDrop>false</destroyOnDrop>
+    <tradeTags>
+      <li>CE_AutoEnableTrade</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <thingCategories>
+      <li>AmmoDarts</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Projectile/SSC_PnaDart</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.7</drawSize>
+    </graphicData>
+    <ammoClass>FullMetalJacket</ammoClass>
+    <cookOffProjectile>Bullet_SSC_PnaDart_CE</cookOffProjectile>
+  </ThingDef>
+
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="AmmoBase">
+    <defName>Ammo_SSC_PnaBolt_CE</defName>
+    <label>纳米催情液弩矢</label>
+    <description>淬过纳米催情液的手工弩矢，配轻弩使用。</description>
+    <statBases>
+      <Mass>0.02</Mass>
+      <Bulk>0.01</Bulk>
+    </statBases>
+    <stackLimit>300</stackLimit>
+    <menuHidden>false</menuHidden>
+    <destroyOnDrop>false</destroyOnDrop>
+    <tradeTags>
+      <li>CE_AutoEnableTrade</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <thingCategories>
+      <li>AmmoCrossbowBolts</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Projectile/SSC_PnaBolt</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <ammoClass>FullMetalJacket</ammoClass>
+    <cookOffProjectile>Bullet_SSC_PnaBolt_CE</cookOffProjectile>
+  </ThingDef>
+
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="AmmoBase">
+    <defName>Ammo_SSC_PnaRepeaterNeedle_CE</defName>
+    <label>纳米催情液速射针</label>
+    <description>气动针枪用的短射针，内含纳米催情液药舱。</description>
+    <statBases>
+      <Mass>0.008</Mass>
+      <Bulk>0.004</Bulk>
+    </statBases>
+    <stackLimit>500</stackLimit>
+    <menuHidden>false</menuHidden>
+    <destroyOnDrop>false</destroyOnDrop>
+    <tradeTags>
+      <li>CE_AutoEnableTrade</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <thingCategories>
+      <li>AmmoNail</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Projectile/SSC_PnaRepeaterNeedle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.5</drawSize>
+    </graphicData>
+    <ammoClass>FullMetalJacket</ammoClass>
+    <cookOffProjectile>Bullet_SSC_PnaRepeaterNeedle_CE</cookOffProjectile>
+  </ThingDef>
+
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="AmmoBase">
+    <defName>Ammo_SSC_PnaRifleNeedle_CE</defName>
+    <label>纳米催情液精确针</label>
+    <description>精确针枪用的长射针，药舱容量更大。</description>
+    <statBases>
+      <Mass>0.012</Mass>
+      <Bulk>0.006</Bulk>
+    </statBases>
+    <stackLimit>400</stackLimit>
+    <menuHidden>false</menuHidden>
+    <destroyOnDrop>false</destroyOnDrop>
+    <tradeTags>
+      <li>CE_AutoEnableTrade</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <thingCategories>
+      <li>AmmoNail</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Projectile/SSC_PnaRifleNeedle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.5</drawSize>
+    </graphicData>
+    <ammoClass>FullMetalJacket</ammoClass>
+    <cookOffProjectile>Bullet_SSC_PnaRifleNeedle_CE</cookOffProjectile>
+  </ThingDef>
+
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="AmmoBase">
+    <defName>Ammo_SSC_PnaPulse_CE</defName>
+    <label>纳米催情液脉冲集群</label>
+    <description>被精密约束成针束的纳米集群，配脉冲枪使用。</description>
+    <statBases>
+      <Mass>0.015</Mass>
+      <Bulk>0.008</Bulk>
+    </statBases>
+    <stackLimit>400</stackLimit>
+    <menuHidden>false</menuHidden>
+    <destroyOnDrop>false</destroyOnDrop>
+    <tradeTags>
+      <li>CE_AutoEnableTrade</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <thingCategories>
+      <li>AmmoAdvanced</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Projectile/Charge_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(0.78,0.30,1,1)</color>
+      <drawSize>0.5</drawSize>
+    </graphicData>
+    <ammoClass>Charged</ammoClass>
+    <cookOffProjectile>Bullet_SSC_PnaPulse_CE</cookOffProjectile>
+  </ThingDef>
+
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="AmmoBase">
+    <defName>Ammo_SSC_PnaProjection_CE</defName>
+    <label>纳米催情液投射集群</label>
+    <description>维持集群形态的远距离投送载体，配投射枪使用。</description>
+    <statBases>
+      <Mass>0.02</Mass>
+      <Bulk>0.01</Bulk>
+    </statBases>
+    <stackLimit>300</stackLimit>
+    <menuHidden>false</menuHidden>
+    <destroyOnDrop>false</destroyOnDrop>
+    <tradeTags>
+      <li>CE_AutoEnableTrade</li>
+      <li>CE_AutoEnableCrafting</li>
+    </tradeTags>
+    <thingCategories>
+      <li>AmmoAdvanced</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Projectile/Charge_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(0.78,0.30,1,1)</color>
+      <drawSize>0.5</drawSize>
+    </graphicData>
+    <ammoClass>Charged</ammoClass>
+    <cookOffProjectile>Bullet_SSC_PnaProjection_CE</cookOffProjectile>
+  </ThingDef>
+
+  <!-- ===================== 弹种集 ===================== -->
+
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_SSC_PnaDart</defName>
+    <label>纳米催情液吹箭</label>
+    <ammoTypes>
+      <Ammo_SSC_PnaDart_CE>Bullet_SSC_PnaDart_CE</Ammo_SSC_PnaDart_CE>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_SSC_PnaBolt</defName>
+    <label>纳米催情液弩矢</label>
+    <ammoTypes>
+      <Ammo_SSC_PnaBolt_CE>Bullet_SSC_PnaBolt_CE</Ammo_SSC_PnaBolt_CE>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_SSC_PnaRepeaterNeedle</defName>
+    <label>纳米催情液速射针</label>
+    <ammoTypes>
+      <Ammo_SSC_PnaRepeaterNeedle_CE>Bullet_SSC_PnaRepeaterNeedle_CE</Ammo_SSC_PnaRepeaterNeedle_CE>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_SSC_PnaRifleNeedle</defName>
+    <label>纳米催情液精确针</label>
+    <ammoTypes>
+      <Ammo_SSC_PnaRifleNeedle_CE>Bullet_SSC_PnaRifleNeedle_CE</Ammo_SSC_PnaRifleNeedle_CE>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_SSC_PnaPulse</defName>
+    <label>纳米催情液脉冲集群</label>
+    <ammoTypes>
+      <Ammo_SSC_PnaPulse_CE>Bullet_SSC_PnaPulse_CE</Ammo_SSC_PnaPulse_CE>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_SSC_PnaProjection</defName>
+    <label>纳米催情液投射集群</label>
+    <ammoTypes>
+      <Ammo_SSC_PnaProjection_CE>Bullet_SSC_PnaProjection_CE</Ammo_SSC_PnaProjection_CE>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+
+</Defs>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--
+    "Tachyon Lance" beam damage def, CE-computed version.
+    Vanilla def was KT_SEALBullet with SRA.DamageWorker_AddInjury_NoDamageFactor
+    (a DamageWorker, not DamageWorker_AddInjury), so Combat Extended's armor
+    transpiler never touched it; CE armor values then reduced/zeroed the hit.
+    This def uses the vanilla DamageWorker_AddInjury so CE computes
+    armor penetration properly (armorCategory Sharp + DamageInfo armorPenetration
+    from the verb's beamArmorPenetration).
+  -->
+  <DamageDef>
+    <defName>KT_TachyonBeam_CE</defName>
+    <label>tachyon beam</label>
+    <description>A coherent tachyon beam. Burns through armor and flesh alike.</description>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <externalViolence>true</externalViolence>
+    <deathMessage>{0} has been vaporized by a tachyon beam.</deathMessage>
+    <hediff>Burn</hediff>
+    <armorCategory>Sharp</armorCategory>
+    <isRanged>true</isRanged>
+    <harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+    <impactSoundType>Bullet</impactSoundType>
+    <buildingDamageFactorImpassable>4</buildingDamageFactorImpassable>
+    <buildingDamageFactorPassable>2</buildingDamageFactorPassable>
+    <overkillPctToDestroyPart>
+      <min>0.3</min>
+      <max>0.9</max>
+    </overkillPctToDestroyPart>
+  </DamageDef>
+</Defs>

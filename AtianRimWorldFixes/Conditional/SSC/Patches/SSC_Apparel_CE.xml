@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- 星怒工艺 2 件服装 CE 化：非 stuffable，必须显式写 mm 制装甲。
+     数值档位由 CeValueTiers 按设置覆盖，这里写默认高数值档。 -->
+<Patch>
+  <!-- 简易堕落维持装置：基础防护，低于 CE 防弹背心 -->
+  <Operation Class="PatchOperationReplace" MayRequire="rjw.sexslavecraft.TieJinVer">
+    <xpath>Defs/ThingDef[defName="Apparel_BulletproofSuit"]/statBases/ArmorRating_Sharp</xpath>
+    <value>
+      <ArmorRating_Sharp>15</ArmorRating_Sharp>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace" MayRequire="rjw.sexslavecraft.TieJinVer">
+    <xpath>Defs/ThingDef[defName="Apparel_BulletproofSuit"]/statBases/ArmorRating_Blunt</xpath>
+    <value>
+      <ArmorRating_Blunt>30</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="rjw.sexslavecraft.TieJinVer">
+    <xpath>Defs/ThingDef[defName="Apparel_BulletproofSuit"]/statBases</xpath>
+    <value>
+      <ArmorRating_Heat>5</ArmorRating_Heat>
+      <Bulk>20</Bulk>
+      <WornBulk>4</WornBulk>
+    </value>
+  </Operation>
+  <!-- 恶堕少女战衣：能量薄膜，接近但不超过 PA-22 -->
+  <Operation Class="PatchOperationReplace" MayRequire="rjw.sexslavecraft.TieJinVer">
+    <xpath>Defs/ThingDef[defName="Apparel_EFOutfit"]/statBases/ArmorRating_Sharp</xpath>
+    <value>
+      <ArmorRating_Sharp>70</ArmorRating_Sharp>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace" MayRequire="rjw.sexslavecraft.TieJinVer">
+    <xpath>Defs/ThingDef[defName="Apparel_EFOutfit"]/statBases/ArmorRating_Blunt</xpath>
+    <value>
+      <ArmorRating_Blunt>140</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace" MayRequire="rjw.sexslavecraft.TieJinVer">
+    <xpath>Defs/ThingDef[defName="Apparel_EFOutfit"]/statBases/ArmorRating_Heat</xpath>
+    <value>
+      <ArmorRating_Heat>35</ArmorRating_Heat>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="rjw.sexslavecraft.TieJinVer">
+    <xpath>Defs/ThingDef[defName="Apparel_EFOutfit"]/statBases</xpath>
+    <value>
+      <Bulk>30</Bulk>
+      <WornBulk>6</WornBulk>
+    </value>
+  </Operation>
+</Patch>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>ACC2_TextureReset - 自动栽培柜贴图重置</name>
+  <author>atian</author>
+  <packageId>atian.acc2.texturereset</packageId>
+  <description>为「Auto Cultivation Cabinet 2.0」（packageId 3e27.AutoCultivationCabinet2）替换建筑贴图。
+
+替换内容
+· 建筑主体四个朝向（北/南/东/西）的 512×512 贴图
+· 指示灯 Glow 贴图
+· 建造菜单/物品图标（由新贴图裁切生成，128×128）
+
+不修改任何 Def、数值或程序集，只覆盖同名贴图路径：
+Textures/Things/Building/Production/AutoCultivatorCabinet_{north,south,east,west,Glow}.png
+以及 AutoCultivatorCabinet_Icon.png
+
+必须排在原模组之后加载（已写 loadAfter），否则会被原贴图覆盖。
+</description>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>3e27.AutoCultivationCabinet2</li>
+  </loadAfter>
+</ModMetaData>

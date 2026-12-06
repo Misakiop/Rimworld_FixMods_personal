@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <Meow_MechBatteryCharger.label>机械体电池充能器</Meow_MechBatteryCharger.label>
+  <Meow_MechBatteryCharger.description>一台为机械体能量电池充能的小型装置。只接受普通机械体能量电池。</Meow_MechBatteryCharger.description>
+
+  <Meow_MechBatteryChargerAdvanced.label>星辉以太充能坛</Meow_MechBatteryChargerAdvanced.label>
+  <Meow_MechBatteryChargerAdvanced.description>以秘银蚀刻纹路牵引空气中游离的以太，在晶簇嗡鸣中为星核重新点燃光辉。以太如洪流般灌入凹槽，一枚枯竭的星核约三分钟即可重新点燃，仍远快于任何机械体烧完一颗，代价是它对电力的渴求如同饿炉。它只认得星核的共鸣——凡俗电池放进凹槽，连一点光都不会亮。</Meow_MechBatteryChargerAdvanced.description>
+
+  <Meow_MechBattery.label>机械体能量电池</Meow_MechBattery.label>
+  <Meow_MechBattery.description>一种能量电池，用于持续为机械体提供电力。</Meow_MechBattery.description>
+
+  <Meow_MechBatteryEnhanced.label>以太星核</Meow_MechBatteryEnhanced.label>
+  <Meow_MechBatteryEnhanced.description>陨铁为壳、以太为心的结晶核心，储量是凡俗电池的八倍。嵌入机械体后，它与机体的以太回路共振，使能量消耗减半。它的光辉只能在星辉以太充能坛上重燃——凡俗充能座对它毫无回应。</Meow_MechBatteryEnhanced.description>
+
+</LanguageData>

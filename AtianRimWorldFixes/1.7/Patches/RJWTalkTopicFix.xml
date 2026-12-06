@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- RJW_核心_本体 的 1.7/Defs/RulePackDefs/RulePacks_TalkTopics_Sex.xml 里，
+       talktopicsexfile 指向字符串集 Words/Nouns/TalkTopics_Sexual，但该模组的语言目录叫
+       ChineseSimplified，而 1.7 的语言目录名是 "ChineseSimplified (简体中文)"，
+       于是这份字符串永远不会被加载，每局报一条：
+         ERROR No string files for Words/Nouns/TalkTopics_Sexual.
+       这里把整段 rulePack 换成一个不依赖外部字符串集的版本：保留 TalkTopicSex / TalkTopicHeavy
+       两个入口（别处引用的是它们，不是那个文件），内容用固定短语，避免悬空引用。
+       等 RJW 自己把语言目录改名后，可以把这条补丁删掉。 -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RulePackDef[defName="TalkTopicsSex"]/rulePack/rulesFiles/li[text()="talktopicsexfile->Words/Nouns/TalkTopics_Sexual"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/RulePackDef[defName="TalkTopicsSex"]/rulePack</xpath>
+      <value>
+        <rulePack>
+          <rulesStrings>
+            <li>TalkTopicAny->[TalkTopicSex]</li>
+            <li>TalkTopicSex->intimacy</li>
+            <li>TalkTopicSex->relationships</li>
+            <li>TalkTopicSex->the birds and the bees</li>
+            <li>TalkTopicHeavy->[TalkTopicSex]</li>
+          </rulesStrings>
+        </rulePack>
+      </value>
+    </match>
+  </Operation>
+</Patch>

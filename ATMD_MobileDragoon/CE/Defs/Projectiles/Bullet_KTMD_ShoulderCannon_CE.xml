@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseExplosiveBullet">
+    <defName>Bullet_KTMD_ShoulderCannon_CE</defName>
+    <label>KTMD 203mm shoulder shell (CE)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Cannon/Howitzer/HE</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>MoteGlow</shaderType>
+      <drawSize>2.5</drawSize>
+    </graphicData>
+    <modExtensions></modExtensions>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>1500</damageAmountBase>
+      <explosionRadius>12</explosionRadius>
+      <speed>250</speed>
+      <armorPenetrationSharp>2500</armorPenetrationSharp>
+      <armorPenetrationBlunt>2500</armorPenetrationBlunt>
+      <flyOverhead>false</flyOverhead>
+      <arcHeightFactor>0</arcHeightFactor>
+      <soundExplode>Explosion_Rocket</soundExplode>
+    </projectile>
+  </ThingDef>
+</Defs>

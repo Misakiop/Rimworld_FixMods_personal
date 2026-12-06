@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Atian 修 2026-12-06：无限精液工坊（worldie.unlimitedcumworks）的 CumworksNet_Bramblebliss
+       引用了 Things/Items/Bramblebliss（Graphic_StackCount），但模组未附带对应图片文件夹，
+       导致启动报红字 "Collection cannot init: No textures found at path Things/Items/Bramblebliss"。
+       重定向到同模组内已有的 Graphic_StackCount 药物贴图 Things/Items/Spurtroot，消除红字与紫黑方块。 -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="CumworksNet_Bramblebliss"]/graphicData/texPath[.="Things/Items/Bramblebliss"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="CumworksNet_Bramblebliss"]/graphicData/texPath</xpath>
+      <value>
+        <texPath>Things/Items/Spurtroot</texPath>
+      </value>
+    </match>
+  </Operation>
+</Patch>

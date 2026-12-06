@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Atian 修 2026-12-06：CE 弹药配方名 / 注入标签修正（第二版）
+       CE AmmoInjector.InjectAmmos 逻辑（反编译确认）：
+         - 只认 tradeTags 里无条件的 "CE_AmmoInjector" 标签；
+         - 命中后查找 RecipeDef "Make" + ammoDef.defName，找不到就 Log.Error。
+       以下三类问题：
+       1) RK DragonAmmo：ammoDef=Ammo_RK_DragonAmmo_Normal（来自 Ratkin 本体），
+          CE 期望 MakeAmmo_RK_DragonAmmo_Normal，但鼠鼠兼容补丁合集里配方 defName
+          写成 MakeAmmo_RKDragonAmmo_Normal（少一个下划线）。
+       2) Miho Missile：ammoDef=Miho_Missile，CE 期望 MakeMiho_Missile，
+          但 CE 本体 ModPatches/Miho Race 里的配方 defName 写成 MakeAmmo_Miho_Missile
+          （多 Ammo_ 前缀）。
+       3) USAC DU 弹药（5 个）：RecipeDef 带 MayRequire nucleardawn，nucleardawn
+          未启用时配方在解析期被滤掉，但弹药的 CE_AmmoInjector 标签无条件存在，
+          仍触发 CE 查找 → 报错。
+       注意：PatchOperationFindMod 的 packageId 必须用小写规范名（游戏侧统一小写，
+          混合大小写不命中），且用补丁插入 MayRequire 属性无效（MayRequire 过滤
+          发生在解析期、补丁应用之前）。第一版这两个都踩了，改成：
+          - 配方改名用 PatchOperationConditional 自门控（配方存在才改，无 FindMod）；
+          - USAC 用 FindMod(aoba.fortress.industrial.nucleardawn) 的 nomatch 分支，
+            核黎明不在时移除 CE_AmmoInjector 标签。 -->
+
+  <!-- ====== 1. RK DragonAmmo 配方 defName 修正（自门控） ====== -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="MakeAmmo_RKDragonAmmo_Normal"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/RecipeDef[defName="MakeAmmo_RKDragonAmmo_Normal"]/defName</xpath>
+      <value>
+        <defName>MakeAmmo_RK_DragonAmmo_Normal</defName>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="MakeAmmo_RKDragonAmmo_Flame"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/RecipeDef[defName="MakeAmmo_RKDragonAmmo_Flame"]/defName</xpath>
+      <value>
+        <defName>MakeAmmo_RK_DragonAmmo_Flame</defName>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- ====== 2. Miho Missile 配方 defName 修正（自门控） ====== -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="MakeAmmo_Miho_Missile"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/RecipeDef[defName="MakeAmmo_Miho_Missile"]/defName</xpath>
+      <value>
+        <defName>MakeMiho_Missile</defName>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="MakeAmmo_Miho_MissilePlasma"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/RecipeDef[defName="MakeAmmo_Miho_MissilePlasma"]/defName</xpath>
+      <value>
+        <defName>MakeMiho_MissilePlasma</defName>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- ====== 3. USAC DU 弹药：nucleardawn 不在时移除 CE_AutoEnableCrafting 标签 ======
+       CE InjectAmmos 反编译确认：触发配方查找的是 tradeTags 里以 CE_AutoEnableCrafting
+       开头的标签（list2）或属于 BenchesByTag 的工作台标签（list3）。
+       USAC_Ammunition 只是商人标签（TraderKindDef_USAC），不在 BenchesByTag 里；
+       真正触发报错的是 Ammo.xml 中带 MayRequire="aoba.fortress.industrial.nucleardawn" 的
+       <li>CE_AutoEnableCrafting</li>（1.7 解析 List<string> 时未滤掉 li 上的 MayRequire，
+       而对应的 MakeUSAC_Ammo_*_DU RecipeDef 已被顶层 MayRequire 滤掉）。
+       nucleardawn 不在时移除 CE_AutoEnableCrafting*，保留 USAC_Ammunition 以便商人正常售卖。 -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>aoba.fortress.industrial.nucleardawn</li>
+    </mods>
+    <nomatch Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="USAC_Ammo_762x51mmNATO_DU"]/tradeTags/li[starts-with(.,"CE_AutoEnableCrafting")]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/ThingDef[defName="USAC_Ammo_762x51mmNATO_DU"]/tradeTags/li[starts-with(.,"CE_AutoEnableCrafting")]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="USAC_Ammo_20x102mmNATO_DU"]/tradeTags/li[starts-with(.,"CE_AutoEnableCrafting")]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/ThingDef[defName="USAC_Ammo_20x102mmNATO_DU"]/tradeTags/li[starts-with(.,"CE_AutoEnableCrafting")]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="USAC_Ammo_35x228mmNATO_DU"]/tradeTags/li[starts-with(.,"CE_AutoEnableCrafting")]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/ThingDef[defName="USAC_Ammo_35x228mmNATO_DU"]/tradeTags/li[starts-with(.,"CE_AutoEnableCrafting")]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="USAC_Ammo_277Fury_DU"]/tradeTags/li[starts-with(.,"CE_AutoEnableCrafting")]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/ThingDef[defName="USAC_Ammo_277Fury_DU"]/tradeTags/li[starts-with(.,"CE_AutoEnableCrafting")]</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="USAC_Ammo_338Lapua_DU"]/tradeTags/li[starts-with(.,"CE_AutoEnableCrafting")]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/ThingDef[defName="USAC_Ammo_338Lapua_DU"]/tradeTags/li[starts-with(.,"CE_AutoEnableCrafting")]</xpath>
+          </match>
+        </li>
+      </operations>
+    </nomatch>
+  </Operation>
+
+</Patch>

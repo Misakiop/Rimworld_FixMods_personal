@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Atian 修 2026-12-06：Yuran CE 弹药配方补全
+     CE AmmoInjector 按 "Make" + ammoDef.defName 查找配方，Yuranarrow / Sakuraball
+     五个弹药的 defName 分别是 Ammo_Yuranarrow_P/F、Ammo_Sakuraball_M/F/L，
+     CE 期望 MakeAmmo_Yuranarrow_P/F、MakeAmmo_Sakuraball_M/F/L，但原模组没有提供这些配方。
+     此文件补上配方，CE 不再报 "found no recipe named Make..." 错误。
+     配方用 CE 的 AmmoRecipeBase 基类，原料参考 CE 同类弹药（箭矢/子弹）约定。 -->
+<Defs>
+
+  <!-- ==================== Yuranarrow 悠兰箭 ==================== -->
+
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeAmmo_Yuranarrow_P</defName>
+    <label>make Yuranarrow AP x10</label>
+    <description>Craft 10 Yuranarrow (AP).</description>
+    <jobString>Making Yuranarrow (AP).</jobString>
+    <workAmount>600</workAmount>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WoodLog</li>
+          </thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>WoodLog</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <Ammo_Yuranarrow_P>10</Ammo_Yuranarrow_P>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeAmmo_Yuranarrow_F</defName>
+    <label>make Yuranarrow Exorciser x10</label>
+    <description>Craft 10 Yuranarrow (Exorciser).</description>
+    <jobString>Making Yuranarrow (Exorciser).</jobString>
+    <workAmount>800</workAmount>
+    <skillRequirements>
+      <Crafting>8</Crafting>
+    </skillRequirements>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WoodLog</li>
+          </thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>FSX</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>WoodLog</li>
+        <li>FSX</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <Ammo_Yuranarrow_F>10</Ammo_Yuranarrow_F>
+    </products>
+  </RecipeDef>
+
+  <!-- ==================== Sakuraball 樱花咒弹 ==================== -->
+
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeAmmo_Sakuraball_M</defName>
+    <label>make Sakuraball Blast x50</label>
+    <description>Craft 50 Sakuraball (Blast).</description>
+    <jobString>Making Sakuraball (Blast).</jobString>
+    <workAmount>1000</workAmount>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Chemfuel</li>
+          </thingDefs>
+        </filter>
+        <count>10</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>Chemfuel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <Ammo_Sakuraball_M>50</Ammo_Sakuraball_M>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeAmmo_Sakuraball_F</defName>
+    <label>make Sakuraball Sunlight x50</label>
+    <description>Craft 50 Sakuraball (Sunlight).</description>
+    <jobString>Making Sakuraball (Sunlight).</jobString>
+    <workAmount>1000</workAmount>
+    <skillRequirements>
+      <Crafting>8</Crafting>
+    </skillRequirements>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>FSX</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>FSX</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <Ammo_Sakuraball_F>50</Ammo_Sakuraball_F>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef ParentName="AmmoRecipeBase">
+    <defName>MakeAmmo_Sakuraball_L</defName>
+    <label>make Sakuraball Thunder x50</label>
+    <description>Craft 50 Sakuraball (Thunder).</description>
+    <jobString>Making Sakuraball (Thunder).</jobString>
+    <workAmount>1400</workAmount>
+    <skillRequirements>
+      <Crafting>10</Crafting>
+    </skillRequirements>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>20</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentIndustrial</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+        <li>ComponentIndustrial</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <Ammo_Sakuraball_L>50</Ammo_Sakuraball_L>
+    </products>
+  </RecipeDef>
+
+</Defs>

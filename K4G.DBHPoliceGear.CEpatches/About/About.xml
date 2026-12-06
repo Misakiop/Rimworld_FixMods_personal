@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>[K4G] Detroit: Become Human Police Gear CE Patches</name>
+	<author>LotusLand</author>
+	<packageId>K4G.DBHPoliceGear.CEpatches</packageId>
+	<supportedVersions>
+		<li>1.6</li>
+		<li>1.7</li>
+	</supportedVersions>
+	<description>Combat Extended patches for [K4G] Detroit: Become Human Police Gear.
+
+DBH is a Spacer-era setting, so armor and melee values are tuned slightly above CE's official counterparts (roughly +25-35% over the composite vest / ballistic shield baseline). The riot shield is converted from a melee weapon into a real CE shield (apparel).</description>
+	<loadAfter>
+		<li>CETeam.CombatExtended</li>
+		<li>K4G.DBHPoliceGear</li>
+	</loadAfter>
+</ModMetaData>

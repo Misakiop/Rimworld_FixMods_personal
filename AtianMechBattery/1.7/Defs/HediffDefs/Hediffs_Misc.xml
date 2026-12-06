@@ -1,0 +1,19 @@
+<Defs>
+
+  <HediffDef>
+    <defName>Hediff_MechBattery</defName>
+    <label>battery contents</label>
+    <description>List of contained batteries.</description>
+    <isBad>false</isBad>
+    <everCurableByItem>false</everCurableByItem>
+    <initialSeverity>1</initialSeverity>
+    <hediffClass>Meow.Hediff_MechBattery</hediffClass>
+    <stages>
+      <li>
+        <label>batteries</label>
+      </li>
+    </stages>
+  </HediffDef>
+
+
+</Defs>

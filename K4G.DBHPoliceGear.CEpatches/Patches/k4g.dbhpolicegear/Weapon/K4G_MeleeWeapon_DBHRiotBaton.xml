@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>[K4G] Detroit: Become Human Police Gear</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+
+        <!-- 近战招式：柄部轻击 + 头部钝击（CE ToolCE） -->
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="K4G_MeleeWeapon_DBHRiotBaton"]/tools</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/ThingDef[defName="K4G_MeleeWeapon_DBHRiotBaton"]/tools</xpath>
+            <value>
+              <tools Inherit="False">
+                <li Class="CombatExtended.ToolCE">
+                  <label>柄</label>
+                  <capacities>
+                    <li>Poke</li>
+                  </capacities>
+                  <power>3</power>
+                  <chanceFactor>0.25</chanceFactor>
+                  <cooldownTime>1.5</cooldownTime>
+                  <armorPenetrationBlunt>0.6</armorPenetrationBlunt>
+                  <linkedBodyPartsGroup>Handle</linkedBodyPartsGroup>
+                </li>
+                <li Class="CombatExtended.ToolCE">
+                  <label>头部</label>
+                  <capacities>
+                    <li>Blunt</li>
+                  </capacities>
+                  <power>15</power>
+                  <cooldownTime>1.9</cooldownTime>
+                  <armorPenetrationBlunt>5</armorPenetrationBlunt>
+                  <linkedBodyPartsGroup>Head</linkedBodyPartsGroup>
+                </li>
+              </tools>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="K4G_MeleeWeapon_DBHRiotBaton"]</xpath>
+            <value>
+              <tools>
+                <li Class="CombatExtended.ToolCE">
+                  <label>柄</label>
+                  <capacities>
+                    <li>Poke</li>
+                  </capacities>
+                  <power>3</power>
+                  <chanceFactor>0.25</chanceFactor>
+                  <cooldownTime>1.5</cooldownTime>
+                  <armorPenetrationBlunt>0.6</armorPenetrationBlunt>
+                  <linkedBodyPartsGroup>Handle</linkedBodyPartsGroup>
+                </li>
+                <li Class="CombatExtended.ToolCE">
+                  <label>头部</label>
+                  <capacities>
+                    <li>Blunt</li>
+                  </capacities>
+                  <power>15</power>
+                  <cooldownTime>1.9</cooldownTime>
+                  <armorPenetrationBlunt>5</armorPenetrationBlunt>
+                  <linkedBodyPartsGroup>Head</linkedBodyPartsGroup>
+                </li>
+              </tools>
+            </value>
+          </nomatch>
+        </li>
+
+        <!-- 基础属性 -->
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="K4G_MeleeWeapon_DBHRiotBaton"]/statBases</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/ThingDef[defName="K4G_MeleeWeapon_DBHRiotBaton"]/statBases</xpath>
+            <value>
+              <statBases Inherit="False">
+                <MaxHitPoints>200</MaxHitPoints>
+                <Flammability>0.15</Flammability>
+                <DeteriorationRate>1</DeteriorationRate>
+                <Beauty>-2</Beauty>
+                <SellPriceFactor>0.9</SellPriceFactor>
+                <WorkToMake>12000</WorkToMake>
+                <Mass>2</Mass>
+                <Bulk>4.5</Bulk>
+                <MeleeCounterParryBonus>0.2</MeleeCounterParryBonus>
+                <OneHandedness>1</OneHandedness>
+                <StuffEffectMultiplierToughness>4</StuffEffectMultiplierToughness>
+              </statBases>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="K4G_MeleeWeapon_DBHRiotBaton"]</xpath>
+            <value>
+              <statBases>
+                <MaxHitPoints>200</MaxHitPoints>
+                <Flammability>0.15</Flammability>
+                <DeteriorationRate>1</DeteriorationRate>
+                <Beauty>-2</Beauty>
+                <SellPriceFactor>0.9</SellPriceFactor>
+                <WorkToMake>12000</WorkToMake>
+                <Mass>2</Mass>
+                <Bulk>4.5</Bulk>
+                <MeleeCounterParryBonus>0.2</MeleeCounterParryBonus>
+                <OneHandedness>1</OneHandedness>
+                <StuffEffectMultiplierToughness>4</StuffEffectMultiplierToughness>
+              </statBases>
+            </value>
+          </nomatch>
+        </li>
+
+        <!-- 持有加成 -->
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="K4G_MeleeWeapon_DBHRiotBaton"]/equippedStatOffsets</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/ThingDef[defName="K4G_MeleeWeapon_DBHRiotBaton"]/equippedStatOffsets</xpath>
+            <value>
+              <equippedStatOffsets Inherit="False">
+                <MeleeCritChance>0.5</MeleeCritChance>
+                <MeleeParryChance>0.2</MeleeParryChance>
+                <MeleeDodgeChance>0.1</MeleeDodgeChance>
+              </equippedStatOffsets>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="K4G_MeleeWeapon_DBHRiotBaton"]</xpath>
+            <value>
+              <equippedStatOffsets>
+                <MeleeCritChance>0.5</MeleeCritChance>
+                <MeleeParryChance>0.2</MeleeParryChance>
+                <MeleeDodgeChance>0.1</MeleeDodgeChance>
+              </equippedStatOffsets>
+            </value>
+          </nomatch>
+        </li>
+
+        <!-- CE 单手持握标签 -->
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="K4G_MeleeWeapon_DBHRiotBaton"]/weaponTags</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/ThingDef[defName="K4G_MeleeWeapon_DBHRiotBaton"]/weaponTags</xpath>
+            <value>
+              <weaponTags Inherit="False">
+                <li>CE_OneHandedWeapon</li>
+              </weaponTags>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="K4G_MeleeWeapon_DBHRiotBaton"]</xpath>
+            <value>
+              <weaponTags>
+                <li>CE_OneHandedWeapon</li>
+              </weaponTags>
+            </value>
+          </nomatch>
+        </li>
+
+      </operations>
+    </match>
+  </Operation>
+</Patch>

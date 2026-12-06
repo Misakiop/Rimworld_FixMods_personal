@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/MemeDef[defName="MI_Meme_MiliraImperialCult"]/generalRules/rulesStrings</xpath>
+    <value>
+      <li>memeLeaderAdjective-&gt;[cultureLeaderAdjective]</li>
+      <li>memeLeaderNoun-&gt;[cultureLeaderNoun]</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/MemeDef[defName="OASFC_meme_Shubing"]/generalRules/rulesStrings</xpath>
+    <value>
+      <li>memeLeaderAdjective-&gt;[cultureLeaderAdjective]</li>
+      <li>memeLeaderNoun-&gt;[cultureLeaderNoun]</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/MemeDef[defName="OA_RK_meme_Elite"]/generalRules/rulesStrings</xpath>
+    <value>
+      <li>memeLeaderAdjective-&gt;[cultureLeaderAdjective]</li>
+      <li>memeLeaderNoun-&gt;[cultureLeaderNoun]</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/MemeDef[defName="OA_RK_meme_Friendly"]/generalRules/rulesStrings</xpath>
+    <value>
+      <li>memeLeaderAdjective-&gt;[cultureLeaderAdjective]</li>
+      <li>memeLeaderNoun-&gt;[cultureLeaderNoun]</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/MemeDef[defName="VME_Angler"]/generalRules/rulesStrings</xpath>
+    <value>
+      <li>memeLeaderAdjective-&gt;[cultureLeaderAdjective]</li>
+      <li>memeLeaderNoun-&gt;[cultureLeaderNoun]</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/MemeDef[defName="VME_InsectoidSupremacy"]/generalRules/rulesStrings</xpath>
+    <value>
+      <li>memeLeaderAdjective-&gt;[cultureLeaderAdjective]</li>
+      <li>memeLeaderNoun-&gt;[cultureLeaderNoun]</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/MemeDef[defName="VME_Vegan"]/generalRules/rulesStrings</xpath>
+    <value>
+      <li>memeLeaderAdjective-&gt;[cultureLeaderAdjective]</li>
+      <li>memeLeaderNoun-&gt;[cultureLeaderNoun]</li>
+    </value>
+  </Operation>
+</Patch>

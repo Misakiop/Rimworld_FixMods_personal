@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData> 
+  <KT_Module_PE2_Core.label>「军阀」PE-2龙骑兵核心模块</KT_Module_PE2_Core.label>
+  <KT_Module_PE2_Core.description>史书记载，该型EXO机甲的原型是联合起源时代早期，某个公约国根据联合舰队面向非舰娘物种开放的游乐设施（某种体验舰娘舰装的模拟装置）仿制而成，该公约国还为其研发了数款龙骑兵装备。</KT_Module_PE2_Core.description>
+  
+  <KT_Apparel_PE2_Core.label>「军阀」PE-2龙骑兵核心</KT_Apparel_PE2_Core.label>
+  <KT_Apparel_PE2_Core.description>史书记载，该型EXO机甲的原型是联合起源时代早期，某个公约国根据联合舰队面向非舰娘物种开放的游乐设施（某种体验舰娘舰装的模拟装置）仿制而成，该公约国还为其研发了数款龙骑兵装备。</KT_Apparel_PE2_Core.description>
+  
+  
+  <KT_Module_PE2_Helmet.label>「军阀」PE-2龙骑兵头盔模块</KT_Module_PE2_Helmet.label>
+  <KT_Module_PE2_Helmet.description>史书记载，该型EXO机甲的原型是联合起源时代早期，某个公约国根据联合舰队面向非舰娘物种开放的游乐设施（某种体验舰娘舰装的模拟装置）仿制而成，该公约国还为其研发了数款龙骑兵装备。</KT_Module_PE2_Helmet.description>
+  
+  <KT_Apparel_PE2_Helmet.label>「军阀」PE-2龙骑兵头盔</KT_Apparel_PE2_Helmet.label>
+  <KT_Apparel_PE2_Helmet.description>史书记载，该型EXO机甲的原型是联合起源时代早期，某个公约国根据联合舰队面向非舰娘物种开放的游乐设施（某种体验舰娘舰装的模拟装置）仿制而成，该公约国还为其研发了数款龙骑兵装备。</KT_Apparel_PE2_Helmet.description>
+  
+  
+  <!-- 装备 -->
+  <KTMD_Module_HeavyShield.label>「铠甲」ESH-1重型盾牌模块</KTMD_Module_HeavyShield.label>
+  <KTMD_Module_HeavyShield.description>为军阀型龙骑兵开发的防暴盾牌，使用从联合舰队进口的金属玩具熔炼而成，比常规型号盾牌拥有更少的移动速度惩罚与更高的防护等级。</KTMD_Module_HeavyShield.description>
+  
+  <KTMD_Apparel_HeavyShield.label>「铠甲」ESH-1重型盾牌</KTMD_Apparel_HeavyShield.label>
+  <KTMD_Apparel_HeavyShield.description>为军阀型龙骑兵开发的防暴盾牌，使用从联合舰队进口的金属玩具熔炼而成，比常规型号盾牌拥有更少的移动速度惩罚与更高的防护等级。</KTMD_Apparel_HeavyShield.description>
+  
+  <KTMD_Module_RobotictArmBackpack.label>「巧手」RA-1机械臂背包模块</KTMD_Module_RobotictArmBackpack.label>
+  <KTMD_Module_RobotictArmBackpack.description>这款专为工业生产定制的背包拥有两条灵巧的多功能机械臂，可以快速切换头部工作钳来适应各种工作环境。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;军阀型龙骑兵在历史上从没有用于工业，但由于我们的超维存在希望殖民者穿着龙骑兵干活，于是就有了这个背包。&lt;/i&gt;&lt;/color&gt;</KTMD_Module_RobotictArmBackpack.description>
+  
+  <KTMD_Apparel_RobotictArmBackpack.label>「巧手」RA-1机械臂背包</KTMD_Apparel_RobotictArmBackpack.label>
+  <KTMD_Apparel_RobotictArmBackpack.description>这款专为工业生产定制的背包拥有两条灵巧的多功能机械臂，可以快速切换头部工作钳来适应各种工作环境。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;军阀型龙骑兵在历史上从没有用于工业，但由于我们的超维存在希望殖民者穿着龙骑兵干活，于是就有了这个背包。&lt;/i&gt;&lt;/color&gt;</KTMD_Apparel_RobotictArmBackpack.description>
+  
+  <!-- 武器 -->
+  <KTMD_Module_80MM.label>「践踏者」AC-20双联80MM机炮模块</KTMD_Module_80MM.label>
+  <KTMD_Module_80MM.description>由于载重提升，公约国机兵可以使用更大口径的武器。</KTMD_Module_80MM.description>
+  <KTMD_80MM.label>「践踏者」AC-20双联80MM机炮</KTMD_80MM.label>
+  <KTMD_80MM.description>由于载重提升，公约国机兵可以使用更大口径的武器。</KTMD_80MM.description>
+  <Bullet_KTMD_80MM.label>「践踏者」AC-20双联80MM机炮</Bullet_KTMD_80MM.label>
+  <KTMD_Apparel_80MM.label>「践踏者」AC-20双联80MM机炮模块</KTMD_Apparel_80MM.label>
+  <KTMD_Apparel_80MM.description>由于载重提升，公约国机兵可以使用更大口径的武器。</KTMD_Apparel_80MM.description>
+  
+  <KTMD_Module_25MMAC.label>「突击手」LAC-8三管25MM机炮（等离子军刀）模块</KTMD_Module_25MMAC.label>
+  <KTMD_Module_25MMAC.description>兼顾火力压制和近战的龙骑兵武器，机炮下挂了一把大型等离子军刀，但近战速度较慢。</KTMD_Module_25MMAC.description>
+  <KTMD_25MMAC.label>「突击手」LAC-8三管25MM机炮（等离子军刀）</KTMD_25MMAC.label>
+  <KTMD_25MMAC.description>兼顾火力压制和近战的龙骑兵武器，机炮下挂了一把大型等离子军刀，但近战速度较慢。</KTMD_25MMAC.description>
+  <Bullet_KTMD_25MMAC.label>「突击手」LAC-8三管25MM机炮</Bullet_KTMD_25MMAC.label>
+  <KTMD_Apparel_25MMAC.label>「突击手」LAC-8三管25MM机炮（等离子军刀）模块</KTMD_Apparel_25MMAC.label>
+  <KTMD_Apparel_25MMAC.description>兼顾火力压制和近战的龙骑兵武器，机炮下挂了一把大型等离子军刀，但近战速度较慢。</KTMD_Apparel_25MMAC.description>
+  
+  <KTMD_Module_ApocalypseLauncher.label>「天启」AL-2热核火箭发射器模块</KTMD_Module_ApocalypseLauncher.label>
+  <KTMD_Module_ApocalypseLauncher.description>搭载多发微型核弹头的火箭发射器，可以瞬间将一大片区域摧毁殆尽，但因为极为方正的造型被士兵吐槽像个大货箱。</KTMD_Module_ApocalypseLauncher.description>
+  <KTMD_ApocalypseLauncher.label>「天启」AL-2热核火箭发射器</KTMD_ApocalypseLauncher.label>
+  <KTMD_ApocalypseLauncher.description>搭载多发微型核弹头的火箭发射器，可以瞬间将一大片区域摧毁殆尽，但因为极为方正的造型被士兵吐槽像个大货箱。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;可以越墙射击&lt;/i&gt;&lt;/color&gt;</KTMD_ApocalypseLauncher.description>
+  <Bullet_KTMD_ApocalypseLauncher.label>「天启」AL-2热核火箭发射器</Bullet_KTMD_ApocalypseLauncher.label>
+  <KTMD_Apparel_ApocalypseLauncher.label>「天启」AL-2热核火箭发射器模块</KTMD_Apparel_ApocalypseLauncher.label>
+  <KTMD_Apparel_ApocalypseLauncher.description>搭载多发微型核弹头的火箭发射器，可以瞬间将一大片区域摧毁殆尽，但因为极为方正的造型被士兵吐槽像个大货箱。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;可以越墙射击&lt;/i&gt;&lt;/color&gt;</KTMD_Apparel_ApocalypseLauncher.description>
+  
+  <KTMD_Module_203MM.label>「碾碎者」HC-1重型203MM火炮模块</KTMD_Module_203MM.label>
+  <KTMD_Module_203MM.description>军阀型龙骑兵可以携带的最大口径火炮，旨在依靠龙骑兵的通过性在炮兵无法抵达的地点发动远距离炮击。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;可以越墙射击&lt;/i&gt;&lt;/color&gt;</KTMD_Module_203MM.description>
+  <KTMD_203MM.label>「碾碎者」HC-1重型203MM火炮</KTMD_203MM.label>
+  <KTMD_203MM.description>军阀型龙骑兵可以携带的最大口径火炮，旨在依靠龙骑兵的通过性在炮兵无法抵达的地点发动远距离炮击。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;可以越墙射击&lt;/i&gt;&lt;/color&gt;</KTMD_203MM.description>
+  <Bullet_KTMD_203MM.label>「碾碎者」HC-1重型203MM火炮</Bullet_KTMD_203MM.label>
+  <KTMD_Apparel_203MM.label>「碾碎者」HC-1重型203MM火炮</KTMD_Apparel_203MM.label>
+  <KTMD_Apparel_203MM.description>军阀型龙骑兵可以携带的最大口径火炮，旨在依靠龙骑兵的通过性在炮兵无法抵达的地点发动远距离炮击。\n\n&lt;color=#FFAA00&gt;&lt;i&gt;可以越墙射击&lt;/i&gt;&lt;/color&gt;</KTMD_Apparel_203MM.description>
+  
+  <KTMD_Module_ENERGYSword.label>「处刑者」HES-1重型等离子剑模块</KTMD_Module_ENERGYSword.label>
+  <KTMD_Module_ENERGYSword.description>为龙骑兵开发的等离子长剑，比起常规型号更轻更长，攻击附带EMP效果,常被用于砍伐巨型且有攻击性的树木。</KTMD_Module_ENERGYSword.description>
+  <KTMD_ENERGYSword.label>「处刑者」HES-1重型等离子剑</KTMD_ENERGYSword.label>
+  <KTMD_ENERGYSword.description>为龙骑兵开发的等离子长剑，比起常规型号更轻更长，攻击附带EMP效果,常被用于砍伐巨型且有攻击性的树木。</KTMD_ENERGYSword.description>
+  <KTMD_Apparel_ENERGYSword.label>「处刑者」HES-1重型等离子剑模块</KTMD_Apparel_ENERGYSword.label>
+  <KTMD_Apparel_ENERGYSword.description>为龙骑兵开发的等离子长剑，比起常规型号更轻更长，攻击附带EMP效果,常被用于砍伐巨型且有攻击性的树木。</KTMD_Apparel_ENERGYSword.description>
+  
+</LanguageData>

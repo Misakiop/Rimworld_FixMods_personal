@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- 只在该字段仍是原值时才改：万一作者以后修好或 CE 重写了 verbs，此处自动空转。 -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="RN2Gun_M82A1MountedAMR"]/verbs/li/soundCast[.="RNShot50Cal"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="RN2Gun_M82A1MountedAMR"]/verbs/li/soundCast[.="RNShot50Cal"]</xpath>
+      <value>
+        <soundCast>Atian_RNS_50Cal</soundCast>
+      </value>
+    </match>
+  </Operation>
+</Patch>

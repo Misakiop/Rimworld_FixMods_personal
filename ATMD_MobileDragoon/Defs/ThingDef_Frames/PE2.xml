@@ -1,0 +1,196 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- PE-2核心 -->
+  <ThingDef ParentName="KTMD_ModuleItemBase">
+    <defName>KT_Module_PE2_Core</defName>
+    <label>KT_Module_PE2_Core</label>
+    <description>KT_Module_PE2_Core</description>
+
+    <statBases>
+      <MaxHitPoints>1500</MaxHitPoints>
+      <Mass>120</Mass>
+    </statBases>
+    <comps>
+      <li Class="Exosuit.CompProperties_ExosuitModule">
+        <EquipedThingDef>KT_Apparel_PE2_Core</EquipedThingDef>
+        <occupiedSlots>
+          <li>Core</li>
+        </occupiedSlots>
+      </li>
+    </comps>
+    <recipeMaker>
+      <researchPrerequisite>KT_MobileDragoon</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>12</Crafting>
+      </skillRequirements>
+      <workAmount>120000</workAmount>
+	  <displayPriority>480</displayPriority>
+    </recipeMaker>
+    <costList>
+      <Steel>200</Steel>
+	  <Plasteel>150</Plasteel>
+	  <ComponentSpacer>6</ComponentSpacer>
+	  <Gold>5</Gold>
+	  <Uranium>50</Uranium>
+    </costList>
+  </ThingDef>
+
+  <ThingDef ParentName="DMS_ModuleApparelCore">
+    <defName>KT_Apparel_PE2_Core</defName>
+    <label>KT_Apparel_PE2_Core</label>
+    <description>KT_Apparel_PE2_Core</description>
+    <graphicData>
+      <texPath>Things/Dragoon/PE2/apparel_south</texPath>
+    </graphicData>
+
+    <statBases>
+      <Mass>120</Mass>
+      <MoveSpeed>6</MoveSpeed>
+      <ArmorRating_Sharp>2</ArmorRating_Sharp>
+	  <ArmorRating_Blunt>2</ArmorRating_Blunt>
+	  <ArmorRating_Heat>2</ArmorRating_Heat>
+	  <Insulation_Cold>70</Insulation_Cold>
+	  <Insulation_Heat>1200</Insulation_Heat>
+    </statBases>
+    <equippedStatOffsets>
+      <VacuumResistance MayRequire="ludeon.rimworld.odyssey">0.35</VacuumResistance>
+      <CarryingCapacity>1000</CarryingCapacity>
+      <CarryWeight MayRequire="ceteam.combatextended">1000</CarryWeight>
+      <WorkSpeedGlobal>-0.25</WorkSpeedGlobal>
+      <DecompressionResistance MayRequire="kentington.saveourship2">0.75</DecompressionResistance>
+	  <Flammability>-1</Flammability>
+	  <IncomingDamageFactor>-0.3</IncomingDamageFactor>
+    </equippedStatOffsets>
+    <apparel>
+      <wornGraphicPath>Things/Dragoon/PE2/apparel</wornGraphicPath>
+	  <useWornGraphicMask>true</useWornGraphicMask>
+      <drawData>
+        <dataNorth>
+          <layer>5</layer>
+        </dataNorth>
+        <scale>1.5</scale>
+      </drawData>
+    </apparel>
+    <comps>
+      <li Class="Exosuit.CompProperties_ExosuitModule">
+        <ItemDef>KT_Module_PE2_Core</ItemDef>
+        <occupiedSlots>
+          <li>Core</li>
+        </occupiedSlots>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="Exosuit.ApparelRenderOffsets">
+        <headData>
+          <dataWest>
+            <offset>(-0.29,0,0.44)</offset>
+          </dataWest>
+          <dataEast>
+            <offset>(0.29,0,0.44)</offset>
+          </dataEast>
+          <dataSouth>
+            <offset>(0.00,0,0.40)</offset>
+          </dataSouth>
+          <dataNorth>
+            <offset>(0.00,0,0.40)</offset>
+          </dataNorth>
+        </headData>
+        <headHideFor>
+          <li>0</li>
+        </headHideFor>
+        <rootData>
+          <defaultData>
+            <offset>(0,0,0.35)</offset>
+          </defaultData>
+        </rootData>
+        <equipmentOffsetData>
+          <dataWest>
+            <offset>(-0.25,0,0)</offset>
+          </dataWest>
+          <dataEast>
+            <offset>(0.25,0,0)</offset>
+          </dataEast>
+          <dataSouth>
+            <offset>(-0.25,0,0)</offset>
+          </dataSouth>
+          <dataNorth>
+            <offset>(0.25,0,0)</offset>
+          </dataNorth>
+        </equipmentOffsetData>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  
+  <!-- 頭盔 -->
+  <ThingDef ParentName="KTMD_ModuleItemHead">
+    <defName>KT_Module_PE2_Helmet</defName>
+    <label>KT_Module_PE2_Helmet</label>
+    <description>KT_Module_PE2_Helmet</description>
+
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <Mass>40</Mass>
+    </statBases>
+    <comps>
+      <li Class="Exosuit.CompProperties_ExosuitModule">
+        <EquipedThingDef>KT_Apparel_PE2_Helmet</EquipedThingDef>
+        <occupiedSlots>
+          <li>Head</li>
+        </occupiedSlots>
+      </li>
+    </comps>
+    <recipeMaker>
+      <researchPrerequisite>KT_MobileDragoon</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>10</Crafting>
+      </skillRequirements>
+      <workAmount>45000</workAmount>
+	  <displayPriority>480</displayPriority>
+    </recipeMaker>
+	
+    <costList>
+      <Steel>150</Steel>
+	  <Plasteel>100</Plasteel>
+	  <ComponentSpacer>5</ComponentSpacer>
+	  <Gold>3</Gold>
+    </costList>
+  </ThingDef>
+  <ThingDef ParentName="DMS_ModuleApparelHead">
+    <defName>KT_Apparel_PE2_Helmet</defName>
+    <label>KT_Apparel_PE2_Helmet</label>
+    <description>KT_Apparel_PE2_Helmet</description>
+    <graphicData>
+      <texPath>Things/Dragoon/PE2/helmet_south</texPath>
+    </graphicData>
+
+    <statBases>
+      <MaxHitPoints>3000</MaxHitPoints>
+      <Mass>40</Mass>
+    </statBases>
+    <equippedStatOffsets>
+      <MoveSpeed>-0.2</MoveSpeed>
+      <VacuumResistance MayRequire="ludeon.rimworld.odyssey">1</VacuumResistance>
+      <HypoxiaResistance MayRequire="kentington.saveourship2">1</HypoxiaResistance>
+      <DecompressionResistance MayRequire="kentington.saveourship2">0.25</DecompressionResistance>
+	  <IncomingDamageFactor>-0.1</IncomingDamageFactor>
+	  <PainShockThreshold>0.30</PainShockThreshold>
+	  <ToxicEnvironmentResistance>1</ToxicEnvironmentResistance>
+    </equippedStatOffsets>
+    <apparel>
+      <immuneToToxGasExposure>true</immuneToToxGasExposure>
+      <wornGraphicPath>Things/Dragoon/PE2/helmet</wornGraphicPath>
+	  <useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>EVA</li>
+      </tags>
+    </apparel>
+    <comps>
+      <li Class="Exosuit.CompProperties_ExosuitModule">
+        <ItemDef>KT_Module_PE2_Helmet</ItemDef>
+        <occupiedSlots>
+          <li>Head</li>
+        </occupiedSlots>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

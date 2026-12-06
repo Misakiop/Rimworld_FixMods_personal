@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Atian 修 2026-12-06：Yuran race（rooandgloomy.yuranracemod）的 GeneralRace_Snake.xml 中
+       YuranMiko_BlackSnake 的 growthAges（List<int>）写了 0.001 / 0.002 / 0.003，
+       被全部子种族继承导致解析期刷 37 条 "Parsed 0.001 as int." 警告（实际被截断为 0）。
+       直接改为整数 0，运行时数值完全一致，从源头消除 37 条警告。 -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/AlienRace.ThingDef_AlienRace[@Name="YuranMiko_BlackSnake"]/alienRace/generalSettings/growthAges/li[.="0.001" or .="0.002" or .="0.003"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/AlienRace.ThingDef_AlienRace[@Name="YuranMiko_BlackSnake"]/alienRace/generalSettings/growthAges/li[.="0.001" or .="0.002" or .="0.003"]</xpath>
+      <value>
+        <li>0</li>
+      </value>
+    </match>
+  </Operation>
+</Patch>

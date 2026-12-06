@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- 门控一律用原版 PatchOperationConditional：xpath 命中才跑 match。
+       未命中且只给了 match 时，原版 ApplyWorker 直接返回 true（不报 failed）。
+       旧版这里写的是自造的 RwFixes.PatchOperationGated，那个类从未实现，
+       所以每组都吐 4 条 XML error + 1 条 "Attempted to use PatchOperation directly"。 -->
+
+  <!-- MiliraTurretGun_MissileLauncher：弹体 MI_Missile_StarLight 仍是原版爆炸弹（explosionRadius=1.5），
+       Milira Imperium CE Patch(more) 误删了 forcedMissRadius，导致原版 ConfigErrors 报
+       "explosive projectiles and only explosive projectiles should have forced miss enabled"。
+       若该节点缺失则补回原版值 0.1。 -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="MiliraTurretGun_MissileLauncher"]/verbs/li[defaultProjectile="MI_Missile_StarLight"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="MiliraTurretGun_MissileLauncher"]/verbs/li[defaultProjectile="MI_Missile_StarLight"]/forcedMissRadius</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="MiliraTurretGun_MissileLauncher"]/verbs/li[defaultProjectile="MI_Missile_StarLight"]</xpath>
+        <value>
+          <forcedMissRadius>0.1</forcedMissRadius>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+
+  <!-- ArchotechArm/ArchotechLeg：EBF 的 MaxHPAdjust 被两个来源各加一次 -> 保留第一个，删掉重复 -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/HediffDef[defName="ArchotechArm"]/comps/li[contains(@Class,"MaxHPAdjust")][last()]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/HediffDef[defName="ArchotechArm"]/comps/li[contains(@Class,"MaxHPAdjust")][last()]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/HediffDef[defName="ArchotechLeg"]/comps/li[contains(@Class,"MaxHPAdjust")][last()]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/HediffDef[defName="ArchotechLeg"]/comps/li[contains(@Class,"MaxHPAdjust")][last()]</xpath>
+    </match>
+  </Operation>
+
+  <!-- Yuran 箭/弹：CompProperties_ProjectileEffecter 挂在不是 Projectile 的 ThingDef 上 -> Config error -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Arrow_YR_WP_Bow"]/comps/li[@Class="CompProperties_ProjectileEffecter"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="Arrow_YR_WP_Bow"]/comps/li[@Class="CompProperties_ProjectileEffecter"]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Arrow_YR_WP_Spear"]/comps/li[@Class="CompProperties_ProjectileEffecter"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="Arrow_YR_WP_Spear"]/comps/li[@Class="CompProperties_ProjectileEffecter"]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Bullet_YR_WP_Gun"]/comps/li[@Class="CompProperties_ProjectileEffecter"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="Bullet_YR_WP_Gun"]/comps/li[@Class="CompProperties_ProjectileEffecter"]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Bullet_YR_WP_Gunmono"]/comps/li[@Class="CompProperties_ProjectileEffecter"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="Bullet_YR_WP_Gunmono"]/comps/li[@Class="CompProperties_ProjectileEffecter"]</xpath>
+    </match>
+  </Operation>
+
+  <!-- Bullet_YR_WP_SamuraiGun（Yuran race ws:2844129100）:同一 def 上挂了 2 个
+       CompProperties_ProjectileEffecter，每条都吐一次 Config error（实测 4 行红字）。
+       xpath 不带下标 → 一次删掉全部匹配的 li。 -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Bullet_YR_WP_SamuraiGun"]/comps/li[@Class="CompProperties_ProjectileEffecter"]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="Bullet_YR_WP_SamuraiGun"]/comps/li[@Class="CompProperties_ProjectileEffecter"]</xpath>
+    </match>
+  </Operation>
+
+  <!-- Battery 的「graphicData 有 shadowData 但 staticSunShadowHeight > 0」不再在此处理：
+       谁写的那个高度在加载顺序上不可控（往 XML 里补 0 会被后加载的补丁/C# 覆盖），
+       改由 Source/ShadowDataGuard.cs 在原版 ConfigErrors 执行前统一归零，对所有 def 生效。 -->
+</Patch>

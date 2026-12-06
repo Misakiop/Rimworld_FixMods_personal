@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Atian 修 2026-12-06：CeleTech TaoTie 的 ScatterRadius 是 int 字段，
+       但 TaoTie.xml 写了 0.2。ParseHelper.ParseIntPermissive 会截断为 0
+       并打 38 条 "Parsed 0.2 as int" WARNING。实际效果已经是 0（截断），
+       改成 0 只消除 WARNING，不改变武器行为。
+       第一版用 PatchOperationFindMod(TOT.CeleTech.MKIII) 未命中（packageId
+       必须小写 tot.celetech.mkiii），改用 PatchOperationConditional 自门控。 -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="CMC_TaoTie_Persona"]/comps/li[@Class="CeleTech.Base.CompProperties_LaserData_Sustain"]/ScatterRadius[.="0.2"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="CMC_TaoTie_Persona"]/comps/li[@Class="CeleTech.Base.CompProperties_LaserData_Sustain"]/ScatterRadius</xpath>
+      <value>
+        <ScatterRadius>0</ScatterRadius>
+      </value>
+    </match>
+  </Operation>
+</Patch>

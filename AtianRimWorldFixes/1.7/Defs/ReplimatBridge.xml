@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>RwFixes_ReplimatBridge</defName>
+    <label>Replimat 营养转换器</label>
+    <description>把 Replimat 饲料罐里的饲料转换为营养膏管道可用的营养单位。\n\n必须接在 Replimat 电网（同一电网内要有饲料罐与 Replimat 计算机）和营养膏管道上；通电后每 250 tick 消耗 5 点饲料，向营养网注入 10 点营养。</description>
+    <thingClass>Building</thingClass>
+    <category>Building</category>
+    <tickerType>Normal</tickerType>
+    <size>(2,2)</size>
+    <rotatable>true</rotatable>
+    <graphicData>
+      <texPath>Things/Building/ReplimatBridge/ReplimatBridge</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2,2)</drawSize>
+    </graphicData>
+    <constructEffect>ConstructMetal</constructEffect>
+    <costList>
+      <Steel>120</Steel>
+      <ComponentIndustrial>8</ComponentIndustrial>
+    </costList>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+    <researchPrerequisites>
+      <li>Electricity</li>
+    </researchPrerequisites>
+    <designationCategory>Misc</designationCategory>
+    <statBases>
+      <WorkToBuild>6000</WorkToBuild>
+      <Mass>60</Mass>
+      <MaxHitPoints>250</MaxHitPoints>
+      <Beauty>-2</Beauty>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>100</basePowerConsumption>
+      </li>
+      <li Class="PipeSystem.CompProperties_ResourceStorage">
+        <pipeNet>VNPE_NutrientPasteNet</pipeNet>
+        <storageCapacity>100</storageCapacity>
+        <contentRequirePower>false</contentRequirePower>
+        <drawStorageBar>false</drawStorageBar>
+        <destroyOption>
+          <filth>VNPE_Filth_Paste</filth>
+          <ratio>1</ratio>
+          <maxRadius>4</maxRadius>
+        </destroyOption>
+      </li>
+      <li Class="RwFixes.CompProperties_ReplimatBridge">
+        <feedstockPerBatch>5</feedstockPerBatch>
+        <nutritionPerBatch>10</nutritionPerBatch>
+        <batchIntervalTicks>250</batchIntervalTicks>
+      </li>
+    </comps>
+  </ThingDef>
+
+</Defs>

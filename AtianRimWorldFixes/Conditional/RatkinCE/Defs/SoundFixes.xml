@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- 鼠鼠战斗扩展兼容补丁合集 (ws:3715213375) 在 Patches/NewRatkinPlus/ThingDef_Misc/
+       Ratkin_Buildings_Security.xml:107 给 RK_Building_CannonTurret 写了 soundCast RK_Fire，
+       但同一个模组 Defs/SoundDefs/SoundDef.xml 里定义的只有 RK_FireA —— 引用对不上，
+       加载时 "No Verse.SoundDef named RK_Fire"。
+
+       处理：按该模组 RK_FireA 的定义原样复制一份并改名 RK_Fire（SoundDef 不支持 ParentName
+       继承，实测会报 "Could not find parent node named RK_FireA"）。音频仍用该模组的
+       Sounds/Gunlance/ 下的两个 clip。本文件只在该模组启用时加载。 -->
+<SoundDef>
+        <defName>RK_Fire</defName>  
+        <context>MapOnly</context>
+        <priorityMode>PrioritizeNewest</priorityMode>
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+						<clipPath>Gunlance/RK_Sound_GunlanceFire</clipPath>
+                    </li>
+                </grains>
+                <sustainLoop>False</sustainLoop>
+                <volumeRange>40~40</volumeRange>
+                <pitchRange>0.90~1.00</pitchRange>
+            </li>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Gunlance/RK_Sound_WyvernFireShoot</clipPath>
+                    </li>
+                </grains>
+                <sustainLoop>False</sustainLoop>
+                <volumeRange>40~40</volumeRange>
+                <pitchRange>1.00~1.00</pitchRange>
+            </li>
+        </subSounds>
+    </SoundDef>
+</Defs>

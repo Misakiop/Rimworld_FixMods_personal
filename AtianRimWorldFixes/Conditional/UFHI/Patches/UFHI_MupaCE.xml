@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- 联合重工 MUPA-2（KT_Mugirl_powersuit）CE 补丁 —— 官方 CE 补丁包原本没有这件。
+     造价高于 PA-22（钢 600 vs 400、塑钢 250 vs 200），同为 7000 HP 且额外 +1 移速，
+     因此装甲取 PA-22（100/200）与 SK 型（125/255）之间，按用户要求写死不参与数值档位切换。 -->
+<Patch>
+  <Operation Class="PatchOperationReplace" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KT_Mugirl_powersuit"]/statBases/ArmorRating_Sharp</xpath>
+    <value>
+      <ArmorRating_Sharp>115</ArmorRating_Sharp>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KT_Mugirl_powersuit"]/statBases/ArmorRating_Blunt</xpath>
+    <value>
+      <ArmorRating_Blunt>230</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KT_Mugirl_powersuit"]/statBases/ArmorRating_Heat</xpath>
+    <value>
+      <ArmorRating_Heat>1.15</ArmorRating_Heat>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KT_Mugirl_powersuit"]/statBases</xpath>
+    <value>
+      <Bulk>70</Bulk>
+      <WornBulk>6.5</WornBulk>
+      <EquipDelay>15</EquipDelay>
+    </value>
+  </Operation>
+</Patch>

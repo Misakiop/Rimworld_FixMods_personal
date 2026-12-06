@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseExplosiveBullet">
+    <defName>Bullet_KTMD_25MMAC_CE</defName>
+    <label>KTMD 25mm AC shell (HEI)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Laser_CE</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>MoteGlow</shaderType>
+      <drawSize>0.7</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>35</damageAmountBase>
+      <explosionRadius>0.7</explosionRadius>
+      <speed>400</speed>
+      <armorPenetrationSharp>45</armorPenetrationSharp>
+      <armorPenetrationBlunt>80</armorPenetrationBlunt>
+      <soundExplode>Explosion_Rocket</soundExplode>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>Bullet_KTMD_25MMAC_APDS</defName>
+    <label>KTMD 25mm AC shell (APDS)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Cannon/AP</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>MoteGlow</shaderType>
+      <drawSize>0.6</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>32</damageAmountBase>
+      <armorPenetrationSharp>140</armorPenetrationSharp>
+      <armorPenetrationBlunt>24</armorPenetrationBlunt>
+      <speed>150</speed>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseExplosiveBullet">
+    <defName>Bullet_KTMD_80MM_CE</defName>
+    <label>KTMD 80mm shell (HEDP)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Cannon/HE</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>MoteGlow</shaderType>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>100</damageAmountBase>
+      <explosionRadius>1.5</explosionRadius>
+      <speed>200</speed>
+      <armorPenetrationSharp>330</armorPenetrationSharp>
+      <armorPenetrationBlunt>50</armorPenetrationBlunt>
+      <soundExplode>Explosion_Rocket</soundExplode>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseExplosiveBullet">
+    <defName>Bullet_KTMD_80MM_Thermobaric</defName>
+    <label>KTMD 80mm shell (Incendiary)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Charged/ChargeShot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>MoteGlow</shaderType>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Thermobaric</damageDef>
+      <damageAmountBase>220</damageAmountBase>
+      <explosionRadius>5.5</explosionRadius>
+      <armorPenetrationSharp>0</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <speed>105</speed>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <ai_IsIncendiary>true</ai_IsIncendiary>
+      <preExplosionSpawnThingDef>FilthPrometheum</preExplosionSpawnThingDef>
+      <preExplosionSpawnChance>0.30</preExplosionSpawnChance>
+      <preExplosionSpawnSingleThingDef>Filth_BlastMark</preExplosionSpawnSingleThingDef>
+      <soundExplode>MortarIncendiary_Explode</soundExplode>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseExplosiveBullet">
+    <defName>Bullet_KTMD_203MM_CE</defName>
+    <label>KTMD 203mm siege shell (HEDP)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Cannon/Howitzer/HE</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>MoteGlow</shaderType>
+      <drawSize>2.5</drawSize>
+    </graphicData>
+    <modExtensions></modExtensions>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>300</damageAmountBase>
+      <armorPenetrationSharp>800</armorPenetrationSharp>
+      <armorPenetrationBlunt>90</armorPenetrationBlunt>
+      <speed>180</speed>
+      <flyOverhead>false</flyOverhead>
+    </projectile>
+    <comps>
+      <li Class="CombatExtended.CompProperties_ExplosiveCE">
+        <damageAmountBase>300</damageAmountBase>
+        <explosiveDamageType>Bomb</explosiveDamageType>
+        <explosiveRadius>4</explosiveRadius>
+        <explosionSound>Explosion_Rocket</explosionSound>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BaseExplosiveBullet">
+    <defName>Bullet_KTMD_203MM_Thermobaric</defName>
+    <label>KTMD 203mm siege shell (Incendiary)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Charged/ChargeShot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>MoteGlow</shaderType>
+      <drawSize>2.5</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Thermobaric</damageDef>
+      <damageAmountBase>430</damageAmountBase>
+      <explosionRadius>8</explosionRadius>
+      <armorPenetrationSharp>0</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <speed>70</speed>
+      <flyOverhead>false</flyOverhead>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <ai_IsIncendiary>true</ai_IsIncendiary>
+      <preExplosionSpawnThingDef>FilthPrometheum</preExplosionSpawnThingDef>
+      <preExplosionSpawnChance>0.38</preExplosionSpawnChance>
+      <preExplosionSpawnSingleThingDef>Filth_BlastMark</preExplosionSpawnSingleThingDef>
+      <soundExplode>MortarIncendiary_Explode</soundExplode>
+    </projectile>
+  </ThingDef>
+  <ThingDef ParentName="BaseExplosiveBullet">
+    <defName>Bullet_KTMD_ApocalypseLauncher_CE</defName>
+    <label>KTMD apocalypse rocket (HEDP)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Rocket/S8/HE</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>MoteGlow</shaderType>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <modExtensions></modExtensions>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>75</damageAmountBase>
+      <armorPenetrationSharp>1100</armorPenetrationSharp>
+      <armorPenetrationBlunt>120</armorPenetrationBlunt>
+      <speed>100</speed>
+      <flyOverhead>false</flyOverhead>
+    </projectile>
+    <comps>
+      <li Class="CombatExtended.CompProperties_ExplosiveCE">
+        <damageAmountBase>75</damageAmountBase>
+        <explosiveDamageType>Bomb</explosiveDamageType>
+        <explosiveRadius>3</explosiveRadius>
+        <explosionSound>Explosion_Rocket</explosionSound>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="BaseExplosiveBullet">
+    <defName>Bullet_KTMD_ApocalypseLauncher_Thermobaric</defName>
+    <label>KTMD apocalypse rocket (Incendiary)</label>
+    <graphicData>
+      <texPath>Things/Projectile/Rocket/S8/HE</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>MoteGlow</shaderType>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Thermobaric</damageDef>
+      <damageAmountBase>600</damageAmountBase>
+      <explosionRadius>9</explosionRadius>
+      <armorPenetrationSharp>0</armorPenetrationSharp>
+      <armorPenetrationBlunt>0</armorPenetrationBlunt>
+      <speed>85</speed>
+      <flyOverhead>false</flyOverhead>
+      <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      <ai_IsIncendiary>true</ai_IsIncendiary>
+      <preExplosionSpawnThingDef>FilthPrometheum</preExplosionSpawnThingDef>
+      <preExplosionSpawnChance>0.42</preExplosionSpawnChance>
+      <preExplosionSpawnSingleThingDef>Filth_BlastMark</preExplosionSpawnSingleThingDef>
+      <soundExplode>MortarIncendiary_Explode</soundExplode>
+    </projectile>
+  </ThingDef>
+</Defs>

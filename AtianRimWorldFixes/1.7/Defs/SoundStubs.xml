@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    SoundDef stub: Recipe_DrugSynthesis
+    1.7 (Waylith) 把原版药物合成音效从 Recipe_DrugSynthesis 改名为 Recipe_Drug，
+    但 SAB_* 制造类配方（SAB_Make_InsectaMed / SAB_Make_InsectoGel / SAB_Make_Collagenesis /
+    SAB_Make_Agavecine）仍引用旧名，加载时报
+    "Could not resolve cross-reference: No Verse.SoundDef named Recipe_DrugSynthesis"，
+    并退化成静音（using undefined sound instead）。
+    这里按原版 Recipe_Drug 的定义原样复刻一份旧名，让这四个配方恢复正常的制药音效。
+  -->
+  <SoundDef>
+    <defName>Recipe_DrugSynthesis</defName>
+    <sustain>True</sustain>
+    <context>MapOnly</context>
+    <maxVoices>3</maxVoices>
+    <priorityMode>PrioritizeNearest</priorityMode>
+    <sustainStartSound>Recipe_Drug_Start</sustainStartSound>
+    <sustainStopSound>Recipe_Drug_Stop</sustainStopSound>
+    <sustainFadeoutTime>0.5</sustainFadeoutTime>
+    <subSounds>
+      <li>
+        <muteWhenPaused>True</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Clip">
+            <clipPath>Interact/Work/Produce/Producing_Drug/Recipe_ProduceDrug_Loop</clipPath>
+          </li>
+        </grains>
+        <volumeRange>12</volumeRange>
+        <distRange>10~50</distRange>
+        <sustainLoop>False</sustainLoop>
+        <sustainAttack>1.0</sustainAttack>
+        <startDelayRange>4.94</startDelayRange>
+      </li>
+      <li>
+        <muteWhenPaused>True</muteWhenPaused>
+        <grains>
+          <li Class="AudioGrain_Folder">
+            <clipFolderPath>Interact/Work/Produce/Producing_Drug/Granule</clipFolderPath>
+          </li>
+        </grains>
+        <volumeRange>8~10</volumeRange>
+        <pitchRange>0.95~1.1</pitchRange>
+        <distRange>10~50</distRange>
+        <sustainAttack>1.0</sustainAttack>
+        <startDelayRange>4.94</startDelayRange>
+        <sustainIntervalRange>0.3~1.1</sustainIntervalRange>
+        <repeatMode>NeverTwice</repeatMode>
+        <sustainLoop>False</sustainLoop>
+      </li>
+    </subSounds>
+  </SoundDef>
+
+</Defs>

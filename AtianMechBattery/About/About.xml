@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>[Atian] Mech Battery（本地修正版）</name>
+  <author>EoralMilk / atian</author>
+  <packageId>atian.mechbattery</packageId>
+  <modVersion>1.7.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld.Biotech</li>
+  </loadAfter>
+  <description>机械族能量电池 —— 本地维护版，基于 EoralMilk 的 [Meow] Mech Battery（工坊 3489641608）。
+
+与原版的差异（只修逻辑，不改数值）：
+· 电池不再被塞进机械族的背包（原版会把耗尽/接近耗尽的电池丢进 pawn.inventory，玩家在界面上完全看不到，表现为「装新电池后旧电池消失，卸掉电池后又冒出来」）。现在耗尽的电池直接落在机械族旁边，看得见、捡得回。
+· 容量算法修正：空电池的容量不再从总容量里被剔除，剩余百分比 = Σ电量 / Σ容量，装第二颗电池不会再出现百分比异常跳水。
+· 装电池失败不再静默吞件：入容器校验失败时把电池放回地面并写日志。
+· 卸掉全部电池时，除了容器里的，还会把遗留在机械族背包里的电池一并放回地面（兼容旧存档里已经被藏起来的电池）。
+· 健康面板标签显示「百分比（电池数量）」，悬浮提示逐颗列出电量，装了第二颗一眼能看出旧的还在。
+· 去掉了每次卸下电池都往日志刷 Log.Message 的噪音。
+
+用于本机 1.7；与原工坊版 defName 相同，二者不可同时启用。</description>
+</ModMetaData>

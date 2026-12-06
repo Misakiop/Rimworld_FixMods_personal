@@ -1,0 +1,403 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- ============================================================
+       1) Tachyon Lance: CE-computable damage def + tuned numbers
+       ============================================================ -->
+  <Operation Class="PatchOperationReplace" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KT_TurretGun_Tachyon_Lances"]/verbs/li/beamDamageDef</xpath>
+    <value>
+      <beamDamageDef>KT_TachyonBeam_CE</beamDamageDef>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KT_TurretGun_Tachyon_Lances"]/verbs/li/beamDamageAmount</xpath>
+    <value>
+      <beamDamageAmount>250</beamDamageAmount>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KT_TurretGun_Tachyon_Lances"]/verbs/li/beamArmorPenetration</xpath>
+    <value>
+      <beamArmorPenetration>120</beamArmorPenetration>
+    </value>
+  </Operation>
+  <!-- ============================================================
+       2) "Python" KT_LARGEAUTOCANNON: coax (secondary) missile -> CE projectile
+       ============================================================ -->
+  <Operation Class="PatchOperationReplace" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KT_LARGEAUTOCANNON"]/modExtensions/li[@Class="SRA.ModExtension_CoaxialWeapon"]/projectile</xpath>
+    <value>
+      <projectile>Bullet_KT_PythonCoax_CE</projectile>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KT_LARGEAUTOCANNON"]/modExtensions/li[@Class="SRA.ModExtension_CoaxialWeapon"]/ammoThingDef</xpath>
+    <value>
+      <ammoThingDef>Ammo_KT_PythonCoax_CE</ammoThingDef>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KT_LARGEAUTOCANNON"]/modExtensions/li[@Class="SRA.ModExtension_CoaxialWeapon"]/shotsPerAmmoItem</xpath>
+    <value>
+      <shotsPerAmmoItem>1</shotsPerAmmoItem>
+    </value>
+  </Operation>
+  <!-- ============================================================
+       3) KT_LARGEAUTOCANNON_origin: copy the main-gun CE patch
+       ============================================================ -->
+  <!-- 3a. turret -->
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KT_LARGEAUTOCANNON_origin"]/comps/li[@Class="CompProperties_Refuelable"]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationReplace" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KT_LARGEAUTOCANNON_origin"]/thingClass</xpath>
+    <value>
+      <thingClass>KTCE.Building_TurretGunHasSpeedCE</thingClass>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KT_LARGEAUTOCANNON_origin"]/modExtensions/li[@Class="SRA.ModExt_HasSpeedTurret"]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KT_LARGEAUTOCANNON_origin"]/modExtensions</xpath>
+    <value>
+      <li Class="CombatExtended.NonSnapTurretExtension">
+        <speed>2.8</speed>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KT_LARGEAUTOCANNON_origin"]/statBases/ShootingAccuracyTurret</xpath>
+    <value>
+      <ShootingAccuracyTurret>4.5</ShootingAccuracyTurret>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KT_LARGEAUTOCANNON_origin"]/statBases</xpath>
+    <value>
+      <AimingAccuracy>1.5</AimingAccuracy>
+    </value>
+  </Operation>
+  <!-- 3b. gun stats -->
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KT_LARGEAUTOCANNON_origin"]/statBases/AccuracyTouch</xpath>
+  </Operation>
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KT_LARGEAUTOCANNON_origin"]/statBases/AccuracyShort</xpath>
+  </Operation>
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KT_LARGEAUTOCANNON_origin"]/statBases/AccuracyMedium</xpath>
+  </Operation>
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KT_LARGEAUTOCANNON_origin"]/statBases/AccuracyLong</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KT_LARGEAUTOCANNON_origin"]/statBases</xpath>
+    <value>
+      <RangedWeapon_Cooldown>0.6</RangedWeapon_Cooldown>
+      <SightsEfficiency>1.5</SightsEfficiency>
+      <ShotSpread>0.02</ShotSpread>
+      <SwayFactor>0.8</SwayFactor>
+      <Bulk>30</Bulk>
+    </value>
+  </Operation>
+  <!-- 3c. gun verbs -> CE verb + CE ammo -->
+  <Operation Class="PatchOperationReplace" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KT_LARGEAUTOCANNON_origin"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>KTCE.Verb_ShootCE_WithOffset</verbClass>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>Bullet_KT_20x138mmB_HE</defaultProjectile>
+          <warmupTime>0.2</warmupTime>
+          <range>120</range>
+          <minRange>4</minRange>
+          <burstShotCount>30</burstShotCount>
+          <ticksBetweenBurstShots>2</ticksBetweenBurstShots>
+          <soundCast>KT_AUTOCANNON_VI</soundCast>
+          <soundCastTail>GunTail_Light</soundCastTail>
+          <muzzleFlashScale>15</muzzleFlashScale>
+          <recoilPattern>Mounted</recoilPattern>
+          <recoilAmount>0.7</recoilAmount>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KT_LARGEAUTOCANNON_origin"]/comps</xpath>
+    <value>
+      <li Class="CombatExtended.CompProperties_AmmoUser">
+        <magazineSize>2500</magazineSize>
+        <reloadTime>12</reloadTime>
+        <ammoSet>AmmoSet_KT_20x138mmB</ammoSet>
+      </li>
+      <li Class="CombatExtended.CompProperties_FireModes">
+        <aiAimMode>AimedShot</aiAimMode>
+        <noSingleShot>true</noSingleShot>
+      </li>
+    </value>
+  </Operation>
+  <!-- 熄火者：CE 补丁包把 Extinguish 的 damageAmount 写成 1，
+       DamageWorker_Extinguish 按 amount*0.01 扣 fireSize，1 点只能扣 0.01，
+       所以火永远灭不掉。改成 300（fireSize 最多 2，300*0.01=3 足够彻底熄灭）。 -->
+  <Operation Class="PatchOperationReplace" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Bullet_KT_Firefigher"]/projectile/damageAmountBase</xpath>
+    <value>
+      <damageAmountBase>300</damageAmountBase>
+    </value>
+  </Operation>
+  <!-- 4) custom CE coaxial secondary: ammo + reload + fire -->
+  <Operation Class="PatchOperationAdd" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KT_LARGEAUTOCANNON"]/comps</xpath>
+    <value>
+      <li Class="RwFixes.CompProperties_CoaxCE">
+        <projectileDef>Bullet_KT_PythonCoax_CE</projectileDef>
+        <ammoDef>Ammo_KT_PythonCoax_CE</ammoDef>
+        <magazineSize>30</magazineSize>
+        <reloadTicks>240</reloadTicks>
+        <cooldownTicks>240</cooldownTicks>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <maxRange>80</maxRange>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KT_LARGEAUTOCANNON_origin"]/comps</xpath>
+    <value>
+      <li Class="RwFixes.CompProperties_CoaxCE">
+        <projectileDef>Bullet_KT_PythonCoax_CE</projectileDef>
+        <ammoDef>Ammo_KT_PythonCoax_CE</ammoDef>
+        <magazineSize>30</magazineSize>
+        <reloadTicks>240</reloadTicks>
+        <cooldownTicks>240</cooldownTicks>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <maxRange>80</maxRange>
+      </li>
+    </value>
+  </Operation>
+  <!-- ===== [哨兵]自动武器站 KTMACHINEGUN_Missile ===== -->
+  <Operation Class="PatchOperationReplace" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KTMACHINEGUN_Missile"]/thingClass</xpath>
+    <value>
+      <thingClass>KTCE.Building_TurretGunHasSpeedCE</thingClass>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KTMACHINEGUN_Missile"]/modExtensions/li[@Class="SRA.ModExt_HasSpeedTurret"]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KTMACHINEGUN_Missile"]/modExtensions</xpath>
+    <value>
+      <li Class="CombatExtended.NonSnapTurretExtension">
+        <speed>2</speed>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KTMACHINEGUN_Missile"]/statBases/ShootingAccuracyTurret</xpath>
+    <value>
+      <ShootingAccuracyTurret>4.5</ShootingAccuracyTurret>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KTMACHINEGUN_Missile"]/statBases</xpath>
+    <value>
+      <AimingAccuracy>1.5</AimingAccuracy>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KTMACHINEGUN_Missile"]/statBases/AccuracyTouch</xpath>
+  </Operation>
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KTMACHINEGUN_Missile"]/statBases/AccuracyShort</xpath>
+  </Operation>
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KTMACHINEGUN_Missile"]/statBases/AccuracyMedium</xpath>
+  </Operation>
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KTMACHINEGUN_Missile"]/statBases/AccuracyLong</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KTMACHINEGUN_Missile"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>1.3</SightsEfficiency>
+      <ShotSpread>0.04</ShotSpread>
+      <SwayFactor>0.9</SwayFactor>
+      <Bulk>12</Bulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KTMACHINEGUN_Missile"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>KTCE.Verb_ShootCE_WithOffset</verbClass>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>Bullet_KT_127x99mm_HE</defaultProjectile>
+          <warmupTime>0.5</warmupTime>
+          <range>45</range>
+          <minRange>3</minRange>
+          <burstShotCount>6</burstShotCount>
+          <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+          <soundCast>Pocket20MMACRound</soundCast>
+          <soundCastTail>GunTail_Light</soundCastTail>
+          <muzzleFlashScale>12</muzzleFlashScale>
+          <recoilPattern>Mounted</recoilPattern>
+          <recoilAmount>0.8</recoilAmount>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KTMACHINEGUN_Missile"]</xpath>
+    <value>
+      <comps>
+        <li Class="CombatExtended.CompProperties_AmmoUser">
+          <magazineSize>250</magazineSize>
+          <reloadTime>10</reloadTime>
+          <ammoSet>AmmoSet_KT_127x99mm</ammoSet>
+        </li>
+        <li Class="CombatExtended.CompProperties_FireModes">
+          <aiAimMode>AimedShot</aiAimMode>
+        </li>
+      </comps>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KTMACHINEGUN_Missile"]/comps</xpath>
+    <value>
+      <li Class="RwFixes.CompProperties_CoaxCE">
+        <projectileDef>Bullet_KT_PythonCoax_CE</projectileDef>
+        <ammoDef>Ammo_KT_PythonCoax_CE</ammoDef>
+        <magazineSize>8</magazineSize>
+        <reloadTicks>300</reloadTicks>
+        <cooldownTicks>180</cooldownTicks>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <maxRange>45</maxRange>
+      </li>
+    </value>
+  </Operation>
+  <!-- ===== [鹰眼]狙击炮塔 KT_Sniper_turret ===== -->
+  <Operation Class="PatchOperationReplace" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KT_Sniper_turret"]/thingClass</xpath>
+    <value>
+      <thingClass>KTCE.Building_TurretGunHasSpeedCE</thingClass>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KT_Sniper_turret"]/modExtensions/li[@Class="SRA.ModExt_HasSpeedTurret"]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KT_Sniper_turret"]/modExtensions</xpath>
+    <value>
+      <li Class="CombatExtended.NonSnapTurretExtension">
+        <speed>1.2</speed>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KT_Sniper_turret"]/statBases/ShootingAccuracyTurret</xpath>
+    <value>
+      <ShootingAccuracyTurret>4.5</ShootingAccuracyTurret>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KT_Sniper_turret"]/statBases</xpath>
+    <value>
+      <AimingAccuracy>1.5</AimingAccuracy>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KT_Sniper_turret"]/statBases/AccuracyTouch</xpath>
+  </Operation>
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KT_Sniper_turret"]/statBases/AccuracyShort</xpath>
+  </Operation>
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KT_Sniper_turret"]/statBases/AccuracyMedium</xpath>
+  </Operation>
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KT_Sniper_turret"]/statBases/AccuracyLong</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KT_Sniper_turret"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>2.5</SightsEfficiency>
+      <ShotSpread>0.01</ShotSpread>
+      <SwayFactor>0.6</SwayFactor>
+      <Bulk>18</Bulk>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KT_Sniper_turret"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <verbClass>KTCE.Verb_ShootCE_WithOffset</verbClass>
+          <hasStandardCommand>true</hasStandardCommand>
+          <defaultProjectile>Bullet_KT_57mm_HE</defaultProjectile>
+          <warmupTime>0.2</warmupTime>
+          <range>110</range>
+          <minRange>10</minRange>
+          <burstShotCount>1</burstShotCount>
+          <soundCast>KT_gunshot_XI</soundCast>
+          <soundCastTail>GunTail_Heavy</soundCastTail>
+          <muzzleFlashScale>12</muzzleFlashScale>
+          <recoilPattern>Mounted</recoilPattern>
+          <recoilAmount>1.2</recoilAmount>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="Gun_KT_Sniper_turret"]</xpath>
+    <value>
+      <comps>
+        <li Class="CombatExtended.CompProperties_AmmoUser">
+          <magazineSize>20</magazineSize>
+          <reloadTime>12</reloadTime>
+          <ammoSet>AmmoSet_KT_57mm</ammoSet>
+        </li>
+        <li Class="CombatExtended.CompProperties_FireModes">
+          <aiAimMode>AimedShot</aiAimMode>
+        </li>
+      </comps>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KTMACHINEGUN_Missile"]/comps/li[@Class="CompProperties_Refuelable"]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <xpath>Defs/ThingDef[defName="KT_Sniper_turret"]/comps/li[@Class="CompProperties_Refuelable"]</xpath>
+  </Operation>
+  <!-- 修复 MakeGunCECompatible 未移除 SRA 原版 verb 导致双 verb（SRA 在前 → CE 绘制 Recoil 强转 VerbPropertiesCE 失败） -->
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[defName="Gun_KTMACHINEGUN"]/verbs/li[verbClass="SRA.Verb_ShootWithOffset" or verbClass="SRA.Verb_ShootSustained"]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[defName="Gun_KTMGX94D"]/verbs/li[verbClass="SRA.Verb_ShootWithOffset" or verbClass="SRA.Verb_ShootSustained"]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[defName="Gun_KTSHOTGUN"]/verbs/li[verbClass="SRA.Verb_ShootWithOffset" or verbClass="SRA.Verb_ShootSustained"]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationRemove" MayRequire="KindSeal.LOL">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[defName="Gun_KTTranquilizerTurret"]/verbs/li[verbClass="SRA.Verb_ShootWithOffset" or verbClass="SRA.Verb_ShootSustained"]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd" MayRequire="doge06.ammoartery">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[defName="TPCE_AmmoHub"]/building/fixedStorageSettings/filter</xpath>
+    <value>
+      <thingDefs>
+        <li>Ammo_KT_PythonCoax_CE</li>
+      </thingDefs>
+    </value>
+  </Operation>
+</Patch>

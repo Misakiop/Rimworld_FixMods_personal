@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!--
+    消防炮塔（FFR）CE 化。数值来源：
+      · 联合重工 CE 补丁 3748582975 → Patches/LOL/Patch_Turrets_Tier2_KT_Firefigher.xml
+        （thingClass 换 CE 炮塔、NonSnapTurretExtension speed 2.5、去 Refuelable、
+          枪的 statBases 换 CE 项、verbs 换 VerbPropertiesCE、AmmoUser magazineSize 90/reloadTime 8）
+      · CE 本体 2890901044 → ProjectilePropertiesCE / AmmoSet 结构
+    差异：这里用 CE 原生 PatchOperationMakeGunCECompatible 生成 verbs + comps，
+          verbClass 用 CE 自带的 Verb_ShootCE（KTCE.* 属于联合重工的程序集，不能引用）。
+  -->
+
+  <!-- ============ 炮塔 ============ -->
+
+  <Operation Class="PatchOperationReplace" MayRequire="Kindseal.FFR">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[defName="FFR_FirefigherTurret"]/thingClass</xpath>
+    <value>
+      <thingClass>CombatExtended.Building_TurretGunCE</thingClass>
+    </value>
+  </Operation>
+
+  <!-- 原 FirefightingRocket.ModExt_HasSpeedTurret（speed 2.5 / noautoattack）换成 CE 的转速扩展 -->
+  <Operation Class="PatchOperationReplace" MayRequire="Kindseal.FFR">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[defName="FFR_FirefigherTurret"]/modExtensions</xpath>
+    <value>
+      <modExtensions>
+        <li Class="CombatExtended.NonSnapTurretExtension">
+          <speed>2.5</speed>
+        </li>
+      </modExtensions>
+    </value>
+  </Operation>
+
+  <!-- 燃油由弹药取代 -->
+  <Operation Class="PatchOperationRemove" MayRequire="Kindseal.FFR">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[defName="FFR_FirefigherTurret"]/comps/li[@Class="CompProperties_Refuelable"]</xpath>
+  </Operation>
+
+  <!-- ============ 枪 ============ -->
+
+  <Operation Class="PatchOperationRemove" MayRequire="Kindseal.FFR">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[defName="FFR_Firefigher_Gun"]/statBases/AccuracyTouch | Defs/ThingDef[defName="FFR_Firefigher_Gun"]/statBases/AccuracyShort | Defs/ThingDef[defName="FFR_Firefigher_Gun"]/statBases/AccuracyMedium | Defs/ThingDef[defName="FFR_Firefigher_Gun"]/statBases/AccuracyLong</xpath>
+  </Operation>
+
+  <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible" MayRequire="Kindseal.FFR">
+    <defName>FFR_Firefigher_Gun</defName>
+    <statBases>
+      <RangedWeapon_Cooldown>2.5</RangedWeapon_Cooldown>
+      <SightsEfficiency>1.0</SightsEfficiency>
+      <ShotSpread>0.20</ShotSpread>
+      <SwayFactor>1.2</SwayFactor>
+    </statBases>
+    <Properties>
+      <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Bullet_FFR_Firefigher_CE</defaultProjectile>
+      <warmupTime>0.2</warmupTime>
+      <range>500</range>
+      <minRange>0</minRange>
+      <burstShotCount>3</burstShotCount>
+      <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+      <requireLineOfSight>false</requireLineOfSight>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+      <soundCast>RocketswarmLauncher_Fire</soundCast>
+      <soundCastTail>GunTail_Heavy</soundCastTail>
+      <muzzleFlashScale>30</muzzleFlashScale>
+      <recoilPattern>Mounted</recoilPattern>
+      <recoilAmount>1.0</recoilAmount>
+    </Properties>
+    <AmmoUser>
+      <ammoSet>AmmoSet_FFR_Firefigher</ammoSet>
+      <magazineSize>18</magazineSize>
+      <reloadTime>6</reloadTime>
+    </AmmoUser>
+    <FireModes>
+      <aiAimMode>AimedShot</aiAimMode>
+      <noSnapshot>true</noSnapshot>
+      <noSingleShot>true</noSingleShot>
+    </FireModes>
+    <weaponTags>
+      <li>TurretGun</li>
+    </weaponTags>
+  </Operation>
+
+</Patch>

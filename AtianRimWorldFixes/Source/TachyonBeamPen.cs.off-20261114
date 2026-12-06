@@ -1,0 +1,88 @@
+using System;
+using HarmonyLib;
+using Verse;
+
+namespace RwFixes
+{
+    /// <summary>
+    /// The "Solar Flare" tachyon lance applies damage through SRA's own beam code
+    /// (thing.TakeDamage with a hand-built DamageInfo). Under Combat Extended that
+    /// damage was being fully deflected (0 damage to pawns) while mining still
+    /// worked, because the beam's armor penetration never entered CE's armor
+    /// formula. The weapon's own description says it is "Unstoppable / Ignores
+    /// damage absorption", so we hand the beam a very high penetration value:
+    /// CE then computes factor ~= 1 and the 250 beam damage goes through its
+    /// normal injury pipeline instead of being deflected.
+    /// </summary>
+    public static class TachyonBeamPen
+    {
+        private static bool installed;
+
+        public static void Install()
+        {
+            if (installed)
+            {
+                return;
+            }
+            installed = true;
+            try
+            {
+                Type verbType = AccessTools.TypeByName("SRA.Verb_SRAShootBeam");
+                if (verbType == null)
+                {
+                    Log.Warning("[RW_Fixes] SRA.Verb_SRAShootBeam not found; tachyon beam fix skipped");
+                    return;
+                }
+                System.Reflection.MethodInfo target = AccessTools.Method(verbType, "GetBeamArmorPenetration", new[] { typeof(DamageDef) });
+                if (target == null)
+                {
+                    Log.Warning("[RW_Fixes] SRA.Verb_SRAShootBeam.GetBeamArmorPenetration not found; tachyon beam fix skipped");
+                    return;
+                }
+                HarmonyLib.Harmony harmony = new HarmonyLib.Harmony("atian.rwfixes.tachyonbeam");
+                harmony.Patch(target, postfix: new HarmonyMethod(typeof(TachyonBeamPen), "Postfix"));
+                Log.Warning("[RW_Fixes] tachyon beam penetration fix installed");
+            }
+            catch (Exception e)
+            {
+                Log.Error("[RW_Fixes] tachyon beam fix failed: " + e);
+            }
+        }
+
+        private static void Postfix(object __instance, DamageDef damageDef, ref float __result)
+        {
+            try
+            {
+                Verb verb = __instance as Verb;
+                if (verb == null)
+                {
+                    return;
+                }
+                bool ours = false;
+                if (damageDef != null && damageDef.defName == "KT_TachyonBeam_CE")
+                {
+                    ours = true;
+                }
+                if (!ours && verb.EquipmentSource != null && verb.EquipmentSource.def != null)
+                {
+                    ours = verb.EquipmentSource.def.defName != null && verb.EquipmentSource.def.defName.Contains("Tachyon");
+                }
+                if (!ours)
+                {
+                    Thing caster = verb.caster;
+                    if (caster != null && caster.def != null && caster.def.defName != null)
+                    {
+                        ours = caster.def.defName.Contains("Tachyon");
+                    }
+                }
+                if (ours && __result < 5000f)
+                {
+                    __result = 5000f;
+                }
+            }
+            catch
+            {
+            }
+        }
+    }
+}

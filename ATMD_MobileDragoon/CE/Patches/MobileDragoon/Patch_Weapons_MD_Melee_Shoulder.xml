@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="KTMD_ENERGYSword"]/tools</xpath>
+    <value>
+      <tools>
+        <li Class="CombatExtended.ToolCE">
+          <label>edge</label>
+          <capacities>
+            <li>Cut</li>
+          </capacities>
+          <power>180</power>
+          <cooldownTime>1.0</cooldownTime>
+          <armorPenetrationSharp>100</armorPenetrationSharp>
+          <armorPenetrationBlunt>30</armorPenetrationBlunt>
+          <extraMeleeDamages>
+            <li>
+              <def>EMP</def>
+              <amount>20</amount>
+              <armorPenetration>10</armorPenetration>
+            </li>
+          </extraMeleeDamages>
+        </li>
+        <li Class="CombatExtended.ToolCE">
+          <label>sweep</label>
+          <capacities>
+            <li>WG_HeavySweep</li>
+          </capacities>
+          <power>120</power>
+          <cooldownTime>2</cooldownTime>
+          <armorPenetrationSharp>80</armorPenetrationSharp>
+          <armorPenetrationBlunt>25</armorPenetrationBlunt>
+          <extraMeleeDamages>
+            <li>
+              <def>EMP</def>
+              <amount>15</amount>
+              <armorPenetration>10</armorPenetration>
+            </li>
+          </extraMeleeDamages>
+          <chanceFactor>3</chanceFactor>
+        </li>
+      </tools>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="KTMD_Apparel_ShoulderCannon"]/verbs</xpath>
+    <value>
+      <verbs>
+        <li Class="CombatExtended.VerbPropertiesCE">
+          <label>203mm湮灭弹</label>
+          <verbClass>CombatExtended.Verb_LaunchProjectileStaticCE</verbClass>
+          <hasStandardCommand>true</hasStandardCommand>
+          <onlyManualCast>true</onlyManualCast>
+          <range>200</range>
+          <minRange>35</minRange>
+          <burstShotCount>2</burstShotCount>
+          <requireLineOfSight>false</requireLineOfSight>
+          <warmupTime>4</warmupTime>
+          <noiseRadius>14</noiseRadius>
+          <soundCast>Shot_Autocannon</soundCast>
+          <soundCastTail>GunTail_Medium</soundCastTail>
+          <muzzleFlashScale>60</muzzleFlashScale>
+          <drawHighlightWithLineOfSight>true</drawHighlightWithLineOfSight>
+          <targetParams>
+            <canTargetLocations>true</canTargetLocations>
+          </targetParams>
+          <defaultProjectile>Bullet_KTMD_ShoulderCannon_CE</defaultProjectile>
+          <rangedFireRulepack>Combat_RangedFire_Thrown</rangedFireRulepack>
+          <recoilAmount>2.0</recoilAmount>
+          <recoilPattern>Regular</recoilPattern>
+        </li>
+      </verbs>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="KTMD_Apparel_ShoulderCannon"]/statBases</xpath>
+    <value>
+      <SightsEfficiency>1.3</SightsEfficiency>
+      <ShotSpread>0.08</ShotSpread>
+      <SwayFactor>3.0</SwayFactor>
+      <Bulk>50</Bulk>
+    </value>
+  </Operation>
+</Patch>

@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible" MayRequire="rooandgloomy.yuranracemod">
+    <defName>YR_WP_Staff</defName>
+    <statBases>
+      <Mass>3</Mass>
+      <DeteriorationRate>0</DeteriorationRate>
+      <Flammability>0</Flammability>
+      <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+      <SightsEfficiency>1</SightsEfficiency>
+      <ShotSpread>0.03</ShotSpread>
+      <SwayFactor>1.0</SwayFactor>
+      <Bulk>9</Bulk>
+      <WorkToMake>12000</WorkToMake>
+      <RangedWeapon_Cooldown>3</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <YR_Red_wood>50</YR_Red_wood>
+      <Gold>20</Gold>
+      <Jade>20</Jade>
+      <YR_yedoensisBerries_Big>1</YR_yedoensisBerries_Big>
+    </costList>
+    <Properties>
+      <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Bullet_YRSpellWhite</defaultProjectile>
+      <warmupTime>2</warmupTime>
+      <range>60</range>
+      <soundCast>YR_WP_Staff</soundCast>
+      <recoilAmount>0</recoilAmount>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </Properties>
+    <FireModes>
+      <aiAimMode>AimedShot</aiAimMode>
+    </FireModes>
+    <weaponTags Inherit="false">
+      <li>YR_WP_Staff</li>
+    </weaponTags>
+  </Operation>
+  <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible" MayRequire="rooandgloomy.yuranracemod">
+    <defName>YR_WP_Staff_BlackSnake</defName>
+    <statBases>
+      <Mass>3</Mass>
+      <DeteriorationRate>0</DeteriorationRate>
+      <Flammability>0</Flammability>
+      <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+      <SightsEfficiency>1</SightsEfficiency>
+      <ShotSpread>0.03</ShotSpread>
+      <SwayFactor>1.0</SwayFactor>
+      <Bulk>9</Bulk>
+      <WorkToMake>12000</WorkToMake>
+      <RangedWeapon_Cooldown>3</RangedWeapon_Cooldown>
+    </statBases>
+    <costList>
+      <YR_Red_wood>50</YR_Red_wood>
+      <Gold>20</Gold>
+      <Uranium>20</Uranium>
+      <YR_yedoensisBerries_Big>1</YR_yedoensisBerries_Big>
+    </costList>
+    <Properties>
+      <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+      <hasStandardCommand>true</hasStandardCommand>
+      <defaultProjectile>Bullet_YRSpellBlack</defaultProjectile>
+      <warmupTime>2</warmupTime>
+      <range>60</range>
+      <soundCast>YR_WP_Staff</soundCast>
+      <recoilAmount>0</recoilAmount>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </Properties>
+    <FireModes>
+      <aiAimMode>AimedShot</aiAimMode>
+    </FireModes>
+    <weaponTags Inherit="false">
+      <li>YR_WP_Staff_BlackSnake</li>
+    </weaponTags>
+  </Operation>
+</Patch>

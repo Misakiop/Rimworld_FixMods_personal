@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>联合重工-龙骑兵拓展（独立版）</name>
+  <author>善良海豹 / 独立化重打包：Atian</author>
+  <packageId>atian.atmd.mobiledragoon</packageId>
+  <description>联合重工「龙骑兵」动力装甲拓展的独立版本，不再需要联合重工本部（KindSeal.LOL）。
+
+原模组对联合重工的 6 处依赖已全部替换为原版或 Combat Extended 的同位内容：
+研究基类、前置研究与工作台、近战 AOE 能力、音效、203mm 弹丸基类、CE 弹丸程序集。
+
+依赖：Exosuit Framework、The Dead Man's Switch - MobileDragoon。
+可选：Combat Extended —— 启用时自动加载 CE 化部分（25mm 机炮 / 80mm / 203mm / 末日火箭巢的弹药集与 CE 弹丸，弹药使用 CE 现成的 HE 弹）。</description>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>aoba.exosuit.framework</packageId>
+      <displayName>Exosuit Framework</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3352894993</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Aoba.DeadManSwitch.MobileDragoon</packageId>
+      <displayName>The Dead Man's Switch - MobileDragoon</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3377130226</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>aoba.exosuit.framework</li>
+    <li>Aoba.DeadManSwitch.MobileDragoon</li>
+    <li>CETeam.CombatExtended</li>
+  </loadAfter>
+</ModMetaData>
