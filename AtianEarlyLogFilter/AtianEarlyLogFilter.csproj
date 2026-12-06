@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    把 Source/*.cs 编成 AtianEarlyLogFilter.dll（RimWorld 1.7 / Waylith，.NET 10）。
+    引用全部来自本机游戏与 Harmony 模组，离线可编：
+      dotnet build AtianEarlyLogFilter.csproj -c Release
+    输出先落在 build\，确认无误再复制到 Assemblies\。
+  -->
+  <PropertyGroup>
+    <AssemblyName>AtianEarlyLogFilter</AssemblyName>
+    <RootNamespace>AtianEarlyLogFilter</RootNamespace>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Optimize>true</Optimize>
+    <DebugType>none</DebugType>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>$(MSBuildThisFileDirectory)..\..\build\AtianEarlyLogFilter\</OutputPath>
+    <BaseIntermediateOutputPath>$(MSBuildThisFileDirectory)..\..\build\AtianEarlyLogFilter\obj\</BaseIntermediateOutputPath>
+    <RimWorldDir Condition="'$(RimWorldDir)' == ''">c:\program files (x86)\steam\steamapps\common\RimWorld</RimWorldDir>
+    <HarmonyDir Condition="'$(HarmonyDir)' == ''">c:\program files (x86)\steam\steamapps\workshop\content\294100\2009463077</HarmonyDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Source\*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="$(RimWorldDir)\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="$(RimWorldDir)\UnityStubs.dll" Private="false" />
+    <Reference Include="$(RimWorldDir)\Waylith.UnityCompat.dll" Private="false" />
+    <Reference Include="$(HarmonyDir)\1.7\Assemblies\0Harmony.dll" Private="false" />
+  </ItemGroup>
+</Project>
