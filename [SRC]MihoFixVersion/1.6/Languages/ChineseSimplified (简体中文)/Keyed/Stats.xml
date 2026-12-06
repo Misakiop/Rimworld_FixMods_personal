@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+    <!-- 灵能武器stat -->
+    <!-- EN: psylink level -->
+  <SR_PsychicLevel>启灵等级</SR_PsychicLevel>
+    <!-- EN: The minimum psylink level required to use this weapon. -->
+  <SR_Stat_PsychicLevel_Desc>使用该武器所需的最小启灵神经等级。</SR_Stat_PsychicLevel_Desc>
+
+    <!-- EN: neural heat gain -->
+  <SR_EntropyGain>心灵熵增加</SR_EntropyGain>
+    <!-- EN: How much neural heat will be added as a result of use this weapon. -->
+  <SR_Stat_EntropyGain_Desc>使用该武器将会增加多少心灵熵。</SR_Stat_EntropyGain_Desc>
+
+    <!-- EN: psyfocus cost -->
+  <SR_PsyfocusCost>精神力消耗</SR_PsyfocusCost>
+    <!-- EN: How much psyfocus must be spent to use this weapon. -->
+  <SR_Stat_PsyfocusCost_Desc>使用该武器需要消耗多少精神力。</SR_Stat_PsyfocusCost_Desc>
+    
+</LanguageData>

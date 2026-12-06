@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: AM3L Lyra B-Type Assault Drone, Luminance Model -->
+  <SR_Lyra_Luminance.label>天琴座破袭无人机耀光型</SR_Lyra_Luminance.label>
+  <!-- EN: AM3L Lyra B-Type Assault Drone, Luminance Model -->
+  <SR_Lyra_Luminance.labelPlural>天琴座破袭无人机耀光型</SR_Lyra_Luminance.labelPlural>
+  
+  <!-- EN: AM3P Lyra B-Type Assault Drone, Polarday Model -->
+  <SR_Lyra_Polarday.label>天琴座破袭无人机极昼型</SR_Lyra_Polarday.label>
+  <!-- EN: AM3P Lyra B-Type Assault Drone, Polarday Model -->
+  <SR_Lyra_Polarday.labelPlural>天琴座破袭无人机极昼型</SR_Lyra_Polarday.labelPlural>
+  
+  <!-- EN: AM3S Lyra B-Type Assault Drone, StarFire Model -->
+  <SR_Lyra_StarFire.label>天琴座破袭无人机星火型</SR_Lyra_StarFire.label>
+  <!-- EN: AM3S Lyra B-Type Assault Drone, StarFire Model -->
+  <SR_Lyra_StarFire.labelPlural>天琴座破袭无人机星火型</SR_Lyra_StarFire.labelPlural>
+  
+  <!-- EN: AM9A Sirius-D Artillery-Carrying Drone -->
+  <SR_Sirius_AC.label>大犬座火炮运载无人机</SR_Sirius_AC.label>
+  <!-- EN: AM9A Sirius-D Artillery-Carrying Drone -->
+  <SR_Sirius_AC.labelPlural>大犬座火炮运载无人机</SR_Sirius_AC.labelPlural>
+  
+  <!-- EN: AM9F Sirius-A Field Battle Drone -->
+  <SR_Sirius_FB.label>大犬座野战无人机</SR_Sirius_FB.label>
+  <!-- EN: AM9F Sirius-A Field Battle Drone -->
+  <SR_Sirius_FB.labelPlural>大犬座野战无人机</SR_Sirius_FB.labelPlural>
+  
+  <!-- EN: AM9Tk Sirius-A Fire Support Drone -->
+  <SR_Sirius_FS.label>大犬座火力支援无人机</SR_Sirius_FS.label>
+  <!-- EN: AM9Tk Sirius-A Fire Support Drones -->
+  <SR_Sirius_FS.labelPlural>大犬座火力支援无人机</SR_Sirius_FS.labelPlural>
+  
+  <!-- EN: AM9T Sirius-A Main Battle Drone -->
+  <SR_Sirius_MB.label>大犬座主战无人机</SR_Sirius_MB.label>
+  <!-- EN: AM9T Sirius-A Main Battle Drone -->
+  <SR_Sirius_MB.labelPlural>大犬座主战无人机</SR_Sirius_MB.labelPlural>
+  
+  <!-- EN: AM9F2A Sirius-D Flame-Throwing Drone -->
+  <SR_Sirius_SF.label>大犬座喷火无人机</SR_Sirius_SF.label>
+  <!-- EN: AM9F2A Sirius-D Flame-Throwing Drone -->
+  <SR_Sirius_SF.labelPlural>大犬座喷火无人机</SR_Sirius_SF.labelPlural>
+  
+  <!-- EN: AM9T21 Sirius-E Tank-Destroyer Drone -->
+  <SR_Sirius_TD.label>大犬座坦歼无人机</SR_Sirius_TD.label>
+  <!-- EN: AM9T21 Sirius-E Tank-Destroyer Drone -->
+  <SR_Sirius_TD.labelPlural>大犬座坦歼无人机</SR_Sirius_TD.labelPlural>
+  
+</LanguageData>

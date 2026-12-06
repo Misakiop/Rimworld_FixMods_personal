@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThoughtDef>
+    <defName>SR_AteMarbleMousseCake</defName>
+    <durationDays>1</durationDays>
+    <stages>
+      <li>
+        <label>ate marble mousse cake</label>
+        <description>Hoom, yummy!</description>
+        <baseMoodEffect>4</baseMoodEffect>
+      </li>
+    </stages>
+    <replaceThoughts>
+      <li>AteLavishMeal</li>
+    </replaceThoughts>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>SR_AteSunshineCake</defName>
+    <durationDays>1</durationDays>
+    <replaceThoughts>
+      <li>AteLavishMeal</li>
+    </replaceThoughts>
+    <stages>
+      <li>
+        <label>ate sunshine cake</label>
+        <description>Oh, sweet taste. I haven't tasted it in a long time.</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef>
+    <defName>SR_AteMihoDaifuku</defName>
+    <durationDays>1</durationDays>
+    <replaceThoughts>
+      <li>AteLavishMeal</li>
+    </replaceThoughts>
+    <stages>
+      <li>
+        <label>ate miho daifuku</label>
+        <description>Whoo! Yummy! Still want more!</description>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <SRM.SR_ThoughtDef>
+    <defName>SR_AteElnoHoneyCookies</defName>
+    <durationDays>1</durationDays>
+    <thoughtClass>SRM.Thought_MemoryGeneBasedToIndex</thoughtClass>
+    <replaceThoughts>
+      <li>AteLavishMeal</li>
+    </replaceThoughts>
+    <geneDefsToIndex>
+      <li>Ears_Arctic_Miho</li>
+    </geneDefsToIndex>
+    <stages>
+      <li>
+        <label>ate elno honey cookies</label>
+        <description>Oh, my God! It's ten thousand times sweeter than Grandma Maria's apple pie.</description>
+        <baseMoodEffect>1</baseMoodEffect>
+      </li>
+      <li>
+        <label>ate elno honey cookies</label>
+        <description>The taste of home.</description>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+    </stages>
+  </SRM.SR_ThoughtDef>
+</Defs>

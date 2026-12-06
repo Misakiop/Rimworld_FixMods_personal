@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira Faction: Milira Imperium</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+
+        <!-- Milira printer gun: add non-psy wallraise as equippable abilities (horizontal + vertical) -->
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="Milira_PrinterGun"]/comps</xpath>
+          <value>
+            <li Class="CompProperties_EquippableAbility">
+              <abilityDef>MI_WallraisePrinterGun_3h_H</abilityDef>
+            </li>
+            <li Class="CompProperties_EquippableAbility">
+              <abilityDef>MI_WallraisePrinterGun_3h_V</abilityDef>
+            </li>
+          </value>
+        </li>
+
+      </operations>
+    </match>
+  </Operation>
+</Patch>
+

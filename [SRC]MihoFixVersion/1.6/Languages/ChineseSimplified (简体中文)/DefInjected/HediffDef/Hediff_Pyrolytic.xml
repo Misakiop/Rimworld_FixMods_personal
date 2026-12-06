@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: pyrolytic decomposition -->
+  <SR_PyrolyticDecomposition.label>燃解</SR_PyrolyticDecomposition.label>
+  <!-- EN: Special thermal energy signals gathered the nanomechanics of the atmospheric environment onto the surface of the target. This will seriously affect the target's mobility and significantly reduce the target's armor. -->
+  <SR_PyrolyticDecomposition.description>特殊的热能信号聚集了大气环境的纳米机械到该目标的体表。这将严重影响目标的行动能力，并严重削减目标的护甲。</SR_PyrolyticDecomposition.description>
+  <!-- EN: Initial -->
+  <SR_PyrolyticDecomposition.stages.Initial.label>轻微</SR_PyrolyticDecomposition.stages.Initial.label>
+  <!-- EN: Slight -->
+  <SR_PyrolyticDecomposition.stages.Slight.label>积聚</SR_PyrolyticDecomposition.stages.Slight.label>
+  <!-- EN: Detonation -->
+  <SR_PyrolyticDecomposition.stages.Detonation.label>爆燃</SR_PyrolyticDecomposition.stages.Detonation.label>
+  <!-- EN: Disintegration -->
+  <SR_PyrolyticDecomposition.stages.Disintegration.label>瓦解</SR_PyrolyticDecomposition.stages.Disintegration.label>
+  <!-- EN: Meltdown -->
+  <SR_PyrolyticDecomposition.stages.Meltdown.label>熔毁</SR_PyrolyticDecomposition.stages.Meltdown.label>
+  
+</LanguageData>

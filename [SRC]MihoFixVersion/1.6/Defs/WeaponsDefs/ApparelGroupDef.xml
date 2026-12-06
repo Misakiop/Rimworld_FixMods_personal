@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AzWeaponLib.HeavyWeapon.ApparelGroupDef>
+    <defName>SR_TAC</defName>
+    <label>"Pheromone" tracking auto cannon set</label>
+    <availableApparels>
+      <li>SR_Apparel_MissleArmor_DMG</li>
+      <li>SR_Apparel_MissleArmor_EA</li>
+      <li>SR_Apparel_MissleArmor_PD</li>
+      <!-- <li>SR_Apparel_MiddleDivingSuit</li> -->
+      <!-- <li>SR_Apparel_MiddlePowerArmor</li> -->
+      <li>Miho_Apparel_Middle_Powered</li>
+      <li>Miho_Apparel_Middle_PoweredMechanitor</li>
+      <!-- <li>Miho_Apparel_Middle_PoweredWorker</li> -->
+      <li>Apparel_ArmorRecon</li>
+      <li>Apparel_PowerArmor</li>
+      <li MayRequire="Ludeon.RimWorld.Royalty">Apparel_ArmorReconPrestige</li>
+      <li MayRequire="Ludeon.RimWorld.Royalty">Apparel_ArmorLocust</li>
+      <li MayRequire="Ludeon.RimWorld.Royalty">Apparel_ArmorMarinePrestige</li>
+      <li MayRequire="Ludeon.RimWorld.Royalty">Apparel_ArmorMarineGrenadier</li>
+      <li MayRequire="Ludeon.RimWorld.Royalty">Apparel_ArmorCataphract</li>
+      <li MayRequire="Ludeon.RimWorld.Royalty">Apparel_ArmorCataphractPrestige</li>
+      <li MayRequire="Ludeon.RimWorld.Royalty">Apparel_ArmorCataphractPhoenix</li>
+      <li MayRequire="Ludeon.RimWorld.Biotech">Apparel_MechlordSuit</li>
+    </availableApparels>
+  </AzWeaponLib.HeavyWeapon.ApparelGroupDef>
+
+  <AzWeaponLib.HeavyWeapon.ApparelGroupDef>
+    <defName>SR_GunHeavy</defName>
+    <label>SR_GunHeavy</label>
+    <availableApparels>
+      <li>SR_Apparel_MiddleDivingSuit</li>
+      <li>SR_Apparel_MiddlePowerArmor</li>
+    </availableApparels>
+  </AzWeaponLib.HeavyWeapon.ApparelGroupDef>
+</Defs>

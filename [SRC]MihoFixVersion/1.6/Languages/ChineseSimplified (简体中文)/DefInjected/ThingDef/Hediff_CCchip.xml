@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: CC chip -->
+  <SR_CCchip.label>CC验证芯片</SR_CCchip.label>
+  <!-- EN: An external brain implant.This is one of the parallel research projects in the early stages of the CAP system plan. Can enhance the abilities of users, especially mechanics. For people with a mechlink, it can significantly increase bandwidth. In addition, a very small number of subjects reported that their unilateral iris turned red. -->
+  <SR_CCchip.description>一种外置的脑插，是CAP系统计划初期并行研究的项目之一。能够增强使用者（特别是机械师）的能力。对于拥有机控中枢的人来说，能够大幅度提升带宽。此外，有极少数受试者报告称他们的单侧虹膜变成了红色。</SR_CCchip.description>
+  <!-- EN: Implant {0_label} -->
+  <SR_CCchip.comps.CompUsableImplant.useLabel>植入 {0_label}</SR_CCchip.comps.CompUsableImplant.useLabel>
+  
+</LanguageData>

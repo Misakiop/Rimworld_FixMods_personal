@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--Jammer Dust-->
+  <ThingDef ParentName="GasBase">
+    <defName>SR_JammerGas</defName>
+    <label>jammer dust</label>
+    <thingClass>SRM.ExplosiveDefenderGas</thingClass>
+    <graphicData>
+      <texPath>Things/Mote/Smoke</texPath>
+    </graphicData>
+    <gas Class="SRM.GasProperties_ExplosiveDefenderGas">
+      <expireSeconds>60</expireSeconds>
+      <rotationSpeed>1.0</rotationSpeed>
+      <tickEffectRate>60000</tickEffectRate>    <!--发动效果的tick间隔--><!--无需tick-->
+      <damageDefsToDestroyGas>      <!--可用于摧毁气体的damageDef-->
+        <li>EMP</li>
+      </damageDefsToDestroyGas>
+      <preDestroySpawnThingDef>Filth_MihoMechanite</preDestroySpawnThingDef>    <!--消散时留下的Thing-->
+      <preDestroySpawnThingChance>0.3</preDestroySpawnThingChance>    <!--消散时留下的Thing的概率-->
+      <preDestroySpawnThingCount>1</preDestroySpawnThingCount>    <!--消散时留下的Thing的数量-->
+
+      <projectilesWhiteList>        <!--不受影响的子弹白名单-->
+        <li>Bullet_SiriusRailGun</li>
+        <li>Bullet_SiriusRailGunAP</li>
+        <li>SR_JammerDustGrenade</li>
+        <li>Bullet_Urban</li>
+      </projectilesWhiteList>
+      <isAffectedByDensity>true</isAffectedByDensity>      <!--是否以浓度作为概率-->
+      <interceptChancePower>40.0</interceptChancePower>     <!--满浓度单格最高通过速度，高于要求进行概率计算-->
+    </gas>
+  </ThingDef>
+</Defs>

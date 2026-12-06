@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    Plasma explosive fragments — BulletCE direct-hit pen only (no CompExplosiveCE on shards).
+    Parent comp: fragAngleRange -90~90 + fragXZAngleRange 0~360 for omnidirectional burst.
+    Heavier than CE grenade shards (gravity 10) to stay inside splash radius.
+  -->
+
+  <ThingDef Name="MiliraImperiumPlasmaFragmentBase" ParentName="BaseFragment" Abstract="True">
+
+    <thingClass>CombatExtended.BulletCE</thingClass>
+
+    <graphicData>
+
+      <texPath>Milira/ProjectileNew/Bullet_PlasmaExplode</texPath>
+
+      <graphicClass>Graphic_Single</graphicClass>
+
+      <shaderType>TransparentPostLight</shaderType>
+
+      <drawSize>(0.35, 0.35)</drawSize>
+
+    </graphicData>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <trajectoryWorker>CombatExtended.BallisticsTrajectoryWorker</trajectoryWorker>
+
+      <speed>48</speed>
+
+      <tickToTruePos>0</tickToTruePos>
+
+      <gravityFactor>10</gravityFactor>
+
+      <mass>5~7</mass>
+
+      <diameter>4~5</diameter>
+
+      <ballisticCoefficient>0.95~1.42</ballisticCoefficient>
+
+      <damageFalloff>false</damageFalloff>
+
+      <armorPenetrationSharp>0</armorPenetrationSharp>
+
+      <suppressionFactor>5</suppressionFactor>
+
+      <airborneSuppressionFactor>0.4</airborneSuppressionFactor>
+
+      <dangerFactor>1.8</dangerFactor>
+
+      <castShadow>false</castShadow>
+
+      <shieldDamageMultiplier>0.25</shieldDamageMultiplier>
+
+    </projectile>
+
+  </ThingDef>
+
+
+
+  <ThingDef ParentName="MiliraImperiumPlasmaFragmentBase">
+
+    <defName>Fragment_MiliraPlasmaShard_Small</defName>
+
+    <label>plasma shard (small)</label>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <damageDef>Milira_PlasmaBomb</damageDef>
+
+      <damageAmountBase>10</damageAmountBase>
+
+      <armorPenetrationBlunt>60</armorPenetrationBlunt>
+
+      <stoppingPower>0.6</stoppingPower>
+
+    </projectile>
+
+  </ThingDef>
+
+
+
+  <ThingDef ParentName="MiliraImperiumPlasmaFragmentBase">
+
+    <defName>Fragment_MiliraPlasmaShard_Big</defName>
+
+    <label>plasma shard (large)</label>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <damageDef>Milira_PlasmaBombBig</damageDef>
+
+      <damageAmountBase>18</damageAmountBase>
+
+      <armorPenetrationBlunt>360</armorPenetrationBlunt>
+
+      <stoppingPower>0.8</stoppingPower>
+
+    </projectile>
+
+  </ThingDef>
+
+
+
+  <ThingDef ParentName="MiliraImperiumPlasmaFragmentBase">
+
+    <defName>Fragment_MiliraPlasmaShard_Breacher</defName>
+
+    <label>plasma shard (breacher)</label>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <damageDef>Milira_PlasmaBombBig_Breacher</damageDef>
+
+      <damageAmountBase>12</damageAmountBase>
+
+      <armorPenetrationBlunt>200</armorPenetrationBlunt>
+
+      <stoppingPower>1</stoppingPower>
+
+  </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="MiliraImperiumPlasmaFragmentBase">
+
+    <defName>Fragment_MiliraPlasmaShard_Massive</defName>
+
+    <label>plasma shard (Massive cloud)</label>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <damageDef>Milira_PlasmaBombBig</damageDef>
+
+      <damageAmountBase>30</damageAmountBase>
+
+      <armorPenetrationBlunt>600</armorPenetrationBlunt>
+
+      <stoppingPower>1</stoppingPower>
+
+    </projectile>
+
+  </ThingDef>
+
+
+</Defs>

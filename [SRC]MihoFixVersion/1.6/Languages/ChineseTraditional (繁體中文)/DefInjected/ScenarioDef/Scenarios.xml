@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+
+
+  <SR_Student.label>學術旅行</SR_Student.label>
+
+  <SR_Student.description>你們三人本打算去往其他美狐星球尋找更好的學術條件，但卻在刺耳的警報聲中醒來。守衛勉強在飛船四分五裂前把你們塞進了逃生艙。看來你們出發前訂購的人身意外險能派上用場了。</SR_Student.description>
+
+  <SR_Student.scenario.description>你們三人本打算去往其他美狐星球尋找更好的學術條件，但卻在刺耳的警報聲中醒來。守衛勉強在飛船四分五裂前把你們塞進了逃生艙。看來你們出發前訂購的人身意外險能派上用場了。</SR_Student.scenario.description>
+
+  <SR_Student.scenario.name>學術旅行</SR_Student.scenario.name>
+
+  <SR_Student.scenario.parts.GameStartDialog.text>你們在飛船墜毀前成功向星環發出了求救信號，但願它們能履行合同的約定……</SR_Student.scenario.parts.GameStartDialog.text>
+
+  <SR_Student.scenario.parts.SR_SendLetter.letterLabel>回覆</SR_Student.scenario.parts.SR_SendLetter.letterLabel>
+
+  <SR_Student.scenario.parts.SR_SendLetter.letterText>星環表示他們願意提供一些生存所需的物資，並派遣一名傭兵來協助你們一段時間。</SR_Student.scenario.parts.SR_SendLetter.letterText>
+
+  <SR_Student.scenario.summary>三隻呆在象牙塔里的狐和一隻被雇佣的守衛狐</SR_Student.scenario.summary>
+
+</LanguageData>

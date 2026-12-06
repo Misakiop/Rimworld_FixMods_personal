@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+    <!-- ==================== SR_IUL ==================== -->
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/SRM.HediffDef_Interceptor[defName="SR_IUL"]/hediffClass</xpath>
+        <value>
+            <hediffClass>SRMCE.Hediff_InterceptorCE</hediffClass>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Gun_BeamInterceptor"]/verbs/li</xpath>
+        <value>
+            <li>
+                <!-- 读取相关拦截数据，并非真实生成 -->
+                <defaultProjectile>Beam_Intercept</defaultProjectile>
+                <verbClass>SRMCE.Verb_ShooBeamInterceptCE</verbClass><!-- 重点改这个 -->
+                <hasStandardCommand>true</hasStandardCommand>
+                <warmupTime>0.05</warmupTime>
+                <range>44.9</range>
+                <beamFullWidthRange>6.9</beamFullWidthRange>
+                <burstShotCount>10</burstShotCount>
+                <showBurstShotStats>false</showBurstShotStats>
+                <beamWidth>6</beamWidth>
+                <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+                <beamDamageDef>Beam</beamDamageDef>
+                <soundCastTail>GunTail_Medium</soundCastTail>
+                <muzzleFlashScale>9</muzzleFlashScale>
+                <soundCastBeam>BeamGraser_Shooting</soundCastBeam>
+                <beamGroundFleckDef>Fleck_BeamBurn</beamGroundFleckDef>
+                <beamFleckChancePerTick>0.32</beamFleckChancePerTick>
+                <beamMaxDeviation>1.5</beamMaxDeviation>
+                <beamCurvature>0.6</beamCurvature>
+                <beamMoteDef>Mote_GraserBeamBase</beamMoteDef>
+                <beamEndEffecterDef>GraserBeam_End</beamEndEffecterDef>
+                <beamChanceToStartFire>0.85</beamChanceToStartFire>
+                <beamChanceToAttachFire>0.85</beamChanceToAttachFire>
+                <beamFireSizeRange>0.55~0.85</beamFireSizeRange>
+                <beamLineFleckDef>Fleck_BeamSpark</beamLineFleckDef>
+                <beamStartOffset>0.8</beamStartOffset>
+                <beamLineFleckChanceCurve>
+                <points>
+                    <li>(0, 0)</li>
+                    <li>(0.65, 0.4)</li>
+                    <li>(1, 0.75)</li>
+                </points>
+                </beamLineFleckChanceCurve>
+            </li>
+        </value>
+    </Operation>
+    <!-- 不需要改子弹，因为激光的子弹数据只读，根本不会生成 -->
+
+</Patch>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: myth dust fallout -->
+  <SR_EMPGasFallout.label>秘靈塵埃</SR_EMPGasFallout.label>
+  <!-- EN: myth dust fallout -->
+  <SR_EMPGasFallout.letterLabel>秘靈塵埃</SR_EMPGasFallout.letterLabel>
+  
+  <!-- EN: heat dust fallout -->
+  <SR_HeatGasFallout.label>蝕燃塵埃</SR_HeatGasFallout.label>
+  <!-- EN: heat dust fallout -->
+  <SR_HeatGasFallout.letterLabel>蝕燃塵埃</SR_HeatGasFallout.letterLabel>
+  
+  <!-- EN: jammer dust fallout -->
+  <SR_JammerGasFallout.label>干擾塵埃</SR_JammerGasFallout.label>
+  <!-- EN: jammer dust fallout -->
+  <SR_JammerGasFallout.letterLabel>干擾塵埃</SR_JammerGasFallout.letterLabel>
+  
+  <!-- EN: student join -->
+  <SR_StudentJoin.label>學生加入</SR_StudentJoin.label>
+  
+</LanguageData>

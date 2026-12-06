@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>SR_RayReceiverStation</defName>
+    <label>Ray Receiver Station</label>
+    <description>Receiving the high-energy rays transmitted back from the Dyson cloud or Dyson sphere, the received energy can be directly output to the power grid or stored as a critical state of photons.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>Impassable</passability>
+    <blockWind>true</blockWind>
+    <scatterableOnMapGen>false</scatterableOnMapGen>
+    <fillPercent>1</fillPercent>
+    <blockLight>true</blockLight>
+    <canOverlapZones>false</canOverlapZones>
+    <tickerType>Normal</tickerType>
+    <size>(7,7)</size>
+    <uiIconScale>0.75</uiIconScale>
+    <bringAlongOnGravship>false</bringAlongOnGravship>
+    <rotatable>false</rotatable>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <designationCategory>Power</designationCategory>
+    <uiOrder>2110</uiOrder>
+    <building>
+      <ai_chillDestination>false</ai_chillDestination>
+      <destroySound>BuildingDestroyed_Metal_Big</destroySound>
+    </building>
+    <constructEffect>ConstructMetal</constructEffect>
+    <designationHotKey>Misc6</designationHotKey>
+    <researchPrerequisites><li>GeothermalPower</li></researchPrerequisites>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+    <graphicData>
+      <texPath>Things/Buildings/RayReceiverStation</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(7,7)</drawSize>
+    </graphicData>
+    <costList>
+      <SR_Ceramium>500</SR_Ceramium>
+      <SR_Component>10</SR_Component>
+      <SR_Eglin>100</SR_Eglin>
+      <SR_GravitationalLen>1</SR_GravitationalLen>
+    </costList>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <WorkToBuild>12000</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Beauty>-30</Beauty>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>0</basePowerConsumption>
+        <transmitsPower>true</transmitsPower>
+      </li>
+      <li Class="SRMisson.WorldObjects.CompProperties_PowerReceiverFromLinkedWorldObject">
+        <channelId>SolarSail_Alpha</channelId>
+        <basePowerOutput>0</basePowerOutput>
+      </li>
+      <li Class="CompProperties_Breakdownable" />
+    </comps>
+  </ThingDef>
+</Defs>

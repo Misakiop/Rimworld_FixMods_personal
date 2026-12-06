@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LanguageData>
+
+    <!-- Gizmo显示 -->
+    <SR_SafetyPoint>Safety point</SR_SafetyPoint>
+    <SR_Reactivity>Reactivity</SR_Reactivity>
+    <SR_PowerConsumption>Power consumption</SR_PowerConsumption>
+
+    <SR_CompNuclearPowerPlant_Fuel_GizmoLabel>Target fuel level</SR_CompNuclearPowerPlant_Fuel_GizmoLabel>
+
+    <!-- Command显示 -->
+    <SR_InitiateLabel>Prepare for initialization</SR_InitiateLabel>
+    <SR_InitiateDesc>Move the core into the reactor</SR_InitiateDesc>
+    <SR_CancelActivateLabel>Cancel the loading core</SR_CancelActivateLabel>
+    <SR_CancelActivateDesc>Stop loading the reactor</SR_CancelActivateDesc>
+    <SR_TryActivateLabel>Start the reactor</SR_TryActivateLabel>
+    <SR_TryActivateDesc>Activate the reactor and generate electricity</SR_TryActivateDesc>
+    <SR_CommandFailReasonNoFuel>No fuel</SR_CommandFailReasonNoFuel>
+    <SR_EmergencyStopLabel>Emergency stop</SR_EmergencyStopLabel>
+    <SR_EmergencyStopDesc>Forcibly release the fuel in the bunker and stop the reactor relatively safely</SR_EmergencyStopDesc>
+    <SR_CancelEmergencyStopLabel>Continue to react</SR_CancelEmergencyStopLabel>
+    <SR_CancelEmergencyStopDesc>Revoke the stop order</SR_CancelEmergencyStopDesc>
+    <SR_AutoAdjustLabel>Auto Adjust</SR_AutoAdjustLabel>
+    <SR_AutoAdjustDesc>Automatically adjust the stabilizer power</SR_AutoAdjustDesc>
+
+    <!--Extended-->
+    <SR_ConsumArmorLabel>Armor integrity</SR_ConsumArmorLabel>
+    <SR_ConsumArmorTip>The remaining available capacity of the armor</SR_ConsumArmorTip>
+    <!--Individual shield-->
+    <SR_ShieldIsCharging>The shield circulator is overloaded and the shield has been disabled.\n\nThe supply will be restored after {0} seconds</SR_ShieldIsCharging>
+
+    <ShutDownShieldLabel>Turn off the directional shield</ShutDownShieldLabel>
+    <ShutDownShieldDesc>Turn off the directional shield, and the shield capacity will recover slowly after being turned off</ShutDownShieldDesc>
+
+    <EnableShieldLabel>Activate the directional shield</EnableShieldLabel>
+    <EnableShieldDesc>Activate the directional shield and face the nearest armed enemy, completely blocking all projectiles coming from the front at a {0} degree. The shield capacity will be consumed slowly when in standby mode.</EnableShieldDesc>
+
+    <SR_AngleShieldLabel>directional shield</SR_AngleShieldLabel>
+    <SR_AngleShieldDesc>Remaining directional shield capacity</SR_AngleShieldDesc>
+
+    <!--Interceptor-->
+    <SR_AmmoLabel>Interceptor ammo loading consumption</SR_AmmoLabel>
+    <SR_AmmoFilterDesc>Materials that can be used to load interceptor ammo</SR_AmmoFilterDesc>
+    <SR_TargetFindingActiveLabel>active defense switch</SR_TargetFindingActiveLabel>
+    <SR_TargetFindingActiveDesc>After activation, the active defense search radar will be activated. This kind of search usually occupies a large amount of computing resources of the mechanical body. This will greatly increase energy consumption and reduce aiming efficiency.</SR_TargetFindingActiveDesc>
+    <IntereceptAmmo>Available interceptor ammo</IntereceptAmmo>
+
+    <SR_CommandToggleOverclock>Overclocking targeting system</SR_CommandToggleOverclock>
+    <SR_CommandToggleOverclockDesc>Overclock the enemy detection system of this armor to enable it to fire projectiles at the maximum rate.\nAttention: This mode has a negative impact on the user's health.</SR_CommandToggleOverclockDesc>
+
+    <SR_ResetShieldLabel>shield off</SR_ResetShieldLabel>
+    <SR_ResetShieldDesc>Turn off shield power supply to force restart the shield</SR_ResetShieldDesc>
+
+    <SR_GenePurifierLabel>{Xenotype} conversion</SR_GenePurifierLabel>
+    <SR_GenePurifierDesc>Set xenotype to {Xenotype}</SR_GenePurifierDesc>
+    <SR_GenePurified>{PAWN_labelShort}'s conversion is complete.</SR_GenePurified>
+</LanguageData>

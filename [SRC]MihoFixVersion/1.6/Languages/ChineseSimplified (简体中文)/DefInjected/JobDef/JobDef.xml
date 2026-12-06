@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Upgrading upgrade. -->
+  <SR_AttachUpgrade.reportString>在{0}为机械体安装升级配件。</SR_AttachUpgrade.reportString>
+  
+  <!-- EN: entering maintenance rack. -->
+  <SR_EnterMechContainer.reportString>进入整备架中。</SR_EnterMechContainer.reportString>
+  
+  <!-- EN: hauling TargetA to maintenance rack. -->
+  <SR_HaulMechToContainer.reportString>正在搬运TargetA到整备架。</SR_HaulMechToContainer.reportString>
+  
+  <!-- EN: Going to the CommsConsole. -->
+  <SR_OpenSRDialog.reportString>前往控制台，与星环公司联系。</SR_OpenSRDialog.reportString>
+  
+  <!-- EN: reloading. -->
+  <SR_ReloadInterceptorViaMechContainer.reportString>整备机械体中。</SR_ReloadInterceptorViaMechContainer.reportString>
+  
+  <!-- EN: Reloading. -->
+  <SR_ReloadMechInterceptor.reportString>装填{0}中。</SR_ReloadMechInterceptor.reportString>
+  
+  <!-- EN: reloading. -->
+  <SR_ReloadWeaponViaMechContainer.reportString>整备机械体中。</SR_ReloadWeaponViaMechContainer.reportString>
+  
+  <!-- EN: Removing upgrade. -->
+  <SR_RemoveUpgrade.reportString>在{0}为机械体移除升级配件。</SR_RemoveUpgrade.reportString>
+  
+  <!-- EN: flicking switch. -->
+  <SR_StopReactor.reportString>关闭反应堆中。</SR_StopReactor.reportString>
+  
+</LanguageData>

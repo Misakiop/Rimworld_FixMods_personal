@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: time bolt -->
+  <Bullet_TT2shoot.label>蝕時彈</Bullet_TT2shoot.label>
+  
+  <!-- EN: time bolt -->
+  <Bullet_TT2shoot_Collect.label>蝕時彈</Bullet_TT2shoot_Collect.label>
+  
+  <!-- EN: "Sand of Time" time domain pistol -->
+  <SR_TT2Pistol.label>「時之沙」時域手槍</SR_TT2Pistol.label>
+  <!-- EN: "Sand of Time" is the result of the first collaboration between the Psycho-Kinetic String Research Institute and the Time Sequence Research Institute. It is equipped with the latest achievement of the Time Sequence Research Institute, "Time-Domain Core". This weapon can launch twisted psychic clumps as bullets. The twisted part hits the nearby space-time field and extracts the "time" of the target. During this process, the target ages rapidly. In emergency situations, this weapon can also directly use solid time as ammunition, quickly launching several time clumps with the same aging function. However, in this mode, the space-time field is too chaotic and can only allow the target's "time" to dissipate without being able to collect it.\n\nSince this weapon is still in the verification stage, only extremely high-level psychic sorcerer can use the time-domain core to assemble the clumps. -->
+  <SR_TT2Pistol.description>「時之沙」是靈弦研究院和時序研究院首次合作的產物，搭載着時序研究院的最新成果「時域核心」。該武器能將經過扭曲的靈能團塊作為子彈發射出去，扭曲擊中位置附近的時空場並提取目標的「時間」，在此過程中將目標快速老化。在緊急時刻，該武器還能直接使用固態時間作為彈藥，迅速發射數發具有相同老化功能的時間團塊，但此模式下的時空場過於紊亂，只能放任目標「時間」消散而無法收集。\n\n由於該武器仍處於驗證階段，僅有極高水平的靈能術士能夠利用時域核心編制團塊。</SR_TT2Pistol.description>
+  <!-- EN: Using psychic abilities to assemble bullets -->
+  <SR_TT2Pistol.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>使用心靈能力編織子彈</SR_TT2Pistol.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>
+  <!-- EN: standard mode -->
+  <SR_TT2Pistol.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>常規模式</SR_TT2Pistol.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>
+  <!-- EN: Using soild time to assemble bullets -->
+  <SR_TT2Pistol.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>使用固態時間編織子彈</SR_TT2Pistol.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>
+  <!-- EN: overclock mode -->
+  <SR_TT2Pistol.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>超頻模式</SR_TT2Pistol.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>
+  <!-- EN: grip -->
+  <SR_TT2Pistol.tools.grip.label>握把</SR_TT2Pistol.tools.grip.label>
+  <!-- EN: barrel -->
+  <SR_TT2Pistol.tools.barrel.label>槍管</SR_TT2Pistol.tools.barrel.label>
+  
+</LanguageData>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+    <SRM.StaticPromoCodeDef>
+        <defName>SR_StaticPromoCode_KFC</defName>
+        <code>KFCVIVO50</code>
+        <PercentageDiscount>0.4</PercentageDiscount>
+    </SRM.StaticPromoCodeDef>
+    <SRM.StaticPromoCodeDef>
+        <defName>SR_StaticPromoCode_IDK</defName>
+        <code>IDK</code>
+        <PercentageDiscount>0.1</PercentageDiscount>
+    </SRM.StaticPromoCodeDef>
+    <SRM.StaticPromoCodeDef>
+        <defName>SR_StaticPromoCode_Liquid</defName>
+        <code>LIQUID</code>
+        <PercentageDiscount>0.4</PercentageDiscount>
+    </SRM.StaticPromoCodeDef>
+    <SRM.StaticPromoCodeDef>
+        <defName>SR_StaticPromoCode_LiquidB</defName>
+        <code>TOMATO</code>
+        <PercentageDiscount>0.4</PercentageDiscount>
+    </SRM.StaticPromoCodeDef>
+</Defs>

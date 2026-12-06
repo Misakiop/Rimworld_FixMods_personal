@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Main -->
+  <SR_Cover.label>主界面</SR_Cover.label>
+  <!-- EN: tab -->
+  <SR_Cover.description>主界面</SR_Cover.description>
+  
+  <!-- EN: Logistics -->
+  <SR_Logistics.label>物流</SR_Logistics.label>
+  <!-- EN: tab -->
+  <SR_Logistics.description>物流界面</SR_Logistics.description>
+  
+  <!-- EN: Service -->
+  <SR_Service.label>服务</SR_Service.label>
+  <!-- EN: tab -->
+  <SR_Service.description>服务界面</SR_Service.description>
+  
+  <!-- EN: Trade -->
+  <SR_Trade.label>贸易</SR_Trade.label>
+  <!-- EN: tab -->
+  <SR_Trade.description>贸易界面</SR_Trade.description>
+  
+</LanguageData>

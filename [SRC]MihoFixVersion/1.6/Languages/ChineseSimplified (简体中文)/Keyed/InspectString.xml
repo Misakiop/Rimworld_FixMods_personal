@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+    <!-- 反应堆显示 -->
+    <!-- EN: Shutdown -->
+  <SR_ShutDown>停机</SR_ShutDown>
+    <!-- EN: Wait for the core to be filled -->
+  <SR_WaitForCore>等待核心装填</SR_WaitForCore>
+    <!-- EN: The core has been filled and is waiting to start -->
+  <SR_ReadyToActivate>核心已装填，等待启动</SR_ReadyToActivate>
+    <!-- EN: Working -->
+  <SR_Working>工作中</SR_Working>
+
+    <!-- EN: Unknown signal source -->
+  <SR_UnknowSignal>未知信号源</SR_UnknowSignal>
+    
+</LanguageData>

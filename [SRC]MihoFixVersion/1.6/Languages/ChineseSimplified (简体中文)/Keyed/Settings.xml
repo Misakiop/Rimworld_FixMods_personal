@@ -1,0 +1,130 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: [SRC]Miho,Star Ring Corporation -->
+  <SR_Mod>[SRC]星环公司</SR_Mod>
+
+    <!-- EN: Star Ring Settings -->
+  <SR_Settings>星环设置</SR_Settings>
+    <!-- EN: Ammunition Settings -->
+  <AWL_Settings>弹药设置</AWL_Settings>
+
+    <!-- EN: Reset to default -->
+  <Reset>重置为默认</Reset>
+
+    <!-- EN: Probability of delivery error event \nCurrent error chance: {0} -->
+  <SR_EnableMissingGoodsChanceLabel>送货误差事件概率 ： 当前误差概率：{0}</SR_EnableMissingGoodsChanceLabel>
+    <!-- EN: Enable the delivery error event. When your goods arrive, trigger this event according to probability and transfer your goods to an item storage point on a large map. When there is no valid airdrop location on your map, the delivery of goods will forcibly trigger this event. -->
+  <SR_EnableMissingGoodsChanceDesc>启用送货误差事件，当您的货物送达时，按照概率触发此事件，将您的货物转运到一个大地图上的物品储藏点。当您的地图上没有有效的空投位置时，货物送达将强制触发此事件。</SR_EnableMissingGoodsChanceDesc>
+
+    <!-- EN: Quota for intermediate goods -->
+  <SR_GrandTotalIntermediateLabel>二级货物限额</SR_GrandTotalIntermediateLabel>
+    <!-- EN: When the total trade volume exceeds this value, intermediate goods will appear during the next goods refresh and cannot exceed the limit of advanced goods. -->
+  <SR_GrandTotalIntermediateDesc>当贸易总额高于此值时，会在下次货物刷新时出现二级货物，无法高于三级货物限额。</SR_GrandTotalIntermediateDesc>
+
+    <!-- EN: Quota for advanced goods -->
+  <SR_GrandTotalAdvancedLabel>三级货物限额</SR_GrandTotalAdvancedLabel>
+    <!-- EN: When the total trade volume exceeds this value, advanced goods will appear during the next goods refresh and cannot be lower than the intermediate goods limit. -->
+  <SR_GrandTotalAdvancedDesc>当贸易总额高于此值时，会在下次货物刷新时出现三级货物，无法低于二级货物限额。</SR_GrandTotalAdvancedDesc>
+
+    <!-- EN: Stamp conversion rate -->
+  <SR_StampPerCostLabel>印花转换率</SR_StampPerCostLabel>
+    <!-- EN: It defines how much consumption can be exchanged for one stamp. The default ratio is 1000:1. -->
+  <SR_StampPerCostDesc>此处定义多少消费额能兑换一点印花，默认比例为1000:1。</SR_StampPerCostDesc>
+
+    <!-- EN: Market value multiple -->
+  <SR_TradePriceFactorLabel>市场价值倍率</SR_TradePriceFactorLabel>
+    <!-- EN: It is defines how many times the purchase price of the goods provided by Star Ring is the market value of the items. The default value is 1.2. -->
+  <SR_TradePriceFactorDesc>此处定义星环公司提供的货物的购买价格为物品的市场价值的多少倍，默认值为1.2。</SR_TradePriceFactorDesc>
+
+    <!-- EN: Raid Point Multiplier -->
+  <SR_RaidPointMultipilerLabel>袭击点数乘数</SR_RaidPointMultipilerLabel>
+    <!-- EN: The raid points of "The Hunter" faction will all be multiplied by this value. -->
+  <SR_RaidPointMultipilerDesc>"猎手"派系的袭击点数均会乘以该数值。</SR_RaidPointMultipilerDesc>
+
+    <!-- EN: Earliest Raid Time (Days) -->
+  <SR_EarliestRaidDaysLabel>最早袭击时间（天）</SR_EarliestRaidDaysLabel>
+    <!-- EN: "The Hunter" faction will not launch raids before this time. Enter 0 to restore the default value. -->
+  <SR_EarliestRaidDaysDesc>“猎手”派系不会在该时间前进行袭击。输入0恢复默认值。</SR_EarliestRaidDaysDesc>
+
+    <!-- EN: Jammer dust can intercept air projectiles -->
+  <SR_EnableJammerDustInterceptAirProjectilesLabel>拦截尘拦截高角投射物</SR_EnableJammerDustInterceptAirProjectilesLabel>
+    <!-- EN: Jammer dust will intercept air projectiles if this is enabled. -->
+  <SR_EnableJammerDustInterceptAirProjectilesDesc>开启后，拦截尘将能够拦截高角投射物。</SR_EnableJammerDustInterceptAirProjectilesDesc>
+
+    <!-- EN: clear warning day(s) -->
+  <SR_WarningDaysToClearLabel>印花清除警告天数</SR_WarningDaysToClearLabel>
+    <!-- EN: If the value is not 0,there will be a letter sent before the cleaning of stamps. -->
+  <SR_WarningDaysToClearDesc>当数值大于0时，将在清空前{0}天发送信件提示。</SR_WarningDaysToClearDesc>
+
+    <!-- EN: trade point deployment -->
+  <SR_DropSpotSelectLabel>贸易点投放</SR_DropSpotSelectLabel>
+    <!-- EN: When enabled, it will randomly deploy supply boxes at various locations. When disabled, the boxes will be dropped at the optimal transportation depot and no supply boxes will be generated.  -->
+  <SR_DropSpotSelectDesc>开启后将会启用随机地点投放物资箱，关闭后将会空投在最佳运输舱投送点，且不生成物资箱。</SR_DropSpotSelectDesc>
+
+    <!-- EN: setting main -->
+  <SR_Setting_Folder_Main>主要设置</SR_Setting_Folder_Main>
+    <!-- EN: setting combat -->
+  <SR_Setting_Folder_Combat>战斗设置</SR_Setting_Folder_Combat>
+    <!-- EN: setting trade -->
+  <SR_Setting_Folder_Trade>商店设置</SR_Setting_Folder_Trade>
+
+    <!-- EN: max mass per droppod -->
+  <SR_MaxMassPerDroppodLabel>单运输舱最大运力</SR_MaxMassPerDroppodLabel>
+    <!-- EN: It defines the maximum mass that each droppod in each store can carry. The default is 150KG. -->
+  <SR_MaxMassPerDroppodDesc>规定每个商店中每个运输舱能装的最大质量，默认150KG。</SR_MaxMassPerDroppodDesc>
+    
+    <!-- EN: cost per droppod -->
+  <SR_CostPerDroppodLabel>单运输舱开销</SR_CostPerDroppodLabel>
+    <!-- EN: It defines the price of a single droppod in quality billing mode when settling accounts in the store. The default is $150 per droppod. -->
+  <SR_CostPerDroppodDesc>规定在商店结算时，以质量计费模式下单个运输舱的价格，默认150银/个。</SR_CostPerDroppodDesc>
+    
+    <!-- EN: cost per hundred units of goods -->
+  <SR_CostPerHundredUnitLabel>每百单位货物计费标准</SR_CostPerHundredUnitLabel>
+    <!-- EN: It defines the silver that will be charged for each hundred units of goods exceeding the free shipping volume in volume billing mode when settling accounts in the store. The default is $5 per hundred units. -->
+  <SR_CostPerHundredUnitDesc>规定在商店结算时，以体积计费模式下每百单位超出免运费体积的货物将收取的白银，默认5银/百件。</SR_CostPerHundredUnitDesc>
+    
+    <!-- EN: free shipping unit count -->
+  <SR_CostFreeCountLabel>免计费货物单位</SR_CostFreeCountLabel>
+    <!-- EN: It defines the maximum number of goods units that will not be charged extra volume fees in volume billing mode when settling accounts in the store. The default is 3000 units. -->
+  <SR_CostFreeCountDesc>规定在商店结算时，以体积计费模式下收取额外体积费用前的最大货物单位数，默认3000单位。</SR_CostFreeCountDesc>
+    
+    <!-- EN: standard shipping volume -->
+  <SR_BasicCountDoNotAddCostLabel>标准运输时间体积</SR_BasicCountDoNotAddCostLabel>
+    <!-- EN: It defines the maximum number of goods units that will not increase shipping time in volume billing mode when settling accounts in the store. The default is 3000 units. -->
+  <SR_BasicCountDoNotAddCostDesc>规定在商店结算时，不增加运输时长的最大货物单位数，默认3000单位。</SR_BasicCountDoNotAddCostDesc>
+    
+    <!-- EN: basic arrival time -->
+  <SR_BasicArriveTimeLabel>基础到货时间</SR_BasicArriveTimeLabel>
+    <!-- EN: It defines the basic arrival time when settling accounts in the store. The default is 1 day (60000 ticks). -->
+  <SR_BasicArriveTimeDesc>规定在商店结算时，基础的到货时间，默认1日（60000 ticks）。</SR_BasicArriveTimeDesc>
+    
+    <!-- EN: basic freight -->
+  <SR_BasicFreightLabel>基础运费</SR_BasicFreightLabel>
+    <!-- EN: It defines the minimum freight required for small and low-volume purchases. The default is $200 . -->
+  <SR_BasicFreightDesc>规定小量小体积购买时，所需的最低运费，默认200银。</SR_BasicFreightDesc>
+    
+    <!-- EN: minimum special channel unlock cost -->
+  <SR_GoodsListSpecialGrandLevelLabel>最小解锁特殊渠道开销</SR_GoodsListSpecialGrandLevelLabel>
+    <!-- EN: It defines the minimum consumption required to unlock special channels. The default is $7000 . -->
+  <SR_GoodsListSpecialGrandLevelDesc>规定最小的解锁特殊渠道的消费，默认7000银。</SR_GoodsListSpecialGrandLevelDesc>
+    
+    <!-- EN: junior goods price factor -->
+  <SR_JuniorGoodsPriceFactorLabel>一级货物价格系数</SR_JuniorGoodsPriceFactorLabel>
+    <!-- EN: It defines the price factor of junior goods. The default is 1.2. -->
+  <SR_JuniorGoodsPriceFactorDesc>规定一级货物价格系数，默认1.2。</SR_JuniorGoodsPriceFactorDesc>
+    
+    <!-- EN: intermediate goods price factor -->
+  <SR_IntermediateGoodsPriceFactorLabel>二级货物价格系数</SR_IntermediateGoodsPriceFactorLabel>
+    <!-- EN: It defines the price factor of intermediate goods. The default is 1.5. -->
+  <SR_IntermediateGoodsPriceFactorDesc>规定二级货物价格系数，默认1.5。</SR_IntermediateGoodsPriceFactorDesc>
+    
+    <!-- EN: advanced goods price factor -->
+  <SR_AdvancedGoodsPriceFactorLabel>三级货物价格系数</SR_AdvancedGoodsPriceFactorLabel>
+    <!-- EN: It defines the price factor of advanced goods. The default is 2.0. -->
+  <SR_AdvancedGoodsPriceFactorDesc>规定三级货物价格系数，默认2.0。</SR_AdvancedGoodsPriceFactorDesc>
+    
+    <!-- EN: standard shipping time volume -->
+  <SR_BasicCountDoNotAddTimeLabel>标准运输时间体积</SR_BasicCountDoNotAddTimeLabel>
+    <!-- EN: It defines the maximum number of goods units that will not increase shipping time in volume billing mode when settling accounts in the store. The default is 3000 units. -->
+  <SR_BasicCountDoNotAddTimeDesc>规定在商店结算时，不增加运输时长的最大货物单位数，默认3000单位。</SR_BasicCountDoNotAddTimeDesc>
+</LanguageData>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: riot uniform -->
+  <SR_Apparel_OnSkinPoliceSuit.label>防暴制服</SR_Apparel_OnSkinPoliceSuit.label>
+  <!-- EN: The size is relatively small, designed as a special clothing for the Mihos, indicating that the wearer's identity is a riot police officer. The special fabric makes it not easy to burn and not easily damaged. Every fox wearing this outfit will feel a genuine sense of pride and mission. -->
+  <SR_Apparel_OnSkinPoliceSuit.description>尺寸比較小，是為美狐設計的特殊服裝，表明穿著者的身份是防暴警察。特殊面料，不易燃燒，不易損壞。每一只穿上這身衣服的狐貍都會感到一種真正的自豪感和使命感。</SR_Apparel_OnSkinPoliceSuit.description>
+  
+  <!-- EN: S.R.C staff uniform -->
+  <SR_Apparel_OnSkinResearcher.label>星環職工制服</SR_Apparel_OnSkinResearcher.label>
+  <!-- EN: The staff uniforms of Star Ring Company are usually worn by researchers. This traditional style of employee uniform is very common in the miho city located in Plyusade. -->
+  <SR_Apparel_OnSkinResearcher.description>星環公司職員制服，一般是研究人員穿的。這種傳統樣式的職工制服在位于普利薩德的美狐族都市很常見。</SR_Apparel_OnSkinResearcher.description>
+  
+  <!-- EN: S.R.C student uniform -->
+  <SR_Apparel_OnSkinStudent.label>學院制服</SR_Apparel_OnSkinStudent.label>
+  <!-- EN: The uniforms distributed to the trainees by Star Ring Company are suitable for foxes of all body sizes. -->
+  <SR_Apparel_OnSkinStudent.description>星環公司配發給學員的制服，適合所有體型尺寸的狐貍。</SR_Apparel_OnSkinStudent.description>
+  
+  <!-- EN: miho caregiver uniform -->
+  <SR_Apparel_OnSkinUniformCaregiver.label>美狐護工制服</SR_Apparel_OnSkinUniformCaregiver.label>
+  <!-- EN: The professional uniform in the style of a craftsman's uniform, which is often worn by miho craftsmen at work, has a pocket on it where a wrench or some chewing gum can be held. -->
+  <SR_Apparel_OnSkinUniformCaregiver.description>護理人員制服樣式的職業服裝，美狐護士們在提供醫療時常穿的服裝，采用了特殊工藝防止灰塵沾染。</SR_Apparel_OnSkinUniformCaregiver.description>
+  
+  <!-- EN: miho cook uniform -->
+  <SR_Apparel_OnSkinUniformCook.label>美狐廚師制服</SR_Apparel_OnSkinUniformCook.label>
+  <!-- EN: The professional attire in the style of chef uniforms, which is often worn by miho chefs during cooking, is simple, eye-catching and spotless. -->
+  <SR_Apparel_OnSkinUniformCook.description>廚師制服樣式的職業服裝，美狐廚師們在烹飪時常穿的服裝，簡約，醒目，一塵不染。</SR_Apparel_OnSkinUniformCook.description>
+  
+  <!-- EN: miho craftsman uniform -->
+  <SR_Apparel_OnSkinUniformCraftsman.label>美狐工匠制服</SR_Apparel_OnSkinUniformCraftsman.label>
+  <!-- EN: The professional uniform in the style of a craftsman's uniform, which is often worn by miho craftsmen at work, has a pocket on it where a wrench or some chewing gum can be held. -->
+  <SR_Apparel_OnSkinUniformCraftsman.description>工匠制服樣式的職業服裝，美狐工匠們在工作時常穿的服裝，上面有個口袋可以放一把扳手或者一些口香糖。</SR_Apparel_OnSkinUniformCraftsman.description>
+  
+  <!-- EN: miho gardener uniform -->
+  <SR_Apparel_OnSkinUniformGardener.label>美狐花匠制服</SR_Apparel_OnSkinUniformGardener.label>
+  <!-- EN: The classic style of garden clothing, which is often worn by the miho gardeners at work, comes with an apron to prevent soil from splashing onto the clothes. -->
+  <SR_Apparel_OnSkinUniformGardener.description>經典樣式的園藝服裝，美狐園丁們在工作時常穿的服裝，配套了個圍裙防止泥土濺到衣服上。</SR_Apparel_OnSkinUniformGardener.description>
+  
+</LanguageData>

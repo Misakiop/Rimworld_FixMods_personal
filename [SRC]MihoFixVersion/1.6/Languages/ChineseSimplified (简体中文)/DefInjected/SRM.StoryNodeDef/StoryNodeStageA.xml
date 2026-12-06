@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: “Let’s give it a try…”\n(Slowly increasing the signal strength) “…Hey? Can you hear me clearly?” -->
+  <SR_StoryNode_Stage1_A.choices.0.choiceText>「试试看吧...」\n（慢慢调高信号强度）「...喂？能听清楚吗？」</SR_StoryNode_Stage1_A.choices.0.choiceText>
+  <!-- EN: “Forget it, safety first.”\n(Decisively closes the communication)\n“Better to reconnect with the trader.” -->
+  <SR_StoryNode_Stage1_A.choices.1.choiceText>"算了，安全第一"\n（果断关闭通讯）\n"还是重新联系贸易商吧" </SR_StoryNode_Stage1_A.choices.1.choiceText>
+  <!-- EN: (Amid the constant static noise, a broken human voice suddenly comes through)\n\n“Bzz… bzzt… you are… bzzt… who… bzzt…”\n(The signal fluctuates violently, the sentence torn into fragments)\n“…strange… bzzt… communication… channel… please… bzzt… identify… bzzt bzzt…”\n\n(Tsk, I was just trying to contact the Star Ring Corp to order some goods, and somehow clicking the image led me to this weird frequency… The other side doesn’t sound like a trader, but they didn’t cut off directly either… Should I respond?)\n\n“Bzzt bzzt… adjust… bzzt… strength… bzzt bzzt…”\n\n(Should I enhance the signal as they say? What if it’s an important communication…) -->
+  <SR_StoryNode_Stage1_A.Text>（持续的电流杂音中，突然传来断断续续的人声）\n\n「嗞……嗞……你是……嗞……什么人……嗞……」\n（信号剧烈波动，句子被撕成碎片）\n"「……陌生……嗞……的通讯……频道……请……嗞……说明来……嗞嗞……」\n\n（啧，本来想联系星环公司订购一些货物的，怎么戳下面的图片调到了这个奇怪的频段...对面听起来不像商人，但也没直接切断...要回应吗？）\n\n「嗞嗞...调整...嗞....强度...嗞嗞..」\n\n(按对方说的增强信号？万一是什么重要通讯呢...) </SR_StoryNode_Stage1_A.Text>
+  
+  <!-- EN: Close communication -->
+  <SR_StoryNode_Stage1_A_DeadEnd.choices.0.choiceText>关闭通讯</SR_StoryNode_Stage1_A_DeadEnd.choices.0.choiceText>
+  <!-- EN: (Before shutting down, it seemed like a faint response came from the other side…) -->
+  <SR_StoryNode_Stage1_A_DeadEnd.Text>（在关闭前似乎听到对面传来模糊的回应...）</SR_StoryNode_Stage1_A_DeadEnd.Text>
+  
+  <!-- EN: S-sorry! I was trying to reach the Star Ring Trade Department, but the comm console accidentally switched to this channel…\n -->
+  <SR_StoryNode_Stage1_AA.choices.0.choiceText>抱、抱歉！我是来找星环贸易部的，通讯台操作意外跳转到了这个频道...。\n</SR_StoryNode_Stage1_AA.choices.0.choiceText>
+  <!-- EN: Trying to amplify the signal of this frequency\n\n(The signal gradually stabilizes. A clear female voice comes through the communicator, with obvious impatience in her tone)\n\n“…The signal is finally stable? Listen, this is an encrypted channel. Explain why you are here—”\n\n(Someone murmurs something in the background, her tone softens slightly)\n\n“—Correction: This is the Star Ring PMC sub-frequency. I am Akasagi, the trade agent responsible for this region. Identify yourselves.”\n\n -->
+  <SR_StoryNode_Stage1_AA.Text>尝试放大此频段的信号\n\n（信号逐渐稳定，通讯器中传来清晰的嗓音，传入耳中的是一名女性的声音，其中带着明显的不耐烦）\n\n「......信号终于稳定了？听好，这是一个加密频道，请解释你们为什么在这里——」\n\n（背景里有人小声说了句什么，她语气稍微缓和了些）\n\n「——更正：这里是星环PMC次级频段。我是这边区域的贸易代理负责人赤鸮，请表明你们的身份。」\n\n</SR_StoryNode_Stage1_AA.Text>
+  
+  <!-- EN: I’ll say it again, I only accidentally connected while debugging the comms device. I mean no harm.\n If I’ve disturbed you, I can switch frequencies immediately. -->
+  <SR_StoryNode_Stage1_AAA.choices.0.choiceText>重复一次，我只是通讯设备调试时意外接入，没有恶意。\n 如果打扰了，我可以立即切换频段。</SR_StoryNode_Stage1_AAA.choices.0.choiceText>
+  <!-- EN: “Huh?” (deliberately dragging the tone)\n“So quick to accuse me of being a hostile spy? Some ‘responsible agent’ you are.” -->
+  <SR_StoryNode_Stage1_AAA.choices.1.choiceText>「哈？」（故意拖长音调）\n「一口就咬定我是敌对势力的探子？这算哪门子的负责人？」</SR_StoryNode_Stage1_AAA.choices.1.choiceText>
+  <!-- EN: (Two seconds of silence on the other end)\n\n“…A malfunction?” (She gives a cold laugh) “You’d better not be a spy sent by hostile forces.”\n\n(Someone in the background reminds her of something, and the woman adds in a lower voice)\n\n“…But indeed, there is a Star Ring communication authentication code…” -->
+  <SR_StoryNode_Stage1_AAA.Text>（通讯那头沉默了两秒）\n\n「...故障？」（发出一声冷笑）「你最好不是敌对势力派来的探子。」\n\n（背景里有人在提醒什么，通讯的那边女性又补充了一句，音量低了些）\n\n「...不过确实有星环的通讯认证码...」</SR_StoryNode_Stage1_AAA.Text>
+  
+  <!-- EN: ... -->
+  <SR_StoryNode_Stage1_AAAA.choices.0.choiceText>...</SR_StoryNode_Stage1_AAAA.choices.0.choiceText>
+  <!-- EN: “……”\n\n(A thoughtful hum comes from Akasagi through the communicator, accompanied by the rhythmic tapping of a metal pen against the console)\n\n“Hmm… a system debugging accident?…” (The tapping suddenly stops)\n“Hold on, verifying authentication information…” (Rapid keyboard clatter)\n\n“Authentication code check… passed.” (Her tone still carries some confusion)\n\n“…Understood.” (Fingers tapping the console’s edge lightly)\n“Since this was a misconnection… this communication will not be recorded.” -->
+  <SR_StoryNode_Stage1_AAAA.Text>「......」\n\n（通讯器中传来赤鸮若有所思的轻哼，伴随着金属笔尖有节奏地轻敲控制台的咔嗒声）\n\n「嗯...系统调试意外？...」（敲击声突然停顿） \n「稍等，正在核实认证信息...」（键盘快速敲击声）\n\n「认证码校验...通过了呢」（语气中仍带着些许困惑）\n\n「...明白了。」（指尖轻叩控制台边缘）\n「既然是误连接的话...本次通讯将不予记录」</SR_StoryNode_Stage1_AAAA.Text>
+  
+  <!-- EN: I wonder what will happen if it happens again… well, it was an accident, wasn’t it? I can’t be sure myself~ -->
+  <SR_StoryNode_Stage1_AAAAA.choices.0.choiceText>如果还有下次会发生什么呢，毕竟这个意外是吧...我也拿不准呢~</SR_StoryNode_Stage1_AAAAA.choices.0.choiceText>
+  <!-- EN: Mhm, got it, I’ll be more careful next time. Sorry for the trouble I caused this time. -->
+  <SR_StoryNode_Stage1_AAAAA.choices.1.choiceText>唔姆，明白了，下次会注意的，这次实在是不好意思，给你们添麻烦了</SR_StoryNode_Stage1_AAAAA.choices.1.choiceText>
+  <!-- EN: (The rustling of papers being turned)\n\n“If there’s nothing else…” (a slight pause) “We’ll cut off the communication here.”\n“Remember this…”\n(Suddenly serious) “Don’t let it happen again.”\n\n(After a short silence, her tone suddenly turns cheerful)\n\n“That’s all~☆” (Her voice playfully rising)\n“If you have any trade-related inquiries, feel free to switch to channel SRC-4720~”\n“Wishing you a pleasant day~”\n(A crisp sound of a pen being gently put back in its holder is heard before the comm cuts off) -->
+  <SR_StoryNode_Stage1_AAAAA.Text>（传来纸张翻动的沙沙声） \n\n「如果没有其他事务...」（略微停顿）「这边就先行切断通讯了」\n「请记住...」\n（突然转为严肃）「下不为例」\n\n（短暂的沉默后，声线突然转为明快）\n\n「以上~☆」（尾音俏皮地上扬）\n「如有任何贸易相关问题，欢迎转接SRC-4720频道咨询~」\n「祝您今日生活愉快~」\n（通讯切断前传来笔被轻轻放回笔筒的清脆声响）</SR_StoryNode_Stage1_AAAAA.Text>
+  
+  <!-- EN: ... -->
+  <SR_StoryNode_Stage1_AAAAAA.choices.0.choiceText>...</SR_StoryNode_Stage1_AAAAAA.choices.0.choiceText>
+  <!-- EN: “Are you kidding me——?! You must’ve misclicked, right? You must have! You must have??!! This time too, right???!!! I warn you! If this happens again, I’ll come to your colony and twist off—”\n\n(The gentle female voice from before reappears in the background. Although her tone is as soft as last time, this time it carries a trace of anger… sending chills down the spine…) -->
+  <SR_StoryNode_Stage1_AAAAAA.Text>「开什么玩笑————？！你一定是手贱连错了吧，一定是吧？！一定是吧？？！！这次也是吧？？？！！！我警告你！如果还有下次，我就去你们的殖民地拧掉————」\n\n背景中再次出现那个女声，虽然语气上跟上次一样温柔，但感觉这次好像多了几分生气....让人不寒而栗...</SR_StoryNode_Stage1_AAAAAA.Text>
+  
+  <!-- EN: ... -->
+  <SR_StoryNode_Stage1_AAAAAAA.choices.0.choiceText>...</SR_StoryNode_Stage1_AAAAAAA.choices.0.choiceText>
+  <!-- EN: (Deep breath)\n\n“…Cough…” (The sound of forced breathing adjustment)\n“If… this happens again…” (Each word squeezed out between clenched teeth)\n“We will send someone… to provide you with… a warm… equipment maintenance service~☆” -->
+  <SR_StoryNode_Stage1_AAAAAAA.Text>（深呼吸）\n\n「...咳...」（强行调整呼吸的声音）\n「如果...下次再发生这种情况...」（每个词都像从牙缝里挤出来\n「我们会派专人...为您提供...温馨的...设备维护服务哦～☆」\n</SR_StoryNode_Stage1_AAAAAAA.Text>
+  
+  <!-- EN: Hmph— this person is really something. -->
+  <SR_StoryNode_Stage1_AAAAAAAA.choices.0.choiceText>哼——，这人真有意思</SR_StoryNode_Stage1_AAAAAAAA.choices.0.choiceText>
+  <!-- EN: (A muffled thump of a fist hitting a cushion comes through the comms)\n\n“Very… sorry…” (Suddenly switching to a sweet professional tone)\n“At the moment we are busy…\nFor trade inquiries, please proceed to channel SRC-4720… Have a nice day~”\n\n(Finally, the sound of the comm console being slammed shut violently)\n“GOOD! BYE! TO! YOU——!!!”\n\n(It seems the other side has cut the communication abruptly) -->
+  <SR_StoryNode_Stage1_AAAAAAAA.Text>（通讯器那边传来拳头砸在软垫上的闷响）\n\n「非常...抱歉...」（突然切换成甜美的营业声线）\n「现在业务繁忙...」\n「贸易咨询请前往SRC-4720频道...祝您愉快～」\n\n（最后传来通讯台被猛地扣上的巨响）\n「再！见！了！您！呐——！！！」\n\n（对方好像粗暴的切断了通讯）</SR_StoryNode_Stage1_AAAAAAAA.Text>
+  
+  <!-- EN: I wonder what will happen if it happens again… well, it was an accident, wasn’t it? I can’t be sure myself~ -->
+  <SR_StoryNode_Stage1_AAAAB.choices.0.choiceText>如果还有下次会发生什么呢，毕竟这个意外是吧...我也拿不准呢~</SR_StoryNode_Stage1_AAAAB.choices.0.choiceText>
+  <!-- EN: Mhm, got it, I’ll be more careful next time. Sorry for the trouble I caused this time. -->
+  <SR_StoryNode_Stage1_AAAAB.choices.1.choiceText>唔姆，明白了，下次会注意的，这次实在是不好意思，给你们添麻烦了</SR_StoryNode_Stage1_AAAAB.choices.1.choiceText>
+  <!-- EN: (A moment of oppressive silence)\n\n“Dear customer, hello~” (Her voice suddenly shifts to an exaggeratedly sweet tone)\n“For trade inquiries, please head over to channel SRC-4720~”\n\n(Rapid typing sounds)\n“Authentication code check… completed…” (Her voice gradually lowering)\n“This communication… will not be recorded… don’t let it happen again~”\n\n(Suddenly urgent) “Now immediately—”\n(Forcefully softens) “Wishing you… a smooth day…” -->
+  <SR_StoryNode_Stage1_AAAAB.Text>（一段压抑的沉默）\n\n「亲爱的客户您好～」（声线突然跳跃成夸张的甜美）\n「贸易业务请移步SRC-4720频道咨询哦～」\n\n（键盘快速敲击声）\n「认证码验证...已完成...」（逐渐低沉的声音）\n「本次通讯...不做记录...下不为例哦～」\n\n（突然急促）「现在立刻——」\n（强行转为柔和）「祝您...工作顺利...」</SR_StoryNode_Stage1_AAAAB.Text>
+  
+  <!-- EN: ... -->
+  <SR_StoryNode_Stage1_AAAB.choices.0.choiceText>...</SR_StoryNode_Stage1_AAAB.choices.0.choiceText>
+  <!-- EN: “Haa—?” (A loud slam against the console)\n“I already told you this is a PMC-controlled encrypted channel!”\n“Ordinary people can’t enter unless they’re on the whitelist.”\n“But you’re not on the list, so if you didn’t hack it, how did you connect?! And you still—”\n\n(A gentle playful female voice suddenly cuts in from the background, like a reminder)\n\n“…Fine.” (Three slow knocks of her knuckles on the console)\n“Since this was… a communication misconnection…” (Each word dripping with suppressed anger)\n“Disconnect immediately…” -->
+  <SR_StoryNode_Stage1_AAAB.Text>「哈——？」（控制台被重重敲击的声响）\n「刚刚已经说了这是PMC管制的加密频道！」\n「除了白名单的人，一般人进不来的」\n「但是名单上没有你，如果你没破解是怎么连接的？！居然还————」\n\n（背景中突然插入一个温柔俏皮的女声，像是在提醒什么）\n\n「......好。」（指节在控制台上缓慢敲击三下）\n「既然是...通讯误连...」（每个词都渗出隐忍的怒意）\n「请立刻断开连接...」</SR_StoryNode_Stage1_AAAB.Text>
+  
+</LanguageData>

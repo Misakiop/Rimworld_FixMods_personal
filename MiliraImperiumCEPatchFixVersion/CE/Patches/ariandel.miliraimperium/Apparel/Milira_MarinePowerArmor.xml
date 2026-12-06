@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira Faction: Milira Imperium</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_MarinePowerArmor"]/statBases</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_MarinePowerArmor"]</xpath>
+            <value>
+              <statBases />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_MarinePowerArmor"]/statBases</xpath>
+          <value>
+            <statBases Inherit="False">
+              <MaxHitPoints>1200</MaxHitPoints>
+              <Flammability>0</Flammability>
+              <DeteriorationRate>1</DeteriorationRate>
+              <Beauty>1</Beauty>
+              <Mass>1.2</Mass>
+              <EquipDelay>1.6</EquipDelay>
+              <Bulk>1.5</Bulk>
+              <WornBulk>1</WornBulk>
+              <WorkToMake>48000</WorkToMake>
+              <ArmorRating_Sharp>28</ArmorRating_Sharp>
+              <ArmorRating_Blunt>60</ArmorRating_Blunt>
+              <ArmorRating_Heat>0.95</ArmorRating_Heat>
+              <StuffEffectMultiplierArmor>8</StuffEffectMultiplierArmor>
+              <StuffEffectMultiplierInsulation_Cold>0.65</StuffEffectMultiplierInsulation_Cold>
+              <StuffEffectMultiplierInsulation_Heat>0.5</StuffEffectMultiplierInsulation_Heat>
+              <Insulation_Cold>50</Insulation_Cold>
+              <Insulation_Heat>40</Insulation_Heat>
+            </statBases>
+          </value>
+        </li>
+        <li Class="PatchOperationAddModExtension">
+          <xpath>Defs/ThingDef[defName="Milira_MarinePowerArmor"]</xpath>
+          <value>
+            <li Class="CombatExtended.PartialArmorExt">
+              <stats />
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_MarinePowerArmor"]/equippedStatOffsets</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_MarinePowerArmor"]</xpath>
+            <value>
+              <equippedStatOffsets />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_MarinePowerArmor"]/equippedStatOffsets</xpath>
+          <value>
+            <equippedStatOffsets Inherit="False">
+              <CarryingCapacity>50</CarryingCapacity>
+              <Ancot_WeaponMaxChargeFactor>0.25</Ancot_WeaponMaxChargeFactor>
+              <Ancot_WeaponChargeTickFactor>-0.2</Ancot_WeaponChargeTickFactor>
+              <MeleeDodgeChance>12</MeleeDodgeChance>
+              <MoveSpeed>0.6</MoveSpeed>
+              <IncomingDamageFactor>-0.2</IncomingDamageFactor>
+              <PainShockThreshold>0.4</PainShockThreshold>
+              <ToxicResistance>1</ToxicResistance>
+              <StaggerDurationFactor>-0.9</StaggerDurationFactor>
+            </equippedStatOffsets>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_MarinePowerArmor"]/apparel</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_MarinePowerArmor"]</xpath>
+            <value>
+              <apparel />
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

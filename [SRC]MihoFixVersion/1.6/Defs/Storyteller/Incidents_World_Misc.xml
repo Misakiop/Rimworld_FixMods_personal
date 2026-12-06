@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <IncidentDef>
+    <defName>SR_AbruptMeteorologicalVariation</defName>
+    <label>aftershock: abrupt meteorological variation</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>World</li>
+    </targetTags>
+    <workerClass>IncidentWorker_MakeGameCondition</workerClass>
+    <gameCondition>SR_AbruptMeteorologicalVariation</gameCondition>
+    <letterLabel>aftershock: abrupt meteorological variation</letterLabel>
+    <letterDef>NegativeEvent</letterDef>
+    <baseChance>0.0</baseChance>
+    <minRefireDays>30</minRefireDays>
+    <durationDays>1.5~3.5</durationDays>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>SR_PromoCodeInBook</defName>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>SRM.IncidentWorker_PromoCodeInBook</workerClass>
+    <letterDef>PositiveEvent</letterDef>
+    <baseChance>0.0</baseChance>
+  </IncidentDef>
+
+  <!-- <IncidentDef>
+    <defName>SR_GiveStamp</defName>
+    <label>get stamp</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>World</li>
+    </targetTags>
+    <workerClass>SRM.IncidentWorker_GiveStamp</workerClass>
+    <letterLabel>get stamp</letterLabel>
+    <letterText>someone has noticed some stamp around: {0} stamp(s)</letterText>
+    <letterDef>PositiveEvent</letterDef>
+    <baseChance>0.0</baseChance>
+    <minRefireDays>10</minRefireDays>
+  </IncidentDef> -->
+
+  <!-- <IncidentDef>
+    <defName>SR_DefendTogether</defName>
+    <label>gain victory from a relentless raid</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>World</li>
+    </targetTags>
+    <workerClass>SRM.IncidentWorker_AllianceWillIncrease</workerClass>
+    <letterLabel>gain victory from a relentless raid</letterLabel>
+    <letterDef>PositiveEvent</letterDef>
+    <baseChance>0.0</baseChance>
+  </IncidentDef> -->
+
+  <!-- <SRM.IncidentDefSR>
+    <defName>SR_MultiInc_Stamp_temperature</defName>
+    <label>Incident?</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>World</li>
+    </targetTags>
+    <workerClass>SRM.IncidentWorker_MakeMultiIncident</workerClass>
+    <letterLabel>Incident?</letterLabel>
+    <letterText>Everyone in your colony feels that something is happening.</letterText>
+    <letterDef>NeutralEvent</letterDef>
+    <baseChance>0.0</baseChance>
+    <minRefireDays>20</minRefireDays>
+    <incidents>
+      <SR_GiveStamp>1.0</SR_GiveStamp>
+      <SR_AbruptMeteorologicalVariation>5.0</SR_AbruptMeteorologicalVariation>
+    </incidents>
+    <forced>true</forced>
+    <retryDurationTicks>600000</retryDurationTicks>
+  </SRM.IncidentDefSR> -->
+</Defs>

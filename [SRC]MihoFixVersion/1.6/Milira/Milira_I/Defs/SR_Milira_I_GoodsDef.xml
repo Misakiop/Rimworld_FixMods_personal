@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+    <!--联动内容-->
+    <!--junior-->
+    <!--Intermediate-->
+    <!--Advanced-->
+    <SRM.SRGoodsDef>
+        <defName>SRGoods_Milira_Solarshieldbelt</defName>
+        <goodsThingDef>Milira_Solarshieldbelt</goodsThingDef>
+        <purchaseLimit>1</purchaseLimit>
+        <licenseLevel>SR_Advanced</licenseLevel>
+    </SRM.SRGoodsDef>
+    <SRM.SRGoodsDef>
+        <defName>SRGoods_Milira_DarkMatter</defName>
+        <goodsThingDef>Milira_DarkMatter</goodsThingDef>
+        <purchaseLimit>500</purchaseLimit>
+        <licenseLevel>SR_Advanced</licenseLevel>
+    </SRM.SRGoodsDef>
+    <SRM.SRGoodsDef>
+        <defName>SRGoods_Milira_eartag</defName>
+        <goodsThingDef>Milira_eartag</goodsThingDef>
+        <purchaseLimit>1</purchaseLimit>
+        <licenseLevel>SR_Advanced</licenseLevel>
+        <priceFactor>1.2</priceFactor>
+    </SRM.SRGoodsDef>
+    <SRM.SRGoodsDef>
+        <defName>SRGoods_Milira_Neutronium</defName>
+        <goodsThingDef>Milira_Neutronium</goodsThingDef>
+        <purchaseLimit>500</purchaseLimit>
+        <licenseLevel>SR_Advanced</licenseLevel>
+        <priceFactor>1.2</priceFactor>
+    </SRM.SRGoodsDef>
+    <SRM.SRGoodsDef>
+        <defName>SRGoods_Milira_NeutroniumFabric</defName>
+        <goodsThingDef>Milira_NeutroniumFabric</goodsThingDef>
+        <purchaseLimit>500</purchaseLimit>
+        <licenseLevel>SR_Advanced</licenseLevel>
+        <priceFactor>1.2</priceFactor>
+    </SRM.SRGoodsDef>
+</Defs>

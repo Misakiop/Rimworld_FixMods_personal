@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: There is no preparation requirement -->
+  <SR_NoOperateNeeded>无整备需求</SR_NoOperateNeeded>
+    <!-- EN: There are no available upgrade accessories in the map -->
+  <SR_NoSuchUpgradeNow>地图内无可用升级配件</SR_NoSuchUpgradeNow>
+    <!-- EN: How on earth can you even observe this without a maintenance rack??? -->
+  <SR_NoBuilding_MechContainer>不是，你没有整备架怎么看到这个的？？？</SR_NoBuilding_MechContainer>
+</LanguageData>

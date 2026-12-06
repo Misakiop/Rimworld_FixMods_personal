@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <PawnKindDef ParentName="SR_CorpCivBase">
+    <defName>SR_Corp_Professor_Misson</defName>
+    <label>miho professor</label>
+    <minGenerationAge>100</minGenerationAge>
+    <backstoryFiltersOverride>
+      <li>
+        <categories>
+          <li>SR_Urban</li>
+          <li>MihoUrban</li>
+        </categories>
+      </li>
+    </backstoryFiltersOverride>
+    <disallowedTraits>
+      <li>SlowLearner</li>
+    </disallowedTraits>
+    <skills>
+      <li>
+        <skill>Intellectual</skill>
+        <range>20</range>
+      </li>
+    </skills>
+    <apparelRequired>
+      <li>SR_Apparel_OnSkinResearcher</li>
+      <li>SR_Apparel_ResearcherCoat</li>
+    </apparelRequired>
+    <weaponMoney>
+      <min>20000</min>
+      <max>20000</max>
+    </weaponMoney>
+    <weaponTags>
+      <li>SR_Pistol</li>
+    </weaponTags>
+    <xenotypeSet>
+      <xenotypeChances Inherit="false">
+        <Xeno_CelestialMiho_Arctic MayRequire="Ludeon.RimWorld.Biotech">1</Xeno_CelestialMiho_Arctic>
+      </xenotypeChances>
+    </xenotypeSet>
+    <modExtensions>
+      <li Class="SRM.PawnKindPsychicDef">
+        <level>6</level>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+</Defs>

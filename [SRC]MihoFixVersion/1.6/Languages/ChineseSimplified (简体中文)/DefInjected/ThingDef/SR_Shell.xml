@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: coat -->
+  <SR_Apparel_Coat.label>星环射手夹克</SR_Apparel_Coat.label>
+  <!-- EN: A coat designed for the mihos in hot regions. It is equipped with a built-in pipeline system that can dissipate heat efficiently. The loose clothing can appropriately cover the wearer's body, and the specially made fabric can also be waterproof to a certain extent. -->
+  <SR_Apparel_Coat.description>为星环公司的干员设计的宽大夹克，防风防水，穿起来相当舒适。</SR_Apparel_Coat.description>
+  
+  <!-- EN: miho exoskeleton framework -->
+  <SR_Apparel_ExoFrameWork.label>星环辅助外骨骼</SR_Apparel_ExoFrameWork.label>
+  <!-- EN: The exoskeletons for work distributed by Star Ring Company to its logistics staff are designed to reduce the probability of employees getting injured during work and enhance work efficiency. -->
+  <SR_Apparel_ExoFrameWork.description>星环公司配发给后勤员工的工作用外骨骼，用来降低员工在工作时受伤的概率并提高工作效率。</SR_Apparel_ExoFrameWork.description>
+  
+  <!-- EN: sorcerer coat -->
+  <SR_Apparel_MiddleCoat_Sorcerer.label>星环术士斗篷</SR_Apparel_MiddleCoat_Sorcerer.label>
+  <!-- EN: A semi-transparent standard sorcerer cloak mixed with secret spirit powder, waterproof and heat-insulating. The reticular fiber structure on the fabric effectively increases the contact area between the nano-machines and the practitioner's awakening nerve, enabling efficient recovery of neural heat. -->
+  <SR_Apparel_MiddleCoat_Sorcerer.description>混合了秘灵粉末的半透明制式术士斗篷，防水保温。面料上的网状纤维结构很好地增大了秘灵粉末与施术者启灵神经的接触面积，能够高效的散发心灵熵。</SR_Apparel_MiddleCoat_Sorcerer.description>
+  
+  <!-- EN: researcher coat -->
+  <SR_Apparel_ResearcherCoat.label>星环助理外套</SR_Apparel_ResearcherCoat.label>
+  <!-- EN: The coats worn by the staff at the research institute on Plyusade are very loose and comfortable. -->
+  <SR_Apparel_ResearcherCoat.description>普利萨德上的研究所的职员所穿的外套，十分宽大舒适。</SR_Apparel_ResearcherCoat.description>
+  
+  <!-- EN: outdoor jacket -->
+  <SR_Apparel_ShellJacket.label>星环冲锋衣夹克</SR_Apparel_ShellJacket.label>
+  <!-- EN: The outdoor jacket made of advanced fabric is cold-proof and waterproof. There is also a hat that can be adjusted in size, which is very comfortable to wear. There are also large pockets on the side, which can hold a lot of things. -->
+  <SR_Apparel_ShellJacket.description>采用了先进面料的户外夹克，防寒防水，还有一个可以调节大小的帽子，穿起来相当舒适。侧面也有很大的口袋，可以装很多东西。</SR_Apparel_ShellJacket.description>
+  
+  <!-- EN: rain season jacket -->
+  <SR_Apparel_ShellRainCoat.label>星环雨季夹克</SR_Apparel_ShellRainCoat.label>
+  <!-- EN: The wide jacket designed for the agents of SR is windproof and waterproof, and quite comfortable to wear. -->
+  <SR_Apparel_ShellRainCoat.description>为多雨地区的美狐族设计的防水雨衣夹克，有个大口袋来装很多零食，还有一个为有耳朵的美狐设计的宽大帽子。</SR_Apparel_ShellRainCoat.description>
+  
+  <!-- EN: wind coat -->
+  <SR_Apparel_ShellWindCoat.label>星环防尘风衣</SR_Apparel_ShellWindCoat.label>
+  <!-- EN: A waterproof raincoat jacket designed for foxes in rainy areas, with a large pocket to hold a lot of snacks and a wide hat designed for mihos with ears. -->
+  <SR_Apparel_ShellWindCoat.description>为炎热地区的美狐族设计的大衣。装备了一套内置的管路系统，能够高效地散热，宽大的衣物能够适当地遮挡穿戴者的身体，特制的面料还能一定程度防水。</SR_Apparel_ShellWindCoat.description>
+  
+</LanguageData>

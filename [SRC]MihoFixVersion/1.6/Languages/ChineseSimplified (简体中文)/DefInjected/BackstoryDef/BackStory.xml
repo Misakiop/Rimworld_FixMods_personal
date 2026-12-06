@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Raider Squad is SRC's top-tier shadow unit, specializing in high-risk classified operations. The 22 year-old [PAWN_nameDef], the youngest commander in history, leads an elite 8-member team in executing high-threat eliminations, intelligence lockdowns, and other black ops. Her sister serves as deputy, providing tactical counterbalance—their coordination is flawless.\n\nThe squad adheres to SRC's principle of "no unprovoked aggression," yet [PAWN_nameDef] relentlessly pursues vengeance for her parents' murder. SRC tacitly allows this personal vendetta, and her sister gives full support—family is their last unbreakable line. This "black glove" unit operates in the shadows, yet strictly follows its final code. -->
+  <SR_Adult_PawnSpecial.description>Raider小队是XX PMC公司的精锐小队，专精高风险机密任务。22岁的赤鸮作为史上最年轻指挥官，带领8人精英团队执行高危清除、情报封锁等黑色行动。其姐担任副官，负责战术制衡，二人配合天衣无缝。\n赤鸮始终在追查父母血仇，而其母公司默许这一私怨，姐姐更倾力相助——家人是她们仅存的底线。这支"黑手套"部队游走于灰色地带，却恪守着最后的准则。</SR_Adult_PawnSpecial.description>
+  <!-- EN: S.R.C RAIDER member -->
+  <SR_Adult_PawnSpecial.title>Raider小队队员</SR_Adult_PawnSpecial.title>
+  <!-- EN: RAIDER member -->
+  <SR_Adult_PawnSpecial.titleShort>Raider小队队员</SR_Adult_PawnSpecial.titleShort>
+  
+  <!-- EN: [PAWN_nameDef]'s parents were once legends in the underground black market, controlling the most perilous illicit trades. To give their daughter an untainted childhood, they resolved to retire after one final deal.\n\nYet, when [PAWN_nameDef] turned eight, a former client resurfaced—he kidnapped her, forcing her parents back into the underworld. In their final stand, they traded their lives for her freedom.What remained was an avenger devoured by vengeance, condemned to writhe in darkness until the blood debt was repaid. -->
+  <SR_Child_PawnSpecial.description>赤鸮的父母曾是地下黑市中的传奇，掌控着最危险的黑色贸易。 为了给女儿干净的童年，他们决定完成最后一单后隐退。\n然而，当赤鸮8岁时，一位旧主顾找上门来——他绑架了她，逼迫父母重出江湖。在最后的对决中，父母以生命为代价换回了她的自由。\n那一天，天真无邪的赤鸮彻底死去。活下来的，是一个被仇恨吞噬的复仇者，注定在黑暗中挣扎，直到血债血偿。</SR_Child_PawnSpecial.description>
+  <!-- EN: miho black market bloodline -->
+  <SR_Child_PawnSpecial.title>黑市血脉</SR_Child_PawnSpecial.title>
+  <!-- EN: black market bloodline -->
+  <SR_Child_PawnSpecial.titleShort>黑市血脉</SR_Child_PawnSpecial.titleShort>
+  
+</LanguageData>

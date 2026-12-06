@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ThingCategoryDef>
+		<defName>Ammo40x53mmGrenades</defName>
+		<label>40x53mm Grenade</label>
+		<parent>AmmoGrenades</parent>
+		<iconPath>UI/Icons/ThingCategories/CaliberGrenade</iconPath>
+	</ThingCategoryDef>
+
+	<!-- ==================== AmmoSet ========================== -->
+
+	<CombatExtended.AmmoSetDef>
+		<defName>AmmoSet_40x53mmGrenade_SRC</defName>
+		<label>40x53mm Grenades</label>
+		<ammoTypes>
+			<Ammo_40x53mmGrenade_HE>Bullet_40x53mmGrenade_HE</Ammo_40x53mmGrenade_HE>
+			<Ammo_40x53mmGrenade_HE_TFuzed>Bullet_40x53mmGrenade_HE_TFuzed</Ammo_40x53mmGrenade_HE_TFuzed>
+			<Ammo_40x53mmGrenade_HEDP>Bullet_40x53mmGrenade_HEDP</Ammo_40x53mmGrenade_HEDP>
+			<Ammo_40x53mmGrenade_EMP>Bullet_40x53mmGrenade_EMP</Ammo_40x53mmGrenade_EMP>
+			<Ammo_40x53mmGrenade_Smoke>Bullet_40x53mmGrenade_Smoke</Ammo_40x53mmGrenade_Smoke>
+            <Ammo_40x53mmGrenade_HeatDust>Bullet_40x53mmGrenade_HeatDust</Ammo_40x53mmGrenade_HeatDust>
+		</ammoTypes>
+		<similarTo>AmmoSet_LauncherGrenade</similarTo>
+	</CombatExtended.AmmoSetDef>
+
+	<!-- ==================== Ammo ========================== -->
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="40x53mmGrenadeBase">
+		<defName>Ammo_40x53mmGrenade_HeatDust</defName>
+		<label>40x53mm grenade (HeatDust)</label>
+		<graphicData>
+			<texPath>Things/Ammo/GrenadeLauncher/SMK</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>2.35</MarketValue>
+		</statBases>
+		<ammoClass>HeatDust</ammoClass>
+		<generateAllowChance>0</generateAllowChance>
+		<detonateProjectile>Bullet_40x53mmGrenade_HeatDust</detonateProjectile>
+	</ThingDef>
+
+    <CombatExtended.AmmoCategoryDef>
+        <defName>HeatDust</defName>
+        <label>蚀燃纳米机械尘雾</label>
+        <labelShort>蚀燃尘</labelShort>
+        <description>高度定向化编程的纳米机械，被编辑为失控状态，在激活后能形成聚能簇来释放大量能量。这种纳米机械形成的尘雾云足以点燃有机物并削弱区域内的金属强度。好在这样的破坏性行为也会摧毁这些纳米机械本身。</description>
+    </CombatExtended.AmmoCategoryDef>
+
+	<!-- ================== Projectiles ================== -->
+
+	<ThingDef ParentName="Base40x53mmGrenadeBullet">
+		<defName>Bullet_40x53mmGrenade_HeatDust</defName>
+		<label>40x53mm grenade (HeatDust)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>Smoke</damageDef>
+			<explosionRadius>7</explosionRadius>
+			<suppressionFactor>0.0</suppressionFactor>
+			<dangerFactor>0.0</dangerFactor>
+			<preExplosionSpawnThingDef>SR_HeatGas</preExplosionSpawnThingDef>
+			<preExplosionSpawnChance>1</preExplosionSpawnChance>
+		</projectile>
+	</ThingDef>
+
+	<!-- ==================== Recipes ========================== -->
+
+	<RecipeDef ParentName="LauncherAmmoRecipeBase">
+		<defName>MakeAmmo_40x53mmGrenade_HeatDust</defName>
+		<label>make 40x53mm HeatDust grenades x100</label>
+		<description>Craft 100 40x53mm HeatDust grenades.</description>
+		<jobString>Making 40x53mm HeatDust grenades.</jobString>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>76</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Prometheum</li>
+					</thingDefs>
+				</filter>
+				<count>3</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Steel</li>
+				<li>Prometheum</li>
+				<li>SR_RefinedNanoDust</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_40x53mmGrenade_HeatDust>100</Ammo_40x53mmGrenade_HeatDust>
+		</products>
+		<workAmount>10000</workAmount>
+	</RecipeDef>
+
+</Defs>

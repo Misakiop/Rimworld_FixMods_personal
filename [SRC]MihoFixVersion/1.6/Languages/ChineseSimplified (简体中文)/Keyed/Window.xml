@@ -1,0 +1,228 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Junior -->
+  <SR_Junior>一级货物</SR_Junior>
+    <!-- EN: Intermediate -->
+  <SR_Intermediate>二级货物</SR_Intermediate>
+    <!-- EN: Advanced -->
+  <SR_Advanced>三级货物</SR_Advanced>
+
+    <!-- EN: Contact Star Ring -->
+  <SR_OpenDialog>联系星环公司</SR_OpenDialog>
+    <!-- EN: Goods of this period -->
+  <SR_GoodsListLabel>本期货物</SR_GoodsListLabel>
+    <!-- EN: My cart -->
+  <SR_ShoppingCartLabel>购物车</SR_ShoppingCartLabel>
+    <!-- EN: Buy now! -->
+  <SR_Purchase>买买买，就现在</SR_Purchase>
+    <!-- EN: Purchase? -->
+  <SR_CartNull>还啥都没看呢</SR_CartNull>
+    <!-- EN: The trade quota required for the next freight class: ${0} -->
+  <SR_NextLevel>下一货运等级还需的贸易额度：{0} 银</SR_NextLevel>
+    <!-- EN: The maximum trade quota has been reached -->
+  <SR_MaxLevel>已到达最大货运等级</SR_MaxLevel>
+
+    <!-- EN: usual channel -->
+  <SR_GoodListNormal>普通渠道</SR_GoodListNormal>
+    <!-- EN: spaecial channel -->
+  <SR_GoodListSpecial>专供渠道</SR_GoodListSpecial>
+
+    <!-- EN: Goods in transportation -->
+  <SR_LogisticsLabel>运输中的货物</SR_LogisticsLabel>
+
+    <!-- EN: The purchase amount of {0} has reached the limit -->
+  <SR_ReachMaxPurchaseLimit>{0}的购买数量到达限制</SR_ReachMaxPurchaseLimit>
+    <!-- EN: {0} left -->
+  <SR_GoodsLeftCount>剩余：{0}可购</SR_GoodsLeftCount>
+    <!-- EN: arrive in {0} day(s) -->
+  <SR_ArriveTime>预计将在 {0} 到达</SR_ArriveTime>
+    <!-- EN: Total cost: ${0} -->
+  <SR_TotalCost>总共需支付：{0} 白银</SR_TotalCost>
+    <!-- EN: Value of basic goods: ${0} -->
+  <SR_BasicGoodsValue>基础货物价值：{0} 白银</SR_BasicGoodsValue>
+    <!-- EN: Transportation cost: ${0}. Among them: The basic transportation cost is ${1} -->
+  <SR_Freight>运输费用{0}白银。其中：基础运输费用为{1}白银</SR_Freight>
+    <!-- EN: , additional freight cost ${0} .\n\nThis is because your cargo is overweight or over the limit. Each drop pod has a fixed mass capacity of {1} KG, and in our service each pod (or partial pod) costs ${2}. Additionally, for items that are light but bulky, we charge an extra {4} for every 100 units (rounded up) once the quantity exceeds {3} units.\n\nThe pod-based and volume-based freight calculations are independent; however, you will be charged whichever yields the higher extra fee.\n\nCurrently, in your shopping cart:\nTotal cargo mass is {5} KG, total units {6}. -->
+  <SR_FreightAddition>、额外运输费用{0}白银。\n\n这是因为你的货物存在超重或者超量的情况。每个空投舱能够容纳的质量是有限的，这个量为{1}KG，我们提供的服务中，每个空投舱（不足一个的按一个计算）收费为{2}白银。此外，对于质量小但是体积大的货物，我们会在{3}单位以后对每百单位（向上取整）额外收取{4}的费用。\n\n使用空投舱数量和体积的运费计算相互独立，但是两者会取更高者作为你的额外费用收取。\n\n当前，你的购物车中：\n货物的总质量为{5}KG,总单位为{6}件。</SR_FreightAddition>
+    <!-- EN: An additional discount of {1}% is offered for the race of your contact {0} -->
+  <SR_NegotiatorOffset>您的联络人{0}的种族额外提供的折扣优惠{1}%</SR_NegotiatorOffset>
+    <!-- EN: Colony silver: {0} -->
+  <SR_SilverAroundBeacon>殖民地可用白银：{0}</SR_SilverAroundBeacon>
+    <!-- EN: The current total trade volume with Star Ring: {0} silver -->
+  <SR_GrandTotal>当前与星环公司的贸易总额：{0}白银</SR_GrandTotal>
+    <!-- EN: Based on the total trade volume of the current year (including only the value of basic goods and the expense of using the services provided by Star Ring, excluding other charges such as freight), the goods list provided by Star Ring will show goods of different grades. When the total amount exceeds one quota, higher-grade goods will appear in the next list update. -->
+  <SR_GrandTotalTip>根据当年的贸易总额（仅包含基础货物价值和使用星环公司提供的服务的开销，不包含运费等其他费用），星环公司提供的货物清单会出现不同等级的货物。当总额超过一个额度时，更高级的货物会在下一次清单更新时出现。</SR_GrandTotalTip>
+    <!-- EN: Star Ring Company generally classifies goods from low to high into three categories: Junior, intermediate and advanced. Among them, when the total trade volume of the current year exceeds {0}, the goods list provided by Star Ring will include intermediate goods. When the total trade volume of the current year exceeds {1}, the goods list provided by Star Ring will include advanced goods -->
+  <SR_LevelTip>星环公司一般将货物由低级到高级分成三类：一级、二级、三级。其中，当本年的贸易总额超过{0}时，星环公司提供的货物清单会出现二级商品；当本年的贸易总额超过{1}时，星环公司提供的货物清单会出现三级商品</SR_LevelTip>
+    <!-- EN: Are you sure? -->
+  <SR_AreYouSureTip>你确定？</SR_AreYouSureTip>
+    <!-- EN: Clear all -->
+  <SR_ClearCart>清空购物车</SR_ClearCart>
+    <!-- EN: Return stamp(s): {0} -->
+  <SR_StampCountExpected>可获得印花：{0}</SR_StampCountExpected>
+    <!-- EN: Available stamp(s): {0} -->
+  <SR_StampCountNow>已有的印花：{0}</SR_StampCountNow>
+
+    <!-- EN: You can spend a stamp to refresh the store items immediately. Manually refreshed items do not affect the automatic refresh of each item. You have {0} stamp(s) currently. -->
+  <SR_Refresh>你可以花费一点印花来立即刷新商店商品，手动刷新的商品不影响每象的自动刷新。\n\n目前你拥有的印花数为{0}。</SR_Refresh>
+
+    <!-- EN: The stamp is a kind of certificate given quantitatively based on the single trade amount in transactions with Star Ring. Stamp is only an access measure for users to order services from Star Ring. -->
+  <SR_StampDesc>印花是一种与星环公司交易中，根据单次贸易额度定量给予的凭证。印花仅为用户订购星环公司服务的准入手段。</SR_StampDesc>
+    <!-- EN: The stamp conversion rate is 1 point per ${0} commodity value trade volume (excluding basic freight and bulk cargo freight). It is impossible to smooth out the trade differences between multiple trades to obtain additional stamps. The stamp will be cleared every 120 days (i.e., two years in the RimWorld) after the initial contact is established. Please redeem it in time. Please note that the stamps obtained from each trade will be issued after the goods of that trade arrive at the destination. -->
+  <SR_StampTransDesc>印花转化率为每{0}白银商品价值贸易额（不包含基础运费及大宗货物运费）转化为1点印花。多次贸易之间无法抹平贸易差值获得额外的印花。印花将在初次建立联系后为计时起点，每隔120日（即边缘世界的两年）清空，请及时使用兑换。请注意，每次贸易所得的印花将在该次贸易的货物抵达目的地后发放。</SR_StampTransDesc>
+    <!-- EN: Currently, the number of stamps you have recorded in the system is: {0} -->
+  <SR_CurrentStamp>目前为止，您在系统中有记录的印花数为：{0}</SR_CurrentStamp>
+
+    <!-- EN: Order {0} -->
+  <SR_OrderNum>订单{0}</SR_OrderNum>
+    <!-- EN: Order placement time: -->
+  <SR_OrderPlacedTime>订单下达时间：</SR_OrderPlacedTime>
+    <!-- EN: {0} -->
+  <SR_OrderArrivedTime>将于{0}抵达</SR_OrderArrivedTime>
+    <!-- EN: Goods list: -->
+  <SR_GoodsOrderLabel>货物清单：</SR_GoodsOrderLabel>
+
+    <!-- EN: Star Ring Recovery Ship -->
+  <SR_RecycleShipName>星环回收舰</SR_RecycleShipName>
+
+    <!-- EN: recycle ship -->
+  <SR_CallRecycleShipLabel>呼叫回收舰</SR_CallRecycleShipLabel>
+    <!-- EN: Call the recycling ship and you can choose to consume $1,000 or 1 stamp. The recycling ship will recycle items that the colony doesn't need at a low price. -->
+  <SR_CallRecycleShipDesc>呼叫回收舰，可以选择消耗1000白银或者1点印花。\n\n回收舰会低价回收殖民地不需要的物件。</SR_CallRecycleShipDesc>
+
+    <!-- EN: Stamp cost: {0} -->
+  <SR_StampCost>印花消耗：{0}</SR_StampCost>
+    <!-- EN: use stamp -->
+  <SR_UseStampLabel>消耗印花</SR_UseStampLabel>
+    <!-- EN: Silver cost: {0} -->
+  <SR_SilverCost>白银消耗：{0}</SR_SilverCost>
+    <!-- EN: use silver -->
+  <SR_UseSilverLabel>消耗白银</SR_UseSilverLabel>
+    <!-- EN: Confirm -->
+  <SR_ConfirmButton>确认支援并选择目标地格</SR_ConfirmButton>
+    <!-- EN: (current map) -->
+  <SR_CurrentMap>(当前地图)</SR_CurrentMap>
+    <!-- EN: The final interpretation right belongs to Star Ring™ -->
+  <SR_TipTipTiplol>图片为形象指示，仅供参考，请以实际为准，最终解释权归星环公司™所有</SR_TipTipTiplol>
+
+    <!-- EN: free -->
+  <SR_HireFree>雇佣无消耗</SR_HireFree>
+    <!-- EN: Long-term -->
+  <SR_WageFree>长期雇佣</SR_WageFree>
+    <!-- EN: Silver: {0} -->
+  <SR_HireCostSilver>白银：{0}</SR_HireCostSilver>
+    <!-- EN: Stamp(s): {0} -->
+  <SR_HireCostStamp>印花：{0}</SR_HireCostStamp>
+    <!-- EN: Weapons: -->
+  <SR_WeaponLabel>携带的武器：</SR_WeaponLabel>
+    <!-- EN: Apparel: -->
+  <SR_ApparelLabel>携带的装备：</SR_ApparelLabel>
+    <!-- EN: Items: -->
+  <SR_InventoryLabel>携带的物品：</SR_InventoryLabel>
+    <!-- EN: total cost: -->
+  <SR_CostLabel>雇佣消耗：</SR_CostLabel>
+    <!-- EN: null -->
+  <SR_Null>无</SR_Null>
+    <!-- EN: You cannot hire this unit before the trade volume exceeds {0}! -->
+  <SR_CanNotHireDesc>你无法在贸易额超过{0}前雇佣此单位！</SR_CanNotHireDesc>
+    <!-- EN: Hourly wage: {0} -->
+  <SR_WagesLabelHour>时薪：{0}</SR_WagesLabelHour>
+    <!-- EN: Daily wage: {0} -->
+  <SR_WagesLabelDay>日薪：{0}</SR_WagesLabelDay>
+    <!-- EN: Hour(s) -->
+  <SR_HireTimeText_Hour>雇佣时数</SR_HireTimeText_Hour>
+    <!-- EN: Day(s) -->
+  <SR_HireTimeText_Day>雇佣日数</SR_HireTimeText_Day>
+    <!-- EN: Amount -->
+  <SR_HireCountText>雇佣人数</SR_HireCountText>
+    <!-- EN: Employees count limit -->
+  <SR_HireLimit>雇佣上限</SR_HireLimit>
+
+    <!-- EN: total cost: -->
+  <SR_CashRegisterLabel>应付款项：</SR_CashRegisterLabel>
+    <!-- EN: Confirm -->
+  <SR_HireConfirmButton>确认雇佣</SR_HireConfirmButton>
+    <!-- EN: Arrive in {0} hour(s) -->
+  <SR_MercenaryArriveTime>{0}时内抵达</SR_MercenaryArriveTime>
+    <!-- EN: Arrive in {0}  -->
+  <SR_UrgentTrans>加急</SR_UrgentTrans>
+    <!-- EN: If you urgently need personnel, you can choose express delivery. When choosing express service, the hiring cost of the mercenary will double (the salary will remain unchanged), but the delivery time will be halved.\n\nWhen express delivery is enabled, the arrival time will turn yellow for distinction. -->
+  <SR_UrgentTransDesc>如果您急需用人，您可以选择加急运送。\n\n当选择加急时，干员的雇佣消耗将会提升一倍（薪水将保持不变），但运送时间将变为一半。\n\n启用加急运送时，到达时间将变为黄色以作区分。</SR_UrgentTransDesc>
+    <!-- EN: You have an additional bill worth ${0} that needs to be paid. This is because you did not take good care of the staff of Star Ring during your previous employment cycle.\n\nStar Ring is only responsible for the delivery of the mercenaries. If the hired mercenaries make mistakes during the process, the sole owner needs to make compensation. -->
+  <SR_AdditionalBillDesc>您存在一笔需要支付的，价值为{0}银的附加账单。这是因为您在上一个雇佣周期中对星环公司的干员照顾不周。\n\n星环公司仅对干员的派送负责，若雇佣的干员在过程中受到差错，需要单主进行赔付。</SR_AdditionalBillDesc>
+    <!-- EN: For the injuries suffered by the mercenaries during the mission, each unbandaged wound will be calculated as an additional bill amount by multiplying the damage points by 10, and each bandaged wound will be calculated by multiplying the damage points by 5. If several members are accidentally disabled during the mission, each non-core part will contribute 300 points of credit, and each core part will contribute 700 points of credit. Each mercenary who falls during the mission (up to the departure deadline) will contribute a fixed additional bill credit of 150 points. \n\nMercenaries who die during the mission will contribute an additional 2,000 points, and those who go missing during the mission will contribute an additional 2,000 points. \n\nMercenaries who die or go missing will not be counted for injury points. \n\nIf several mercenaries are illegally imprisoned or enslaved, their points will increase by 4,000, and the cost of their next employment will double. -->
+  <SR_AdditionalBillDetail>对于干员在任务中受到的伤害，每点未包扎的伤口将根据伤害的点数乘10计算为附加账单额度，每点已包扎的伤口将根据伤害的点数将乘5计算。若干员在任务中意外残疾，每个非核心部位将贡献300点额度，每个核心部位将贡献700点额度。每个在任务中倒地的干员（截止至离开时限），将贡献150点固定额外账单额度。\n\n在任务中死亡的干员将贡献2000点额外点数，在任务中失踪的干员将额外贡献2000点点数\n\n死亡或失踪的干员不计算受伤点数\n\n若干员遭到非法囚禁或奴役，将增加4000点点数，且下次雇佣花费变为2倍。</SR_AdditionalBillDetail>
+    <!-- EN: The team of mercenaries you employed has arrived -->
+  <SR_MercenaryArrived>您雇用的干员组已到达</SR_MercenaryArrived>
+
+    <!-- EN: Active mercenary: -->
+  <SR_MercenaryOrderLabel>活跃干员：</SR_MercenaryOrderLabel>
+    <!-- EN: Mercenary in transit: -->
+  <SR_MercenaryArrivingLabel>正在输送的干员：</SR_MercenaryArrivingLabel>
+    <!-- EN: Leaving: {0} -->
+  <SR_MercenaryLeaveLabel>离开于：{0}</SR_MercenaryLeaveLabel>
+    <!-- EN: Long-term hired mercenaries can be manually dismissed. -->
+  <SR_MercenaryNoLeaveLabel>长期雇佣干员，可手动遣散。</SR_MercenaryNoLeaveLabel>
+    <!-- EN: Leaving -->
+  <SR_IsLeaving>正在离开</SR_IsLeaving>
+    <!-- EN: Confirm -->
+  <SR_ConfirmLeavingButton>确认遣散</SR_ConfirmLeavingButton>
+    <!-- EN: Dismiss -->
+  <SR_MercenaryLeaveButton>遣散</SR_MercenaryLeaveButton>
+    <!-- EN: Cancel -->
+  <SR_MercenaryLeaveCancelButton>取消</SR_MercenaryLeaveCancelButton>
+    <!-- EN: Extend -->
+  <SR_MercenaryExtend>续约</SR_MercenaryExtend>
+    <!-- EN: No Funds -->
+  <SR_MercenaryExtendNotEnoughSilver>白银不足</SR_MercenaryExtendNotEnoughSilver>
+
+    <!-- EN: No info -->
+  <SR_NoUpgrade>该机型无可用升级件</SR_NoUpgrade>
+    <!-- EN: Incompatible plugins: -->
+  <SR_Unfit>不兼容插件：</SR_Unfit>
+    <!-- EN: (Installed) -->
+  <SR_Installed>（已安装）</SR_Installed>
+    <!-- EN: Uninstallable -->
+  <SR_Uninstallable>不可拆卸</SR_Uninstallable>
+    <!-- EN: (Installing) -->
+  <SR_Installing>（正在安装）</SR_Installing>
+    <!-- EN: (Uninstalling) -->
+  <SR_Uninstalling>（正在拆卸）</SR_Uninstalling>
+
+    <!-- EN: Resign from Star Ring -->
+  <SR_Resign_FloatMenuOption>从星环辞职</SR_Resign_FloatMenuOption>
+    <!-- EN: Hello, this is the HR department of Star Ring. My employee number is H{RamdonNumber}. May I ask what I can do for you? -->
+  <SR_Resign_Text>您好，这里是星环公司的人力资源部，工号H{RamdonNumber}。请问有什么需要帮助的吗？</SR_Resign_Text>
+    <!-- EN: …… Sorry, I made a mistake in the call. -->
+  <SR_Resign_No>……抱歉打错了。</SR_Resign_No>
+    <!-- EN: I want to resign. My employee number is M{SpecificNumber}. -->
+  <SR_Resign_Yes>我想辞职。我的工号是M{SpecificNumber}。</SR_Resign_Yes>
+    <!-- EN: No reason to give up such good job -->
+  <SR_Resign_Disabled>没理由放弃这么好的工作</SR_Resign_Disabled>
+    <!-- EN: Wish you a wonderful day. -->
+  <SR_Resign_Canceled>希望您有美好的一天。</SR_Resign_Canceled>
+    <!-- EN: Received. We will notify the colony that it need pay the penalty as scheduled. Wish you a wonderful future. -->
+  <SR_Resign_Accepted>收到。我们将通知您最后执行任务的殖民地按时缴纳辞职违约金，即时辞职手续将会自动通过。祝您有一个美好的未来。</SR_Resign_Accepted>
+
+    <!-- NEW -->
+    <!-- EN: waiting for input -->
+  <SR_CodeEmpty>等待输入激活码</SR_CodeEmpty>
+    <!-- EN: promo code {0} provides effect: {1}, saving you ${2}  -->
+  <SR_PromoCodeEffect>由使用的激活码{0}提供的效果：{1}，为你节省了{2}银</SR_PromoCodeEffect>
+    <!-- EN: Estimated arrival time: {0} days, arrival time formula: base transport time + transport pod count item + cargo count item + weight penalty item.\n\nBase transport time is {1} ticks, transport pod count item is {2}X4000 ticks, cargo count item is {3}X1200 ticks, weight penalty item is {4}X800 ticks, total is {5} ticks. -->
+  <SR_ArriveTimeTip>预计到达时间：{0}日，抵达时间的公式为：基础运输时间+运输舱数量项+货物数量项+重量惩罚项。\n\n其中：基础运输时间为{1}刻，运输舱数量项为{2}X4000刻，货物数量项为{3}X1200刻，重量惩罚项为{4}X800刻,总计{5}刻。</SR_ArriveTimeTip>
+    <!-- EN: Open/Collapse Trade Data Panel -->
+  <SR_DataPanel>打开/折叠贸易数据面板</SR_DataPanel>
+    <!-- EN: Open/Collapse Promo Code Input Box -->
+  <SR_PromoCode>打开/折叠激活码输入框</SR_PromoCode>
+    <!-- EN: Waiting for promo code input -->
+  <SR_CodePlaceholder>等待输入激活码</SR_CodePlaceholder>
+    <!-- EN: No available promo codes -->
+  <SR_NoPromoCode>没有可用的激活码</SR_NoPromoCode>
+    <!-- EN: Available promo codes -->
+  <SR_NoPromoCodeSelected>有可使用的激活码</SR_NoPromoCodeSelected>
+    <!-- EN: Use promo code: -->
+  <SR_PromoCodeLabel>使用激活码：</SR_PromoCodeLabel>
+    <!-- EN: Expires in {0} -->
+  <SR_PromoCodeExpireWithin>{0}后过期</SR_PromoCodeExpireWithin>
+</LanguageData>

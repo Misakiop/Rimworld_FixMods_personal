@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingCategoryDef>
+        <defName>Ammo220mmRocket</defName>
+        <label>220mm Rocket</label>
+        <parent>AmmoRockets</parent>
+        <iconPath>UI/Icons/ThingCategories/CaliberRocket</iconPath>
+    </ThingCategoryDef>
+
+    <!-- ==================== AmmoSet ========================== -->
+
+    <CombatExtended.AmmoSetDef>
+        <defName>AmmoSet_220mmRocket_SRC</defName>
+        <label>220mm Rocket</label>
+        <ammoTypes>
+            <Ammo_220mmRocket_Incendiary>Bullet_220mmRocket_Incendiary</Ammo_220mmRocket_Incendiary>
+            <Ammo_220mmRocket_HETF>Bullet_220mmRocket_HE_TFuzed</Ammo_220mmRocket_HETF>
+        </ammoTypes>
+    </CombatExtended.AmmoSetDef>
+
+    <!-- ==================== Ammo ========================== -->
+
+    <ThingDef Class="CombatExtended.AmmoDef" Name="220mmRocketBase" ParentName="MediumAmmoBase" Abstract="True">
+        <description>An unguided rocket launcIncendiaryd from 220mm tubes and equipped with 220mm explosive warIncendiaryad.</description>
+        <statBases>
+            <MaxHitPoints>150</MaxHitPoints>
+        </statBases>
+        <tradeTags>
+            <li>CE_AutoEnableTrade</li>
+            <li>CE_AutoEnableCrafting_TableMachining</li>
+        </tradeTags>
+        <thingCategories>
+            <li>Ammo220mmRocket</li>
+        </thingCategories>
+        <stackLimit>25</stackLimit>
+        <cookOffFlashScale>25</cookOffFlashScale>
+        <cookOffSound>MortarBomb_Explode</cookOffSound>
+        <isMortarAmmo>true</isMortarAmmo>
+    </ThingDef>
+
+    <ThingDef Class="CombatExtended.AmmoDef" ParentName="50mmRocketBase">
+        <defName>Ammo_220mmRocket_Incendiary</defName>
+        <label>220mm rocket (Incendiary)</label>
+        <graphicData>
+            <texPath>Things/Items/Ammo/220Rocket/Incendiary</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+        </graphicData>
+        <statBases>
+            <MarketValue>225</MarketValue>
+            <Mass>18</Mass>
+            <Bulk>26</Bulk>
+        </statBases>
+        <ammoClass>GrenadeIncendiary</ammoClass>
+        <detonateProjectile>Bullet_220mmRocket_Incendiary</detonateProjectile>
+    </ThingDef>
+
+    <ThingDef Class="CombatExtended.AmmoDef" ParentName="50mmRocketBase">
+        <defName>Ammo_220mmRocket_HETF</defName>
+        <label>220mm rocket (HETF)</label>
+        <graphicData>
+            <texPath>Things/Items/Ammo/220Rocket/AirBurst</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+        </graphicData>
+        <statBases>
+            <MarketValue>225</MarketValue>
+            <Mass>18</Mass>
+            <Bulk>26</Bulk>
+        </statBases>
+        <ammoClass>GrenadeHETF</ammoClass>
+        <detonateProjectile>Bullet_220mmRocket_HE_TFuzed</detonateProjectile>
+    </ThingDef>
+
+    <!-- ================== Projectiles ================== -->
+
+    <ThingDef Name="Base220mmRocket" ParentName="BaseExplosiveBullet" Abstract="true">
+        <thingClass>CombatExtended.ProjectileCE_Explosive</thingClass>
+        <graphicData>
+            <texPath>Things/Projectile/IncediaryRocket</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <speed>0</speed>
+            <dropsCasings>false</dropsCasings>
+            <flyOverhead>true</flyOverhead>
+            <gravityFactor>20</gravityFactor>
+            <shellingProps>
+				<tilesPerTick>0.12</tilesPerTick>
+				<range>60</range>
+			</shellingProps>
+        </projectile>
+    </ThingDef>
+
+    <ThingDef Class="CombatExtended.AmmoDef" ParentName="Base220mmRocket">
+        <defName>Bullet_220mmRocket_Incendiary</defName>
+        <label>220mm Rocket (Incendiary)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageDef>SR_NapalmRocket</damageDef>
+            <damageAmountBase>600</damageAmountBase>
+            <preExplosionSpawnThingDef>FilthPrometheum</preExplosionSpawnThingDef>
+            <preExplosionSpawnChance>1</preExplosionSpawnChance>
+            <explosionRadius>9</explosionRadius>
+            <ai_IsIncendiary>true</ai_IsIncendiary>
+            <soundExplode>MortarIncendiary_Explode</soundExplode>
+            <shellingProps>
+				<damage>0.33</damage>
+			</shellingProps>
+        </projectile>
+    </ThingDef>
+
+    <ThingDef Class="CombatExtended.AmmoDef" ParentName="Base220mmRocket">
+        <defName>Bullet_220mmRocket_HE_TFuzed</defName>
+        <label>220mm Rocket (HE Time-Fuzed)</label>
+        <thingClass>CombatExtended.ProjectileCE_HeightFuse</thingClass>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageDef>SR_UrbanCrash</damageDef>
+            <damageAmountBase>600</damageAmountBase>
+            <armorPenetrationSharp>0</armorPenetrationSharp>
+            <armorPenetrationBlunt>0</armorPenetrationBlunt>
+            <explosionRadius>9</explosionRadius>
+            <soundExplode>MortarBomb_Explode</soundExplode>
+        </projectile>
+        <comps>
+            <li Class="CombatExtended.CompProperties_Fragments">
+                <fragments>
+                    <SRC_Fragment_Large>64</SRC_Fragment_Large>
+                    <SRC_Fragment_Small>128</SRC_Fragment_Small>
+                </fragments>
+                <fragAngleRange>-89~-10</fragAngleRange>
+            </li>
+        </comps>
+    </ThingDef>
+
+    <!-- ==================== Recipes ========================== -->
+
+    <RecipeDef ParentName="LauncherAmmoRecipeBase">
+        <defName>MakeAmmo_220mmRocket_Incendiary</defName>
+        <label>make 220mm Rocket (Incendiary) rockets x5</label>
+        <description>Craft 5 220mm Rocket (Incendiary) rockets.</description>
+        <jobString>Making 220mm Rocket (Incendiary) rockets.</jobString>
+        <workAmount>30000</workAmount>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Plasteel</li>
+                    </thingDefs>
+                </filter>
+                <count>200</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>SR_RefinedNanoDust</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Prometheum</li>
+                    </thingDefs>
+                </filter>
+                <count>30</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>Plasteel</li>
+                <li>SR_RefinedNanoDust</li>
+                <li>Prometheum</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <Ammo_220mmRocket_Incendiary>5</Ammo_220mmRocket_Incendiary>
+        </products>
+    </RecipeDef>
+
+    <RecipeDef ParentName="LauncherAmmoRecipeBase">
+        <defName>MakeAmmo_220mmRocket_HETF</defName>
+        <label>make 220mm Rocket (HETF) rockets x5</label>
+        <description>Craft 5 220mm Rocket (HETF) rockets.</description>
+        <jobString>Making 220mm Rocket (HETF) rockets.</jobString>
+        <workAmount>30000</workAmount>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Plasteel</li>
+                    </thingDefs>
+                </filter>
+                <count>230</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>SR_RefinedNanoDust</li>
+                    </thingDefs>
+                </filter>
+                <count>2</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FSX</li>
+                    </thingDefs>
+                </filter>
+                <count>50</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>Plasteel</li>
+                <li>SR_RefinedNanoDust</li>
+                <li>FSX</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <Ammo_220mmRocket_HETF>5</Ammo_220mmRocket_HETF>
+        </products>
+    </RecipeDef>
+
+</Defs>

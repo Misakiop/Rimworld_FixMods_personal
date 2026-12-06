@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Academic Trip -->
+  <SR_Student.label>学术旅行</SR_Student.label>
+  <!-- EN: The three of you had originally planned to go to other miho planets to seek better academic conditions, but you were woken up by the piercing alarm. The guards managed to cram you into the escape pod just before the ship disintegrated. It seems that the personal accident insurance you had purchased before departure came in handy. -->
+  <SR_Student.description>你们三人本打算去往其他美狐星球寻找更好的学术条件，但却在刺耳的警报声中醒来。守卫勉强在飞船四分五裂前把你们塞进了逃生舱。看来你们出发前订购的人身意外险能派上用场了。</SR_Student.description>
+  <!-- EN: The three of you had originally planned to go to other miho planets to seek better academic conditions, but you were woken up by the piercing alarm. The guards managed to cram you into the escape pod just before the ship disintegrated. It seems that the personal accident insurance you had purchased before departure came in handy. -->
+  <SR_Student.scenario.description>你们三人本打算去往其他美狐星球寻找更好的学术条件，但却在刺耳的警报声中醒来。守卫勉强在飞船四分五裂前把你们塞进了逃生舱。看来你们出发前订购的人身意外险能派上用场了。</SR_Student.scenario.description>
+  <!-- EN: Academic Trip -->
+  <SR_Student.scenario.name>学术旅行</SR_Student.scenario.name>
+  <!-- EN: You managed to send out a distress signal to the Star Ring before the spaceship crashed. Hopefully, they will fulfill the terms of the contract... -->
+  <SR_Student.scenario.parts.GameStartDialog.text>你们在飞船坠毁前成功向星环发出了求救信号，但愿它们能履行合同的约定……</SR_Student.scenario.parts.GameStartDialog.text>
+  <!-- EN: reply -->
+  <SR_Student.scenario.parts.SR_SendLetter.letterLabel>回复</SR_Student.scenario.parts.SR_SendLetter.letterLabel>
+  <!-- EN: Star Ring stated that they would provide some necessary supplies for survival and send a mercenary to assist you for a period of time. -->
+  <SR_Student.scenario.parts.SR_SendLetter.letterText>星环表示他们愿意提供一些生存所需的物资，并派遣一名雇佣兵来协助你们一段时间。</SR_Student.scenario.parts.SR_SendLetter.letterText>
+  <!-- EN: Three foxes staying in the ivory tower and one hired guard fox -->
+  <SR_Student.scenario.summary>三只呆在象牙塔里的狐和一只被雇佣的守卫狐</SR_Student.scenario.summary>
+  
+</LanguageData>

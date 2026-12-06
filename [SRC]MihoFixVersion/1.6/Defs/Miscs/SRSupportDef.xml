@@ -1,0 +1,555 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BaseBullet">
+    <defName>SR_SubProjectile_AirBurst</defName>
+    <label>Mini Bomb</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <thingClass>Projectile_Explosive</thingClass>
+    <comps>
+      <li Class="SRM.CompProperties_DestroyScatterSparks">
+        <scaleRange>2~3</scaleRange>
+        <sparkCount>5</sparkCount>
+        <minSpeed>2</minSpeed>
+        <maxSpeed>10</maxSpeed>
+      </li>
+    </comps>
+    <projectile>
+      <speed>90</speed>
+      <damageDef>SR_EXP_Heat</damageDef>
+      <damageAmountBase>50</damageAmountBase>
+      <armorPenetrationBase>0</armorPenetrationBase>
+      <stoppingPower>20</stoppingPower>
+      <explosionRadius>4.9</explosionRadius>
+      <flyOverhead>false</flyOverhead>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <screenShakeFactor>0</screenShakeFactor>
+    </projectile>
+  </ThingDef>
+  <TerrainDef>
+    <defName>SR_GlassTrailFloor</defName>
+    <label>vitrified glass floor</label>
+    <description>The ground has been vitrified by orbital beam heat. It can be removed like ordinary flooring.</description>
+    <texturePath>Terrain/Surfaces/Gravel</texturePath>
+    <color>(180,220,255)</color>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>72</renderPrecedence>
+    <drawStyleCategory>Floors</drawStyleCategory>
+    <layerable>true</layerable>
+    <fertility>0</fertility>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <affordances>
+      <li>Walkable</li>
+      <li>Light</li>
+      <li>Medium</li>
+      <li>Heavy</li>
+    </affordances>
+    <tags>
+      <li>Floor</li>
+    </tags>
+    <statBases>
+      <Beauty>1</Beauty>
+      <WorkToBuild>100</WorkToBuild>
+      <CleaningTimeFactor>0.8</CleaningTimeFactor>
+    </statBases>
+  </TerrainDef>
+  <SRM.SRSupportDef>
+    <defName>SRSupport_Accurate</defName>
+    <label>Accurate shelling</label>
+    <description>Call the battlecruisers in orbit for a total of ten rounds of high-explosive precision strikes on the target location, one per round.\n\nAfter a few seconds of locking, it will continue to hit the highest value of the locked targets, and switch to the next target after the target is destroyed.</description>
+    <silverCost>3000</silverCost>
+    <stampCost>2</stampCost>
+    <iconPath>Icons/InteractiveElements/Support/SupportHighOrbit_Accurate</iconPath>
+    <supportType>SR_OrbitStrike</supportType>
+    <targetingStrategyClass>SRM.Targeting_Enemy</targetingStrategyClass>
+    <patternStrategyClass>SRM.Pattern_AccurateTracking</patternStrategyClass>
+    <payloadStrategyClass>SRM.Payload_Shelling</payloadStrategyClass>
+    <workerClass>SRM.SupportWorker_OribitalShelling</workerClass>
+    <costThings>
+      <li>
+        <thingDef>Silver</thingDef>
+        <count>3000</count>
+      </li>
+      <li>
+        <thingDef>Gold</thingDef>
+        <count>300</count>
+      </li>
+    </costThings>
+    <modExtensions>
+      <li Class="SRM.DefModExtension_StrikeInterval">
+        <shotsPerRound>1</shotsPerRound>
+        <totalRounds>15</totalRounds>
+        <ticksBetweenShots>30</ticksBetweenShots>
+        <ticksBetweenRounds>60</ticksBetweenRounds>
+        <warmupTicks>600</warmupTicks>
+      </li>
+    </modExtensions>
+  </SRM.SRSupportDef>
+  <SRM.SRSupportDef>
+    <defName>SRSupport_AirBurst</defName>
+    <label>AirBurst shelling</label>
+    <description>Call the Battlecruiser in orbit to conduct cluster bomb strikes on the target position, three rounds per turn, for a total of five rounds.\n\nEach cluster bomb will split into fifteen sub-bombs upon detonation.</description>
+    <stampCost>6</stampCost>
+    <iconPath>Icons/InteractiveElements/Support/SupportHighOrbit_AirBurst</iconPath>
+    <supportType>SR_OrbitStrike</supportType>
+    <targetingStrategyClass>SRM.Targeting_RandomScatter</targetingStrategyClass>
+    <patternStrategyClass>SRM.Pattern_Sequential</patternStrategyClass>
+    <payloadStrategyClass>SRM.Payload_AirBurst</payloadStrategyClass>
+    <workerClass>SRM.SupportWorker_OribitalShelling</workerClass>
+    <modExtensions>
+      <li Class="SRM.DefModExtension_StrikeOverride">
+        <strikeRangeOverride>25</strikeRangeOverride>
+      </li>
+      <li Class="SRM.DefModExtension_StrikeInterval">
+        <shotsPerRound>3</shotsPerRound>
+        <totalRounds>5</totalRounds>
+        <ticksBetweenShots>40</ticksBetweenShots>
+        <ticksBetweenRounds>120</ticksBetweenRounds>
+        <warmupTicks>600</warmupTicks>
+      </li>
+    </modExtensions>
+  </SRM.SRSupportDef>
+  <SRM.SRSupportDef>
+    <defName>SRSupport_Beam</defName>
+    <label>Orbit Beam</label>
+    <description>Order the Battlecruiser in orbit to conduct continuous linear particle beam sweeps on the target position.\n\nThe linear particle beam will efficiently destroy buildings within range and vaporize all carbon-based life forms.</description>
+    <stampCost>6</stampCost>
+    <iconPath>Icons/InteractiveElements/Support/SupportHighOrbit_Beam</iconPath>
+    <supportType>SR_PowerBeam</supportType>
+    <targetingStrategyClass>SRM.Targeting_Center</targetingStrategyClass>
+    <patternStrategyClass>SRM.Pattern_Single</patternStrategyClass>
+    <payloadStrategyClass>SRM.Payload_PowerBeam</payloadStrategyClass>
+    <workerClass>SRM.SupportWorker_PowerBeam</workerClass>
+    <modExtensions>
+      <li Class="SRM.DefModExtension_StrikeOverride">
+        <strikeRangeOverride>20</strikeRangeOverride>
+      </li>
+      <li Class="SRM.DefModExtension_StrikeInterval">
+        <warmupTicks>900</warmupTicks>
+      </li>
+    </modExtensions>
+  </SRM.SRSupportDef>
+  <SRM.SRSupportDef>
+    <defName>SRSupport_BeamTracker</defName>
+    <label>Orbit Beam Tracker(WIP,don't use)</label>
+    <description>(WIP,don't use)Order the Battlecruiser in orbit to conduct a moving particle-beam sweep. After deployment, the beam continuously tracks and advances toward the nearest hostile unit.</description>
+    <stampCost>8</stampCost>
+    <iconPath>Icons/InteractiveElements/Support/SupportHighOrbit_Beam_Tracker</iconPath>
+    <supportType>SR_PowerBeam</supportType>
+    <targetingStrategyClass>SRM.Targeting_Center</targetingStrategyClass>
+    <patternStrategyClass>SRM.Pattern_Single</patternStrategyClass>
+    <payloadStrategyClass>SRM.Payload_PowerBeam</payloadStrategyClass>
+    <workerClass>SRM.SupportWorker_PowerBeam</workerClass>
+    <modExtensions>
+      <li Class="SRM.DefModExtension_StrikeOverride">
+        <strikeRangeOverride>25</strikeRangeOverride>
+      </li>
+      <li Class="SRM.DefModExtension_StrikeInterval">
+        <warmupTicks>900</warmupTicks>
+        <trackNearestEnemy>true</trackNearestEnemy>
+        <trackIntervalTicks>10</trackIntervalTicks>
+        <trackStepPerUpdate>1</trackStepPerUpdate>
+        <glassTrailRadius>2</glassTrailRadius>
+        <payloadDurationTicks>1800</payloadDurationTicks>
+      </li>
+    </modExtensions>
+  </SRM.SRSupportDef>
+  <SRM.SRSupportDef>
+    <defName>SRSupport_Thermobaric</defName>
+    <label>Orbit Thermobaric</label>
+    <description>Call the Battlecruiser in orbit to conduct thermobaric bomb strikes on the target position, with three rounds per turn, for a total of five rounds.\n\nThermobaric bombs are highly effective in killing organic life over a wide area and have a chance to ignite flammable materials within the range.</description>
+    <stampCost>6</stampCost>
+    <silverCost>2000</silverCost>
+    <iconPath>Icons/InteractiveElements/Support/SupportHighOrbit_Thermobaric</iconPath>
+    <supportType>SR_OrbitStrike</supportType>
+    <targetingStrategyClass>SRM.Targeting_RandomScatter</targetingStrategyClass>
+    <patternStrategyClass>SRM.Pattern_Sequential</patternStrategyClass>
+    <payloadStrategyClass>SRM.Payload_Thermobaric</payloadStrategyClass>
+    <workerClass>SRM.SupportWorker_OribitalShelling</workerClass>
+    <costThings>
+      <li>
+        <thingDef>Silver</thingDef>
+        <count>2000</count>
+      </li>
+      <li>
+        <thingDef>Gold</thingDef>
+        <count>200</count>
+      </li>
+    </costThings>
+    <modExtensions>
+      <li Class="SRM.DefModExtension_StrikeInterval">
+        <shotsPerRound>3</shotsPerRound>
+        <totalRounds>5</totalRounds>
+        <ticksBetweenShots>30</ticksBetweenShots>
+        <ticksBetweenRounds>60</ticksBetweenRounds>
+        <warmupTicks>600</warmupTicks>
+      </li>
+    </modExtensions>
+  </SRM.SRSupportDef>
+  <SRM.SRSupportDef>
+    <defName>SRSupport_Blaster</defName>
+    <label>Orbit Blaster</label>
+    <description>Call the Battlecruiser in orbit to initiate an electromagnetic pulse strike on the target map. This will force all electronic devices within a radius of 40 tiles into a malfunction state.\n\nThe powerful pulse wave may potentially damage certain buildings and ammunition.</description>
+    <silverCost>1500</silverCost>
+    <stampCost>3</stampCost>
+    <iconPath>Icons/InteractiveElements/Support/SupportHighOrbit_Blaster</iconPath>
+    <supportType>SR_ShockWave</supportType>
+    <targetingStrategyClass>SRM.Targeting_Center</targetingStrategyClass>
+    <patternStrategyClass>SRM.Pattern_Single</patternStrategyClass>
+    <payloadStrategyClass>SRM.Payload_Blaster</payloadStrategyClass>
+    <workerClass>SRM.SupportWorker_InstantStrike</workerClass>
+    <costThings>
+      <li>
+        <thingDef>Silver</thingDef>
+        <count>1500</count>
+      </li>
+      <li>
+        <thingDef>Gold</thingDef>
+        <count>150</count>
+      </li>
+    </costThings>
+    <modExtensions>
+      <li Class="SRM.DefModExtension_StrikeOverride">
+        <strikeDelayOverride>480</strikeDelayOverride>
+        <strikeRangeOverride>55</strikeRangeOverride>
+      </li>
+      <li Class="SRM.DefModExtension_StrikeInterval">
+        <shotsPerRound>1</shotsPerRound>
+        <totalRounds>1</totalRounds>
+        <ticksBetweenShots>0</ticksBetweenShots>
+        <ticksBetweenRounds>0</ticksBetweenRounds>
+        <warmupTicks>0</warmupTicks>
+      </li>
+    </modExtensions>
+  </SRM.SRSupportDef>
+  <SRM.SRSupportDef>
+    <defName>SRSupport_EMP</defName>
+    <label>Orbit EMP</label>
+    <description>Call the Battlecruiser in orbit to conduct an EMP wave strike on the target map. This will force all electronic devices and mechanical beings within a radius of 40 tiles into an EMP-disabled state.\n\nThe powerful pulse wave may potentially damage certain buildings and ammunition.</description>
+    <silverCost>1500</silverCost>
+    <stampCost>3</stampCost>
+    <iconPath>Icons/InteractiveElements/Support/SupportHighOrbit_EMP</iconPath>
+    <supportType>SR_ShockWave</supportType>
+    <targetingStrategyClass>SRM.Targeting_Center</targetingStrategyClass>
+    <patternStrategyClass>SRM.Pattern_Single</patternStrategyClass>
+    <payloadStrategyClass>SRM.Payload_EMP</payloadStrategyClass>
+    <workerClass>SRM.SupportWorker_InstantStrike</workerClass>
+    <costThings>
+      <li>
+        <thingDef>Silver</thingDef>
+        <count>1500</count>
+      </li>
+      <li>
+        <thingDef>Gold</thingDef>
+        <count>150</count>
+      </li>
+    </costThings>
+    <modExtensions>
+      <li Class="SRM.DefModExtension_StrikeOverride">
+        <strikeDelayOverride>480</strikeDelayOverride>
+        <strikeRangeOverride>55</strikeRangeOverride>
+      </li>
+      <li Class="SRM.DefModExtension_StrikeInterval">
+        <shotsPerRound>1</shotsPerRound>
+        <totalRounds>1</totalRounds>
+        <ticksBetweenShots>0</ticksBetweenShots>
+        <ticksBetweenRounds>0</ticksBetweenRounds>
+        <warmupTicks>0</warmupTicks>
+      </li>
+    </modExtensions>
+  </SRM.SRSupportDef>
+  <!--Low Orbit-->
+  <SRM.SRSupportDef>
+    <defName>SRSupport_Jammer</defName>
+    <label>Low Orbit Jammer</label>
+    <description>Order the Battlecruiser in low Earth orbit to project intercepting nanomechanical smoke dust at the target location.</description>
+    <stampCost>2</stampCost>
+    <iconPath>Icons/InteractiveElements/Support/SupportLowOrbit_Jammer</iconPath>
+    <supportType>SR_LowOrbitStrike</supportType>
+    <targetingStrategyClass>SRM.Targeting_RandomScatter</targetingStrategyClass>
+    <patternStrategyClass>SRM.Pattern_Sequential</patternStrategyClass>
+    <payloadStrategyClass>SRM.Payload_Shelling</payloadStrategyClass>
+    <workerClass>SRM.SupportWorker_OribitalShelling</workerClass>
+    <modExtensions>
+      <li Class="SRM.DefModExtension_StrikeOverride">
+        <strikeDelayOverride>300</strikeDelayOverride>
+        <strikeRangeOverride>15</strikeRangeOverride>
+        <explosionRadiusOverride>10</explosionRadiusOverride>
+        <explosionDamageDefOverride>Smoke</explosionDamageDefOverride>
+        <explosionDamageAmountOverride>90</explosionDamageAmountOverride>
+        <explosionArmorPenetrationOverride>10</explosionArmorPenetrationOverride>
+        <explosionChanceToStartFireOverride>0</explosionChanceToStartFireOverride>
+        <explosionPreSpawnThingDefOverride>SR_JammerGas</explosionPreSpawnThingDefOverride>
+        <explosionPreSpawnChanceOverride>1</explosionPreSpawnChanceOverride>
+        <explosionPreSpawnThingCountOverride>1</explosionPreSpawnThingCountOverride>
+      </li>
+      <li Class="SRM.DefModExtension_StrikeInterval">
+        <shotsPerRound>10</shotsPerRound>
+        <totalRounds>1</totalRounds>
+        <ticksBetweenShots>40</ticksBetweenShots>
+        <ticksBetweenRounds>120</ticksBetweenRounds>
+        <warmupTicks>60</warmupTicks>
+      </li>
+    </modExtensions>
+  </SRM.SRSupportDef>
+  <SRM.SRSupportDef>
+    <defName>SRSupport_Myth</defName>
+    <label>Low Orbit Myth</label>
+    <description>Call the Battlecruiser in low Earth orbit to deploy anti-mechanical nanomechanical smoke dust at the target location.</description>
+    <stampCost>2</stampCost>
+    <iconPath>Icons/InteractiveElements/Support/SupportLowOrbit_Myth</iconPath>
+    <supportType>SR_LowOrbitStrike</supportType>
+    <targetingStrategyClass>SRM.Targeting_RandomScatter</targetingStrategyClass>
+    <patternStrategyClass>SRM.Pattern_Sequential</patternStrategyClass>
+    <payloadStrategyClass>SRM.Payload_Shelling</payloadStrategyClass>
+    <workerClass>SRM.SupportWorker_OribitalShelling</workerClass>
+    <modExtensions>
+      <li Class="SRM.DefModExtension_StrikeOverride">
+        <strikeDelayOverride>300</strikeDelayOverride>
+        <strikeRangeOverride>25</strikeRangeOverride>
+        <explosionRadiusOverride>10</explosionRadiusOverride>
+        <explosionDamageDefOverride>Smoke</explosionDamageDefOverride>
+        <explosionDamageAmountOverride>90</explosionDamageAmountOverride>
+        <explosionArmorPenetrationOverride>10</explosionArmorPenetrationOverride>
+        <explosionChanceToStartFireOverride>0</explosionChanceToStartFireOverride>
+        <explosionPreSpawnThingDefOverride>SR_EMPGas</explosionPreSpawnThingDefOverride>
+        <explosionPreSpawnChanceOverride>1</explosionPreSpawnChanceOverride>
+        <explosionPreSpawnThingCountOverride>1</explosionPreSpawnThingCountOverride>
+      </li>
+      <li Class="SRM.DefModExtension_StrikeInterval">
+        <shotsPerRound>10</shotsPerRound>
+        <totalRounds>1</totalRounds>
+        <ticksBetweenShots>40</ticksBetweenShots>
+        <ticksBetweenRounds>120</ticksBetweenRounds>
+        <warmupTicks>60</warmupTicks>
+      </li>
+    </modExtensions>
+  </SRM.SRSupportDef>
+  <SRM.SRSupportDef>
+    <defName>SRSupport_Smoke</defName>
+    <label>Low Orbit Smoke</label>
+    <description>Call the Battlecruiser in low Earth orbit to deploy blinding smoke dust at the target location.</description>
+    <stampCost>2</stampCost>
+    <iconPath>Icons/InteractiveElements/Support/SupportLowOrbit_Smoke</iconPath>
+    <supportType>SR_LowOrbitStrike</supportType>
+    <targetingStrategyClass>SRM.Targeting_RandomScatter</targetingStrategyClass>
+    <patternStrategyClass>SRM.Pattern_Sequential</patternStrategyClass>
+    <payloadStrategyClass>SRM.Payload_Shelling</payloadStrategyClass>
+    <workerClass>SRM.SupportWorker_OribitalShelling</workerClass>
+    <modExtensions>
+      <li Class="SRM.DefModExtension_StrikeOverride">
+        <strikeDelayOverride>300</strikeDelayOverride>
+        <strikeRangeOverride>15</strikeRangeOverride>
+        <explosionRadiusOverride>7</explosionRadiusOverride>
+        <explosionDamageDefOverride>Smoke</explosionDamageDefOverride>
+        <explosionDamageAmountOverride>90</explosionDamageAmountOverride>
+        <explosionArmorPenetrationOverride>10</explosionArmorPenetrationOverride>
+        <explosionChanceToStartFireOverride>0</explosionChanceToStartFireOverride>
+        <overrideExplosionGasType>true</overrideExplosionGasType>
+        <explosionGasTypeOverride>BlindSmoke</explosionGasTypeOverride>
+      </li>
+      <li Class="SRM.DefModExtension_StrikeInterval">
+        <shotsPerRound>10</shotsPerRound>
+        <totalRounds>1</totalRounds>
+        <ticksBetweenShots>40</ticksBetweenShots>
+        <ticksBetweenRounds>120</ticksBetweenRounds>
+        <warmupTicks>60</warmupTicks>
+      </li>
+    </modExtensions>
+  </SRM.SRSupportDef>
+  <SRM.SRSupportDef>
+    <defName>SRSupport_Shield</defName>
+    <label>Low Orbit Shield</label>
+    <description>Call the Battlecruiser in low Earth orbit to deploy shield at the target location.</description>
+    <stampCost>4</stampCost>
+    <iconPath>Icons/InteractiveElements/Support/SupportLowOrbit_Shield</iconPath>
+    <supportType>SR_Airdrop</supportType>
+    <targetingStrategyClass>SRM.Targeting_Center</targetingStrategyClass>
+    <patternStrategyClass>SRM.Pattern_Single</patternStrategyClass>
+    <payloadStrategyClass>SRM.Payload_Placeholder</payloadStrategyClass>
+    <workerClass>SRM.SupportWorker_OrbitalCargoDrop</workerClass>
+    <ignoreOrbitStrikeComingAlert>true</ignoreOrbitStrikeComingAlert>
+    <modExtensions>
+      <li Class="SRM.DefModExtension_CargoDrop">
+        <thingDef>SR_AirDrop_ShieldFullDirection</thingDef>
+        <count>1</count>
+      </li>
+    </modExtensions>
+  </SRM.SRSupportDef>
+  <SRM.SRSupportDef>
+    <defName>SRSupport_Components</defName>
+    <label>Engineering components package</label>
+    <description>Call the Battlecruiser in low Earth orbit to deploy some components at the target location.</description>
+    <stampCost>5</stampCost>
+    <silverCost>2000</silverCost>
+    <iconPath>Icons/InteractiveElements/Support/Components</iconPath>
+    <supportType>SR_Airdrop</supportType>
+    <targetingStrategyClass>SRM.Targeting_Center</targetingStrategyClass>
+    <patternStrategyClass>SRM.Pattern_Single</patternStrategyClass>
+    <payloadStrategyClass>SRM.Payload_Placeholder</payloadStrategyClass>
+    <workerClass>SRM.SupportWorker_OrbitalCargoDrop</workerClass>
+    <ignoreOrbitStrikeComingAlert>true</ignoreOrbitStrikeComingAlert>
+    <costThings>
+      <li>
+        <thingDef>Silver</thingDef>
+        <count>2000</count>
+      </li>
+      <li>
+        <thingDef>Gold</thingDef>
+        <count>200</count>
+      </li>
+    </costThings>
+    <modExtensions>
+      <li Class="SRM.DefModExtension_CargoDrop">
+        <contents>
+          <li>
+            <thingDef>SR_Component</thingDef>
+            <count>10</count>
+          </li>
+          <li>
+            <thingDef>ComponentIndustrial</thingDef>
+            <count>20</count>
+          </li>
+          <li>
+            <thingDef>ComponentSpacer</thingDef>
+            <count>5</count>
+          </li>
+        </contents>
+      </li>
+    </modExtensions>
+  </SRM.SRSupportDef>
+  <SRM.SRSupportDef>
+    <defName>SRSupport_Foods</defName>
+    <label>packaged survival meal</label>
+    <description>Call the Battlecruiser in low Earth orbit to drop some packaged survival meals at the target location.</description>
+    <silverCost>500</silverCost>
+    <iconPath>Icons/InteractiveElements/Support/PackedFood</iconPath>
+    <supportType>SR_Airdrop</supportType>
+    <targetingStrategyClass>SRM.Targeting_Center</targetingStrategyClass>
+    <patternStrategyClass>SRM.Pattern_Single</patternStrategyClass>
+    <payloadStrategyClass>SRM.Payload_Placeholder</payloadStrategyClass>
+    <workerClass>SRM.SupportWorker_OrbitalCargoDrop</workerClass>
+    <ignoreOrbitStrikeComingAlert>true</ignoreOrbitStrikeComingAlert>
+    <costThings>
+      <li>
+        <thingDef>Silver</thingDef>
+        <count>500</count>
+      </li>
+      <li>
+        <thingDef>Gold</thingDef>
+        <count>50</count>
+      </li>
+    </costThings>
+    <modExtensions>
+      <li Class="SRM.DefModExtension_CargoDrop">
+        <thingDef>MealSurvivalPack</thingDef>
+        <count>20</count>
+      </li>
+    </modExtensions>
+  </SRM.SRSupportDef>
+  <SRM.SRSupportDef>
+    <defName>SRSupport_Volcano</defName>
+    <label>Disposable machine gun</label>
+    <description>Call the Battlecruiser in low Earth orbit to drop a Volcano at the target location.</description>
+    <stampCost>2</stampCost>
+    <silverCost>750</silverCost>
+    <iconPath>Icons/InteractiveElements/Support/WeaponDrop_Light</iconPath>
+    <supportType>SR_Airdrop</supportType>
+    <targetingStrategyClass>SRM.Targeting_Center</targetingStrategyClass>
+    <patternStrategyClass>SRM.Pattern_Single</patternStrategyClass>
+    <payloadStrategyClass>SRM.Payload_Placeholder</payloadStrategyClass>
+    <workerClass>SRM.SupportWorker_OrbitalCargoDrop</workerClass>
+    <ignoreOrbitStrikeComingAlert>true</ignoreOrbitStrikeComingAlert>
+    <costThings>
+      <li>
+        <thingDef>Silver</thingDef>
+        <count>750</count>
+      </li>
+      <li>
+        <thingDef>Gold</thingDef>
+        <count>75</count>
+      </li>
+    </costThings>
+    <modExtensions>
+      <li Class="SRM.DefModExtension_CargoDrop">
+        <thingDef>SR_Volcano</thingDef>
+        <count>1</count>
+      </li>
+    </modExtensions>
+  </SRM.SRSupportDef>
+  <SRM.SRSupportDef>
+    <defName>SRSupport_AT120_Launcher</defName>
+    <label>Disposable anti armor missle launcher</label>
+    <description>Call the Battlecruiser in low Earth orbit to drop a AT120 at the target location.</description>
+    <stampCost>2</stampCost>
+    <iconPath>Icons/InteractiveElements/Support/WeaponDrop_Heavy</iconPath>
+    <supportType>SR_Airdrop</supportType>
+    <targetingStrategyClass>SRM.Targeting_Center</targetingStrategyClass>
+    <patternStrategyClass>SRM.Pattern_Single</patternStrategyClass>
+    <payloadStrategyClass>SRM.Payload_Placeholder</payloadStrategyClass>
+    <workerClass>SRM.SupportWorker_OrbitalCargoDrop</workerClass>
+    <ignoreOrbitStrikeComingAlert>true</ignoreOrbitStrikeComingAlert>
+    <modExtensions>
+      <li Class="SRM.DefModExtension_CargoDrop">
+        <thingDef>SR_AT120_Launcher</thingDef>
+        <count>1</count>
+      </li>
+    </modExtensions>
+  </SRM.SRSupportDef>
+  <SRM.SRSupportDef>
+    <defName>SRSupport_PromoCode</defName>
+    <label>Promo code</label>
+    <description>Call to get a promo code that can used in Star Ring's store.</description>
+    <stampCost>2</stampCost>
+    <iconPath>Icons/InteractiveElements/Support/Support_PromoCode</iconPath>
+    <supportType>SR_Airdrop</supportType>
+    <workerClass>SRM.SRSupportWorker_PromoCode</workerClass>
+    <bypassTargetDesignator>true</bypassTargetDesignator>
+    <ignoreOrbitStrikeComingAlert>true</ignoreOrbitStrikeComingAlert>
+    <modExtensions>
+      <li Class="SRM.DefModExtension_StrikeInterval">
+        <shotsPerRound>1</shotsPerRound>
+      </li>
+    </modExtensions>
+  </SRM.SRSupportDef>
+  <SRM.SRSupportDef>
+    <defName>SRSupport_PromoCode_Multi</defName>
+    <label>Promo code X5</label>
+    <description>Call to get five promo code that can used in Star Ring's store.</description>
+    <stampCost>8</stampCost>
+    <iconPath>Icons/InteractiveElements/Support/Support_PromoCodeMulti</iconPath>
+    <supportType>SR_Airdrop</supportType>
+    <workerClass>SRM.SRSupportWorker_PromoCode</workerClass>
+    <bypassTargetDesignator>true</bypassTargetDesignator>
+    <ignoreOrbitStrikeComingAlert>true</ignoreOrbitStrikeComingAlert>
+    <modExtensions>
+      <li Class="SRM.DefModExtension_StrikeInterval">
+        <shotsPerRound>5</shotsPerRound>
+      </li>
+    </modExtensions>
+  </SRM.SRSupportDef>
+
+  <SRM.SRSupportDef>
+    <defName>SRSupport_DeepResourceScan</defName>
+    <label>Orbit Deep Resource Scan(WIP,don't use)</label>
+    <description>(WIP,don't use)Call the orbital survey array to perform an immediate deep geological scan on the target area and mark underground drillable mineral patches.\n\nThis support creates visible deep-resource deposits that can be mined by Deep Drills.</description>
+    <stampCost>3</stampCost>
+    <iconPath>Icons/InteractiveElements/Support/DeepResourceScan</iconPath>
+    <supportType>SR_Airdrop</supportType>
+    <targetingStrategyClass>SRM.Targeting_Center</targetingStrategyClass>
+    <patternStrategyClass>SRM.Pattern_Single</patternStrategyClass>
+    <payloadStrategyClass>SRM.Payload_Placeholder</payloadStrategyClass>
+    <workerClass>SRM.SupportWorker_DeepResourceScan</workerClass>
+    <useAlert>false</useAlert>
+    <ignoreOrbitStrikeComingAlert>true</ignoreOrbitStrikeComingAlert>
+    <modExtensions>
+      <li Class="SRM.DefModExtension_StrikeInterval">
+        <shotsPerRound>3</shotsPerRound>
+        <warmupTicks>0</warmupTicks>
+      </li>
+    </modExtensions>
+  </SRM.SRSupportDef>
+</Defs>

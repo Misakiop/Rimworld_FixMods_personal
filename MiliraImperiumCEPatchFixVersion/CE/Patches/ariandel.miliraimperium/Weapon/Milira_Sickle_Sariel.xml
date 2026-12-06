@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Sariel sickle CE: always use MiliraCE cone AOE (ToolCE power/AP on every hit).
+  Drops surprise/extraMeleeDamages — those broke CE melee on this weapon.
+  Requires Milira CE Patch (pntfvur) for MiliraCE.Verb_MeleeAttackCE_AOE.
+-->
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira Faction: Milira Imperium</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+
+        <!-- CE tool: single slash, no probabilistic extra damage -->
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_Sickle_Sariel"]/tools</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_Sickle_Sariel"]</xpath>
+            <value>
+              <tools />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Sickle_Sariel"]/tools</xpath>
+          <value>
+            <tools Inherit="False">
+              <li Class="CombatExtended.ToolCE">
+                <label>斩击</label>
+                <capacities>
+                  <li>PLAMiliraSariel_CutAOE</li>
+                </capacities>
+                <armorPenetrationBlunt>4</armorPenetrationBlunt>
+                <armorPenetrationSharp>32</armorPenetrationSharp>
+                <power>60</power>
+                <cooldownTime>1</cooldownTime>
+                <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
+              </li>
+            </tools>
+          </value>
+        </li>
+
+        <!-- Maneuver: CE AOE verb + Ancot cone extension (replaces Sariel-only AOE verb) -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ManeuverDef[defName="PLAMiliraSariel_CutAOE"]/verb/verbClass</xpath>
+          <value>
+            <verbClass>MiliraCE.Verb_MeleeAttackCE_AOE</verbClass>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ManeuverDef[defName="PLAMiliraSariel_CutAOE"]/verb/meleeDamageDef</xpath>
+          <value>
+            <meleeDamageDef>Cut_Sariel</meleeDamageDef>
+          </value>
+        </li>
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ManeuverDef[defName="PLAMiliraSariel_CutAOE"]/modExtensions/li[@Class="PLAMiliraSariel.SarielMeleeAttackAOE_Extension"]</xpath>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ManeuverDef[defName="PLAMiliraSariel_CutAOE"]/modExtensions</xpath>
+          <value>
+            <li Class="AncotLibrary.MeleeAttackAOE_Extension">
+              <angle>120</angle>
+              <radius>1.7</radius>
+              <maxHitTarget>5</maxHitTarget>
+            </li>
+            <li Class="AncotLibrary.Effecter_Extension">
+              <effcterDef>PLAMiliraSariel_SlashArc</effcterDef>
+            </li>
+          </value>
+        </li>
+
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_Sickle_Sariel"]/equippedStatOffsets</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_Sickle_Sariel"]</xpath>
+            <value>
+              <equippedStatOffsets />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Sickle_Sariel"]/equippedStatOffsets</xpath>
+          <value>
+            <equippedStatOffsets Inherit="False">
+              <MeleeHitChance>4</MeleeHitChance>
+            </equippedStatOffsets>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_Sickle_Sariel"]/comps</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_Sickle_Sariel"]</xpath>
+            <value>
+              <comps />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_Sickle_Sariel"]/statBases</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_Sickle_Sariel"]</xpath>
+            <value>
+              <statBases />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Sickle_Sariel"]/statBases</xpath>
+          <value>
+            <statBases Inherit="False">
+              <MaxHitPoints>10000</MaxHitPoints>
+              <Flammability>0</Flammability>
+              <DeteriorationRate>0</DeteriorationRate>
+              <Beauty>65</Beauty>
+              <SellPriceFactor>0.2</SellPriceFactor>
+              <WorkToMake>84000</WorkToMake>
+              <Mass>1.5</Mass>
+              <Bulk>10.03</Bulk>
+            </statBases>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_Sickle_Sariel"]/weaponTags</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_Sickle_Sariel"]</xpath>
+            <value>
+              <weaponTags />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Sickle_Sariel"]/weaponTags</xpath>
+          <value>
+            <weaponTags Inherit="False">
+              <li>Milira_ImperiumMelee</li>
+              <li>Milira_Sickle_Sariel</li>
+            </weaponTags>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

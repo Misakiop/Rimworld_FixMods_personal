@@ -1,0 +1,109 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: 14.5x114mm AP-I Cannon Cartridge -->
+  <Bullet_SRMGTurret.label>14.5x114mm自卫机枪</Bullet_SRMGTurret.label>
+  
+  <!-- EN: charge blaster turret -->
+  <SR_ChargeBlasterTurret.label>电荷速射炮</SR_ChargeBlasterTurret.label>
+  <!-- EN: small-caliber charge turret, has claimed the lives of countless people who underestimated its power. -->
+  <SR_ChargeBlasterTurret.description>小口径电荷副炮，夺走过无数小看它威力的人的性命。</SR_ChargeBlasterTurret.description>
+  <!-- EN: charge blaster turret -->
+  <SR_ChargeBlasterTurret.verbs.Verb_Shoot.label>电荷速射炮</SR_ChargeBlasterTurret.verbs.Verb_Shoot.label>
+  
+  <!-- EN: Grenade launcher -->
+  <SR_GLTurret.label>自动榴弹机炮</SR_GLTurret.label>
+  <!-- EN: An automatic grenade machine gun is capable of automatically firing small-caliber fragmentation grenades to strike enemies within the range -->
+  <SR_GLTurret.description>一挺自动榴弹机炮，能够自动发射小口径破片榴弹打击范围内敌人</SR_GLTurret.description>
+  <!-- EN: Grenade launcher -->
+  <SR_GLTurret.verbs.Verb_Shoot.label>自动榴弹机炮</SR_GLTurret.verbs.Verb_Shoot.label>
+  
+  <!-- EN: AM3L Lyra B-Type Assault Drone, Luminance Model -->
+  <SR_Lyra_Luminance.label>AM3L天琴座B级破袭无人机耀光型</SR_Lyra_Luminance.label>
+  <!-- EN: A super-heavy quadruped mechanoid manufactured by Star Ring Company. From the appearance, it is fully equipped with "Plate Armor II" light explosive reactive armor on the basis of light ceramium armor, which enables it to resist armor-piercing weapons and burning weapons to a certain extent, but makes the movement speed of this quadruped giant extremely slow. On the back of the body, there is a small-caliber charged rapid-fire cannon. This modified version is equipped with a "Phlegethon II"Hellfire Beam Cannon. -->
+  <SR_Lyra_Luminance.description>一种星环公司制造的超重型四足机械体。从外观看起来，它全身在轻型瓷金装甲的基础上装载了“板甲II”轻型爆炸反应装甲，这使它能够一定限度地抵抗穿甲武器和燃烧武器，但却让这个四足巨兽的移动速度非常的缓慢。在机体背部，有一门小口径电荷速射炮。这种改型装备了一门“炽渊II”狱火束流炮。</SR_Lyra_Luminance.description>
+  <!-- EN: left-front mech leg -->
+  <SR_Lyra_Luminance.tools.leftfront_mech_leg.label>左前机械腿</SR_Lyra_Luminance.tools.leftfront_mech_leg.label>
+  <!-- EN: right-front mech leg -->
+  <SR_Lyra_Luminance.tools.rightfront_mech_leg.label>右前机械腿</SR_Lyra_Luminance.tools.rightfront_mech_leg.label>
+  
+  <!-- EN: AM3P Lyra B-Type Assault Drone, Polarday Model -->
+  <SR_Lyra_Polarday.label>AM3P天琴座B级破袭无人机极昼型</SR_Lyra_Polarday.label>
+  <!-- EN: A super-heavy quadruped mechanoid manufactured by Star Ring Company. Judging from its appearance, it is only loaded with light ceramium armor. Moreover, for equipment protection, it is not equipped with explosive reactive armor, which makes its survivability not outstanding compared to other variants. Correspondingly, its maneuverability has achieved a considerable breakthrough. This machine provides complex interfaces to cooperate with the sophisticated and precise optical viewing components of the weapon, enabling it to detect and lock onto enemies at a distance. This modified version is equipped with an "Urban" Triple-Rail Heavy Railgun and adopts a cold fusion reactor scheme to enhance the support for energy supply. -->
+  <SR_Lyra_Polarday.description>一种星环公司制造的超重型四足机械体。从外观看起来，它仅仅装载了轻型瓷金装甲。并且出于设备保护没有装备爆炸反应装甲，这使它相对其他改型而言生存能力并不突出。相应的，它的机动能力得到了不小的突破。这个机体提供了复杂的接口，以配合武器复杂精密的光学观瞄组件，支持它对远处的敌人进行侦查锁定。这种改型装备了一门“乌尔班”三轨重装磁轨炮，并且采用了冷聚变堆方案来加强对供能的支持。</SR_Lyra_Polarday.description>
+  <!-- EN: left-front mech leg -->
+  <SR_Lyra_Polarday.tools.leftfront_mech_leg.label>左前机械腿</SR_Lyra_Polarday.tools.leftfront_mech_leg.label>
+  <!-- EN: right-front mech leg -->
+  <SR_Lyra_Polarday.tools.rightfront_mech_leg.label>右前机械腿</SR_Lyra_Polarday.tools.rightfront_mech_leg.label>
+  
+  <!-- EN: AM3S Lyra B-Type Assault Drone, StarFire Model -->
+  <SR_Lyra_StarFire.label>AM3S天琴座B级破袭无人机星火型</SR_Lyra_StarFire.label>
+  <!-- EN: A super-heavy quadruped mechanoid manufactured by Star Ring Company. From the appearance, it is fully equipped with "Plate Armor II" light explosive reactive armor on the basis of light ceramium armor, which enables it to resist armor-piercing weapons and burning weapons to a certain extent, but makes the movement speed of this quadruped giant extremely slow. On the back of the body, there is a small-caliber charged rapid-fire cannon. This modified version is equipped with an "Utranova" Eight-Barrel Cluster Rocket Launcher. -->
+  <SR_Lyra_StarFire.description>一种星环公司制造的超重型四足机械体。从外观看起来，它全身在轻型瓷金装甲的基础上装载了“板甲II”轻型爆炸反应装甲，这使它能够一定限度地抵抗穿甲武器和燃烧武器，但却让这个四足巨兽的移动速度非常非常的缓慢。在机体背部，有一门小口径电荷速射炮。这种改型装备了一门“新星”八管集束火箭发射器。</SR_Lyra_StarFire.description>
+  <!-- EN: left-front mech leg -->
+  <SR_Lyra_StarFire.tools.leftfront_mech_leg.label>左前机械腿</SR_Lyra_StarFire.tools.leftfront_mech_leg.label>
+  <!-- EN: right-front mech leg -->
+  <SR_Lyra_StarFire.tools.rightfront_mech_leg.label>右前机械腿</SR_Lyra_StarFire.tools.rightfront_mech_leg.label>
+  
+  <!-- EN: self-defense machine gun -->
+  <SR_MGTurret.label>自卫机枪</SR_MGTurret.label>
+  <!-- EN: a 14.5x114mm caliber machine gun, commonly found on various vehicles. -->
+  <SR_MGTurret.description>14.5X114MM口径的机枪，常见于各种载具上</SR_MGTurret.description>
+  <!-- EN: self-defense machine gun -->
+  <SR_MGTurret.verbs.Verb_Shoot.label>自卫机枪</SR_MGTurret.verbs.Verb_Shoot.label>
+  
+  <!-- EN: AM9A Sirius-D Artillery-Carrying Drone -->
+  <SR_Sirius_AC.label>AM9A大犬座δ级火炮运载无人机</SR_Sirius_AC.label>
+  <!-- EN: A super-heavy quadruped mechanoid designed and manufactured by Star Ring. Compared with other variants of the same level, its armor is thinner and it has no low-angle shield, which provides it with good maneuverability. The 120mm mortar it is equipped with provides a vertical attack strategy in the absence of air support, capable of attacking enemies hiding behind bunks and sometimes attacking enemies on another slope behind mountains. This kind of unmanned aircraft is only equipped with a machine gun that fires 14.5x114mm caliber ammunition, which can be regarded as a makeshift self-defense measure. For some reasons, the number of such drones equipped by Star Ring is very small. -->
+  <SR_Sirius_AC.description>由星环公司设计制造的超重型四足机械体。与同级别的其他改型相比，它的装甲更薄而且没有低角护盾，这为其提供了良好的机动性。其装备的120mm迫击炮提供了一种缺乏空中支援时的垂直进攻思路，能够打击躲在掩体后的敌人，有时能够在山体后面打击另一坡面的敌人。这种无人机只配备了一把发射14.5x114mm口径弹药的机枪，算是一种聊胜于无的自卫手段。出于某些原因，这种无人机在星环公司装备的数量很少。</SR_Sirius_AC.description>
+  <!-- EN: left-front mech leg -->
+  <SR_Sirius_AC.tools.leftfront_mech_leg.label>左前机械腿</SR_Sirius_AC.tools.leftfront_mech_leg.label>
+  <!-- EN: right-front mech leg -->
+  <SR_Sirius_AC.tools.rightfront_mech_leg.label>右前机械腿</SR_Sirius_AC.tools.rightfront_mech_leg.label>
+  
+  <!-- EN: AM9F Sirius-A Field Battle Drone -->
+  <SR_Sirius_FB.label>AM9F大犬座α级野战无人机</SR_Sirius_FB.label>
+  <!-- EN: A super-heavy quadruped mechanoid designed and manufactured by Transwarp. Compared with other variants of the same level, it is equipped with a more lightweight weapon station system and has castrated the charged cannon to enhance maneuverability. The 25mm rotating barrel machine gun it is equipped with is not only used to strike air targets, but more often it is used to clear forests and light targets. Although the 25mm caliber is somewhat weak when dealing with some heavily equipped units, the multi-unit loitering missiles it is equipped with make up for this very well. It is worth mentioning that this mechanoid is also equipped with a miniaturized low-angle shield generator for the repulsive force field beneath the thick ceramium armor. -->
+  <SR_Sirius_FB.description>由星环公司设计制造的超重型四足机械体。与同级别的其他改型相比，它装备了更轻量化的武器站系统并阉割了电荷机炮以提升机动性。其装备的25mm转管机炮不仅仅被用于打击空中目标，更多时候被用来扫平树林和轻型目标。尽管25mm的口径在面对部分重装单位时略显乏力，但是其配备的多联装巡飞弹很好的弥补了这一点。值得一提的是，这种机械体还在厚重的瓷金装甲下安装了一个小型化的斥力场低角护盾发生器。</SR_Sirius_FB.description>
+  <!-- EN: left-front mech leg -->
+  <SR_Sirius_FB.tools.leftfront_mech_leg.label>左前机械腿</SR_Sirius_FB.tools.leftfront_mech_leg.label>
+  <!-- EN: right-front mech leg -->
+  <SR_Sirius_FB.tools.rightfront_mech_leg.label>右前机械腿</SR_Sirius_FB.tools.rightfront_mech_leg.label>
+  
+  <!-- EN: AM9Tk Sirius-A Fire Support Drone -->
+  <SR_Sirius_FS.label>AM9FS大犬座α级火力支援无人机</SR_Sirius_FS.label>
+  <!-- EN: A combat drone improved from the AM9T Sirius α class main battle drone. The original 57mm automatic gun weapon station system was removed and replaced by the "Organum"HC30WS Joint Automatic Weapon Station, automatic grenade launchers and four-barrel heavy anti-tank missile launchers. Its additional dual-cold fusion power reactor and more powerful power supply provide a large amount of load redundancy for installing heavy armor and more weapons. Its shield reactor is powered by an independent passage, disregarding the influence of EMP and charging rapidly. -->
+  <SR_Sirius_FS.description>根据AM9T大犬座α级主战无人机改进而来的战斗无人机。去除了原先的57mm自动炮武器站系统，取而代之的是“奥尔加农”双联37mm自动炮、自动榴弹发射器和四管重型反坦克导弹发射器。\n\n其额外加装的双冷聚变动力堆和更加有力的动力足提供了大量的负重冗余以安装重甲和更多的武器。它的护盾反应堆由独立通路供能，无视EMP影响并且充能即为迅速。</SR_Sirius_FS.description>
+  <!-- EN: left-front mech leg -->
+  <SR_Sirius_FS.tools.leftfront_mech_leg.label>左前机械腿</SR_Sirius_FS.tools.leftfront_mech_leg.label>
+  <!-- EN: right-front mech leg -->
+  <SR_Sirius_FS.tools.rightfront_mech_leg.label>右前机械腿</SR_Sirius_FS.tools.rightfront_mech_leg.label>
+  
+  <!-- EN: AM9T Sirius-A Main Battle Drone -->
+  <SR_Sirius_MB.label>AM9T大犬座α级主战无人机</SR_Sirius_MB.label>
+  <!-- EN: A super-heavy quadruped mechanoid designed and manufactured by Star Ring. As a multi-functional strike platform, it is highly suitable for covering infantry operations, providing fire support or dismantling enemy cover. This mechanoid is equipped with an advanced integrated turret to accommodate the terrifying 57mm automatic gun and small-caliber charged rapid-fire machine gun of the native environment, and is additionally equipped with a rocket nest to eliminate a large number of enemies. It is worth mentioning that this mechanoid is also equipped with a miniaturized low-angle shield generator for the repulsive force field beneath the thick ceramium armor.\n\nAs the main ground combat mechanoid of Star Ring, Sirius has a considerable number of modified and derivative branch models. It is said that Star Ring is focusing on developing the fourth-generation Sirius variant, but it is estimated that it will only integrate some new technologies on the basis of the original platform. Despite this, most of what can be seen in the RimWorld now are second-generation variants, possibly because a large number of the same type of mechanoid produced in the earlier friction with the Broken Empire have piled up in the warehouse, taking up a lot of space. For some reason, quite a few miho soldiers like to sit on the turret of this drone, even though they will be thrown down at the first moment during combat. -->
+  <SR_Sirius_MB.description>由星环公司设计制造的超重型四足机械体。作为一种多功能打击平台，它很适合用于掩护步兵行动、提供火力支援或者拆毁敌人的掩体。这种机械体装备了先进的集成化炮塔，以容纳原生环境威力恐怖的57mm自动炮和小口径电荷速射机炮，并且额外装备火箭巢来抹杀大量的敌人。值得一提的是，这种机械体还在厚重的瓷金装甲下安装了一个小型化的斥力场低角护盾发生器。\n\n作为星环公司地面作战主力机械，大犬座拥有相当数量的改装及衍生分支型号。据说星环公司正在着力研发第四代大犬座改型，不过估计也只是在原来平台的基础上融合些新的技术罢了。尽管如此，现在能在边缘世界看到的大多数是第二代改型，可能是因为在早先与破碎帝国的摩擦中生产的大量同型机械体大量积压在格纳库中占据了大量空间。\n\n不知道为什么，有不少的美狐士兵喜欢坐在这台无人机的炮塔上面，尽管交战时她们会第一时间被甩下来。</SR_Sirius_MB.description>
+  <!-- EN: left-front mech leg -->
+  <SR_Sirius_MB.tools.leftfront_mech_leg.label>左前机械腿</SR_Sirius_MB.tools.leftfront_mech_leg.label>
+  <!-- EN: right-front mech leg -->
+  <SR_Sirius_MB.tools.rightfront_mech_leg.label>右前机械腿</SR_Sirius_MB.tools.rightfront_mech_leg.label>
+  
+  <!-- EN: AM9F2A Sirius-D Flame-Throwing Drone -->
+  <SR_Sirius_SF.label>AM9F2A大犬座δ级喷火无人机</SR_Sirius_SF.label>
+  <!-- EN: The super-heavy quadruped mechanoid designed and manufactured by Transring, among which the δ class refers to the capacity-enhanced type without a shield. To some extent, this model of mechanoid can be regarded as a transport aircraft. Equipped with heavy flamethrower launchers, it can efficiently turn a colony into a sea of flames in a short time. In terms of classification, it is the upper-level model of the Lyra Fire type. Usually, during combat, it is also mixed with Lyra drones, setting up positions a few kilometers away from the target and then launching fierce firepower. To reduce the load, this model is not equipped with a shield. Nevertheless, it still moves very slowly. -->
+  <SR_Sirius_SF.description>由星环公司设计制造的超重型四足机械体，其中δ级是指没有装备护盾的运力增强型，某些程度上这个型号的机械体应该算是运输机。装备了重型火焰弹发射器，可以高效地在短时间内将一个殖民地化为火海。按分类上来说，它是天琴座星火型的上位机型，通常在作战时也会和天琴座无人机混编，在距离目标几公里处布设阵地然后猛烈倾泻火力。为了减少负载，这种机型没有装备护盾，但尽管如此，它移动地还是很慢。</SR_Sirius_SF.description>
+  <!-- EN: left-front mech leg -->
+  <SR_Sirius_SF.tools.leftfront_mech_leg.label>左前机械腿</SR_Sirius_SF.tools.leftfront_mech_leg.label>
+  <!-- EN: right-front mech leg -->
+  <SR_Sirius_SF.tools.rightfront_mech_leg.label>右前机械腿</SR_Sirius_SF.tools.rightfront_mech_leg.label>
+  
+  <!-- EN: AM9T21 Sirius-E Tank-Destroyer Drone -->
+  <SR_Sirius_TD.label>AM9T21大犬座E级坦歼无人机</SR_Sirius_TD.label>
+  <!-- EN: A super-heavy quadruped mechanoid designed and manufactured by Star Ring. It is equipped with electromagnetic-driven smooth-bore guns and charge-powered cannons. After optimizing the shield's cyclic energy supply system, the shield's energy and charging speed have been greatly enhanced. However, it is thus particularly sensitive to emp strikes. Meanwhile, the shells accelerated by electromagnetic tracks reduced the length of the propellant to a certain extent, and their initial velocity was greater than that of the version driven by gunpowder. Unfortunately, in multiple tests, the service life of 40% of the railguns did not meet the expectations of the experiments. This is also the reason why the airframe equipped with this weapon was not widely equipped in the end. -->
+  <SR_Sirius_TD.description>由星环公司设计制造的超重型四足机械体。它装备由电磁驱动的滑膛火炮和电荷机炮。优化了护盾循环供能系统后护盾能量和充能速度得到了极大幅度提升，但是因此对于emp打击格外敏感。同时，经由电磁轨道加速的炮弹在一定程度上减小了发射药的长度，且初速大于火药驱动版本，可惜在多次测试中百分之四十的轨道炮使用寿命不及试验期望，这也是最后装备这种武器的机体没能得到大规模装备的原因。</SR_Sirius_TD.description>
+  <!-- EN: left-front mech leg -->
+  <SR_Sirius_TD.tools.leftfront_mech_leg.label>左前机械腿</SR_Sirius_TD.tools.leftfront_mech_leg.label>
+  <!-- EN: right-front mech leg -->
+  <SR_Sirius_TD.tools.rightfront_mech_leg.label>右前机械腿</SR_Sirius_TD.tools.rightfront_mech_leg.label>
+  
+</LanguageData>

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: missle launcher -->
+  <Gun_Missle_DMG.label>导弹发射器</Gun_Missle_DMG.label>
+  <!-- EN: A launching device equipped with conventional missiles. -->
+  <Gun_Missle_DMG.description>装有常规导弹的发射装置。</Gun_Missle_DMG.description>
+  <!-- EN: missle launcher -->
+  <Gun_Missle_DMG.verbs.Verb_ShootWithAmmo.label>导弹发射器</Gun_Missle_DMG.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: missle launcher(EA) -->
+  <Gun_Missle_EA.label>导弹发射器（电弧）</Gun_Missle_EA.label>
+  <!-- EN: A launching device equipped with electric arc missiles. -->
+  <Gun_Missle_EA.description>装有电弧导弹的发射装置。</Gun_Missle_EA.description>
+  <!-- EN: missle launcher(EA) -->
+  <Gun_Missle_EA.verbs.Verb_ShootWithAmmo.label>导弹发射器（电弧）</Gun_Missle_EA.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: missle launcher(PD) -->
+  <Gun_Missle_PD.label>导弹发射器（燃解）</Gun_Missle_PD.label>
+  <!-- EN: A launching device equipped with pyrolytic decomposition missiles. -->
+  <Gun_Missle_PD.description>装有燃解导弹的发射装置。</Gun_Missle_PD.description>
+  <!-- EN: missle launcher(PD) -->
+  <Gun_Missle_PD.verbs.Verb_ShootWithAmmo.label>导弹发射器（燃解）</Gun_Missle_PD.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: Mote -->
+  <SR_Mote_TargetedA.label>尘埃</SR_Mote_TargetedA.label>
+  
+  <!-- EN: Mote -->
+  <SR_Mote_TargetedB.label>尘埃</SR_Mote_TargetedB.label>
+  
+  <!-- EN: Mote -->
+  <SR_Mote_TargetedC.label>尘埃</SR_Mote_TargetedC.label>
+  
+</LanguageData>

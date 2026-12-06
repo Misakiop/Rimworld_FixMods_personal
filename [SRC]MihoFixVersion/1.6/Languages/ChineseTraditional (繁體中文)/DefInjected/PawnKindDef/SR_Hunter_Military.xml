@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: miho commando -->
+  <SR_Hunter_Commando.label>美狐突擊兵</SR_Hunter_Commando.label>
+  
+  <!-- EN: miho commando elite -->
+  <SR_Hunter_CommandoElite.label>美狐歷戰突擊兵</SR_Hunter_CommandoElite.label>
+  
+  <!-- EN: miho grenadier -->
+  <SR_Hunter_Grenadier.label>美狐擲彈兵</SR_Hunter_Grenadier.label>
+  
+  <!-- EN: miho infantry -->
+  <SR_Hunter_Infantry.label>美狐步兵</SR_Hunter_Infantry.label>
+  
+  <!-- EN: miho infantry elite -->
+  <SR_Hunter_InfantryElite.label>美狐歷戰步兵</SR_Hunter_InfantryElite.label>
+  
+  <!-- EN: miho machine gunner -->
+  <SR_Hunter_MachineGunner.label>美狐機槍手</SR_Hunter_MachineGunner.label>
+  
+  <!-- EN: miho psychic commando -->
+  <SR_Hunter_PsychicElite.label>美狐心靈突擊隊</SR_Hunter_PsychicElite.label>
+  
+  <!-- EN: miho sniper -->
+  <SR_Hunter_Sniper.label>美狐狙擊手</SR_Hunter_Sniper.label>
+  
+  <!-- EN: miho wall breaker -->
+  <SR_Hunter_WallBreaker.label>美狐破障手</SR_Hunter_WallBreaker.label>
+  
+</LanguageData>

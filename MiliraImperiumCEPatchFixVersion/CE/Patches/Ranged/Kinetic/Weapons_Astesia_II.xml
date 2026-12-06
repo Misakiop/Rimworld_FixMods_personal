@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+
+  Milira_AstesiaAutoCannon_II — MiliraCE chargable; AP / disruptor via CE ammo switch.
+
+  Fire rate: 2.5× Milira_AstesiaAutoCannon CE (ticks 30→12, cooldown 1.23→0.49).
+
+  Prep: Ranged/Common/Ranged_Common.xml (WeaponCharge kept for II)
+
+  Defs: Ranged/Kinetic/{AmmoSets_Astesia_II,Projectiles_Astesia_II}.xml
+
+-->
+
+<Patch>
+
+  <Operation Class="PatchOperationFindMod">
+
+    <mods>
+
+      <li>Milira Faction: Milira Imperium</li>
+
+    </mods>
+
+    <match Class="PatchOperationSequence">
+
+      <operations>
+
+
+
+        <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+
+          <defName>Milira_AstesiaAutoCannon_II</defName>
+
+          <statBases>
+
+            <Bulk>28</Bulk>
+
+            <SightsEfficiency>1.65</SightsEfficiency>
+
+            <ShotSpread>0.001</ShotSpread>
+
+            <SwayFactor>1.75</SwayFactor>
+
+            <RangedWeapon_Cooldown>0.49</RangedWeapon_Cooldown>
+
+            <TicksBetweenBurstShots>12</TicksBetweenBurstShots>
+
+            <BurstShotCount>2</BurstShotCount>
+
+          </statBases>
+
+          <Properties>
+
+            <verbClass>MiliraCE.Verb_ShootCEChargable</verbClass>
+
+            <hasStandardCommand>true</hasStandardCommand>
+
+            <recoilAmount>1.5</recoilAmount>
+
+            <defaultProjectile>Bullet_MiliraImperium_AstesiaII_Disruptor</defaultProjectile>
+
+            <warmupTime>1.5</warmupTime>
+
+            <range>82</range>
+
+            <burstShotCount>2</burstShotCount>
+
+            <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+
+            <soundCast>Milira_Shot_Maus</soundCast>
+
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+
+            <muzzleFlashScale>9</muzzleFlashScale>
+
+            <targetParams>
+
+              <canTargetLocations>true</canTargetLocations>
+
+            </targetParams>
+
+          </Properties>
+
+          <AmmoUser>
+
+            <magazineSize>7</magazineSize>
+
+            <reloadTime>2.2</reloadTime>
+
+            <ammoSet>AmmoSet_MiliraImperium_AstesiaII</ammoSet>
+
+            <chargedAmmoSet>AmmoSet_MiliraImperium_AstesiaII_Charged</chargedAmmoSet>
+
+            <AmmoGenPerMagOverride>1000</AmmoGenPerMagOverride>
+
+          </AmmoUser>
+
+          <FireModes>
+
+            <aiAimMode>AimedShot</aiAimMode>
+
+            <aiUseBurstMode>true</aiUseBurstMode>
+
+            <noSingleShot>true</noSingleShot>
+
+            <aimedBurstShotCount>2</aimedBurstShotCount>
+
+          </FireModes>
+
+        </li>
+
+
+
+        <li Class="PatchOperationAttributeSet">
+
+          <xpath>Defs/ThingDef[defName="Milira_AstesiaAutoCannon_II"]/comps/li[@Class="CombatExtended.CompProperties_AmmoUser"]</xpath>
+
+          <attribute>Class</attribute>
+
+          <value>MiliraCE.CompProperties_AmmoUserChargable</value>
+
+        </li>
+
+
+
+        <li Class="PatchOperationRemove">
+
+          <xpath>Defs/ThingDef[defName="Milira_AstesiaAutoCannon_II"]/comps/li[@Class="AncotLibrary.CompProperties_RangeWeaponVerbSwitch"]</xpath>
+
+        </li>
+
+
+
+        <li Class="PatchOperationAdd">
+
+          <xpath>Defs/ThingDef[defName="Milira_AstesiaAutoCannon_II"]/comps/li[@Class="AncotLibrary.CompProperties_WeaponCharge"]</xpath>
+
+          <value>
+
+            <projectileCharged>Bullet_MiliraImperium_AstesiaII_DisruptorCharged</projectileCharged>
+
+          </value>
+
+        </li>
+
+
+
+        <li Class="PatchOperationRemove">
+
+          <xpath>Defs/ThingDef[defName="Milira_AstesiaAutoCannon_II"]/comps/li[@Class="AncotLibrary.CompProperties_SustainedShoot"]</xpath>
+
+        </li>
+
+
+
+      </operations>
+
+    </match>
+
+  </Operation>
+
+</Patch>

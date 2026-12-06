@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+    <SR_CentralKitchenOutpost.label>中央廚房</SR_CentralKitchenOutpost.label>
+    <SR_CentralKitchenOutpost.description>集中加工並分發基礎餐食的後勤據點。</SR_CentralKitchenOutpost.description>
+    <SR_CentralKitchenOutpost.comps.PawnLendCompBuildSelfActivate.buildDescription>中央廚房正在搭建，完工後可進行食物加工。</SR_CentralKitchenOutpost.comps.PawnLendCompBuildSelfActivate.buildDescription>
+    <SR_CentralKitchenOutpost.comps.PawnLendCompBuildSelfActivate.buildLabel>在建設施</SR_CentralKitchenOutpost.comps.PawnLendCompBuildSelfActivate.buildLabel>
+  
+    <SR_DiplomacyOutpost.label>中央外交所</SR_DiplomacyOutpost.label>
+    <SR_DiplomacyOutpost.description>用於開展外聯溝通並改善對外關係的據點。</SR_DiplomacyOutpost.description>
+    <SR_DiplomacyOutpost.comps.PawnLendCompDiplomacy.buildDescription>中央外交所正在搭建，完工後可開展關係改善行動。</SR_DiplomacyOutpost.comps.PawnLendCompDiplomacy.buildDescription>
+    <SR_DiplomacyOutpost.comps.PawnLendCompDiplomacy.buildLabel>在建設施</SR_DiplomacyOutpost.comps.PawnLendCompDiplomacy.buildLabel>
+  
+    <SR_FactoryOutpost.label>工廠</SR_FactoryOutpost.label>
+    <SR_FactoryOutpost.description>負責生產和加工各類物資的生產據點。</SR_FactoryOutpost.description>
+    <SR_FactoryOutpost.comps.PawnLendCompBuildSelfActivate.buildDescription>工廠正在搭建，完工後可進行生產加工作業。</SR_FactoryOutpost.comps.PawnLendCompBuildSelfActivate.buildDescription>
+    <SR_FactoryOutpost.comps.PawnLendCompBuildSelfActivate.buildLabel>在建設施</SR_FactoryOutpost.comps.PawnLendCompBuildSelfActivate.buildLabel>
+  
+    <SR_FarmingOutpost.label>農場</SR_FarmingOutpost.label>
+    <SR_FarmingOutpost.description>負責基礎農作物種植與收儲的生產據點。</SR_FarmingOutpost.description>
+    <SR_FarmingOutpost.comps.PawnLendCompBuildSelfActivate.buildDescription>農場正在搭建，完工後可進行農作物種植。</SR_FarmingOutpost.comps.PawnLendCompBuildSelfActivate.buildDescription>
+    <SR_FarmingOutpost.comps.PawnLendCompBuildSelfActivate.buildLabel>在建設施</SR_FarmingOutpost.comps.PawnLendCompBuildSelfActivate.buildLabel>
+  
+    <SR_GatheringOutpost.label>集會</SR_GatheringOutpost.label>
+    <SR_GatheringOutpost.description>用於交易與物資快速變賣的集會據點。</SR_GatheringOutpost.description>
+    <SR_GatheringOutpost.comps.PawnLendCompQuickSell.buildDescription>集會設施正在搭建，完工後可進行物資變現。</SR_GatheringOutpost.comps.PawnLendCompQuickSell.buildDescription>
+    <SR_GatheringOutpost.comps.PawnLendCompQuickSell.buildLabel>在建設施</SR_GatheringOutpost.comps.PawnLendCompQuickSell.buildLabel>
+  
+    <SR_Hospital.label>醫院</SR_Hospital.label>
+    <SR_Hospital.description>用於治療傷員和提供醫療服務的醫療機構。</SR_Hospital.description>
+    <SR_Hospital.comps.PawnLendCompBuildSelfActivate.buildDescription>醫院設施正在搭建，完工後可提供醫療服務。</SR_Hospital.comps.PawnLendCompBuildSelfActivate.buildDescription>
+    <SR_Hospital.comps.PawnLendCompBuildSelfActivate.buildLabel>在建設施</SR_Hospital.comps.PawnLendCompBuildSelfActivate.buildLabel>
+  
+    <SR_MilitaryOutpostA.label>軍事據點</SR_MilitaryOutpostA.label>
+    <SR_MilitaryOutpostA.description>一個可由遠行隊駐留並進行軍事作業的據點。</SR_MilitaryOutpostA.description>
+    <SR_MilitaryOutpostA.comps.PawnLendCompMilitary.buildDescription>軍事據點正在搭建。</SR_MilitaryOutpostA.comps.PawnLendCompMilitary.buildDescription>
+    <SR_MilitaryOutpostA.comps.PawnLendCompMilitary.buildLabel>在建設施</SR_MilitaryOutpostA.comps.PawnLendCompMilitary.buildLabel>
+  
+    <SR_MilitaryOutpostB.label>軍事據點</SR_MilitaryOutpostB.label>
+    <SR_MilitaryOutpostB.description>一個可由遠行隊駐留並進行軍事作業的據點。</SR_MilitaryOutpostB.description>
+    <SR_MilitaryOutpostB.comps.PawnLendCompMilitary.buildDescription>軍事據點正在搭建。</SR_MilitaryOutpostB.comps.PawnLendCompMilitary.buildDescription>
+    <SR_MilitaryOutpostB.comps.PawnLendCompMilitary.buildLabel>在建設施</SR_MilitaryOutpostB.comps.PawnLendCompMilitary.buildLabel>
+  
+    <SR_MiningOutpost.label>礦場</SR_MiningOutpost.label>
+    <SR_MiningOutpost.description>一個可由遠行隊駐留並進行採礦作業的據點。</SR_MiningOutpost.description>
+    <SR_MiningOutpost.comps.PawnLendCompBuildSelfActivate.buildDescription>礦場正在搭建，完工後可進行採礦作業。</SR_MiningOutpost.comps.PawnLendCompBuildSelfActivate.buildDescription>
+    <SR_MiningOutpost.comps.PawnLendCompBuildSelfActivate.buildLabel>在建設施</SR_MiningOutpost.comps.PawnLendCompBuildSelfActivate.buildLabel>
+  
+    <SR_NewSettlement.label>信號來源</SR_NewSettlement.label>
+  
+    <SR_RanchOutpost.label>牧場</SR_RanchOutpost.label>
+    <SR_RanchOutpost.description>負責畜養、採乳與畜產回收的生產據點。</SR_RanchOutpost.description>
+    <SR_RanchOutpost.comps.PawnLendCompBuildSelfActivate.buildDescription>牧場正在搭建，完工後可進行畜養作業。</SR_RanchOutpost.comps.PawnLendCompBuildSelfActivate.buildDescription>
+    <SR_RanchOutpost.comps.PawnLendCompBuildSelfActivate.buildLabel>在建設施</SR_RanchOutpost.comps.PawnLendCompBuildSelfActivate.buildLabel>
+  
+    <SR_ResearchInstitute.label>研究院</SR_ResearchInstitute.label>
+    <SR_ResearchInstitute.description>研究院</SR_ResearchInstitute.description>
+    <SR_ResearchInstitute.comps.PawnLendCompIntellectualResearch.buildDescription>研究院正在搭建，完工後可優先發放藍圖，若無可用藍圖則給予科研核心。</SR_ResearchInstitute.comps.PawnLendCompIntellectualResearch.buildDescription>
+    <SR_ResearchInstitute.comps.PawnLendCompIntellectualResearch.buildLabel>在建設施</SR_ResearchInstitute.comps.PawnLendCompIntellectualResearch.buildLabel>
+  
+    <SR_SolarSailLaunchStation.label>在軌太陽帆發射站</SR_SolarSailLaunchStation.label>
+    <SR_SolarSailLaunchStation.description>用於部署太陽帆陣列並向行星地表進行定向能量傳輸的軌道據點。</SR_SolarSailLaunchStation.description>
+    <SR_SolarSailLaunchStation.comps.PawnLendCompUpgrade.buildDescription>在軌太陽帆發射站正在搭建，完工後可發射太陽帆。</SR_SolarSailLaunchStation.comps.PawnLendCompUpgrade.buildDescription>
+    <SR_SolarSailLaunchStation.comps.PawnLendCompUpgrade.buildLabel>在建設施</SR_SolarSailLaunchStation.comps.PawnLendCompUpgrade.buildLabel>
+    <SR_SolarSailLaunchStation.modExtensions.0.stages.0.label>太陽帆發射站 I</SR_SolarSailLaunchStation.modExtensions.0.stages.0.label>
+    <SR_SolarSailLaunchStation.modExtensions.0.stages.0.description>已確定好目標軌道，成功發射試驗太陽帆。</SR_SolarSailLaunchStation.modExtensions.0.stages.0.description>
+    <SR_SolarSailLaunchStation.modExtensions.0.stages.1.label>太陽帆發射站 II</SR_SolarSailLaunchStation.modExtensions.0.stages.1.label>
+    <SR_SolarSailLaunchStation.modExtensions.0.stages.1.description>隱約可見的太陽帆陣列。</SR_SolarSailLaunchStation.modExtensions.0.stages.1.description>
+    <SR_SolarSailLaunchStation.modExtensions.0.stages.2.label>太陽帆發射站 III</SR_SolarSailLaunchStation.modExtensions.0.stages.2.label>
+    <SR_SolarSailLaunchStation.modExtensions.0.stages.2.description>隱約可見的戴森球框架，它們在哪發射的框架？</SR_SolarSailLaunchStation.modExtensions.0.stages.2.description>
+    <SR_SolarSailLaunchStation.modExtensions.0.stages.3.label>太陽帆發射站 IV</SR_SolarSailLaunchStation.modExtensions.0.stages.3.label>
+    <SR_SolarSailLaunchStation.modExtensions.0.stages.3.description>太陽帆已吸附於框架上。</SR_SolarSailLaunchStation.modExtensions.0.stages.3.description>
+    <SR_SolarSailLaunchStation.modExtensions.0.stages.4.label>太陽帆發射站 V</SR_SolarSailLaunchStation.modExtensions.0.stages.4.label>
+    <SR_SolarSailLaunchStation.modExtensions.0.stages.4.description>部分成型的戴森球。</SR_SolarSailLaunchStation.modExtensions.0.stages.4.description>
+  
+    <SR_TVStationOutpost.label>星造電視台</SR_TVStationOutpost.label>
+    <SR_TVStationOutpost.description>提供文娛信號的電視台。</SR_TVStationOutpost.description>
+    <SR_TVStationOutpost.comps.PawnLendCompUpgrade.buildDescription>星造電視台正在搭建，完工後可提供文娛信號。</SR_TVStationOutpost.comps.PawnLendCompUpgrade.buildDescription>
+    <SR_TVStationOutpost.comps.PawnLendCompUpgrade.buildLabel>在建設施</SR_TVStationOutpost.comps.PawnLendCompUpgrade.buildLabel>
+    <SR_TVStationOutpost.modExtensions.0.stages.0.label>星造電視台 I</SR_TVStationOutpost.modExtensions.0.stages.0.label>
+    <SR_TVStationOutpost.modExtensions.0.stages.0.description>名不見經傳的電視台。</SR_TVStationOutpost.modExtensions.0.stages.0.description>
+    <SR_TVStationOutpost.modExtensions.0.stages.1.label>星造電視台 II</SR_TVStationOutpost.modExtensions.0.stages.1.label>
+    <SR_TVStationOutpost.modExtensions.0.stages.1.description>中等規模的電視台。</SR_TVStationOutpost.modExtensions.0.stages.1.description>
+    <SR_TVStationOutpost.modExtensions.0.stages.2.label>星造電視台 III</SR_TVStationOutpost.modExtensions.0.stages.2.label>
+    <SR_TVStationOutpost.modExtensions.0.stages.2.description>小有人氣的電視台。</SR_TVStationOutpost.modExtensions.0.stages.2.description>
+    <SR_TVStationOutpost.modExtensions.0.stages.3.label>星造電視台 IV</SR_TVStationOutpost.modExtensions.0.stages.3.label>
+    <SR_TVStationOutpost.modExtensions.0.stages.3.description>知名電視台。</SR_TVStationOutpost.modExtensions.0.stages.3.description>
+    <SR_TVStationOutpost.modExtensions.0.stages.4.label>星造電視台 V</SR_TVStationOutpost.modExtensions.0.stages.4.label>
+    <SR_TVStationOutpost.modExtensions.0.stages.4.description>大型電視台，還會專門給我們發放點內部資料。</SR_TVStationOutpost.modExtensions.0.stages.4.description>
+  
+</LanguageData>

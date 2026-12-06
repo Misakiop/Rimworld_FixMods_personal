@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <HediffDef>
+        <defName>SR_CombinedGelStaining</defName>
+        <label>Flammable gel adhesion</label>
+        <description>flammable gel on this pawn.</description>
+        <hediffClass>HediffWithComps</hediffClass>
+        <defaultLabelColor>(1.0, 1.0, 0.9)</defaultLabelColor>
+        <scenarioCanAdd>true</scenarioCanAdd>
+        <comps>
+        <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>3600</disappearsAfterTicks>
+        </li>
+        <!--<li Class="HediffCompProperties_Effecter">
+            <stateEffecter></stateEffecter>
+        </li>-->
+        </comps>
+        <stages>
+        <li>
+            <statOffsets>
+                <IncomingDamageFactor>+0.3</IncomingDamageFactor>
+                <Flammability>+2</Flammability>
+                <MoveSpeed>-1</MoveSpeed>
+                <ArmorRating_Heat>-1.5</ArmorRating_Heat>
+            </statOffsets>
+        </li>
+        </stages>
+    </HediffDef>
+</Defs>

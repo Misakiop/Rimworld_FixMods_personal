@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<LanguageData>
+    
+    <BookInspirationkMessage>After reading {0}, an inspiration was obtained.</BookInspirationkMessage>
+
+    <BookInspiration>The chance of getting inspiration</BookInspiration>
+    <BookHediff>The chance of getting hediff</BookHediff>
+    <BookIncident>The chance of getting incident</BookIncident>
+    <BookTechprint>The chance of getting techprint applied</BookTechprint>
+
+    <SR_BookActivated>When reading, {reader} resonated with the book: \n{effectA}\n{effectB}</SR_BookActivated>
+
+    <SR_BookInspirationMessage>Gain inspiration: {inspiration}</SR_BookInspirationMessage>
+    <SR_BookHediffMessage>Gain Hediff: {hediff}</SR_BookHediffMessage>
+    <SR_BookIncidentMessage>Gain incident: {incident}</SR_BookIncidentMessage>
+    <SR_TechprintMessage>Discover techprint: {research}</SR_TechprintMessage>
+
+    <SR_BookCooldown>On cooldown</SR_BookCooldown>
+    <SR_BookCooldownEnd>ends at {Date}</SR_BookCooldownEnd>
+</LanguageData>

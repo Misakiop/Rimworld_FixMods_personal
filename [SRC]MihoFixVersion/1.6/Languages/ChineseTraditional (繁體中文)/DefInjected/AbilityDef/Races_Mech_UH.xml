@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Smoke -->
+  <SR_MechSmoke.label>掩護煙幕</SR_MechSmoke.label>
+  <!-- EN: Release compressed smoke from concealed vents. Smoke reduces the accuracy of any shot fired through it, and prevents turrets from locking on entirely. -->
+  <SR_MechSmoke.description>調用武器站上的煙霧彈發射器，發射四枚煙霧彈呈六十度扇形分布于目標點。能有效遮蔽自身輪廓和熱特征以防止傳統自動炮塔瞄準鎖定。</SR_MechSmoke.description>
+  
+</LanguageData>

@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Shigure High-Frequency Oscillation Katana -->
+  <SR_SpecialKatana.label>时雨高频振荡太刀</SR_SpecialKatana.label>
+  <!-- EN: Designed and manufactured by the Star Ring Corporation.This scepter looks like a spear from the outside, and of course, it can be used like a spear as well. The psionic nerve located at the head can efficiently store and convert mental entropy. Meanwhile, the tip of the staff, encased in dense psionic energy, has no trouble facing thick armor. But what kind of damage can a little staff really do? Right? -->
+  <SR_SpecialKatana.description>由赤鸮本人亲自使用的太刀，内置的驱动器能够消耗纳米尘进行高强度斩击和戳刺。</SR_SpecialKatana.description>
+  <!-- EN: durability of the enhancement drive -->
+  <SR_SpecialKatana.comps.SPCompAmmo.gizmoLabel>强化驱动器耐久</SR_SpecialKatana.comps.SPCompAmmo.gizmoLabel>
+  <!-- EN: When the durability of the enhancement drive is greater than 0, each strike will consume 10 points of durability. The durability is insufficient, and the attack will be disabled to protect the equipment. -->
+  <SR_SpecialKatana.comps.SPCompAmmo.gizmoTip>当强化驱动器耐久大于0时，打击将会消耗十点耐久强化当前斩击，耐久不足时会关闭以保护设备。</SR_SpecialKatana.comps.SPCompAmmo.gizmoTip>
+  <!-- EN: handle -->
+  <SR_SpecialKatana.tools.handle.label>把手</SR_SpecialKatana.tools.handle.label>
+  <!-- EN: point -->
+  <SR_SpecialKatana.tools.point.label>刃尖</SR_SpecialKatana.tools.point.label>
+  <!-- EN: edge -->
+  <SR_SpecialKatana.tools.edge.label>刀刃</SR_SpecialKatana.tools.edge.label>
+  <!-- EN: back -->
+  <SR_SpecialKatana.tools.back.label>刀背</SR_SpecialKatana.tools.back.label>
+  
+</LanguageData>

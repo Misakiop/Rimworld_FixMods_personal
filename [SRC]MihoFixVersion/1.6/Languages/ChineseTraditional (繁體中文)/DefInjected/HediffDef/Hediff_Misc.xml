@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: wearing rain coat -->
+  <SR_WearingRainCoat.label>穿著雨衣</SR_WearingRainCoat.label>
+  <!-- EN: This pawn is wearing rain coat. -->
+  <SR_WearingRainCoat.description>正在穿著雨衣。</SR_WearingRainCoat.description>
+  
+</LanguageData>

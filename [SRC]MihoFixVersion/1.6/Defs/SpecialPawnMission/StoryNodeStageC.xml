@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage3_A</defName>
+        <Text>A strange communication signal suddenly flickers—another new frequency.\n\nThis time it’s different from before. It seems to come from an individual, and after decoding, there’s no sign of any corporate tags.</Text>
+        <choices>
+            <li>
+                <choiceText>Huh? Another strange signal? Spam communications? Did PMC sell my personal info?!\nIf that’s true, I really need to put you in check, PMC.\nHey?! Who are you?</choiceText>
+                <choiceNode>SR_StoryNode_Stage3_AA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage3_AA</defName>
+        <Text>“?! What?! What?! How can you be so rude?! I’m definitely coming to your colony to twist your head off!!!”</Text>
+        <choices>
+            <li>
+                <choiceText>?! It’s you? Sorry, I thought it was spam.\nBut why are you using a personal frequency this time? Did the company line break again?</choiceText>
+                <choiceNode>SR_StoryNode_Stage3_AAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage3_AAA</defName>
+        <Text>“Well... it’s not broken.”\n\n“I... I just didn’t want to use the company frequency, okay? Can’t I use my personal frequency to talk to you once in a while?”</Text>
+        <choices>
+            <li>
+                <choiceText>Sigh, you’re so stubborn. Who uses personal lines to call a client?\nIf you’re going to lie, at least make up something reasonable. Come on, what’s really going on?</choiceText>
+                <choiceNode>SR_StoryNode_Stage3_AAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage3_AAAA</defName>
+        <Text>“It’s... nothing really. I just wanted to chat, to hear about your colony.”\n\n“Maybe you’re short on people, or supplies, or... maybe you wouldn’t mind one or two more mouths to feed?”</Text>
+        <choices>
+            <li>
+                <choiceText>Eh? Sounds like you just want free food.\nDon’t joke around, I’m busy. If that’s all, I’m hanging up.</choiceText>
+                <choiceNode>SR_StoryNode_Stage3_AAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage3_AAAAA</defName>
+        <Text>“W-wait, don’t hang up! I’ll tell you, okay? The truth is...”\n\n“Sigh... My sister and I got expelled from the company and blacklisted...”\n\n“We could go back home, but we wanted to see if there was another place for us. That’s why I thought of you, so I came to ask...”</Text>
+        <choices>
+            <li>
+                <choiceText>Expelled? Blacklisted? That’s a pretty heavy punishment. Too many complaints?\nThat can’t be it... Are you hiding something from me?</choiceText>
+                <choiceNode>SR_StoryNode_Stage3_AAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage3_AAAAAA</defName>
+        <Text>“Ha... do you really want to hear this?”\n\n“It’s not a happy story—in fact...”\n\n“Are you sure? It’s a long tale, but let me warn you first: don’t you dare try to comfort me after! Otherwise, I’ll twist your head off!”</Text>
+        <choices>
+            <li>
+                <choiceText>Alright, I’m all ears. Go ahead.</choiceText>
+                <choiceNode>SR_StoryNode_Stage3_AAAAAAA</choiceNode>
+            </li>
+            <li>
+                <choiceText>Hold on, I’m really busy right now. I’ll hang up first.</choiceText>
+                <choiceNode>SR_StoryNode_Stage3_AAAAAAB</choiceNode>
+            </li>
+            <li>
+                <choiceText>I don’t care about that right now. The colony desperately needs people.\nOne or two more mouths to feed is nothing—get over here, quick.</choiceText>
+                <choiceNode>SR_StoryNode_Stage3_AAAAAAC</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage3_AAAAAAA</defName>
+        <Text>“Ha... all of this was for avenging my parents...”\n\n“With PMC’s intel network, I found that organization and sought revenge...”\n\n“My parents met in the darkest corners of the black market. Back then, they were just nobodies, surviving on shady jobs.”\n\n“From petty theft to assassination, drug smuggling, secret deals... their work grew more dangerous, and their reputation grew.”\n\n“In the black market, reputation only means more trouble.”\n\n“Eventually, a mysterious organization approached them. I don’t know what terms they offered... maybe money, maybe power. Either way, they joined without hesitation.”</Text>
+        <choices>
+            <li>
+                <choiceText>...</choiceText>
+                <choiceNode>SR_StoryNode_Stage3_AAAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage3_AAAAAAAA</defName>
+        <Text>“Under the organization’s protection, their ‘business’ grew... but they became less and less human.”\n\n“Until... I was born.”\n\n“Ironically, two cold-blooded mercenaries were shaken by a baby...”\n\n“They started refusing missions, even wanting to leave the organization.”\n\n(A sudden cold laugh)\n“Of course, in that world, ‘retirement’ is nothing but a joke.”</Text>
+        <choices>
+            <li>
+                <choiceText>...</choiceText>
+                <choiceNode>SR_StoryNode_Stage3_AAAAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage3_AAAAAAAAA</defName>
+        <Text>“After I was born, they changed completely. They abandoned all shady dealings and hid with me in an old house deep in the mountains...”\n\n(chuckles softly) “Can you imagine? Two mercenaries with blood on their hands spending their days figuring out how to change diapers.”\n\n“In my memories, Dad always loved puzzle games with me. He said it would ‘train my observation’...”\n\n“Mom would secretly give me hints when I was stuck, and the maid-sister always cared for me.”\n\n“Those were the happiest days of my life.”</Text>
+        <choices>
+            <li>
+                <choiceText>...</choiceText>
+                <choiceNode>SR_StoryNode_Stage3_AAAAAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage3_AAAAAAAAAA</defName>
+        <Text>“But once you’re tainted by darkness, it will eventually consume you no matter where you run.”\n\n“That day, Mom and Dad went shopping for supplies and visiting a friend, leaving only the maid-sister to watch me.”\n\n“I’ll never forget the sound of the door being kicked open. The warmth of blood dripping on my face as the maid-sister shoved me into a secret passage...”\n\n“My frightened sounds gave me away, and they took me, leaving only a note. They dragged me to a dark room in an abandoned factory.”</Text>
+        <choices>
+            <li>
+                <choiceText>...</choiceText>
+                <choiceNode>SR_StoryNode_Stage3_AAAAAAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage3_AAAAAAAAAAA</defName>
+        <Text>“I lived in hunger, fear, and darkness. I don’t know how much time passed when I finally heard my parents calling.”\n\n“I screamed with all my strength, hoping they’d find me.”\n\n“The door creaked open, light shone in. I shouted for Mom and Dad.”\n\n“But when I saw them, I felt fear—they were injured.”\n\n“Even so, they smiled and said, ‘Sorry, little Owl, we’re late.’ And behind them was an uncle.”\n\n“I used the last of my strength to throw myself into their arms. That warmth, that safety... I still remember it vividly.”</Text>
+        <choices>
+            <li>
+                <choiceText>...</choiceText>
+                <choiceNode>SR_StoryNode_Stage3_AAAAAAAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage3_AAAAAAAAAAAA</defName>
+        <Text>“The uncle urged us to hurry; time was running out. Dad handed me into his arms. I was terrified—I didn’t want to leave my parents.”\n\n“But they still smiled. Dad said, ‘This is a new puzzle. Do you want to know the answer, little Owl? Then go and find it. If you don’t know, ask Uncle.’”\n\n“I cried, asking why I couldn’t ask Mom, where they were going.”\n\n“They only smiled and said, ‘It’s fine. You go ahead, we’ll catch up soon.’”</Text>
+        <choices>
+            <li>
+                <choiceText>...</choiceText>
+                <choiceNode>SR_StoryNode_Stage3_AAAAAAAAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage3_AAAAAAAAAAAAA</defName>
+        <Text>“The last thing Mom whispered in my ear... I still remember...”\n\n“‘Here’s a hint... the answer is with Uncle... so be good and solve it.’ Their fingers... were trembling... yet they still hooked pinkies with me...”\n\n“When Uncle ran with me, I looked back... I saw them going in another direction...”\n\n“Uncle brought me to a stranger’s house, where I met my sister Shion. From then on, Mom and Dad never returned for me.”\n\n“Later, with the butler and Shion, I found the treasure my parents left behind and learned the whole story.”</Text>
+        <choices>
+            <li>
+                <choiceText>Do you hate them?</choiceText>
+                <choiceNode>SR_StoryNode_Stage3_AAAAAAAAAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage3_AAAAAAAAAAAAAA</defName>
+        <Text>“I hate them...”\n\n“I hate that they left me to endure everything alone... I hate their hands covered in sin...”\n\n“But...”\n\n“The days playing puzzles with Dad, being spoiled by Mom, laughing with the maid-sister...”\n\n“Those memories, like starlight... were the happiest moments of my life.”</Text>
+        <choices>
+            <li>
+                <choiceText>...</choiceText>
+                <choiceNode>SR_StoryNode_Stage3_AAAAAAAAAAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage3_AAAAAAAAAAAAAAA</defName>
+        <Text>“As I dug deeper, I found that the organization itself was one of PMC’s biggest shareholders. PMC always claimed it would ‘never use weapons for aggression.’”\n\n“When the organization’s actions started to surface, PMC realized it had been eaten away for years. So they wanted to cut ties. And I... was their perfect pawn.”\n\n“Once I finished the job, they could just find an excuse to expel me. It was flawless—keeping their hands clean, destroying the dark group, and gaining even more reputation and investment.”</Text>
+        <choices>
+            <li>
+                <choiceText>Did you never think of exposing the truth?</choiceText>
+                <choiceNode>SR_StoryNode_Stage3_AAAAAAAAAAAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage3_AAAAAAAAAAAAAAAA</defName>
+        <Text>“That would be pointless.”\n\n“PMC’s internal censorship is airtight. The outside world doesn’t know the truth. Even if the dark organization vanished, people would just think PMC was preserving peace.”\n\n“If someone suddenly jumped out claiming ‘I did it,’ the public would call them crazy.”\n\n“No one would believe an ordinary person could fight such a massive group.”\n\n“In the end, it would just be dismissed as nonsense.”</Text>
+        <choices>
+            <li>
+                <choiceText>You’re really strong... this world is truly unfair.</choiceText>
+                <choiceNode>SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAA</defName>
+        <Text>“The world was never fair to begin with...”\n\n“And wait—you just comforted me, didn’t you?! I told you from the start: no comforting me! I’ll twist your head off!!”</Text>
+        <choices>
+            <li>
+                <choiceText>Calm down! I was just sighing at the unfairness. So... you’re planning to settle down somewhere new now?</choiceText>
+                <choiceNode>SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAAA</defName>
+        <Text>“Mm... I could return home with my sister, but I want to keep seeing the world. My old grudges are settled, and I want to start anew.”\n\n“So... you won’t refuse to take me in, will you?” (her voice trails off, testing)</Text>
+        <choices>
+            <li>
+                <choiceText>Heh... it’s just another pair of chopsticks at the table.\nCome on, welcome to my colony—from today, this is your new home.</choiceText>
+                <choiceNode>SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAAAA</defName>
+        <Text>“I knew you wouldn’t refuse!” (her voice suddenly brightens)\n\n“Oh right, my sister might come too. She needs to go back home to handle some things first—”</Text>
+        <choices>
+            <li>
+                <choiceText>End transmission</choiceText>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage3_AAAAAAB</defName>
+        <Text>“Alright then, in that case, my sister and I will just head home.”\n\n“There are some leftover supplies from our squad—we don’t need them anymore since we’ve disbanded. It’s not much, but I hope you’ll accept them. Bye~”</Text>
+        <choices>
+            <li>
+                <choiceText>End transmission</choiceText>
+                <endDead>true</endDead>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage3_AAAAAAC</defName>
+        <Text>“Eh...? I thought... you would refuse.”</Text>
+        <choices>
+            <li>
+                <choiceText>Cut the chatter. Get over here—right now, immediately!</choiceText>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+</Defs>

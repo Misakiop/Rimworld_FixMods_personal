@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+
+  Hui Bing Astesia II — unique 35x228 projectiles (disruptor + AP).
+
+  Disruptor: CE direct-hit Bullet + secondary Milira_Disruptor_Astesia (no projectile explosionRadius).
+
+  Optional Ancot EMP burst via ExplosiveProjectileExtension only.
+
+-->
+
+<Defs>
+
+
+
+  <!-- Disruptor · uncharged -->
+
+  <ThingDef ParentName="MiliraImperiumCannonShellBase">
+
+    <defName>Bullet_MiliraImperium_AstesiaII_Disruptor</defName>
+
+    <label>35x228mm disruptor shell (Astesia II)</label>
+
+    <thingClass>CombatExtended.BulletCE</thingClass>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <speed>325</speed>
+
+      <stoppingPower>2.5</stoppingPower>
+
+      <damageDef>Bullet</damageDef>
+
+      <damageAmountBase>140</damageAmountBase>
+
+      <armorPenetrationSharp>135</armorPenetrationSharp>
+
+      <armorPenetrationBlunt>7160</armorPenetrationBlunt>
+
+      <secondaryDamage>
+
+        <li><def>Milira_Disruptor_Astesia</def><amount>35</amount></li>
+
+        <li><def>EMP</def><amount>15</amount></li>
+
+        <li><def>Bomb</def><amount>150</amount></li>
+
+      </secondaryDamage>
+
+    </projectile>
+
+    <modExtensions>
+
+      <li Class="AncotLibrary.ExplosiveProjectileExtension">
+
+        <extraExplosionCount>1</extraExplosionCount>
+
+        <extraExplosionDamageType>EMP</extraExplosionDamageType>
+
+      </li>
+
+    </modExtensions>
+
+  </ThingDef>
+
+
+
+  <!-- Disruptor · charged -->
+
+  <ThingDef ParentName="MiliraImperiumCannonShellBase">
+
+    <defName>Bullet_MiliraImperium_AstesiaII_DisruptorCharged</defName>
+
+    <label>35x228mm disruptor shell (Astesia II, charged)</label>
+
+    <thingClass>CombatExtended.BulletCE</thingClass>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <speed>325</speed>
+
+      <stoppingPower>2.8</stoppingPower>
+
+      <damageDef>Bullet</damageDef>
+
+      <damageAmountBase>175</damageAmountBase>
+
+      <armorPenetrationSharp>160</armorPenetrationSharp>
+
+      <armorPenetrationBlunt>7160</armorPenetrationBlunt>
+
+      <secondaryDamage>
+
+        <li><def>Milira_Disruptor_Astesia</def><amount>45</amount></li>
+
+        <li><def>EMP</def><amount>25</amount></li>
+
+        <li><def>Bomb</def><amount>330</amount></li>
+
+      </secondaryDamage>
+
+    </projectile>
+
+    <modExtensions>
+
+      <li Class="AncotLibrary.ExplosiveProjectileExtension">
+
+        <extraExplosionCount>1</extraExplosionCount>
+
+        <extraExplosionDamageType>EMP</extraExplosionDamageType>
+
+      </li>
+
+    </modExtensions>
+
+  </ThingDef>
+
+
+
+  <!-- AP · uncharged -->
+
+  <ThingDef ParentName="MiliraImperiumCannonShellBase">
+
+    <defName>Bullet_MiliraImperium_AstesiaII_AP</defName>
+
+    <label>35x228mm AP shell (Astesia II)</label>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <speed>325</speed>
+
+      <armorPenetrationSharp>125</armorPenetrationSharp>
+
+      <armorPenetrationBlunt>3400</armorPenetrationBlunt>
+
+      <stoppingPower>4</stoppingPower>
+
+      <damageDef>Bullet</damageDef>
+
+      <damageAmountBase>175</damageAmountBase>
+
+      <secondaryDamage>
+
+        <li><def>EMP</def><amount>125</amount></li>
+
+        <li><def>Milira_Disruptor_Astesia</def><amount>125</amount></li>
+
+      </secondaryDamage>
+
+    </projectile>
+
+  </ThingDef>
+
+
+
+  <!-- AP · charged -->
+
+  <ThingDef ParentName="MiliraImperiumCannonShellBase">
+
+    <defName>Bullet_MiliraImperium_AstesiaII_APCharged</defName>
+
+    <label>35x228mm AP shell (Astesia II, charged)</label>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <speed>325</speed>
+
+      <armorPenetrationSharp>235</armorPenetrationSharp>
+
+      <armorPenetrationBlunt>3800</armorPenetrationBlunt>
+
+      <stoppingPower>4.5</stoppingPower>
+
+      <damageDef>Bullet</damageDef>
+
+      <damageAmountBase>285</damageAmountBase>
+
+      <secondaryDamage>
+
+        <li><def>EMP</def><amount>125</amount></li>
+
+        <li><def>Milira_Disruptor_Astesia</def><amount>125</amount></li>
+
+      </secondaryDamage>
+
+    </projectile>
+
+  </ThingDef>
+
+
+
+</Defs>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Milira_Rifle_Katia_II — MiliraCE chargable plasma (energy subfolder), rifle/cannon UnderBarrel.
+  Prep: Ranged/Common/Ranged_Common.xml (WeaponCharge kept; verbs stripped)
+  Ammo/projectiles: Defs/Ranged/Energy/{AmmoSets_Katia_Plasma,Projectiles_Katia_Plasma}.xml
+  Requires: Milira CE Patch (pntfvur) for MiliraCE.* verb/comp + Ammo_MiliraPlasmaRifle.
+-->
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira Faction: Milira Imperium</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+
+        <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+          <defName>Milira_Rifle_Katia_II</defName>
+          <statBases>
+            <Bulk>7</Bulk>
+            <SightsEfficiency>1.15</SightsEfficiency>
+            <ShotSpread>0.045</ShotSpread>
+            <SwayFactor>1.25</SwayFactor>
+            <RangedWeapon_Cooldown>0.35</RangedWeapon_Cooldown>
+            <TicksBetweenBurstShots>5</TicksBetweenBurstShots>
+            <BurstShotCount>4</BurstShotCount>
+          </statBases>
+          <Properties>
+            <verbClass>MiliraCE.Verb_ShootCEChargable</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <recoilAmount>1.1</recoilAmount>
+            <defaultProjectile>Bullet_MiliraImperium_KatiaPlasmaRifle</defaultProjectile>
+            <warmupTime>1.0</warmupTime>
+            <range>56</range>
+            <burstShotCount>4</burstShotCount>
+            <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+            <soundCast>Milira_Shot_PlasmaRifle</soundCast>
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+            <muzzleFlashScale>4</muzzleFlashScale>
+          </Properties>
+          <AmmoUser>
+            <magazineSize>30</magazineSize>
+            <reloadTime>3.5</reloadTime>
+            <ammoSet>AmmoSet_MiliraImperium_KatiaPlasma</ammoSet>
+            <chargedAmmoSet>AmmoSet_MiliraImperium_KatiaPlasmaCharged</chargedAmmoSet>
+            <AmmoGenPerMagOverride>1000</AmmoGenPerMagOverride>
+          </AmmoUser>
+          <FireModes>
+            <aiAimMode>Snapshot</aiAimMode>
+            <aiUseBurstMode>true</aiUseBurstMode>
+            <aimedBurstShotCount>2</aimedBurstShotCount>
+          </FireModes>
+          <weaponTags>
+            <li>CE_AI_Rifle</li>
+          </weaponTags>
+        </li>
+
+        <li Class="PatchOperationAttributeSet">
+          <xpath>Defs/ThingDef[defName="Milira_Rifle_Katia_II"]/comps/li[@Class="CombatExtended.CompProperties_AmmoUser"]</xpath>
+          <attribute>Class</attribute>
+          <value>MiliraCE.CompProperties_AmmoUserChargable</value>
+        </li>
+
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Rifle_Katia_II"]/comps/li[@Class="AncotLibrary.CompProperties_RangeWeaponVerbSwitch"]</xpath>
+          <value>
+            <li Class="CombatExtended.CompProperties_UnderBarrel">
+              <standardLabel>Switch to rifle mode.</standardLabel>
+              <underBarrelLabel>Switch to cannon mode.</underBarrelLabel>
+              <standardIconTexPath>AncotLibrary/Gizmos/Switch_II</standardIconTexPath>
+              <underBarrelIconTexPath>AncotLibrary/Gizmos/Switch_I</underBarrelIconTexPath>
+              <oneAmmoHolder>true</oneAmmoHolder>
+              <verbPropsUnderBarrel Class="MiliraCE.VerbPropertiesCE_Ancot">
+                <verbClass>MiliraCE.Verb_ShootCEChargable</verbClass>
+                <isPrimary>true</isPrimary>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>Bullet_MiliraImperium_KatiaPlasmaCannon</defaultProjectile>
+                <warmupTime>1.0</warmupTime>
+                <recoilAmount>2.0</recoilAmount>
+                <range>70</range>
+                <burstShotCount>1</burstShotCount>
+                <ammoConsumedPerShotCount>10</ammoConsumedPerShotCount>
+                <ticksBetweenBurstShots>45</ticksBetweenBurstShots>
+                <chargeCostPerBurstShot>45</chargeCostPerBurstShot>
+                <soundCast>Milira_Shot_HeavyPlasma</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>8</muzzleFlashScale>
+                <targetParams>
+                  <canTargetLocations>true</canTargetLocations>
+                </targetParams>
+                <ai_AvoidFriendlyFireRadius>4</ai_AvoidFriendlyFireRadius>
+              </verbPropsUnderBarrel>
+              <propsUnderBarrel Class="MiliraCE.CompProperties_AmmoUserChargable">
+                <magazineSize>30</magazineSize>
+                <reloadTime>3.5</reloadTime>
+                <ammoSet>AmmoSet_MiliraImperium_KatiaPlasmaCannon</ammoSet>
+                <chargedAmmoSet>AmmoSet_MiliraImperium_KatiaPlasmaCannonCharged</chargedAmmoSet>
+              </propsUnderBarrel>
+              <propsFireModesUnderBarrel>
+                <aiAimMode>Snapshot</aiAimMode>
+                <aiUseBurstMode>false</aiUseBurstMode>
+                <aimedBurstShotCount>1</aimedBurstShotCount>
+              </propsFireModesUnderBarrel>
+            </li>
+          </value>
+        </li>
+
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="Milira_Rifle_Katia_II"]/comps/li[@Class="AncotLibrary.CompProperties_WeaponCharge"]</xpath>
+          <value>
+            <projectileCharged>Bullet_MiliraImperium_KatiaPlasmaRifleCharged</projectileCharged>
+            <projectileCharged_Switched>Bullet_MiliraImperium_KatiaPlasmaCannonCharged</projectileCharged_Switched>
+          </value>
+        </li>
+
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="Milira_Rifle_Katia_II"]/comps/li[@Class="AncotLibrary.CompProperties_SustainedShoot"]</xpath>
+        </li>
+
+      </operations>
+    </match>
+  </Operation>
+</Patch>

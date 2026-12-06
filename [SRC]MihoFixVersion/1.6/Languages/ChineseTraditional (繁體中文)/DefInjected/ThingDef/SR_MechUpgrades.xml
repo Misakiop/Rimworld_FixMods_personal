@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: active protection systems -->
+  <SR_Upgrade_APS.label>“熱障IV”主動防御系統</SR_Upgrade_APS.label>
+  <!-- EN: A complete set of active defense systems usually installed on heavy and even super-heavy combat drone, with probes that can be actively switched on and off, will attempt to launch interceptor projectiles to destroy the projectiles when there are high-speed approaching projectiles nearby. Increase energy consumption when activated. This upgrade is regarded as part of the ammunition rack.\n\nIt is good at intercepting a large number of low-speed heavy projectiles. ex: triple rocket -->
+  <SR_Upgrade_APS.description>通常安裝在重型乃至超重型戰斗無人機上的一整套主動防御系統，可以主動開關的探頭會在附近存在高速接近的投射物時嘗試發射攔截彈擊毀投射物。開啟時提升能耗。此升級視為彈藥架的一部分。\n\n其擅長攔截大量低速重型射彈（如三重火箭）。</SR_Upgrade_APS.description>
+  
+  <!-- EN: active protection systems(grenade) -->
+  <SR_Upgrade_APS_GL.label>“熱障III”B主動防御系統</SR_Upgrade_APS_GL.label>
+  <!-- EN: A complete set of active defense systems usually installed on heavy and even super-heavy combat drone, with probes that can be actively switched on and off, will attempt to fire interceptor grenades to destroy the projectiles when there are high-speed approaching projectiles nearby. Intercepting grenades can detonate target projectiles, posing a potential risk of accidental injury to nearby units. Increase energy consumption when activated. This upgrade is regarded as part of the ammunition rack.\n\nIt is good at precisely intercepting high-threat projectiles. ex: hellsphere cannon -->
+  <SR_Upgrade_APS_GL.description>通常安裝在重型乃至超重型戰斗無人機上的一整套主動防御系統，可以主動開關的探頭會在附近存在高速接近的投射物時嘗試發射攔截榴彈擊毀投射物。攔截榴彈會引爆目標射彈，對其附近的單位有潛在的誤傷風險。開啟時提升能耗。此升級視為彈藥架的一部分。\n\n其擅長精確攔截高威脅射彈（如業火炮）。</SR_Upgrade_APS_GL.description>
+  
+  <!-- EN: active protection systems(laser) -->
+  <SR_Upgrade_APS_Laser.label>“熱障V”激光主動防御系統</SR_Upgrade_APS_Laser.label>
+  <!-- EN: A complete set of laser active defense systems usually installed on heavy and even super-heavy combat drone, with probes that can be actively switched on and off, will attempt to continuously focus on interceptor projectiles to destroy the projectiles when there are high-speed approaching projectiles nearby, and consume a large amount of energy. Increase energy consumption when activated. This upgrade is regarded as part of the ammunition rack. \n\nIt is good at intercepting high-speed projectiles. ex: Tank-Destroyer's railgun -->
+  <SR_Upgrade_APS_Laser.description>通常安裝在重型乃至超重型戰斗無人機上的一整套激光主動防御系統，可以主動開關的探頭會在附近存在高速接近的投射物時嘗試持續聚焦攔截彈擊毀投射物，并消耗大量能量。開啟時提升能耗。此升級視為彈藥架的一部分。\n\n其擅長攔截高速射彈（如坦殲磁軌彈）。</SR_Upgrade_APS_Laser.description>
+  
+  <!-- EN: ceramium armor -->
+  <SR_Upgrade_CeramiumArmor.label>瓷金裝甲</SR_Upgrade_CeramiumArmor.label>
+  <!-- EN: The temporary armor made of ceramium suitable for various types of drones can effectively resist all kinds of explosions and light weapon fires. This kind of armor can reduce the explosion damage and bullet damage received. It needs to be reinstalled after damage. -->
+  <SR_Upgrade_CeramiumArmor.description>適配于多種無人機的瓷金制成的臨時裝甲，能有效抵御各種爆炸和輕武器射擊。這種裝甲可以降低受到的爆炸傷害和子彈傷，損壞后需要重新安裝。</SR_Upgrade_CeramiumArmor.description>
+  
+  <!-- EN: eglin armor -->
+  <SR_Upgrade_EglinArmor.label>埃格林合金裝甲</SR_Upgrade_EglinArmor.label>
+  <!-- EN: The temporary armor made of eglin alloy, which is suitable for the Sirius, is solid and heavy, and can effectively resist various explosions and light weapon fires. This kind of armor can significantly reduce the explosion damage and bullet damage received. It needs to be reinstalled after damage. -->
+  <SR_Upgrade_EglinArmor.description>適配于大犬座超重型無人機的埃格林合金制成的臨時裝甲，堅實而沉重，能有效抵御各種爆炸和輕武器射擊。這種裝甲可以大幅度降低受到的爆炸傷害和子彈傷，損壞后需要重新安裝。</SR_Upgrade_EglinArmor.description>
+  
+  <!-- EN: explosive reactive armor -->
+  <SR_Upgrade_ERA.label>爆炸反應裝甲</SR_Upgrade_ERA.label>
+  <!-- EN: The additional anti-explosion device suitable for the Sirius, model "Plate Armor III". This kind of explosive reactive armor can fully resist certain explosion damage and needs to be reinstalled after damage. -->
+  <SR_Upgrade_ERA.description>適配于大犬座超重型無人機的附加爆反，型號是“板甲III”。這種爆炸反應裝甲可以完全抵御一定的爆炸傷害，損壞后需要重新安裝。</SR_Upgrade_ERA.description>
+  
+  <!-- EN: fire control system -->
+  <SR_Upgrade_FCS.label>先進火控系統</SR_Upgrade_FCS.label>
+  <!-- EN: The upgrade of the aiming assistance system suitable for Sirius has significantly increased the aiming speed of the mechanical body at the cost of greater energy consumption. -->
+  <SR_Upgrade_FCS.description>適配于大犬座超重型無人機的瞄準輔助系統升級，以更大的能耗為代價大幅提升機械體的瞄準速度。</SR_Upgrade_FCS.description>
+  
+  <!-- EN: ground nail -->
+  <SR_Upgrade_GN.label>輔助地釘</SR_Upgrade_GN.label>
+  <!-- EN: The foot hydraulically driven ground studs adapted for the Lyra will expand and penetrate the ground when the mechanical body is in static shooting to reduce the recoil force caused by shooting. Its side effect is the penalty in terms of movement speed. -->
+  <SR_Upgrade_GN.description>適配于天琴座無人機的足部液壓驅動地釘，在機械體靜定射擊時會展開并刺入地面以減小射擊帶來的后坐力。其副作用是移動速度上的懲罰。</SR_Upgrade_GN.description>
+  
+  <!-- EN: hydraulic skeleton -->
+  <SR_Upgrade_HS.label>配位液壓骨骼</SR_Upgrade_HS.label>
+  <!-- EN: A heavy-duty hydraulic device suitable for the Sirius enhances mobility and carrying capacity at the cost of greater energy consumption. -->
+  <SR_Upgrade_HS.description>適配于大犬座超重型無人機的重型液壓裝置，以更大的能耗為代價提升移動和攜帶能力。</SR_Upgrade_HS.description>
+  
+  <!-- EN: loader -->
+  <SR_Upgrade_Loader.label>輔助裝彈機</SR_Upgrade_Loader.label>
+  <!-- EN: It is suitable for auxiliary loading devices with automatic loading machines and can significantly accelerate the loading speed without the need for additional energy supply. -->
+  <SR_Upgrade_Loader.description>適配于擁有自動裝彈機的輔助裝彈裝置，不需要額外供能就能大幅度加快裝填速度。</SR_Upgrade_Loader.description>
+  
+  <!-- EN: reactor super-charger -->
+  <SR_Upgrade_SuperCharger.label>重型動力堆增壓器</SR_Upgrade_SuperCharger.label>
+  <!-- EN: An energy supply enhancer suitable for the Sirius, which enhances mobility and carrying capacity in all directions at the cost of greater energy consumption. -->
+  <SR_Upgrade_SuperCharger.description>適配于大犬座超重型無人機的能源供應增強器，以更大的能耗為代價全向強化移動和運載能力。</SR_Upgrade_SuperCharger.description>
+  
+</LanguageData>

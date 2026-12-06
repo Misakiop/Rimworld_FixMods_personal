@@ -1,0 +1,562 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorldObjectDef ParentName="StaticWorldObjectBase">
+    <defName>SR_NewSettlement</defName>
+    <label>Signal Source</label>
+    <worldObjectClass>SRMisson.WorldObjects.CustomWorldObject</worldObjectClass>
+    <texture>World/WorldObjects/Sites/Outpost</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>Icons/Useless/Logo_Special</expandingIconTexture>
+    <expandingIconColor>(255,255,255,255)</expandingIconColor>
+    <expandingIconPriority>70</expandingIconPriority>
+    <inspectorTabs Inherit="False">
+      <li>WITab_Caravan_Health</li>
+      <li>WITab_Caravan_Needs</li>
+      <li>WITab_Caravan_Gear</li>
+      <li>WITab_Caravan_Social</li>
+      <li>WITab_Caravan_Items</li>
+      <li>WITab_Caravan_Feeding</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_TradeRequest_NonSettlement" />
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanStore">
+        <playerControlable>false</playerControlable>
+      </li>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanDropPodLaunch" />
+    </comps>
+  </WorldObjectDef>
+
+  <WorldObjectDef ParentName="StaticWorldObjectBase">
+    <defName>SR_SolarSailLaunchStation</defName>
+    <label>Orbital Solar Sail Launch Station</label>
+    <description>An orbital base that deploys solar sail arrays and transmits directed energy to the planet surface, safely converting it into grid power.</description>
+    <worldObjectClass>SRMisson.WorldObjects.LeveledCustomWorldObject</worldObjectClass>
+    <texture>World/WorldObjects/Sites/Outpost</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/SolarSailLaunchStation</expandingIconTexture>
+    <expandingIconColor>(255,255,255,255)</expandingIconColor>
+    <expandingIconPriority>70</expandingIconPriority>
+    <inspectorTabs Inherit="False">
+      <li>WITab_Caravan_Health</li>
+      <li>WITab_Caravan_Needs</li>
+      <li>WITab_Caravan_Gear</li>
+      <li>WITab_Caravan_Social</li>
+      <li>WITab_Caravan_Items</li>
+      <li>WITab_Caravan_Feeding</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanStore" />
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_PawnLend">
+        <compClass>SRMisson.WorldObjects.PawnLendCompUpgrade</compClass>
+        <buildTexturePath>World/WorldObjects/BuildTexture</buildTexturePath>
+        <selfActivateCooldown>60000~90000</selfActivateCooldown>
+        <buildRequiredWorkAmount>10000</buildRequiredWorkAmount>
+        <buildReward>
+          <SR_GravitationalLen>
+            <count>1</count>
+          </SR_GravitationalLen>
+        </buildReward>
+        <buildLabel>Under construction</buildLabel>
+        <buildDescription>The solar sail launch station is under construction; once completed it can launch solar sails.</buildDescription>
+      </li>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanDropPodLaunch" />
+    </comps>
+    <modExtensions>
+      <li Class="SRMisson.WorldObjects.WorldObjectLevelStageExtension">
+        <stages>
+          <li>
+            <minLevel>0</minLevel>
+            <label>Solar Sail Launch Station I</label>
+            <description>Target orbit established; test solar sail successfully launched.</description>
+            <power>0</power>
+            <channelId>SolarSail_Alpha</channelId>
+            <workAmountToNextLevel>10000</workAmountToNextLevel>
+          </li>
+          <li>
+            <minLevel>1</minLevel>
+            <label>Solar Sail Launch Station II</label>
+            <description>A faint solar sail array is visible.</description>
+            <power>10000</power>
+            <channelId>SolarSail_Alpha</channelId>
+            <workAmountToNextLevel>100000</workAmountToNextLevel>
+          </li>
+          <li>
+            <minLevel>2</minLevel>
+            <label>Solar Sail Launch Station III</label>
+            <description>Faint Dyson-sphere frameworks are visible; where were those frames launched from?</description>
+            <power>30000</power>
+            <channelId>SolarSail_Alpha</channelId>
+            <workAmountToNextLevel>200000</workAmountToNextLevel>
+          </li>
+          <li>
+            <minLevel>3</minLevel>
+            <label>Solar Sail Launch Station IV</label>
+            <description>Solar sails attached to the framework.</description>
+            <power>100000</power>
+            <channelId>SolarSail_Alpha</channelId>
+            <workAmountToNextLevel>300000</workAmountToNextLevel>
+          </li>
+          <li>
+            <minLevel>4</minLevel>
+            <label>Solar Sail Launch Station V</label>
+            <description>Partially formed Dyson sphere.</description>
+            <power>300000</power>
+            <channelId>SolarSail_Alpha</channelId>
+          </li>
+        </stages>
+      </li>
+    </modExtensions>
+  </WorldObjectDef>
+
+  <WorldObjectDef ParentName="StaticWorldObjectBase">
+    <defName>SR_MilitaryOutpostA</defName>
+    <label>Military Outpost</label>
+    <description>An outpost where a caravan can station and conduct military operations.</description>
+    <worldObjectClass>SRMisson.WorldObjects.CustomWorldObject</worldObjectClass>
+    <texture>World/WorldObjects/Sites/Outpost</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/MilitaryOutpost</expandingIconTexture>
+    <expandingIconColor>(255,255,255,255)</expandingIconColor>
+    <expandingIconPriority>70</expandingIconPriority>
+    <inspectorTabs Inherit="False">
+      <li>WITab_Caravan_Health</li>
+      <li>WITab_Caravan_Needs</li>
+      <li>WITab_Caravan_Gear</li>
+      <li>WITab_Caravan_Social</li>
+      <li>WITab_Caravan_Items</li>
+      <li>WITab_Caravan_Feeding</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanStore" />
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_PawnLend">
+        <compClass>SRMisson.WorldObjects.PawnLendCompMilitary</compClass>
+        <buildTexturePath>World/WorldObjects/BuildTexture</buildTexturePath>
+        <selfActivateSkill>Shooting</selfActivateSkill>
+        <buildRequiredWorkAmount>10000</buildRequiredWorkAmount>
+        <buildLabel>Under construction</buildLabel>
+        <buildDescription>Military outpost under construction.</buildDescription>
+      </li>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanDropPodLaunch" />
+    </comps>
+  </WorldObjectDef>
+
+  <WorldObjectDef ParentName="StaticWorldObjectBase">
+    <defName>SR_MilitaryOutpostB</defName>
+    <label>Military Outpost</label>
+    <description>A site where caravans can garrison and conduct military operations.</description>
+    <worldObjectClass>SRMisson.WorldObjects.CustomWorldObject</worldObjectClass>
+    <texture>World/WorldObjects/Sites/Outpost</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/MilitaryOutpost</expandingIconTexture>
+    <expandingIconColor>(255,255,255,255)</expandingIconColor>
+    <expandingIconPriority>70</expandingIconPriority>
+    <inspectorTabs Inherit="False">
+      <li>WITab_Caravan_Health</li>
+      <li>WITab_Caravan_Needs</li>
+      <li>WITab_Caravan_Gear</li>
+      <li>WITab_Caravan_Social</li>
+      <li>WITab_Caravan_Items</li>
+      <li>WITab_Caravan_Feeding</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanStore" />
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_PawnLend">
+        <compClass>SRMisson.WorldObjects.PawnLendCompMilitary</compClass>
+        <buildTexturePath>World/WorldObjects/BuildTexture</buildTexturePath>
+        <selfActivateSkill>Melee</selfActivateSkill>
+        <buildRequiredWorkAmount>10000</buildRequiredWorkAmount>
+        <buildLabel>Under Construction</buildLabel>
+        <buildDescription>The military outpost is being constructed.</buildDescription>
+      </li>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanDropPodLaunch" />
+    </comps>
+  </WorldObjectDef>
+
+  <WorldObjectDef ParentName="StaticWorldObjectBase">
+    <defName>SR_MiningOutpost</defName>
+    <label>Mining Outpost</label>
+    <description>An outpost where a caravan can station and carry out mining operations.</description>
+    <worldObjectClass>SRMisson.WorldObjects.CustomWorldObject</worldObjectClass>
+    <texture>World/WorldObjects/Sites/Outpost</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/MiningOutpost</expandingIconTexture>
+    <expandingIconColor>(255,255,255,255)</expandingIconColor>
+    <expandingIconPriority>70</expandingIconPriority>
+    <inspectorTabs Inherit="False">
+      <li>WITab_Caravan_Health</li>
+      <li>WITab_Caravan_Needs</li>
+      <li>WITab_Caravan_Gear</li>
+      <li>WITab_Caravan_Social</li>
+      <li>WITab_Caravan_Items</li>
+      <li>WITab_Caravan_Feeding</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanStore" />
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_PawnLend">
+        <compClass>SRMisson.WorldObjects.PawnLendCompBuildSelfActivate</compClass>
+        <buildTexturePath>World/WorldObjects/BuildTexture</buildTexturePath>
+        <selfActivateSkill>Mining</selfActivateSkill>
+        <selfActivateCooldown>60000~90000</selfActivateCooldown>
+        <selfActivateReward>SR_Mining_SelfReward</selfActivateReward>
+        <buildRequiredWorkAmount>10000</buildRequiredWorkAmount>
+        <buildLabel>Under construction</buildLabel>
+        <buildDescription>The mining outpost is under construction; once completed mining operations can begin.</buildDescription>
+      </li>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanDropPodLaunch" />
+    </comps>
+  </WorldObjectDef>
+
+  <WorldObjectDef ParentName="StaticWorldObjectBase">
+    <defName>SR_CentralKitchenOutpost</defName>
+    <label>Central Kitchen</label>
+    <description>A logistical hub for preparing and distributing basic meals.</description>
+    <worldObjectClass>SRMisson.WorldObjects.CustomWorldObject</worldObjectClass>
+    <texture>World/WorldObjects/Sites/Outpost</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/CentralKitchenOutpost</expandingIconTexture>
+    <expandingIconColor>(255,255,255,255)</expandingIconColor>
+    <expandingIconPriority>70</expandingIconPriority>
+    <inspectorTabs Inherit="False">
+      <li>WITab_Caravan_Health</li>
+      <li>WITab_Caravan_Needs</li>
+      <li>WITab_Caravan_Gear</li>
+      <li>WITab_Caravan_Social</li>
+      <li>WITab_Caravan_Items</li>
+      <li>WITab_Caravan_Feeding</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanStore" />
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_PawnLend">
+        <compClass>SRMisson.WorldObjects.PawnLendCompBuildSelfActivate</compClass>
+        <buildTexturePath>World/WorldObjects/BuildTexture</buildTexturePath>
+        <selfActivateSkill>Cooking</selfActivateSkill>
+        <selfActivateReward>SR_Cooking_SelfReward</selfActivateReward>
+        <buildRequiredWorkAmount>10000</buildRequiredWorkAmount>
+        <buildLabel>Under construction</buildLabel>
+        <buildDescription>The central kitchen is under construction; once completed it can prepare meals.</buildDescription>
+      </li>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanDropPodLaunch" />
+    </comps>
+  </WorldObjectDef>
+
+  <WorldObjectDef ParentName="StaticWorldObjectBase">
+    <defName>SR_FarmingOutpost</defName>
+    <label>Farming Outpost</label>
+    <description>A production outpost responsible for basic crop planting and storage.</description>
+    <worldObjectClass>SRMisson.WorldObjects.CustomWorldObject</worldObjectClass>
+    <texture>World/WorldObjects/Sites/Outpost</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/FarmingOutpost</expandingIconTexture>
+    <expandingIconColor>(255,255,255,255)</expandingIconColor>
+    <expandingIconPriority>70</expandingIconPriority>
+    <inspectorTabs Inherit="False">
+      <li>WITab_Caravan_Health</li>
+      <li>WITab_Caravan_Needs</li>
+      <li>WITab_Caravan_Gear</li>
+      <li>WITab_Caravan_Social</li>
+      <li>WITab_Caravan_Items</li>
+      <li>WITab_Caravan_Feeding</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanStore" />
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_PawnLend">
+        <compClass>SRMisson.WorldObjects.PawnLendCompBuildSelfActivate</compClass>
+        <buildTexturePath>World/WorldObjects/BuildTexture</buildTexturePath>
+        <selfActivateSkill>Plants</selfActivateSkill>
+        <selfActivateCooldown>60000~90000</selfActivateCooldown>
+        <selfActivateReward>SR_Farming_SelfReward</selfActivateReward>
+        <buildRequiredWorkAmount>10000</buildRequiredWorkAmount>
+        <buildLabel>Under construction</buildLabel>
+        <buildDescription>The farming outpost is under construction; once completed crop production can begin.</buildDescription>
+      </li>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanDropPodLaunch" />
+    </comps>
+  </WorldObjectDef>
+
+  <WorldObjectDef ParentName="StaticWorldObjectBase">
+    <defName>SR_RanchOutpost</defName>
+    <label>Ranch Outpost</label>
+    <description>An outpost responsible for animal husbandry, milk collection, and livestock product retrieval.</description>
+    <worldObjectClass>SRMisson.WorldObjects.CustomWorldObject</worldObjectClass>
+    <texture>World/WorldObjects/Sites/Outpost</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/RanchOutpost</expandingIconTexture>
+    <expandingIconColor>(255,255,255,255)</expandingIconColor>
+    <expandingIconPriority>70</expandingIconPriority>
+    <inspectorTabs Inherit="False">
+      <li>WITab_Caravan_Health</li>
+      <li>WITab_Caravan_Needs</li>
+      <li>WITab_Caravan_Gear</li>
+      <li>WITab_Caravan_Social</li>
+      <li>WITab_Caravan_Items</li>
+      <li>WITab_Caravan_Feeding</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanStore" />
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_PawnLend">
+        <compClass>SRMisson.WorldObjects.PawnLendCompBuildSelfActivate</compClass>
+        <buildTexturePath>World/WorldObjects/BuildTexture</buildTexturePath>
+        <selfActivateSkill>Animals</selfActivateSkill>
+        <selfActivateCooldown>60000~90000</selfActivateCooldown>
+        <selfActivateReward>SR_Ranch_SelfReward</selfActivateReward>
+        <buildRequiredWorkAmount>10000</buildRequiredWorkAmount>
+        <buildLabel>Under construction</buildLabel>
+        <buildDescription>The ranch is under construction; once completed animal husbandry operations can begin.</buildDescription>
+      </li>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanDropPodLaunch" />
+    </comps>
+  </WorldObjectDef>
+
+  <WorldObjectDef ParentName="StaticWorldObjectBase">
+    <defName>SR_FactoryOutpost</defName>
+    <label>Factory</label>
+    <description>An outpost responsible for manufacturing and processing various goods.</description>
+    <worldObjectClass>SRMisson.WorldObjects.CustomWorldObject</worldObjectClass>
+    <texture>World/WorldObjects/Sites/Outpost</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/FactoryOutpost</expandingIconTexture>
+    <expandingIconColor>(255,255,255,255)</expandingIconColor>
+    <expandingIconPriority>70</expandingIconPriority>
+    <inspectorTabs Inherit="False">
+      <li>WITab_Caravan_Health</li>
+      <li>WITab_Caravan_Needs</li>
+      <li>WITab_Caravan_Gear</li>
+      <li>WITab_Caravan_Social</li>
+      <li>WITab_Caravan_Items</li>
+      <li>WITab_Caravan_Feeding</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanStore" />
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_PawnLend">
+        <compClass>SRMisson.WorldObjects.PawnLendCompBuildSelfActivate</compClass>
+        <buildTexturePath>World/WorldObjects/BuildTexture</buildTexturePath>
+        <selfActivateSkill>Crafting</selfActivateSkill>
+        <selfActivateCooldown>60000~90000</selfActivateCooldown>
+        <selfActivateReward>SR_Factory_SelfReward</selfActivateReward>
+        <buildRequiredWorkAmount>30000</buildRequiredWorkAmount>
+        <buildLabel>Under construction</buildLabel>
+        <buildDescription>The factory is under construction; once completed production and processing can begin.</buildDescription>
+      </li>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanDropPodLaunch" />
+    </comps>
+  </WorldObjectDef>
+
+  <WorldObjectDef ParentName="StaticWorldObjectBase">
+    <defName>SR_TVStationOutpost</defName>
+    <label>StarRing TV Station</label>
+    <description>A TV station that provides entertainment broadcasts.</description>
+    <worldObjectClass>SRMisson.WorldObjects.LeveledCustomWorldObject</worldObjectClass>
+    <texture>World/WorldObjects/Sites/Outpost</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/TVStationOutpost</expandingIconTexture>
+    <expandingIconColor>(255,255,255,255)</expandingIconColor>
+    <expandingIconPriority>70</expandingIconPriority>
+    <inspectorTabs Inherit="False">
+      <li>WITab_Caravan_Health</li>
+      <li>WITab_Caravan_Needs</li>
+      <li>WITab_Caravan_Gear</li>
+      <li>WITab_Caravan_Social</li>
+      <li>WITab_Caravan_Items</li>
+      <li>WITab_Caravan_Feeding</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanStore" />
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_PawnLend">
+        <compClass>SRMisson.WorldObjects.PawnLendCompUpgrade</compClass>
+        <buildTexturePath>World/WorldObjects/BuildTexture</buildTexturePath>
+        <buildRequiredWorkAmount>10000</buildRequiredWorkAmount>
+        <buildLabel>Under Construction</buildLabel>
+        <buildDescription>The broadcast station is being constructed; once completed it will provide entertainment signals.</buildDescription>
+      </li>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanDropPodLaunch" />
+    </comps>
+    <modExtensions>
+      <li Class="SRMisson.WorldObjects.WorldObjectLevelStageExtension">
+        <stages>
+          <li>
+            <minLevel>0</minLevel>
+            <label>StarRing TV Station I</label>
+            <description>An obscure TV station.</description>
+            <channelId>Theater_Alpha</channelId>
+            <moodOffset>4</moodOffset>
+            <moodDuration>6000</moodDuration>
+            <workAmountToNextLevel>10000</workAmountToNextLevel>
+          </li>
+          <li>
+            <minLevel>1</minLevel>
+            <label>StarRing TV Station II</label>
+            <description>A medium-sized TV station.</description>
+            <channelId>Theater_Alpha</channelId>
+            <moodOffset>8</moodOffset>
+            <moodDuration>12000</moodDuration>
+            <workAmountToNextLevel>20000</workAmountToNextLevel>
+          </li>
+          <li>
+            <minLevel>2</minLevel>
+            <label>StarRing TV Station III</label>
+            <description>A modestly popular TV station.</description>
+            <channelId>Theater_Alpha</channelId>
+            <moodOffset>12</moodOffset>
+            <moodDuration>24000</moodDuration>
+            <workAmountToNextLevel>30000</workAmountToNextLevel>
+          </li>
+          <li>
+            <minLevel>3</minLevel>
+            <label>StarRing TV Station IV</label>
+            <description>A well-known TV station.</description>
+            <channelId>Theater_Alpha</channelId>
+            <moodOffset>16</moodOffset>
+            <moodDuration>48000</moodDuration>
+            <workAmountToNextLevel>40000</workAmountToNextLevel>
+          </li>
+          <li>
+            <minLevel>4</minLevel>
+            <label>StarRing TV Station V</label>
+            <description>A large TV station that even distributes some internal materials to us.</description>
+            <channelId>Theater_Alpha</channelId>
+            <moodOffset>20</moodOffset>
+            <moodDuration>96000</moodDuration>
+          </li>
+        </stages>
+      </li>
+    </modExtensions>
+  </WorldObjectDef>
+
+  <WorldObjectDef ParentName="StaticWorldObjectBase">
+    <defName>SR_Hospital</defName>
+    <label>Hospital</label>
+    <description>A medical facility used to treat the wounded and provide healthcare services.</description>
+    <worldObjectClass>SRMisson.WorldObjects.CustomWorldObject</worldObjectClass>
+    <texture>World/WorldObjects/Sites/Outpost</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/Hospital</expandingIconTexture>
+    <expandingIconColor>(255,255,255,255)</expandingIconColor>
+    <expandingIconPriority>70</expandingIconPriority>
+    <inspectorTabs Inherit="False">
+      <li>WITab_Caravan_Health</li>
+      <li>WITab_Caravan_Needs</li>
+      <li>WITab_Caravan_Gear</li>
+      <li>WITab_Caravan_Social</li>
+      <li>WITab_Caravan_Items</li>
+      <li>WITab_Caravan_Feeding</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanStore" />
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_PawnLend">
+        <compClass>SRMisson.WorldObjects.PawnLendCompBuildSelfActivate</compClass>
+        <buildTexturePath>World/WorldObjects/BuildTexture</buildTexturePath>
+        <selfActivateSkill>Medicine</selfActivateSkill>
+        <selfActivateCooldown>60000~90000</selfActivateCooldown>
+        <buildRequiredWorkAmount>10000</buildRequiredWorkAmount>
+        <buildLabel>Under construction</buildLabel>
+        <buildDescription>The hospital facility is under construction; once completed it will provide medical services.</buildDescription>
+      </li>
+      <li><compClass>SRMisson.WorldObjects.HospitalComp</compClass></li>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanDropPodLaunch" />
+    </comps>
+  </WorldObjectDef>
+
+  <WorldObjectDef ParentName="StaticWorldObjectBase">
+    <defName>SR_GatheringOutpost</defName>
+    <label>Gathering Site</label>
+    <description>A gathering site used for trading and quick liquidation of goods.</description>
+    <worldObjectClass>SRMisson.WorldObjects.CustomWorldObject</worldObjectClass>
+    <texture>World/WorldObjects/Sites/Outpost</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/GatheringOutpost</expandingIconTexture>
+    <expandingIconColor>(255,255,255,255)</expandingIconColor>
+    <expandingIconPriority>70</expandingIconPriority>
+    <inspectorTabs Inherit="False">
+      <li>WITab_Caravan_Health</li>
+      <li>WITab_Caravan_Needs</li>
+      <li>WITab_Caravan_Gear</li>
+      <li>WITab_Caravan_Social</li>
+      <li>WITab_Caravan_Items</li>
+      <li>WITab_Caravan_Feeding</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanStore" />
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_PawnLend">
+        <compClass>SRMisson.WorldObjects.PawnLendCompQuickSell</compClass>
+        <selfActivateSkill>Social</selfActivateSkill>
+        <selfActivateCooldown>60000~90000</selfActivateCooldown>
+        <buildRequiredWorkAmount>10000</buildRequiredWorkAmount>
+        <buildTexturePath>World/WorldObjects/BuildTexture</buildTexturePath>
+        <buildLabel>Under construction</buildLabel>
+        <buildDescription>The gathering site is under construction; once completed goods can be liquidated.</buildDescription>
+      </li>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanDropPodLaunch" />
+    </comps>
+  </WorldObjectDef>
+
+  <WorldObjectDef ParentName="StaticWorldObjectBase">
+    <defName>SR_DiplomacyOutpost</defName>
+    <label>Diplomacy Outpost</label>
+    <description>A site for conducting outreach and improving external relations.</description>
+    <worldObjectClass>SRMisson.WorldObjects.CustomWorldObject</worldObjectClass>
+    <texture>World/WorldObjects/Sites/Outpost</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/DiplomacyOutpost</expandingIconTexture>
+    <expandingIconColor>(255,255,255,255)</expandingIconColor>
+    <expandingIconPriority>70</expandingIconPriority>
+    <inspectorTabs Inherit="False">
+      <li>WITab_Caravan_Health</li>
+      <li>WITab_Caravan_Needs</li>
+      <li>WITab_Caravan_Gear</li>
+      <li>WITab_Caravan_Social</li>
+      <li>WITab_Caravan_Items</li>
+      <li>WITab_Caravan_Feeding</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanStore" />
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_PawnLend">
+        <compClass>SRMisson.WorldObjects.PawnLendCompDiplomacy</compClass>
+        <selfActivateSkill>Social</selfActivateSkill>
+        <selfActivateCooldown>60000~90000</selfActivateCooldown>
+        <buildRequiredWorkAmount>10000</buildRequiredWorkAmount>
+        <diplomacyGoodwillReward>8~16</diplomacyGoodwillReward>
+        <diplomacyAllowHostile>true</diplomacyAllowHostile>
+        <buildTexturePath>World/WorldObjects/BuildTexture</buildTexturePath>
+        <buildLabel>Under construction</buildLabel>
+        <buildDescription>A diplomatic facility is under construction; once completed it enables actions to improve relationships.</buildDescription>
+      </li>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanDropPodLaunch" />
+    </comps>
+  </WorldObjectDef>
+
+  <WorldObjectDef ParentName="StaticWorldObjectBase">
+    <defName>SR_ResearchInstitute</defName>
+    <label>Research Institute</label>
+    <description>A base for blueprint validation and research.</description>
+    <worldObjectClass>SRMisson.WorldObjects.CustomWorldObject</worldObjectClass>
+    <texture>World/WorldObjects/Sites/Outpost</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/ResearchInstitute</expandingIconTexture>
+    <expandingIconColor>(255,255,255,255)</expandingIconColor>
+    <expandingIconPriority>70</expandingIconPriority>
+    <inspectorTabs Inherit="False">
+      <li>WITab_Caravan_Health</li>
+      <li>WITab_Caravan_Needs</li>
+      <li>WITab_Caravan_Gear</li>
+      <li>WITab_Caravan_Social</li>
+      <li>WITab_Caravan_Items</li>
+      <li>WITab_Caravan_Feeding</li>
+    </inspectorTabs>
+    <comps>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanStore" />
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_PawnLend">
+        <compClass>SRMisson.WorldObjects.PawnLendCompIntellectualResearch</compClass>
+        <selfActivateSkill>Intellectual</selfActivateSkill>
+        <selfActivateCooldown>60000~90000</selfActivateCooldown>
+        <buildRequiredWorkAmount>10000</buildRequiredWorkAmount>
+        <intellectualFallbackThing>TechprofSubpersonaCore</intellectualFallbackThing>
+        <intellectualFallbackCount>1</intellectualFallbackCount>
+        <intellectualRequirePrerequisites>true</intellectualRequirePrerequisites>
+        <buildTexturePath>World/WorldObjects/BuildTexture</buildTexturePath>
+        <buildLabel>Under construction</buildLabel>
+        <buildDescription>The research institute is being constructed; when finished it will prioritize distributing blueprints, or provide a research core if no blueprints are available.</buildDescription>
+      </li>
+      <li Class="SRMisson.WorldObjects.WorldObjectCompProperties_CaravanDropPodLaunch" />
+    </comps>
+  </WorldObjectDef>
+</Defs>

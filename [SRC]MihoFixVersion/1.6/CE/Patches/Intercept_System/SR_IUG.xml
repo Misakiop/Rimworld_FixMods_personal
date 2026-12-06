@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+    <!-- ==================== SR_IUG ==================== -->
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/SRM.HediffDef_Interceptor[defName="SR_IUG"]/hediffClass</xpath>
+        <value>
+            <hediffClass>SRMCE.Hediff_InterceptorCE</hediffClass>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Gun_GrenadeInterceptor"]/verbs/li</xpath>
+        <value>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <defaultProjectile>Grenade_Intercept</defaultProjectile>
+                <forcedMissRadius>0.01</forcedMissRadius>
+                <warmupTime>0.15</warmupTime><!-- 12tick,坦歼子弹能飞60格，拦不住 -->
+                <range>44.9</range>
+                <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
+                <burstShotCount>1</burstShotCount>
+                <soundCast>GunShotA</soundCast>
+                <soundCastTail>GunTail_Light</soundCastTail>
+                <muzzleFlashScale>9</muzzleFlashScale>
+                <consumeFuelPerShot>1</consumeFuelPerShot>
+            </li>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/SRM.InterceptorProjectileDef[defName="Grenade_Intercept"]/thingClass</xpath>
+        <value>
+            <thingClass>SRMCE.Intercept_ProjectileCE</thingClass>
+        </value>
+    </Operation>
+
+</Patch>

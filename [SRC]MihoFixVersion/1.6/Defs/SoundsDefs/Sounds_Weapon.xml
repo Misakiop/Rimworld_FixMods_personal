@@ -1,0 +1,816 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <SoundDef>
+        <defName>SR_A32Shoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/A32shoot</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>100</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>0.9082353</min>
+                    <max>1.145882</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>SR_HARShoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxVoices>9</maxVoices>
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/HARshoot</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>100</max>
+                </volumeRange>
+                <pitchRange>0.72~0.85</pitchRange>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>SR_D2A2shoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/D2A2shoot</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>100</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>0.9082353</min>
+                    <max>1.145882</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>SR_Chargeshoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRChargeshoot</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>100</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>0.9082353</min>
+                    <max>1.145882</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>SR_LightChargeshoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRLightChargeshoot</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>100</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>0.9082353</min>
+                    <max>1.145882</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>SR_D2A3Rshoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/D2A3RShoot</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>100</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>0.9082353</min>
+                    <max>1.145882</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>SR_UrbanShoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRUrbanShoot</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>100</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>0.9082353</min>
+                    <max>1.145882</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>SR_HeavyChargeShoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRHeavyChargeShoot</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>100</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>0.9082353</min>
+                    <max>1.145882</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>SR_ASS12Shoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/ASS12Shoot</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>100</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>0.9082353</min>
+                    <max>1.145882</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>SR_UNShoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>2</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRUltranovaShoot</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>100</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>0.9082353</min>
+                    <max>1.145882</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>SR_A5Shoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRA5Shoot</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>100</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>0.9082353</min>
+                    <max>1.145882</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>SR_A7Shoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRA7Shoot</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>100</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>0.9082353</min>
+                    <max>1.145882</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>SR_PE3030shoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/PE3030shoot</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>100</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>0.9082353</min>
+                    <max>1.145882</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>SR_HAPshoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRHAPShoot</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>100</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>0.9082353</min>
+                    <max>1.145882</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>SR_AT120shoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRAT120Shoot</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>55</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>1</min>
+                    <max>2</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+
+    <SoundDef>
+        <defName>SR_SRHC57A12Shoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRHC57A12Shoot</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>55</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>1</min>
+                    <max>2</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+    <SoundDef>
+        <defName>SR_SRHFLShoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRHFL</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>55</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>1</min>
+                    <max>2</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+    <SoundDef>
+        <defName>SR_SRA121Shoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRA121Shoot</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>55</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>1</min>
+                    <max>2</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+    <SoundDef>
+        <defName>SR_SREMPLShoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRDEMPL</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>55</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>1</min>
+                    <max>2</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+    <SoundDef>
+        <defName>SR_SRAAShoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SR25AAShoot</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>55</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>1</min>
+                    <max>2</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+    <SoundDef>
+        <defName>SR_SentinelShoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SentinelShoot</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>55</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>1</min>
+                    <max>2</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+    <SoundDef>
+        <defName>SR_HeavyMissle</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRHeavyMissle</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>55</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>1</min>
+                    <max>2</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+    <SoundDef>
+        <defName>SR_Rocket</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRRocket</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>55</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>1</min>
+                    <max>2</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+    <SoundDef>
+        <defName>SR_SmartWeaponShoot</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRSmartWeapon</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>55</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>1</min>
+                    <max>2</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+    <SoundDef>
+        <defName>SR_SmartWeaponLock</defName>
+        <sustain>true</sustain>
+        <context>MapOnly</context>
+        <maxSimultaneous>2</maxSimultaneous>
+        <priorityMode>PrioritizeNearest</priorityMode>
+        <subSounds>
+            <li>
+                <tempoAffectedByGameSpeed>true</tempoAffectedByGameSpeed>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRSmartWeaponLock</clipPath>
+                    </li>
+                </grains>
+                <pitchRange>0.99~1.01</pitchRange>
+                <volumeRange>40</volumeRange>
+            </li>
+        </subSounds>
+    </SoundDef>
+    <SoundDef>
+        <defName>SR_MechSmoke</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRSmokeLauncher</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>55</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>1</min>
+                    <max>2</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+    <SoundDef>
+        <defName>SR_RailLight</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRRailLight</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>55</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>1</min>
+                    <max>2</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+    <SoundDef>
+        <defName>SR_RailMed</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRRailMed</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>55</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>1</min>
+                    <max>2</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+    <SoundDef>
+        <defName>SR_RailCharged</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRChargedrail</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>55</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>1</min>
+                    <max>2</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+    <SoundDef>
+        <defName>SR_Mortar</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRMortar</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>55</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>1</min>
+                    <max>2</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+    <SoundDef>
+        <defName>SR_TD</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRTD</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>55</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>1</min>
+                    <max>2</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+            <li>
+                <startDelayRange>
+                    <min>-1</min>
+                    <max>-1</max>
+                </startDelayRange>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/SRTDEnd</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>55</max>
+                </volumeRange>
+                <pitchRange>
+                    <min>1</min>
+                    <max>2</max>
+                </pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+    <SoundDef>
+        <defName>SR_PsychicPistol_White</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/PsychicPistol_White</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>55</max>
+                </volumeRange>
+                <pitchRange>0.95~1.05</pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+    <SoundDef>
+        <defName>SR_PsychicPistol_Black</defName>
+        <context>MapOnly</context>
+        <eventNames />
+        <maxSimultaneous>1</maxSimultaneous>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Weapons/PsychicPistol_Black</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>
+                    <min>45</min>
+                    <max>55</max>
+                </volumeRange>
+                <pitchRange>0.95~1.05</pitchRange>
+                <sustainLoop>False</sustainLoop>
+            </li>
+        </subSounds>
+    </SoundDef>
+</Defs>

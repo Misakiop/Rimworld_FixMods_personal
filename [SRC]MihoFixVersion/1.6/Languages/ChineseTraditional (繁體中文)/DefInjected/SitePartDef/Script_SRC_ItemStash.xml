@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Storage point -->
+  <SR_ItemStash.label>儲存點</SR_ItemStash.label>
+  <!-- EN: A storage point from your last purchase. -->
+  <SR_ItemStash.description>你上一次購買的貨物就在這里。</SR_ItemStash.description>
+  
+</LanguageData>

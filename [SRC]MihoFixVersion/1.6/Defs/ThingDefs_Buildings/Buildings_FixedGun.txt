@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <ThingDef ParentName="AutocannonTurret" Name="SR_FixedTurret" Abstract="True">
+        <thingClass>SRM.Building_TurretGunFixed</thingClass>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <graphicData>
+            <texPath>Things/Buildings/TurretAutoCannon/SR_TurretBase</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(2,2)</drawSize>
+            <drawOffset>(0,0,-0.1)</drawOffset>
+            <damageData>
+                <rect>(0.2,0.2,0.6,0.6)</rect>
+            </damageData>
+            <shadowData>
+                <volume>(1.5,0.35,1.4)</volume>
+                <offset>(0,0,-0.05)</offset>
+            </shadowData>
+        </graphicData>
+        <altitudeLayer>Building</altitudeLayer>
+        <stealable>false</stealable>
+        <rotatable>false</rotatable>
+        <size>(1,1)</size>
+        <statBases>
+            <MaxHitPoints>6000</MaxHitPoints>
+            <Flammability>0.7</Flammability>
+            <WorkToBuild>15000</WorkToBuild>
+            <Mass>100</Mass>
+            <Beauty>-20</Beauty>
+        </statBases>
+        <tickerType>Normal</tickerType>
+        <passability>PassThroughOnly</passability>
+        <pathCost>50</pathCost>
+        <fillPercent>0.5</fillPercent>
+        <hasTooltip>true</hasTooltip>
+        <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+        <designationCategory>Security</designationCategory>
+        <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+        <building>
+            <ai_combatDangerous>true</ai_combatDangerous>
+            <turretTopDrawSize>2</turretTopDrawSize>
+            <turretTopOffset>(0, 0)</turretTopOffset>
+        </building>
+        <placeWorkers>
+            <li>PlaceWorker_TurretTop</li>
+            <li>PlaceWorker_ShowTurretRadius</li>
+        </placeWorkers>
+        <uiIconScale>0.95</uiIconScale>
+        <comps>
+            <li Class="CompProperties_Stunnable">
+                <affectedDamageDefs>
+                    <li>EMP</li>
+                </affectedDamageDefs>
+            </li>
+        </comps>
+        <modExtensions>
+            <li Class="SRM.ModExtension_FixedTurret">
+                <anglePerSec>1</anglePerSec>
+                <lockAngle>20</lockAngle>
+            </li>
+        </modExtensions>
+    </ThingDef>
+    <!--自动炮-->
+    <ThingDef ParentName="SR_FixedTurret">
+        <defName>SR_Turret_AutoGun</defName>
+        <label>autogun turret</label>
+        <description>.</description>
+        <uiIconPath>Things/Buildings/TurretAutoCannon/SR_TurretGun_AutoGun</uiIconPath>
+        <statBases>
+            <ShootingAccuracyTurret>0.96</ShootingAccuracyTurret> <!-- like level 8 human shooter -->
+        </statBases>
+        <comps>
+            <li Class="CompProperties_Forbiddable"/>
+            <li Class="CompProperties_Breakdownable"/>
+            <li Class="CompProperties_Stunnable">
+              <affectedDamageDefs>
+                <li>Stun</li>
+                <li>EMP</li>
+              </affectedDamageDefs>
+              <adaptableDamageDefs>
+                <li>EMP</li>
+              </adaptableDamageDefs>
+            </li>
+            <li Class="CompProperties_Flickable" />
+            <li Class="CompProperties_Breakdownable" />
+            <li Class="CompProperties_Refuelable">
+                <fuelLabel>Shots until barrel change</fuelLabel>
+                <fuelGizmoLabel>Barrel durability</fuelGizmoLabel>
+                <outOfFuelMessage>Needs new barrel</outOfFuelMessage>
+                <showAllowAutoRefuelToggle>false</showAllowAutoRefuelToggle>
+                <fuelCapacity>1000</fuelCapacity>       <!-- 30 bursts -->
+                <fuelMultiplier>0.5</fuelMultiplier>  <!-- 2 steel per burst, 180 per full rearm -->
+                <initialFuelPercent>1</initialFuelPercent>
+                <showFuelGizmo>true</showFuelGizmo>
+                <minimumFueledThreshold>1</minimumFueledThreshold>
+                <factorByDifficulty>true</factorByDifficulty>
+                <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+                <fuelIconPath>UI/Overlays/Barrel</fuelIconPath>
+                <atomicFueling>false</atomicFueling>
+                <fuelFilter>
+                    <thingDefs>
+                      <li>Steel</li>
+                    </thingDefs>
+                  </fuelFilter>
+            </li>
+        </comps>
+        <building>
+            <turretGunDef>SR_Turret_AutoGun_Gun</turretGunDef>
+            <turretBurstCooldownTime>0.1</turretBurstCooldownTime>
+        </building>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseWeaponTurret">
+        <defName>SR_Turret_AutoGun_Gun</defName>
+        <label>autocannon</label>
+        <description>.</description>
+        <graphicData>
+            <drawSize>(2,2)</drawSize>
+            <texPath>Things/Buildings/TurretAutoCannon/SR_TurretGun_AutoGun</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <statBases>
+            <AccuracyTouch>0.28</AccuracyTouch>
+            <AccuracyShort>0.72</AccuracyShort>
+            <AccuracyMedium>0.66</AccuracyMedium>
+            <AccuracyLong>0.5</AccuracyLong>
+            <RangedWeapon_Cooldown>0.5</RangedWeapon_Cooldown>
+            <DeteriorationRate>0</DeteriorationRate>
+            <Mass>40</Mass>
+            <Flammability>0</Flammability>
+        </statBases>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <defaultProjectile>Bullet_AutocannonTurret</defaultProjectile>
+                <warmupTime>0</warmupTime>
+                <minRange>1</minRange>
+                <range>35.9</range>
+                <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+                <burstShotCount>15</burstShotCount>
+                <soundCast>Shot_Autocannon</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>12</muzzleFlashScale>
+                <consumeFuelPerShot>1</consumeFuelPerShot>
+            </li>
+        </verbs>
+    </ThingDef>
+</Defs>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <RulePackDef>
+    <defName>SR_Combat_Interception</defName>
+    <include>
+      <li>Combat_RangedBase</li>
+    </include>
+    <rulePack>
+      <rulesStrings>
+        <li>r_logentry->SR_Combat_Interception TODO.</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+
+</Defs>

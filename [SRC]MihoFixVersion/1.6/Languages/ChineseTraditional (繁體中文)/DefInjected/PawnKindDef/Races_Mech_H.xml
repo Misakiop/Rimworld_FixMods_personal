@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: "Hercules" Infantry Combat Drone -->
+  <SR_Hercules.label>"武仙座"步戰無人機</SR_Hercules.label>
+  <!-- EN: "Hercules" Infantry Combat Drone -->
+  <SR_Hercules.labelPlural>"武仙座"步戰無人機</SR_Hercules.labelPlural>
+  
+  <!-- EN: "Hercules" Obstacle Breaking drone -->
+  <SR_Hercules_GL.label>"武仙座"破障無人機</SR_Hercules_GL.label>
+  
+  <!-- EN: "Hercules" Precise Strike drone -->
+  <SR_Hercules_Marksman.label>"武仙座"精擊無人機</SR_Hercules_Marksman.label>
+  
+  <!-- EN: AM27G Seginus-G Assault Drone,Guard Model -->
+  <SR_Seginus_guard.label>牧夫座突襲無人機近衛型</SR_Seginus_guard.label>
+  <!-- EN: AM27G Seginus-G Assault Drone,Guard Model -->
+  <SR_Seginus_guard.labelPlural>牧夫座突襲無人機近衛型</SR_Seginus_guard.labelPlural>
+  
+  <!-- EN: AM27V Seginus-G Assault Drone,Vanguard Model -->
+  <SR_Seginus_Vanguard.label>牧夫座突襲無人機尖兵型</SR_Seginus_Vanguard.label>
+  <!-- EN: AM27V Seginus-G Assault Drone,Vanguard Model -->
+  <SR_Seginus_Vanguard.labelPlural>牧夫座突襲無人機尖兵型</SR_Seginus_Vanguard.labelPlural>
+  
+</LanguageData>

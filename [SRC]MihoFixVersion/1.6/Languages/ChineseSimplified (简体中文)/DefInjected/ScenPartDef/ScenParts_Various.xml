@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Disable HAR randomize reroll -->
+  <SR_DisableHARReroll.label>禁用HAR的随机设置</SR_DisableHARReroll.label>
+  
+  <!-- EN: first connection -->
+  <SR_FirstConnection.label>SRC已接触</SR_FirstConnection.label>
+  
+  <!-- EN: extra goods -->
+  <SR_Goods.label>SRC额外货物</SR_Goods.label>
+  
+  <!-- EN: extra mercenaries -->
+  <SR_Mercenary.label>SRC额外佣兵</SR_Mercenary.label>
+  
+  <!-- EN: letter -->
+  <SR_SendLetter.label>信件</SR_SendLetter.label>
+  
+</LanguageData>

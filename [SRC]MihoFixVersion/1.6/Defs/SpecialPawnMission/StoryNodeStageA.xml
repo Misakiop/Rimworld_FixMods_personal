@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage1_A</defName>
+        <Text>(Amid the constant static noise, a broken human voice suddenly comes through)\n\n“Bzz… bzzt… you are… bzzt… who… bzzt…”\n(The signal fluctuates violently, the sentence torn into fragments)\n“…strange… bzzt… communication… channel… please… bzzt… identify… bzzt bzzt…”\n\n(Tsk, I was just trying to contact the Star Ring Corp to order some goods, and somehow clicking the image led me to this weird frequency… The other side doesn’t sound like a trader, but they didn’t cut off directly either… Should I respond?)\n\n“Bzzt bzzt… adjust… bzzt… strength… bzzt bzzt…”\n\n(Should I enhance the signal as they say? What if it’s an important communication…)</Text>
+        <choices>
+            <li>
+                <choiceText>“Let’s give it a try…”\n(Slowly increasing the signal strength) “…Hey? Can you hear me clearly?”</choiceText>
+                <choiceNode>SR_StoryNode_Stage1_AA</choiceNode>
+            </li>
+            <li>
+                <choiceText>“Forget it, safety first.”\n(Decisively closes the communication)\n“Better to reconnect with the trader.”</choiceText>
+                <choiceNode>SR_StoryNode_Stage1_A_DeadEnd</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage1_AA</defName>
+        <Text>Trying to amplify the signal of this frequency\n\n(The signal gradually stabilizes. A clear female voice comes through the communicator, with obvious impatience in her tone)\n\n“…The signal is finally stable? Listen, this is an encrypted channel. Explain why you are here—”\n\n(Someone murmurs something in the background, her tone softens slightly)\n\n“—Correction: This is the Star Ring PMC sub-frequency. I am Akasagi, the trade agent responsible for this region. Identify yourselves.”\n\n</Text>
+        <choices>
+            <li>
+                <choiceText>S-sorry! I was trying to reach the Star Ring Trade Department, but the comm console accidentally switched to this channel…\n</choiceText>
+                <choiceNode>SR_StoryNode_Stage1_AAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage1_A_DeadEnd</defName>
+        <Text>(Before shutting down, it seemed like a faint response came from the other side…)</Text>
+        <choices>
+            <li>
+                <choiceText>Close communication</choiceText>
+                <endDead>true</endDead>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage1_AAA</defName>
+        <Text>(Two seconds of silence on the other end)\n\n“…A malfunction?” (She gives a cold laugh) “You’d better not be a spy sent by hostile forces.”\n\n(Someone in the background reminds her of something, and the woman adds in a lower voice)\n\n“…But indeed, there is a Star Ring communication authentication code…”</Text>
+        <choices>
+            <li>
+                <choiceText>I’ll say it again, I only accidentally connected while debugging the comms device. I mean no harm.\n If I’ve disturbed you, I can switch frequencies immediately.</choiceText>
+                <choiceNode>SR_StoryNode_Stage1_AAAA</choiceNode>
+            </li>
+            <li>
+                <choiceText>“Huh?” (deliberately dragging the tone)\n“So quick to accuse me of being a hostile spy? Some ‘responsible agent’ you are.”</choiceText>
+                <choiceNode>SR_StoryNode_Stage1_AAAB</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage1_AAAA</defName>
+        <Text>“……”\n\n(A thoughtful hum comes from Akasagi through the communicator, accompanied by the rhythmic tapping of a metal pen against the console)\n\n“Hmm… a system debugging accident?…” (The tapping suddenly stops)\n“Hold on, verifying authentication information…” (Rapid keyboard clatter)\n\n“Authentication code check… passed.” (Her tone still carries some confusion)\n\n“…Understood.” (Fingers tapping the console’s edge lightly)\n“Since this was a misconnection… this communication will not be recorded.”</Text>
+        <choices>
+            <li>
+                <choiceText>...</choiceText>
+                <choiceNode>SR_StoryNode_Stage1_AAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage1_AAAB</defName>
+        <Text>“Haa—?” (A loud slam against the console)\n“I already told you this is a PMC-controlled encrypted channel!”\n“Ordinary people can’t enter unless they’re on the whitelist.”\n“But you’re not on the list, so if you didn’t hack it, how did you connect?! And you still—”\n\n(A gentle playful female voice suddenly cuts in from the background, like a reminder)\n\n“…Fine.” (Three slow knocks of her knuckles on the console)\n“Since this was… a communication misconnection…” (Each word dripping with suppressed anger)\n“Disconnect immediately…”</Text>
+        <choices>
+            <li>
+                <choiceText>...</choiceText>
+                <choiceNode>SR_StoryNode_Stage1_AAAAB</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage1_AAAAA</defName>
+        <Text>(The rustling of papers being turned)\n\n“If there’s nothing else…” (a slight pause) “We’ll cut off the communication here.”\n“Remember this…”\n(Suddenly serious) “Don’t let it happen again.”\n\n(After a short silence, her tone suddenly turns cheerful)\n\n“That’s all~☆” (Her voice playfully rising)\n“If you have any trade-related inquiries, feel free to switch to channel SRC-4720~”\n“Wishing you a pleasant day~”\n(A crisp sound of a pen being gently put back in its holder is heard before the comm cuts off)</Text>
+        <choices>
+            <li>
+                <choiceText>I wonder what will happen if it happens again… well, it was an accident, wasn’t it? I can’t be sure myself~</choiceText>
+                <choiceNode>SR_StoryNode_Stage1_AAAAAA</choiceNode>
+            </li>
+            <li>
+                <choiceText>Mhm, got it, I’ll be more careful next time. Sorry for the trouble I caused this time.</choiceText>
+                <endDead>true</endDead>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage1_AAAAB</defName>
+        <Text>(A moment of oppressive silence)\n\n“Dear customer, hello~” (Her voice suddenly shifts to an exaggeratedly sweet tone)\n“For trade inquiries, please head over to channel SRC-4720~”\n\n(Rapid typing sounds)\n“Authentication code check… completed…” (Her voice gradually lowering)\n“This communication… will not be recorded… don’t let it happen again~”\n\n(Suddenly urgent) “Now immediately—”\n(Forcefully softens) “Wishing you… a smooth day…”</Text>
+        <choices>
+            <li>
+                <choiceText>I wonder what will happen if it happens again… well, it was an accident, wasn’t it? I can’t be sure myself~</choiceText>
+                <choiceNode>SR_StoryNode_Stage1_AAAAAA</choiceNode>
+            </li>
+            <li>
+                <choiceText>Mhm, got it, I’ll be more careful next time. Sorry for the trouble I caused this time.</choiceText>
+                <endDead>true</endDead>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage1_AAAAAA</defName>
+        <Text>“Are you kidding me——?! You must’ve misclicked, right? You must have! You must have??!! This time too, right???!!! I warn you! If this happens again, I’ll come to your colony and twist off—”\n\n(The gentle female voice from before reappears in the background. Although her tone is as soft as last time, this time it carries a trace of anger… sending chills down the spine…)</Text>
+        <choices>
+            <li>
+                <choiceText>...</choiceText>
+                <choiceNode>SR_StoryNode_Stage1_AAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage1_AAAAAAA</defName>
+        <Text>(Deep breath)\n\n“…Cough…” (The sound of forced breathing adjustment)\n“If… this happens again…” (Each word squeezed out between clenched teeth)\n“We will send someone… to provide you with… a warm… equipment maintenance service~☆”</Text>
+        <choices>
+            <li>
+                <choiceText>...</choiceText>
+                <choiceNode>SR_StoryNode_Stage1_AAAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage1_AAAAAAAA</defName>
+        <Text>(A muffled thump of a fist hitting a cushion comes through the comms)\n\n“Very… sorry…” (Suddenly switching to a sweet professional tone)\n“At the moment we are busy…\nFor trade inquiries, please proceed to channel SRC-4720… Have a nice day~”\n\n(Finally, the sound of the comm console being slammed shut violently)\n“GOOD! BYE! TO! YOU——!!!”\n\n(It seems the other side has cut the communication abruptly)</Text>
+        <choices>
+            <li>
+                <choiceText>Hmph— this person is really something.</choiceText>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+</Defs>

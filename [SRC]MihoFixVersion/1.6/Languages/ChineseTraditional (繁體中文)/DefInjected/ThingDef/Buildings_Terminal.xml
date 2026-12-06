@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: comms console -->
+  <SR_CommsConsole.label>手動應答終端</SR_CommsConsole.label>
+  <!-- EN: An console with an attached communications dish. Valuable parts are missing, and everything else is degraded to uselessness. -->
+  <SR_CommsConsole.description>一座仍在運作的滴答作響的手動應答終端，似乎能與什么進行通訊。</SR_CommsConsole.description>
+  
+</LanguageData>

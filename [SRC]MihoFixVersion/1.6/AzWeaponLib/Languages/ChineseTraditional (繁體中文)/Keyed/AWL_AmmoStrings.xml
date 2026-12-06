@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LanguageData>
+
+    <AWL_Disposable>一次性武器</AWL_Disposable>
+
+    <AWL_SingleShotLoadingLabel>單發裝填</AWL_SingleShotLoadingLabel>
+    <AWL_SingleShotLoadingText>該武器采用單發裝填。</AWL_SingleShotLoadingText>
+
+    <AWL_AmmunitionCostLabel>裝填消耗物品</AWL_AmmunitionCostLabel>
+    <AWL_AmmunitionCostText>每一個物品提供的彈藥數。</AWL_AmmunitionCostText>
+
+    <AWL_CanLoadExtra>槍膛可存彈藥</AWL_CanLoadExtra>
+
+    <AWL_ShootingSkillMultipiler>射擊技能乘數</AWL_ShootingSkillMultipiler>
+    <AWL_ShootingSkillMultipiler_Tips>射擊技能乘數的計算公式為28/(20+當前單位的射擊技能等級)</AWL_ShootingSkillMultipiler_Tips>
+    <AWL_ManipulationMultipiler>操作能力乘數</AWL_ManipulationMultipiler>
+    <AWL_ManipulationMultipiler_Tips>操作能力乘數的計算公式為150%/(50%+操作能力(最高200%))</AWL_ManipulationMultipiler_Tips>
+    <AWL_ReloadingTimeFactor>裝填時間</AWL_ReloadingTimeFactor>
+    <AWL_ReloadingTimeFactor_Tips>該單位的裝填時間。</AWL_ReloadingTimeFactor_Tips>
+
+    <AWL_MoveReloadLabel>移動裝填</AWL_MoveReloadLabel>
+    <AWL_MoveReloadText>該武器可以在移動中裝填。</AWL_MoveReloadText>
+
+</LanguageData>

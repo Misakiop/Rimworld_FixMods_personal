@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[ 
+        defName="SR_JammerGas"
+			]/gas/interceptChancePower</xpath>
+        <value>
+            <interceptChancePower>150.0</interceptChancePower>  <!--满浓度单格最高通过速度，高于要求进行概率计算-->
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[ 
+        defName="SR_JammerGas"
+			]/gas/projectilesWhiteList</xpath>
+        <value>
+            <projectilesWhiteList>        <!--不受影响的子弹白名单-->
+                <li>Bullet_92x352mmRail_INC</li>
+                <li>Bullet_92x352mmRail_HE</li>
+                <li>Bullet_92x352mmRail_sabot</li>
+                <li>SR_JammerDustGrenade</li>
+            </projectilesWhiteList>
+        </value>
+    </Operation>
+
+</Patch>

@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <PawnKindDef ParentName="MihoCivBase" Name="SR_CorpMilBase" Abstract="True">
+    <defaultFactionType>SR_Faction_SRC</defaultFactionType>
+    <isFighter>true</isFighter>
+    <invNutrition>2.55</invNutrition>
+    <apparelTags Inherit="false">
+	    <li>MihoPMC</li>
+    </apparelTags>
+    <itemQuality>Good</itemQuality>
+    <apparelAllowHeadgearChance>1.0</apparelAllowHeadgearChance>
+    <biocodeWeaponChance>1</biocodeWeaponChance>
+    <gearHealthRange>
+      <min>1</min>
+      <max>1</max>
+    </gearHealthRange>
+    <apparelMoney>
+      <min>4000</min>
+      <max>8000</max>
+    </apparelMoney>
+    <weaponMoney>
+      <min>3000</min>
+      <max>6000</max>
+    </weaponMoney>
+    <techHediffsTags Inherit="false">
+      <li>Advanced</li>
+      <li>ImplantEmpireRoyal</li>
+      <li>ImplantEmpireCommon</li>
+    </techHediffsTags>
+    <techHediffsDisallowTags>
+      <li>PainCauser</li>
+      <li>SR_Banned</li>
+    </techHediffsDisallowTags>
+    <initialWillRange>6~9</initialWillRange>
+    <initialResistanceRange>18~38</initialResistanceRange>
+    <inventoryOptions>
+      <skipChance>0.8</skipChance>
+      <subOptionsChooseOne>
+        <li>
+          <thingDef>MedicineIndustrial</thingDef>
+          <countRange>
+            <min>1</min>
+            <max>3</max>
+          </countRange>
+        </li>
+      </subOptionsChooseOne>
+    </inventoryOptions>
+    <minGenerationAge>21</minGenerationAge>
+    <xenotypeSet>
+			<xenotypeChances Inherit="false">
+				<Xeno_CelestialMiho MayRequire="Ludeon.RimWorld.Biotech">0.70</Xeno_CelestialMiho>
+				<Xeno_CelestialMiho_Arctic MayRequire="Ludeon.RimWorld.Biotech">0.22</Xeno_CelestialMiho_Arctic>
+        <!-- <Xeno_CelestialMiho_Desert MayRequire="Ludeon.RimWorld.Biotech">0.12</Xeno_CelestialMiho_Desert> -->
+				<Xeno_CelestialMiho_Highland MayRequire="Ludeon.RimWorld.Biotech">0.08</Xeno_CelestialMiho_Highland>
+				<Baseliner MayRequire="Ludeon.RimWorld.Biotech">0</Baseliner>
+				<Dirtmole MayRequire="Ludeon.RimWorld.Biotech">0</Dirtmole>
+				<Genie MayRequire="Ludeon.RimWorld.Biotech">0</Genie>
+				<Hussar MayRequire="Ludeon.RimWorld.Biotech">0</Hussar>
+				<Sanguophage MayRequire="Ludeon.RimWorld.Biotech">0</Sanguophage>
+				<Neanderthal MayRequire="Ludeon.RimWorld.Biotech">0</Neanderthal>
+				<Pigskin MayRequire="Ludeon.RimWorld.Biotech">0</Pigskin>
+				<Impid MayRequire="Ludeon.RimWorld.Biotech">0</Impid>
+				<Waster MayRequire="Ludeon.RimWorld.Biotech">0</Waster>
+				<Yttakin MayRequire="Ludeon.RimWorld.Biotech">0</Yttakin>
+				<Highmate MayRequire="Ludeon.RimWorld.Biotech">0</Highmate>
+			</xenotypeChances>
+		</xenotypeSet>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SR_CorpMilBase">
+    <defName>SR_Corp_Recon</defName>
+    <label>miho infantry</label>
+    <combatPower>200</combatPower>
+    <weaponTags>
+      <li>SR_CorpRecon</li>
+    </weaponTags>
+    <specificApparelRequirements>
+      <li>
+        <bodyPartGroup>Torso</bodyPartGroup>
+        <apparelLayer>Middle</apparelLayer>
+        <requiredTag>SR_CorpRecon</requiredTag>
+      </li>
+      <li>
+        <bodyPartGroup>FullHead</bodyPartGroup>
+        <requiredTag>SR_CorpRecon</requiredTag>
+      </li>
+      <li>
+        <requiredTag>SR_HunterLeader</requiredTag>
+        <apparelDef>Miho_Apparel_Under_Armor</apparelDef>
+      </li>
+    </specificApparelRequirements>
+    <skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>8~10</range>
+			</li>
+		</skills>
+  </PawnKindDef>
+  <PawnKindDef ParentName="SR_CorpMilBase">
+    <defName>SR_Corp_Infantry</defName>
+    <label>miho infantry</label>
+    <combatPower>350</combatPower>
+    <weaponTags>
+      <li>SR_CorpInfantry</li>
+    </weaponTags>
+    <specificApparelRequirements>
+      <li>
+        <bodyPartGroup>Torso</bodyPartGroup>
+        <apparelLayer>Middle</apparelLayer>
+        <requiredTag>SR_CorpInfantry</requiredTag>
+      </li>
+      <li>
+        <bodyPartGroup>FullHead</bodyPartGroup>
+        <requiredTag>SR_CorpInfantry</requiredTag>
+      </li>
+      <li>
+        <requiredTag>SR_HunterLeader</requiredTag>
+        <apparelDef>Miho_Apparel_Under_Armor</apparelDef>
+      </li>
+    </specificApparelRequirements>
+    <skills>
+			<li>
+				<skill>Shooting</skill>
+				<range>10~16</range>
+			</li>
+		</skills>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="SR_CorpMilBase" Name="SR_CorpMilEliteBase" Abstract="True">
+    <isFighter>true</isFighter>
+    <itemQuality>Excellent</itemQuality>
+    <apparelMoney>
+      <min>9999999</min>
+      <max>9999999</max>
+    </apparelMoney>
+    <weaponMoney>
+      <min>9999999</min>
+      <max>9999999</max>
+    </weaponMoney>
+    <techHediffsChance>1</techHediffsChance>
+    <techHediffsMoney>
+      <min>3000</min>
+      <max>4000</max>
+    </techHediffsMoney>
+    <techHediffsMaxAmount>3</techHediffsMaxAmount>
+    <initialWillRange>16~19</initialWillRange>
+    <initialResistanceRange>38~58</initialResistanceRange>
+    <inventoryOptions>
+      <skipChance>0</skipChance>
+      <subOptionsChooseOne IsNull="true" />
+      <subOptionsTakeAll Inherit="false">
+        <li>
+          <thingDef>MedicineUltratech</thingDef>
+          <countRange>
+            <min>1</min>
+            <max>3</max>
+          </countRange>
+        </li>
+      </subOptionsTakeAll>
+    </inventoryOptions>
+    <backstoryFiltersOverride>
+      <li>
+        <categories>
+		      <li>SR_Corp_Elite</li>
+        </categories>
+      </li>
+	  </backstoryFiltersOverride>
+    <backstoryCryptosleepCommonality>0.3</backstoryCryptosleepCommonality>
+    <xenotypeSet>
+			<xenotypeChances Inherit="false">
+				<Xeno_CelestialMiho_Highland MayRequire="Ludeon.RimWorld.Biotech">1</Xeno_CelestialMiho_Highland>
+			</xenotypeChances>
+    </xenotypeSet>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="SR_CorpMilEliteBase">
+    <defName>SR_Corp_TAC</defName>
+    <label>"Pheromone"</label>
+    <combatPower>500</combatPower>
+    <apparelTags Inherit="false">
+	    <li>None</li>
+    </apparelTags>
+    <specificApparelRequirements>
+      <li>
+        <bodyPartGroup>Torso</bodyPartGroup>
+        <apparelLayer>Middle</apparelLayer>
+        <requiredTag>SR_TAC</requiredTag>
+      </li>
+      <li>
+        <bodyPartGroup>Torso</bodyPartGroup>
+        <apparelLayer>OnSkin</apparelLayer>
+        <requiredTag>MihoPMC</requiredTag>
+        <stuff>SR_Fiber</stuff>
+      </li>
+      <li>
+        <bodyPartGroup>FullHead</bodyPartGroup>
+        <requiredTag>SR_TAC</requiredTag>
+      </li>
+      <li>
+        <requiredTag>SR_HunterLeader</requiredTag>
+        <apparelDef>Miho_Apparel_Under_Armor</apparelDef>
+      </li>
+    </specificApparelRequirements>
+    <weaponTags>
+      <li>SR_TAC</li>
+    </weaponTags>
+    <inventoryOptions>
+      <skipChance>0</skipChance>
+      <subOptionsChooseOne Inherit="false">
+        <li>
+          <thingDef>GoJuice</thingDef>
+          <countRange>1</countRange>
+        </li>
+        <li>
+          <thingDef>MedicineUltratech</thingDef>
+          <countRange>
+            <min>1</min>
+            <max>3</max>
+          </countRange>
+        </li>
+      </subOptionsChooseOne>
+    </inventoryOptions>
+    <techHediffsTags Inherit="false">
+      <li>Advanced</li>
+      <li>AdvancedWeapon</li>
+    </techHediffsTags>
+    <techHediffsDisallowTags>
+      <li>PainCauser</li>
+      <li>SR_Banned</li>
+    </techHediffsDisallowTags>
+    <techHediffsChance>1</techHediffsChance>
+    <techHediffsMoney>
+      <min>3000</min>
+      <max>4000</max>
+    </techHediffsMoney>
+    <techHediffsMaxAmount>3</techHediffsMaxAmount>
+    <useFactionXenotypes>false</useFactionXenotypes> 
+    <disabledWorkTags>
+      <li>AllWork</li>
+    </disabledWorkTags>
+    <modExtensions>
+      <li Class="SRM.PawnKindPsychicDef">
+        <level>6</level>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="SR_CorpMilEliteBase">
+    <defName>SR_Corp_ROA</defName>
+    <label>"Asclepius"</label>
+    <isFighter>true</isFighter>
+    <combatPower>1000</combatPower>
+    <itemQuality>Excellent</itemQuality>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <gearHealthRange>
+      <min>1</min>
+      <max>1</max>
+    </gearHealthRange>
+    <apparelTags Inherit="false">
+	    <li>None</li>
+    </apparelTags>
+    <specificApparelRequirements>
+      <li>
+        <bodyPartGroup>Torso</bodyPartGroup>
+        <apparelLayer>Middle</apparelLayer>
+        <requiredTag>SR_ROA</requiredTag>
+      </li>
+      <li>
+        <bodyPartGroup>Torso</bodyPartGroup>
+        <apparelLayer>OnSkin</apparelLayer>
+        <requiredTag>MihoPMC</requiredTag>
+        <stuff>SR_Fiber</stuff>
+      </li>
+      <li>
+        <bodyPartGroup>FullHead</bodyPartGroup>
+        <requiredTag>SR_ROA</requiredTag>
+      </li>
+      <li>
+        <requiredTag>SR_HunterLeader</requiredTag>
+        <apparelDef>Miho_Apparel_Under_Armor</apparelDef>
+      </li>
+    </specificApparelRequirements>
+    <weaponTags>
+      <li>SR_ROA</li>
+    </weaponTags>
+    <inventoryOptions>
+      <skipChance>0</skipChance>
+      <subOptionsChooseOne Inherit="false">
+        <li>
+          <thingDef>GoJuice</thingDef>
+          <countRange>1</countRange>
+        </li>
+      </subOptionsChooseOne>
+    </inventoryOptions>
+    <techHediffsTags Inherit="false">
+      <li>Advanced</li>
+      <li>AdvancedWeapon</li>
+    </techHediffsTags>
+    <techHediffsChance>1</techHediffsChance>
+    <techHediffsMoney>
+      <min>3000</min>
+      <max>4000</max>
+    </techHediffsMoney>
+    <techHediffsMaxAmount>3</techHediffsMaxAmount>
+    <initialWillRange>16~19</initialWillRange>
+    <initialResistanceRange>38~58</initialResistanceRange>
+    <useFactionXenotypes>false</useFactionXenotypes>
+    <disabledWorkTags>
+      <li>AllWork</li>
+    </disabledWorkTags>
+    <modExtensions>
+      <li Class="SRM.PawnKindPsychicDef">
+        <level>6</level>
+      </li>
+    </modExtensions>
+  </PawnKindDef>
+</Defs>

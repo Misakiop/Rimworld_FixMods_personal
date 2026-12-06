@@ -1,0 +1,932 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+  <StorytellerDef ParentName="BaseStoryteller">
+    <defName>SR_Stratus</defName>
+    <label>Stratus Reason</label>
+    <description>Since the war began, the night is no longer so impenetrably dark. Twenty-one days in the hell of Plyusade-10b taught Stratus how to discard reason and survive. After experiencing a forced landing, ambushes, betrayal, and shortages of supplies, she transformed from a naive little fox into a war hero celebrated by the Star Ring Corporation’s Mihos.\n\nThe stories she tells are largely based on her own experiences, filled with tales of helplessness and heartbreak at every turn, yet amidst the trials and tribulations, there is still a glimmer of hope.\n\nHere, events will become more frequent and chaotic, with large-scale incidents like attacks happening in great numbers, possibly without any chance for a breather in between. However, if the colony suffers casualties, the next large event is often delayed and less intense. Small events, like dessert after a meal, will be less frequent but tend to occur at inopportune times. Mechanoids will also become stronger and make more frequent appearances.</description>
+    <portraitLarge>UI/HeroArt/Storytellers/Stratus</portraitLarge>
+    <portraitTiny>UI/HeroArt/Storytellers/StratusTiny</portraitTiny>
+    <listOrder>100</listOrder>
+    <comps>
+      <li Class="StorytellerCompProperties_RandomMain">
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+        <minDaysPassed>1</minDaysPassed>
+        <mtbDays>1.5</mtbDays>
+        <maxThreatBigIntervalDays>1</maxThreatBigIntervalDays>
+        <minIncChancePopulationIntentFactor>0.2</minIncChancePopulationIntentFactor>
+        <randomPointsFactorRange>1~2</randomPointsFactorRange>
+        <skipThreatBigIfRaidBeacon>true</skipThreatBigIfRaidBeacon>
+        <categoryWeights>
+          <Misc>3.5</Misc>
+          <ThreatBig>1.4</ThreatBig>
+          <OrbitalVisitor>1.1</OrbitalVisitor>
+          <FactionArrival>2.4</FactionArrival>
+          <ThreatSmall>0.6</ThreatSmall>
+          <ShipChunkDrop>0.22</ShipChunkDrop>
+        </categoryWeights>
+      </li>
+      <!-- Intro -->
+      <li Class="StorytellerCompProperties_ClassicIntro" />
+      <!-- Home threats -->
+      <li Class="SRM.StorytellerCompProperties_OnOffCycleWithMoreMech">
+        <category>ThreatBig</category>
+        <minDaysPassed>30</minDaysPassed>
+        <onDays>4.6</onDays>
+        <offDays>4</offDays>
+        <minSpacingDays>4</minSpacingDays>
+        <numIncidentsRange>1</numIncidentsRange>
+        <forceRaidEnemyBeforeDaysPassed>20</forceRaidEnemyBeforeDaysPassed>
+        <disallowedTargetTags>
+          <li>Map_RaidBeacon</li>
+        </disallowedTargetTags>
+        <!-- 机械袭击点数乘数 -->
+        <mechPointMultiplier>2</mechPointMultiplier>
+      </li>
+      <li Class="SRM.StorytellerCompProperties_ThreatsGeneratorWithMoreMech">
+        <allowedTargetTags>
+          <li>Map_RaidBeacon</li>
+        </allowedTargetTags>
+        <parms>
+          <allowedThreats>Raids</allowedThreats>
+          <onDays>1.0</onDays>
+          <offDays>0.5</offDays>
+          <minSpacingDays>0.04</minSpacingDays>
+          <numIncidentsRange>1~2</numIncidentsRange>
+          <minThreatPoints>2000</minThreatPoints>
+        </parms>
+        <!-- 机械袭击点数乘数 -->
+        <mechPointMultiplier>2</mechPointMultiplier>
+      </li>
+      <li Class="StorytellerCompProperties_ThreatsGenerator">
+        <allowedTargetTags>
+          <li>Map_RaidBeacon</li>
+        </allowedTargetTags>
+        <parms>
+          <allowedThreats>Raids</allowedThreats>
+          <onDays>1.0</onDays>
+          <offDays>0.5</offDays>
+          <minSpacingDays>0.02</minSpacingDays>
+          <numIncidentsRange>1~2</numIncidentsRange>
+          <minThreatPoints>1000</minThreatPoints>
+        </parms>
+      </li>
+      <!-- Add -->
+      <li Class="SRM.StorytellerCompProperties_Stratus">
+        <!-- 不让飞天决战生效 -->
+        <disallowedTargetTags>
+          <li>Map_RaidBeacon</li>
+        </disallowedTargetTags>
+        <!-- 落地生效时间 -->
+        <minDaysPassed>15</minDaysPassed>
+        <!-- 平均生效时间 -->
+        <lowFoodEventMTBDays>1</lowFoodEventMTBDays>
+        <lowMedicineEventMTBDays>1</lowMedicineEventMTBDays>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <!-- ********************************************************************** -->
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <category>ThreatSmall</category>
+        <minDaysPassed>11.0</minDaysPassed>
+        <onDays>3</onDays>
+        <offDays>3</offDays>
+        <numIncidentsRange>1</numIncidentsRange>
+        <acceptPercentFactorPerThreatPointsCurve>
+          <points>
+            <li>(800, 1)</li>
+            <li>(2800, 0)</li>
+          </points>
+        </acceptPercentFactorPerThreatPointsCurve>
+      </li>
+      <!-- Home misc incidents-->
+      <li Class="StorytellerCompProperties_CategoryMTB">
+        <category>Misc</category>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+        <minDaysPassed>5</minDaysPassed>
+        <mtbDays>4.8</mtbDays>
+      </li>
+      <li Class="StorytellerCompProperties_ShipChunkDrop" />
+      <li Class="StorytellerCompProperties_Disease">
+        <category>DiseaseHuman</category>
+        <minDaysPassed>0</minDaysPassed>
+      </li>
+      <li Class="StorytellerCompProperties_Disease">
+        <category>DiseaseAnimal</category>
+        <minDaysPassed>0</minDaysPassed>
+      </li>
+      <!-- Ally/neutral interaction -->
+      <li Class="StorytellerCompProperties_FactionInteraction">
+        <incident>RaidFriendly</incident>
+        <baseIncidentsPerYear>15</baseIncidentsPerYear>
+        <minSpacingDays>0.4</minSpacingDays>
+        <fullAlliesOnly>true</fullAlliesOnly>
+        <minDanger>High</minDanger>
+      </li>
+      <li Class="StorytellerCompProperties_FactionInteraction">
+        <incident>TraderCaravanArrival</incident>
+        <minDaysPassed>1</minDaysPassed>
+        <baseIncidentsPerYear>24</baseIncidentsPerYear>
+        <minSpacingDays>6</minSpacingDays>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_FactionInteraction">
+        <incident>VisitorGroup</incident>
+        <minDaysPassed>3</minDaysPassed>
+        <baseIncidentsPerYear>15</baseIncidentsPerYear>
+        <minSpacingDays>5</minSpacingDays>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_FactionInteraction">
+        <incident>TravelerGroup</incident>
+        <minDaysPassed>1</minDaysPassed>
+        <baseIncidentsPerYear>6</baseIncidentsPerYear>
+        <minSpacingDays>1</minSpacingDays>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <!-- Caravan / temp map -->
+      <li Class="StorytellerCompProperties_CategoryIndividualMTBByBiome">
+        <category>Misc</category>
+        <allowedTargetTags>
+          <li>Caravan</li>
+          <li>Map_TempIncident</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_CategoryIndividualMTBByBiome">
+        <category>ThreatSmall</category>
+        <applyCaravanVisibility>true</applyCaravanVisibility>
+        <allowedTargetTags>
+          <li>Caravan</li>
+          <li>Map_TempIncident</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_CategoryIndividualMTBByBiome">
+        <category>ThreatBig</category>
+        <applyCaravanVisibility>true</applyCaravanVisibility>
+        <allowedTargetTags>
+          <li>Caravan</li>
+          <li>Map_TempIncident</li>
+        </allowedTargetTags>
+      </li>
+      <!-- Quests - non-Royalty -->
+      <li Class="StorytellerCompProperties_RandomQuest">
+        <category>GiveQuest</category>
+        <allowedTargetTags>
+          <li>World</li>
+        </allowedTargetTags>
+        <onDays>7</onDays>
+        <numIncidentsRange>1</numIncidentsRange>
+        <acceptFractionByDaysPassedCurve>
+          <points>
+            <li>(8, 0)</li>
+            <li>(15, 1)</li>
+          </points>
+        </acceptFractionByDaysPassedCurve>
+        <minSpacingDays>3</minSpacingDays>
+        <disableIfAnyModActive>
+          <li>Ludeon.RimWorld.Royalty</li>
+        </disableIfAnyModActive>
+      </li>
+      <!-- Quests - Royalty -->
+      <li Class="StorytellerCompProperties_RandomQuest">
+        <category>GiveQuest</category>
+        <allowedTargetTags>
+          <li>World</li>
+        </allowedTargetTags>
+        <onDays>7</onDays>
+        <numIncidentsRange>2</numIncidentsRange>
+        <acceptFractionByDaysPassedCurve>
+          <points>
+            <li>(8, 0)</li>
+            <li>(15, 1)</li>
+          </points>
+        </acceptFractionByDaysPassedCurve>
+        <minSpacingDays>3</minSpacingDays>
+        <enableIfAnyModActive>
+          <li>Ludeon.RimWorld.Royalty</li>
+        </enableIfAnyModActive>
+      </li>
+      <!-- World misc incidents-->
+      <li Class="StorytellerCompProperties_CategoryMTB">
+        <category>Misc</category>
+        <allowedTargetTags>
+          <li>World</li>
+        </allowedTargetTags>
+        <minDaysPassed>15</minDaysPassed>
+        <mtbDays>15</mtbDays>
+      </li>
+      <!-- Orbital trader -->
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <incident>OrbitalTraderArrival</incident>
+        <onDays>7</onDays>
+        <offDays>8</offDays>
+        <numIncidentsRange>1</numIncidentsRange>
+      </li>
+      <!-- Triggered -->
+      <li Class="StorytellerCompProperties_Triggered">
+        <incident>StrangerInBlackJoin</incident>
+        <delayTicks>180</delayTicks>
+      </li>
+    </comps>
+  </StorytellerDef>
+
+  <StorytellerDef ParentName="BaseStoryteller">
+    <defName>SR_Aurora</defName>
+    <label>Aurora Order</label>
+    <description>When the Imperial scouts first dropped the cataphracts on the frozen South Pole of Plyusade -10b, Aurora was immersed in a local university. At that time, the Empire disabled the control station which located in the arctic, causing part of the mechanites to go out of control, and the Academy, located in the extremely cold region, was deprived of all external energy supplies. Aurora helped his comrades survive the hellish war years by modifying the laboratory's cold fusion reactor, and after the war, she joined the Star Corporation and became the lead designer of the advanced restraint. \n\nThe story she tells is like a microcosm of her study road - a warm and happy time at first, followed by a severe winter test. However, just as there will be spring after the harsh winter, as long as we can overcome the unforgettable cold, we will eventually usher in a warm daily life again. \n\nHere, the occurrence of events is related to the season and environment, with a preference for positive events in the environment suitable for survival and a preference for negative events in the environment unsuitable for survival.Depending on the outcome of each event, there will also be different secondary events.</description>
+    <portraitLarge>UI/HeroArt/Storytellers/Aurora</portraitLarge>
+    <portraitTiny>UI/HeroArt/Storytellers/AuroraTiny</portraitTiny>
+    <listOrder>111</listOrder>
+    <comps>
+      <!-- Map -->
+      <li Class="SRM.StorytellerCompProperties_AuroraSeasonBased">
+        <springEventMTBDays>5</springEventMTBDays>
+        <summerEventMTBDays>6</summerEventMTBDays>
+        <fallEventMTBDays>6</fallEventMTBDays>
+        <winterEventMTBDays>3</winterEventMTBDays>
+        <permanentSeasonEventChance>0.1</permanentSeasonEventChance>
+        <minDaysPassed>8</minDaysPassed>
+        <weatherDefsFavor>
+          <li>Clear</li>
+          <li>Rain</li>
+          <li>RainyThunderstorm</li>
+          <li>SnowGentle</li>
+        </weatherDefsFavor>
+        <weatherDefsDislike>
+          <li>Fog</li>
+          <li>DryThunderstorm</li>
+          <li>FoggyRain</li>
+          <li>SnowHard</li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly">UnnaturalDarkness_Stage2</li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly">BloodRain</li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly">UnnaturalFog</li>
+        </weatherDefsDislike>
+        <gameConditionDefsFavor>
+          <li>Eclipse</li>
+          <li>PsychicSoothe</li>
+          <li>Flashstorm</li>
+          <li>Planetkiller</li>
+          <li>Aurora</li>
+          <li MayRequire="Ludeon.RimWorld.Royalty">SunBlocker</li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly">UnnaturalHeat</li>
+        </gameConditionDefsFavor>
+        <gameConditionDefsDislike>
+          <li>PsychicDrone</li>
+          <li>ToxicFallout</li>
+          <li>VolcanicWinter</li>
+          <li>NoxiousHaze</li>
+          <li>PsychicDroner</li>
+          <li MayRequire="Ludeon.RimWorld.Royalty">GiantSmokeCloud</li>
+          <li MayRequire="Ludeon.RimWorld.Royalty">ToxicSpewer</li>
+          <li MayRequire="Ludeon.RimWorld.Royalty">WeatherController</li>
+          <li MayRequire="Ludeon.RimWorld.Royalty">ClimateAdjustment</li>
+          <li MayRequire="Ludeon.RimWorld.Royalty">PsychicSuppression</li>
+          <li MayRequire="Ludeon.RimWorld.Royalty">EMIField</li>
+        </gameConditionDefsDislike>
+        <incidentDefsSpring>
+          <li>VolcanicWinter</li>
+          <li>AnimalInsanityMass</li>
+          <li>Alphabeavers</li>
+          <!-- 上面是坏 -->
+          <li>HerdMigration</li>
+          <li>RansomDemand</li>
+          <!-- 下面是好 -->
+          <li>RaidFriendly</li>
+          <li>OrbitalTraderArrival</li>
+          <li>TraderCaravanArrival</li>
+          <li>AmbrosiaSprout</li>
+          <li>ThrumboPasses</li>
+        </incidentDefsSpring>
+        <incidentDefsPermanentSummer>
+          <li>PsychicEmanatorShipPartCrash</li>
+          <li>PsychicSoothe</li>
+        </incidentDefsPermanentSummer>
+        <incidentDefsSummer>
+          <li>Disease_OrganDecay</li>
+          <li>PsychicEmanatorShipPartCrash</li>
+          <li>RaidEnemy</li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly">ChimeraAssault</li>
+          <li>CropBlight</li>
+          <li MayRequire="Ludeon.RimWorld.Royalty">Disease_BloodRot</li>
+          <!-- 上面是坏 -->
+          <li>VisitorGroup</li>
+          <li>Flashstorm</li>
+          <li>TravelerGroup</li>
+          <!-- 下面是好 -->
+          <li>ResourcePodCrash</li>
+          <li>MeteoriteImpact</li>
+          <li>ThrumboPasses</li>
+        </incidentDefsSummer>
+        <incidentDefsFall>
+          <li>Infestation</li>
+          <li>AnimalInsanityMass</li>
+          <!-- 上面是坏 -->
+          <li>RansomDemand</li>
+          <li>HerdMigration</li>
+          <!-- 下面是好 -->
+          <li>WildManWandersIn</li>
+          <li>SelfTame</li>
+          <li>RefugeePodCrash</li>
+          <li>SR_StudentJoin</li>
+        </incidentDefsFall>
+        <incidentDefsPermanentWinter>
+          <li>PsychicEmanatorShipPartCrash</li>
+          <li>FarmAnimalsWanderIn</li>
+        </incidentDefsPermanentWinter>
+        <incidentDefsWinter>
+          <li MayRequire="Ludeon.RimWorld.Anomaly">HateChanters</li>
+          <li>RaidEnemy</li>
+          <li>Infestation</li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly">FleshbeastAttack</li>
+          <li>PsychicEmanatorShipPartCrash</li>
+          <li>AnimalInsanityMass</li>
+          <li>ManhunterPack</li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly">RevenantEmergence</li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly">DevourerAssault</li>
+          <!-- 上面是坏 -->
+          <li MayRequire="Ludeon.RimWorld.Anomaly">MysteriousCargoCube</li>
+          <!-- 下面是好 -->
+          <li>HerdMigration</li>
+        </incidentDefsWinter>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+        <disallowedTargetTags>
+          <li>Map_RaidBeacon</li>
+        </disallowedTargetTags>
+      </li>
+      <!-- World -->
+      <li Class="SRM.StorytellerCompProperties_AuroraSeasonBased">
+        <springEventMTBDays>10</springEventMTBDays>
+        <summerEventMTBDays>10</summerEventMTBDays>
+        <fallEventMTBDays>15</fallEventMTBDays>
+        <winterEventMTBDays>8</winterEventMTBDays>
+        <permanentSeasonEventChance>0.1</permanentSeasonEventChance>
+        <minDaysPassed>8</minDaysPassed>
+        <weatherDefsFavor>
+          <li>Clear</li>
+          <li>Rain</li>
+          <li>RainyThunderstorm</li>
+          <li>SnowGentle</li>
+        </weatherDefsFavor>
+        <weatherDefsDislike>
+          <li>Fog</li>
+          <li>DryThunderstorm</li>
+          <li>FoggyRain</li>
+          <li>SnowHard</li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly">UnnaturalDarkness_Stage2</li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly">BloodRain</li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly">UnnaturalFog</li>
+        </weatherDefsDislike>
+        <gameConditionDefsFavor>
+          <li>Eclipse</li>
+          <li>PsychicSoothe</li>
+          <li>Flashstorm</li>
+          <li>Planetkiller</li>
+          <li>Aurora</li>
+          <li MayRequire="Ludeon.RimWorld.Royalty">SunBlocker</li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly">UnnaturalHeat</li>
+        </gameConditionDefsFavor>
+        <gameConditionDefsDislike>
+          <li>PsychicDrone</li>
+          <li>ToxicFallout</li>
+          <li>VolcanicWinter</li>
+          <li>NoxiousHaze</li>
+          <li>PsychicDroner</li>
+          <li MayRequire="Ludeon.RimWorld.Royalty">GiantSmokeCloud</li>
+          <li MayRequire="Ludeon.RimWorld.Royalty">ToxicSpewer</li>
+          <li MayRequire="Ludeon.RimWorld.Royalty">WeatherController</li>
+          <li MayRequire="Ludeon.RimWorld.Royalty">ClimateAdjustment</li>
+          <li MayRequire="Ludeon.RimWorld.Royalty">PsychicSuppression</li>
+          <li MayRequire="Ludeon.RimWorld.Royalty">EMIField</li>
+        </gameConditionDefsDislike>
+        <incidentDefsSpring>
+          <!-- <li>SR_AbruptMeteorologicalVariation</li>
+          <li>SolarFlare</li> -->
+          <li>Eclipse</li>
+          <li>Aurora</li>
+          <li>GiveQuest_Random</li>
+        </incidentDefsSpring>
+        <incidentDefsPermanentSummer>
+          <li>SR_AbruptMeteorologicalVariation</li>
+          <!-- <li>SolarFlare</li>
+          <li>Eclipse</li> -->
+          <li>Aurora</li>
+          <!-- <li>GiveQuest_Random</li> -->
+        </incidentDefsPermanentSummer>
+        <incidentDefsSummer>
+          <li>SR_AbruptMeteorologicalVariation</li>
+          <!-- <li>SolarFlare</li>
+          <li>Eclipse</li> -->
+          <li>Aurora</li>
+          <li>GiveQuest_Random</li>
+        </incidentDefsSummer>
+        <incidentDefsFall>
+          <!-- <li>SR_AbruptMeteorologicalVariation</li>
+          <li>SolarFlare</li>
+          <li>Eclipse</li> -->
+          <li>Aurora</li>
+          <li>GiveQuest_Random</li>
+        </incidentDefsFall>
+        <incidentDefsPermanentWinter>
+          <li>SR_AbruptMeteorologicalVariation</li>
+          <!-- <li>SolarFlare</li>
+          <li>Eclipse</li>
+          <li>Aurora</li> -->
+          <li>GiveQuest_Random</li>
+        </incidentDefsPermanentWinter>
+        <incidentDefsWinter>
+          <!-- <li>SR_AbruptMeteorologicalVariation</li> -->
+          <li>SolarFlare</li>
+          <!-- <li>Eclipse</li> -->
+          <li>Aurora</li>
+          <!-- <li>GiveQuest_Random</li> -->
+        </incidentDefsWinter>
+        <allowedTargetTags>
+          <li>World</li>
+        </allowedTargetTags>
+      </li>
+      <!-- Incident -->
+      <li Class="SRM.StorytellerCompProperties_AuroraBasedOnPassedIncident">
+        <doIncidentChance>0.2</doIncidentChance>
+        <mtbDays>5</mtbDays>
+        <minDaysPassed>8</minDaysPassed>
+        <incidentDefsMisc>
+          <li>CropBlight</li>
+          <li>ShortCircuit</li>
+          <li>TraderCaravanArrival</li>
+          <li>ThrumboPasses</li>
+        </incidentDefsMisc>
+        <incidentDefsThreatBig>
+          <li>RaidEnemy</li>
+          <li>AnimalInsanitySingle</li>
+          <li>OrbitalTraderArrival</li>
+          <li>TraderCaravanArrival</li>
+        </incidentDefsThreatBig>
+        <incidentDefsTrade>
+          <li>OrbitalTraderArrival</li>
+          <li>ResourcePodCrash</li>
+          <li>MeteoriteImpact</li>
+          <li>HerdMigration</li>
+        </incidentDefsTrade>
+        <incidentDefsDiseaseHuman>
+          <li>Disease_SensoryMechanites</li>
+          <li>Disease_FibrousMechanites</li>
+          <li>PsychicSoothe</li>
+          <li>TraderCaravanArrival</li>
+        </incidentDefsDiseaseHuman>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+        <disallowedTargetTags>
+          <li>Map_RaidBeacon</li>
+        </disallowedTargetTags>
+      </li>
+      <!-- ******************** -->
+      <!-- Intro -->
+      <li Class="StorytellerCompProperties_ClassicIntro" />
+      <!-- Home threats -->
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <category>ThreatBig</category>
+        <minDaysPassed>13.0</minDaysPassed>
+        <onDays>8.0</onDays>
+        <offDays>7.0</offDays>
+        <numIncidentsRange>1~2</numIncidentsRange>
+        <forceRaidEnemyBeforeDaysPassed>20</forceRaidEnemyBeforeDaysPassed>
+        <disallowedTargetTags>
+          <li>Map_RaidBeacon</li>
+        </disallowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_ThreatsGenerator">
+        <allowedTargetTags>
+          <li>Map_RaidBeacon</li>
+        </allowedTargetTags>
+        <parms>
+          <allowedThreats>Raids</allowedThreats>
+          <onDays>1.0</onDays>
+          <offDays>0.5</offDays>
+          <minSpacingDays>0.04</minSpacingDays>
+          <numIncidentsRange>1~2</numIncidentsRange>
+          <minThreatPoints>500</minThreatPoints>
+        </parms>
+      </li>
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <category>ThreatSmall</category>
+        <minDaysPassed>13.0</minDaysPassed>
+        <onDays>4.0</onDays>
+        <offDays>8.0</offDays>
+        <numIncidentsRange>0.6~1</numIncidentsRange>
+        <acceptPercentFactorPerThreatPointsCurve>
+          <points>
+            <li>(800, 1)</li>
+            <li>(2800, 0)</li>
+          </points>
+        </acceptPercentFactorPerThreatPointsCurve>
+      </li>
+      <!-- Home misc incidents -->
+      <li Class="StorytellerCompProperties_CategoryMTB">
+        <category>Misc</category>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+        <minDaysPassed>5</minDaysPassed>
+        <mtbDays>4.8</mtbDays>
+      </li>
+      <li Class="StorytellerCompProperties_ShipChunkDrop" />
+      <li Class="StorytellerCompProperties_Disease">
+        <category>DiseaseHuman</category>
+        <minDaysPassed>12</minDaysPassed>
+      </li>
+      <li Class="StorytellerCompProperties_Disease">
+        <category>DiseaseAnimal</category>
+        <minDaysPassed>12</minDaysPassed>
+      </li>
+      <!-- Ally/neutral interaction -->
+      <li Class="StorytellerCompProperties_FactionInteraction">
+        <incident>RaidFriendly</incident>
+        <baseIncidentsPerYear>15</baseIncidentsPerYear>
+        <minSpacingDays>0.4</minSpacingDays>
+        <fullAlliesOnly>true</fullAlliesOnly>
+        <minDanger>High</minDanger>
+      </li>
+      <li Class="StorytellerCompProperties_FactionInteraction">
+        <incident>TraderCaravanArrival</incident>
+        <minDaysPassed>5</minDaysPassed>
+        <baseIncidentsPerYear>5</baseIncidentsPerYear>
+        <minSpacingDays>6</minSpacingDays>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_FactionInteraction">
+        <incident>VisitorGroup</incident>
+        <minDaysPassed>3</minDaysPassed>
+        <baseIncidentsPerYear>4</baseIncidentsPerYear>
+        <minSpacingDays>5</minSpacingDays>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_FactionInteraction">
+        <incident>TravelerGroup</incident>
+        <minDaysPassed>1</minDaysPassed>
+        <baseIncidentsPerYear>6</baseIncidentsPerYear>
+        <minSpacingDays>1</minSpacingDays>
+        <allowedTargetTags>
+          <li>Map_PlayerHome</li>
+        </allowedTargetTags>
+      </li>
+      <!-- Caravan / temp map -->
+      <li Class="StorytellerCompProperties_CategoryIndividualMTBByBiome">
+        <category>Misc</category>
+        <allowedTargetTags>
+          <li>Caravan</li>
+          <li>Map_TempIncident</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_CategoryIndividualMTBByBiome">
+        <category>ThreatSmall</category>
+        <applyCaravanVisibility>true</applyCaravanVisibility>
+        <allowedTargetTags>
+          <li>Caravan</li>
+          <li>Map_TempIncident</li>
+        </allowedTargetTags>
+      </li>
+      <li Class="StorytellerCompProperties_CategoryIndividualMTBByBiome">
+        <category>ThreatBig</category>
+        <applyCaravanVisibility>true</applyCaravanVisibility>
+        <allowedTargetTags>
+          <li>Caravan</li>
+          <li>Map_TempIncident</li>
+        </allowedTargetTags>
+      </li>
+      <!-- Quests - non-Royalty -->
+      <li Class="StorytellerCompProperties_RandomQuest">
+        <category>GiveQuest</category>
+        <allowedTargetTags>
+          <li>World</li>
+        </allowedTargetTags>
+        <onDays>10</onDays>
+        <numIncidentsRange>1</numIncidentsRange>
+        <acceptFractionByDaysPassedCurve>
+          <points>
+            <li>(8, 0)</li>
+            <li>(15, 1)</li>
+          </points>
+        </acceptFractionByDaysPassedCurve>
+        <minSpacingDays>3</minSpacingDays>
+        <disableIfAnyModActive>
+          <li>Ludeon.RimWorld.Royalty</li>
+        </disableIfAnyModActive>
+      </li>
+      <!-- Quests - Royalty -->
+      <li Class="StorytellerCompProperties_RandomQuest">
+        <category>GiveQuest</category>
+        <allowedTargetTags>
+          <li>World</li>
+        </allowedTargetTags>
+        <onDays>12</onDays>
+        <numIncidentsRange>2~3</numIncidentsRange>
+        <acceptFractionByDaysPassedCurve>
+          <points>
+            <li>(8, 0)</li>
+            <li>(15, 1)</li>
+          </points>
+        </acceptFractionByDaysPassedCurve>
+        <minSpacingDays>3</minSpacingDays>
+        <enableIfAnyModActive>
+          <li>Ludeon.RimWorld.Royalty</li>
+        </enableIfAnyModActive>
+      </li>
+      <!-- World misc incidents -->
+      <li Class="StorytellerCompProperties_CategoryMTB">
+        <category>Misc</category>
+        <allowedTargetTags>
+          <li>World</li>
+        </allowedTargetTags>
+        <minDaysPassed>15</minDaysPassed>
+        <mtbDays>15</mtbDays>
+      </li>
+      <!-- Orbital traders -->
+      <li Class="StorytellerCompProperties_OnOffCycle">
+        <incident>OrbitalTraderArrival</incident>
+        <onDays>7</onDays>
+        <offDays>8</offDays>
+        <numIncidentsRange>1</numIncidentsRange>
+      </li>
+      <!-- Triggered -->
+      <li Class="StorytellerCompProperties_Triggered">
+        <incident>StrangerInBlackJoin</incident>
+        <delayTicks>180</delayTicks>
+      </li>
+    </comps>
+  </StorytellerDef>
+
+  <!--stratus_outdated-->
+  <![CDATA[
+  <StorytellerDef ParentName="BaseStoryteller">
+    <defName>SR_Stratus</defName>
+    <label>Stratus Reason</label>
+    <description>Since the war began, the night is no longer so impenetrably dark. Twenty-one days in
+  the hell of Plyusade-10b taught Stratus how to discard reason and survive. After experiencing a
+  forced landing, ambushes, betrayal, and shortages of supplies, she transformed from a naive little
+  fox into a war hero celebrated by the Star Ring Corporation’s Mihos.\n\nThe stories she tells are
+  largely based on her own experiences, filled with tales of helplessness and heartbreak at every
+  turn, yet amidst the trials and tribulations, there is still a glimmer of hope.\n\nHere, events
+  will become more frequent and chaotic, with large-scale incidents like attacks happening in great
+  numbers, possibly without any chance for a breather in between. However, if the colony suffers
+  casualties, the next large event is often delayed and less intense. Small events, like dessert
+  after a meal, will be less frequent but tend to occur at inopportune times. Mechanoids will also
+  become stronger and make more frequent appearances.</description>
+    <portraitLarge>UI/HeroArt/Storytellers/Stratus</portraitLarge>
+    <portraitTiny>UI/HeroArt/Storytellers/StratusTiny</portraitTiny>
+    <listOrder>100</listOrder>
+    <comps>
+      <!-- Intro -->
+<li Class="StorytellerCompProperties_ClassicIntro" />
+<!-- Home threats -->
+<li Class="SRM.StorytellerCompProperties_OnOffCycleWithMoreMech">
+<category>ThreatBig</category>
+<minDaysPassed>11.0</minDaysPassed>
+<onDays>4.6</onDays>
+<offDays>6.0</offDays>
+<minSpacingDays>1.9</minSpacingDays>
+<numIncidentsRange>1~2</numIncidentsRange>
+<forceRaidEnemyBeforeDaysPassed>20</forceRaidEnemyBeforeDaysPassed>
+<disallowedTargetTags>
+<li>Map_RaidBeacon</li>
+</disallowedTargetTags>
+<!-- 机械袭击点数乘数 -->
+<mechPointMultiplier>2</mechPointMultiplier>
+</li>
+<li Class="SRM.StorytellerCompProperties_ThreatsGeneratorWithMoreMech">
+<allowedTargetTags>
+<li>Map_RaidBeacon</li>
+</allowedTargetTags>
+<parms>
+<allowedThreats>Raids</allowedThreats>
+<onDays>1.0</onDays>
+<offDays>0.5</offDays>
+<minSpacingDays>0.04</minSpacingDays>
+<numIncidentsRange>1~2</numIncidentsRange>
+<minThreatPoints>500</minThreatPoints>
+</parms>
+<!-- 机械袭击点数乘数 -->
+<mechPointMultiplier>2</mechPointMultiplier>
+</li>
+<!-- Add -->
+<li Class="SRM.StorytellerCompProperties_RaidGeneratorAfterSuccessfulDefence">
+<!-- 每次成功防御生成袭击判定的成功几率 -->
+<doIncidentChance>1.0</doIncidentChance>
+<!-- 每次新袭击的点数乘数 -->
+<pointsMultiplier>1.0~1.5</pointsMultiplier>
+<!-- 不让飞天决战生效 -->
+<allowedTargetTags>
+<li>Map_PlayerHome</li>
+</allowedTargetTags>
+<disallowedTargetTags>
+<li>Map_RaidBeacon</li>
+</disallowedTargetTags>
+<!-- 落地生效时间 -->
+<minDaysPassed>15.0</minDaysPassed>
+<mtbDays>2.0</mtbDays>
+<parms>
+<allowedThreats>Raids</allowedThreats>
+<onDays>1.0</onDays>
+<offDays>0.5</offDays>
+<minSpacingDays>0.04</minSpacingDays>
+<numIncidentsRange>1~2</numIncidentsRange>
+<minThreatPoints>500</minThreatPoints>
+</parms>
+</li>
+<!-- Add -->
+<li Class="SRM.StorytellerCompProperties_Stratus">
+<!-- 不让飞天决战生效 -->
+<disallowedTargetTags>
+<li>Map_RaidBeacon</li>
+</disallowedTargetTags>
+<!-- 落地生效时间 -->
+<minDaysPassed>0.0</minDaysPassed>
+<!-- 平均生效时间 -->
+<lowFoodEventMTBDays>1</lowFoodEventMTBDays>
+<lowMedicineEventMTBDays>1</lowMedicineEventMTBDays>
+<allowedTargetTags>
+<li>Map_PlayerHome</li>
+</allowedTargetTags>
+</li>
+<li Class="StorytellerCompProperties_SingleOnceFixed">
+<fireAfterDaysPassed>26</fireAfterDaysPassed>
+<incident MayRequire="Ludeon.RimWorld.Royalty">GiveQuest_Intro_MihoScav</incident>
+<skipIfOnExtremeBiome>true</skipIfOnExtremeBiome>
+<allowedTargetTags>
+<li>World</li>
+</allowedTargetTags>
+<enableIfAnyModActive>
+<li>Ludeon.RimWorld.Royalty</li>
+</enableIfAnyModActive>
+</li>
+<!-- ********************************************************************** -->
+<li Class="StorytellerCompProperties_OnOffCycle">
+<category>ThreatSmall</category>
+<minDaysPassed>11.0</minDaysPassed>
+<onDays>4.6</onDays>
+<offDays>6.0</offDays>
+<numIncidentsRange>0.2~1</numIncidentsRange>
+<acceptPercentFactorPerThreatPointsCurve>
+<points>
+<li>(800, 1)</li>
+<li>(2800, 0)</li>
+</points>
+</acceptPercentFactorPerThreatPointsCurve>
+</li>
+<!-- Home misc incidents-->
+<li Class="StorytellerCompProperties_CategoryMTB">
+<category>Misc</category>
+<allowedTargetTags>
+<li>Map_PlayerHome</li>
+</allowedTargetTags>
+<minDaysPassed>5</minDaysPassed>
+<mtbDays>4.8</mtbDays>
+</li>
+<li Class="StorytellerCompProperties_ShipChunkDrop" />
+<li Class="StorytellerCompProperties_Disease">
+<category>DiseaseHuman</category>
+<minDaysPassed>0</minDaysPassed>
+</li>
+<li Class="StorytellerCompProperties_Disease">
+<category>DiseaseAnimal</category>
+<minDaysPassed>0</minDaysPassed>
+</li>
+<!-- Ally/neutral interaction -->
+<li Class="StorytellerCompProperties_FactionInteraction">
+<incident>RaidFriendly</incident>
+<baseIncidentsPerYear>15</baseIncidentsPerYear>
+<minSpacingDays>0.4</minSpacingDays>
+<fullAlliesOnly>true</fullAlliesOnly>
+<minDanger>High</minDanger>
+</li>
+<li Class="StorytellerCompProperties_FactionInteraction">
+<incident>TraderCaravanArrival</incident>
+<minDaysPassed>5</minDaysPassed>
+<baseIncidentsPerYear>5</baseIncidentsPerYear>
+<minSpacingDays>6</minSpacingDays>
+<allowedTargetTags>
+<li>Map_PlayerHome</li>
+</allowedTargetTags>
+</li>
+<li Class="StorytellerCompProperties_FactionInteraction">
+<incident>VisitorGroup</incident>
+<minDaysPassed>3</minDaysPassed>
+<baseIncidentsPerYear>4</baseIncidentsPerYear>
+<minSpacingDays>5</minSpacingDays>
+<allowedTargetTags>
+<li>Map_PlayerHome</li>
+</allowedTargetTags>
+</li>
+<li Class="StorytellerCompProperties_FactionInteraction">
+<incident>TravelerGroup</incident>
+<minDaysPassed>1</minDaysPassed>
+<baseIncidentsPerYear>6</baseIncidentsPerYear>
+<minSpacingDays>1</minSpacingDays>
+<allowedTargetTags>
+<li>Map_PlayerHome</li>
+</allowedTargetTags>
+</li>
+<!-- Caravan / temp map -->
+<li Class="StorytellerCompProperties_CategoryIndividualMTBByBiome">
+<category>Misc</category>
+<allowedTargetTags>
+<li>Caravan</li>
+<li>Map_TempIncident</li>
+</allowedTargetTags>
+</li>
+<li Class="StorytellerCompProperties_CategoryIndividualMTBByBiome">
+<category>ThreatSmall</category>
+<applyCaravanVisibility>true</applyCaravanVisibility>
+<allowedTargetTags>
+<li>Caravan</li>
+<li>Map_TempIncident</li>
+</allowedTargetTags>
+</li>
+<li Class="StorytellerCompProperties_CategoryIndividualMTBByBiome">
+<category>ThreatBig</category>
+<applyCaravanVisibility>true</applyCaravanVisibility>
+<allowedTargetTags>
+<li>Caravan</li>
+<li>Map_TempIncident</li>
+</allowedTargetTags>
+</li>
+<!-- Quests - non-Royalty -->
+<li Class="StorytellerCompProperties_RandomQuest">
+<category>GiveQuest</category>
+<allowedTargetTags>
+<li>World</li>
+</allowedTargetTags>
+<onDays>10</onDays>
+<numIncidentsRange>1</numIncidentsRange>
+<acceptFractionByDaysPassedCurve>
+<points>
+<li>(8, 0)</li>
+<li>(15, 1)</li>
+</points>
+</acceptFractionByDaysPassedCurve>
+<minSpacingDays>3</minSpacingDays>
+<disableIfAnyModActive>
+<li>Ludeon.RimWorld.Royalty</li>
+</disableIfAnyModActive>
+</li>
+<!-- Quests - Royalty -->
+<li Class="StorytellerCompProperties_RandomQuest">
+<category>GiveQuest</category>
+<allowedTargetTags>
+<li>World</li>
+</allowedTargetTags>
+<onDays>12</onDays>
+<numIncidentsRange>2</numIncidentsRange>
+<acceptFractionByDaysPassedCurve>
+<points>
+<li>(8, 0)</li>
+<li>(15, 1)</li>
+</points>
+</acceptFractionByDaysPassedCurve>
+<minSpacingDays>3</minSpacingDays>
+<enableIfAnyModActive>
+<li>Ludeon.RimWorld.Royalty</li>
+</enableIfAnyModActive>
+</li>
+<!-- World misc incidents-->
+<li Class="StorytellerCompProperties_CategoryMTB">
+<category>Misc</category>
+<allowedTargetTags>
+<li>World</li>
+</allowedTargetTags>
+<minDaysPassed>15</minDaysPassed>
+<mtbDays>15</mtbDays>
+</li>
+<!-- Orbital trader -->
+<li Class="StorytellerCompProperties_OnOffCycle">
+<incident>OrbitalTraderArrival</incident>
+<onDays>7</onDays>
+<offDays>8</offDays>
+<numIncidentsRange>1</numIncidentsRange>
+</li>
+<!-- Triggered -->
+<li Class="StorytellerCompProperties_Triggered">
+<incident>StrangerInBlackJoin</incident>
+<delayTicks>180</delayTicks>
+</li>
+</comps>
+</StorytellerDef> 
+ ]]>
+</Defs>

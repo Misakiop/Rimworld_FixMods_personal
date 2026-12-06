@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: Diplomat -->
+  <SR_Mercenary_Diplomat.label>臨時外交官</SR_Mercenary_Diplomat.label>
+  <!-- EN: Hire a temp Diplomat -->
+  <SR_Mercenary_Diplomat.description>雇傭一名臨時外交官</SR_Mercenary_Diplomat.description>
+
+  <!-- EN: Hercules -->
+  <SR_Mercenary_Hercules.label>步兵機械</SR_Mercenary_Hercules.label>
+  <!-- EN: Hire an Hercules from SRC -->
+  <SR_Mercenary_Hercules.description>呼叫一架武仙座步兵機械為你作戰，費用中包含其帶寬租賃費。</SR_Mercenary_Hercules.description>
+
+  <!-- EN: infantry -->
+  <SR_Mercenary_Infantry.label>步兵</SR_Mercenary_Infantry.label>
+  <!-- EN: Hire an infantry from SRC -->
+  <SR_Mercenary_Infantry.description>從星環公司雇傭一名正規軍</SR_Mercenary_Infantry.description>
+
+  <!-- EN: Professor -->
+  <SR_Mercenary_Professor.label>教授</SR_Mercenary_Professor.label>
+  <!-- EN: Hire a professor to help the colony with the research -->
+  <SR_Mercenary_Professor.description>聘請一位教授來幫助殖民地進行研究</SR_Mercenary_Professor.description>
+
+  <!-- EN: recon -->
+  <SR_Mercenary_Recon.label>斥候</SR_Mercenary_Recon.label>
+  <!-- EN: Hire an infantry from SRC -->
+  <SR_Mercenary_Recon.description>從星環公司雇傭一名偵察兵</SR_Mercenary_Recon.description>
+
+  <!-- EN: "Asclepius" -->
+  <SR_Mercenary_ROA.label>打擊者</SR_Mercenary_ROA.label>
+  <!-- EN: Hire an "Asclepius" infantry from SRC -->
+  <SR_Mercenary_ROA.description>從星環公司雇傭一名“靈蛇”精銳</SR_Mercenary_ROA.description>
+
+  <SR_Mercenary_Seginus_guard.label>突襲機械</SR_Mercenary_Seginus_guard.label>
+
+  <SR_Mercenary_Seginus_guard.description>呼叫一架牧夫座突襲無人機為你作戰，費用中包含其頻寬租賃費。</SR_Mercenary_Seginus_guard.description>
+
+  <SR_Mercenary_Sirius_AC.label>火炮機械</SR_Mercenary_Sirius_AC.label>
+
+  <SR_Mercenary_Sirius_AC.description>呼叫一架大犬座火炮運載無人機為你作戰，費用中包含其頻寬租賃費。</SR_Mercenary_Sirius_AC.description>
+
+  <SR_Mercenary_Sirius_FS.label>火力支援機械</SR_Mercenary_Sirius_FS.label>
+
+  <SR_Mercenary_Sirius_FS.description>呼叫一架大犬座火力支援無人機為你作戰，費用中包含其頻寬租賃費。</SR_Mercenary_Sirius_FS.description>
+
+  <SR_Mercenary_Sirius_MB.label>主戰機械</SR_Mercenary_Sirius_MB.label>
+
+  <SR_Mercenary_Sirius_MB.description>呼叫一架大犬座主戰無人機為你作戰，費用中包含其頻寬租賃費。</SR_Mercenary_Sirius_MB.description>
+
+  <!-- EN: "Pheromone" -->
+  <SR_Mercenary_TAC.label>追獵者</SR_Mercenary_TAC.label>
+  <!-- EN: Hire a "Pheromone" infantry from SRC -->
+  <SR_Mercenary_TAC.description>從星環公司雇傭一名“追獵”精銳</SR_Mercenary_TAC.description>
+
+</LanguageData>

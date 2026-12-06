@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AlienRace.AlienBackstoryDef ParentName="Miho_BaseBackstoryChild_Urban" Name="SR_BaseBackstoryChild_NonPsychic" Abstract="True">
+	  <slot>Childhood</slot>
+
+	  <spawnCategories>
+	    <!-- <li>SR_NonPsychic</li> -->
+      <li>SR_Urban</li>
+      <li>SR_Corp</li>
+      <li>SR_Corp_Armed</li>
+      <li>SR_Ship</li>
+      <li>SR_Corp_Ground</li>
+    </spawnCategories>
+    <!-- 
+    <forcedTraits>
+    </forcedTraits>
+    <passions>
+      <Shooting></Shooting>
+      <Melee></Melee>
+      <Construction></Construction>
+      <Mining></Mining>
+      <Cooking></Cooking>
+      <Plants></Plants>
+      <Animals></Animals>
+      <Crafting></Crafting>
+      <Artistic></Artistic>
+      <Medicine></Medicine>
+      <Social></Social>
+      <Intellectual></Intellectual>
+    </passions>
+    <skillGains>
+      <Shooting></Shooting>
+      <Melee></Melee>
+      <Construction></Construction>
+      <Mining></Mining>
+      <Cooking></Cooking>
+      <Plants></Plants>
+      <Animals></Animals>
+      <Crafting></Crafting>
+      <Artistic></Artistic>
+      <Medicine></Medicine>
+      <Social></Social>
+      <Intellectual></Intellectual>
+	  </skillGains>
+    -->
+  </AlienRace.AlienBackstoryDef>
+
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstoryChild_NonPsychic">
+    <defName>SR_Child_Curiosity</defName>
+    <title>curious children</title>
+	  <titleShort>curious children</titleShort>
+    <baseDesc>[PAWN_nameDef] Grew up on a ship and loved running in the garden in the ship's atrium or listening to adults tell all kinds of stories. That insatiable curiosity makes {PAWN_objective} full of longing for all the things it has never seen.</baseDesc>
+	
+    <forcedTraits>
+      <FastLearner>0</FastLearner>
+    </forcedTraits>
+	  <skillGains>
+      <Social>2</Social>
+      <Intellectual>2</Intellectual>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstoryChild_NonPsychic">
+    <defName>SR_Child_Normal</defName>
+    <title>normal children</title>
+	  <titleShort>normal children</titleShort>
+	  <baseDesc>[PAWN_nameDef] is an ordinary child who grew up on a ship. Although he doesn't have many friends, {PAWN_pronoun} occasionally likes to hold his tail, sit quietly by the porthole of the spaceship, and gaze at the twinkling starry sky outside.</baseDesc>
+
+	  <skillGains>
+      <Social>-2</Social>
+      <Intellectual>2</Intellectual>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+  
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstoryChild_NonPsychic">
+    <defName>SR_Child_Mechanitor</defName>
+    <title>miho little mechanitor</title>
+	  <titleShort>little mechanitor</titleShort>
+
+    <baseDesc>[PAWN_nameDef] was born in the miho fleet and has been interested in various mechanoids on ships since childhood. Often observing mechanitors doing repairs beside them gradually cultivated a strong interest in mechanoids structures. For {PAWN_pronoun}, the mechanoids is the best friend. Precisely because of this, {PAWN_pronoun} doesn't have many friends.</baseDesc>
+
+    <passions>
+      <Crafting>2</Crafting>
+      <Intellectual>1</Intellectual>
+    </passions>
+	  <skillGains>
+      <Crafting>4</Crafting>
+      <Social>-4</Social>
+      <Intellectual>2</Intellectual>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstoryChild_NonPsychic">
+    <defName>SR_Child_Shooter</defName>
+    <title>miho shooting champion</title>
+	  <titleShort>shooting champion</titleShort>
+    <baseDesc>[PAWN_nameDef]'s parents were members of the Orbit Commando in the miho fleet, which gave {PAWN_pronoun} plenty of time to come into contact with and practice various firearms since childhood. Through continuous training, {PAWN_pronoun} won his first gold medal in the shooting competition on one of his birthdays.</baseDesc>
+	
+    <forcedTraits>
+      <ShootingAccuracy>1</ShootingAccuracy>
+    </forcedTraits>
+    <passions>
+      <Shooting>2</Shooting>
+    </passions>
+	  <skillGains>
+      <Shooting>8</Shooting>
+	  </skillGains>
+    <workDisables>
+      <li>ManualDumb</li>
+    </workDisables>
+    <spawnCategories Inherit="false">
+      <li>SR_Corp</li>
+      <li>SR_Corp_Armed</li>
+      <li>SR_Corp_Ground</li>
+    </spawnCategories>
+  </AlienRace.AlienBackstoryDef>
+
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstoryChild_NonPsychic">
+    <defName>SR_Child_WarOrphan</defName>
+    <title>miho war orphan</title>
+	  <titleShort>war orphan</titleShort>
+    <baseDesc>[PAWN_nameDef] was born in the industrial city of Plyusade -10b until one day, the empire launched a war and took away {PAWN_possessive} parents. Driven by a strong will to survive, {PAWN_pronoun} squeezed onto a refugee spaceship and eventually arrived at the edge world</baseDesc>
+	
+    <forcedTraits>
+      <Miho_EnergyMeditation_Trait />
+    </forcedTraits>
+    <forcedTraitsChance Inherit="false">
+      <li>
+        <defName Degree="2">Nerves</defName>
+        <chance>50</chance>
+      </li>
+      <li>
+        <defName Degree="-1">NaturalMood</defName>
+      </li>
+    </forcedTraitsChance>
+	  <skillGains>
+      <Cooking>4</Cooking>
+      <Medicine>2</Medicine>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstoryChild_NonPsychic">
+    <defName>SR_Child_FireLover</defName>
+    <title>miho fire lover</title>
+	  <titleShort>fire lover</titleShort>
+    <baseDesc>[PAWN_nameDef] have always felt that flames are both powerful and beautiful since {PAWN_pronoun} was a child. It was precisely this obsession with flames that got {PAWN_pronoun} into trouble at school and even led to his expulsion.</baseDesc>
+	
+	  <skillGains>
+      <Artistic>4</Artistic>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstoryChild_NonPsychic">
+    <defName>SR_Child_Troublemaker</defName>
+    <title>miho trouble maker</title>
+	  <titleShort>trouble maker</titleShort>
+    <baseDesc>[PAWN_nameDef], who was naughty and mischievous since childhood, always liked to explore those dangerous places and thus often drew criticism. Once, {PAWN_pronoun} accidentally entered the emergency escape pod and was launched to the rimworld without anyone noticing.</baseDesc>
+     
+	
+    <forcedTraits>
+      <NaturalMood>2</NaturalMood>
+    </forcedTraits>
+	  <skillGains>
+      <Crafting>2</Crafting>
+      <Intellectual>2</Intellectual>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstoryChild_NonPsychic">
+    <defName>SR_Child_Courtesan</defName>
+    <title>courtesan of miho fleet</title>
+	  <titleShort>courtesan</titleShort>
+    <baseDesc>[PAWN_nameDef] is extremely popular in the miho fleet and enjoys attending all kinds of parties and gatherings. Whenever the other little foxes weren't paying attention, {PAWN_pronoun} would quietly catch their ears and tails, give them a mischievous pull, and then pretend that nothing had happened.</baseDesc>
+	
+    <forcedTraits>
+      <Kind>0</Kind>
+    </forcedTraits>
+    <passions>
+      <Social>2</Social>
+    </passions>
+	  <skillGains>
+      <Shooting>-4</Shooting>
+      <Melee>-4</Melee>
+      <Artistic>4</Artistic>
+      <Social>8</Social>
+      <Intellectual>2</Intellectual>
+	  </skillGains>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+  </AlienRace.AlienBackstoryDef>
+
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstoryChild_NonPsychic">
+    <defName>SR_Child_Helper</defName>
+    <title>little helper of miho fleet</title>
+	  <titleShort>little helper</titleShort>
+    <baseDesc>When [PAWN_nameDef] was a child, {PAWN_pronoun} often liked to help the adults in the fleet. Especially when {PAWN_pronoun} was praised, being able to have {PAWN_possessive} ears touched was the happiest thing for {PAWN_objective}. When he was a child, {PAWN_pronoun} often dreamed of living on a planet rumored to be called Ancient Earth, lying on the grass, basking in the sunlight while gently wagging his tail and faintly smelling the fragrance of strawberry tea in the distance.</baseDesc>
+	
+    <forcedTraits>
+      <Industriousness>1</Industriousness>
+    </forcedTraits>
+	  <skillGains>
+      <Crafting>4</Crafting>
+      <Artistic>2</Artistic>
+      <Social>2</Social>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstoryChild_NonPsychic">
+    <defName>SR_Child_StoryTeller</defName>
+    <title>miho "story king"</title>
+	  <titleShort>"story king"</titleShort>
+    <baseDesc>[PAWN_nameDef] enjoy listening to the adults in the fleet tell their own stories and also like spending time in the ship's archives reading fairy tales that are clearer and easier to understand than other books. Based on this, {PAWN_pronoun} created {PAWN_possessive} own fantasy world, where the Fox race defeated the evil faction among humans and extended a helping hand to humans when the Mechanical Race invaded, eventually enabling the two races to coexist peacefully.</baseDesc>
+	
+	  <skillGains>
+      <Artistic>4</Artistic>
+      <Social>2</Social>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstoryChild_NonPsychic">
+    <defName>SR_Child_Dreamer</defName>
+    <title>miho longing child</title>
+	  <titleShort>fleet child</titleShort>
+    <baseDesc>[PAWN_nameDef] witnessed the tragedy that occurred on Plyusade -10b in his childhood and was rescued by a Star Ring orbital Commando. After that, {PAWN_pronoun} began to dream of joining the fleet. For this purpose, {PAWN_pronoun} also learned a lot of mechanical and medical knowledge.</baseDesc>
+	
+    <forcedTraits>
+      <Nerves>2</Nerves>
+    </forcedTraits>
+	  <skillGains>
+      <Shooting>2</Shooting>
+      <Melee>4</Melee>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstoryChild_NonPsychic">
+    <defName>SR_Child_City</defName>
+    <title>miho urban children</title>
+	  <titleShort>urban children</titleShort>
+    <baseDesc>[PAWN_nameDef] lived with his parents in the rebuilt city of Plyusade -10b. Like other children, {PAWN_pronoun} spent his childhood under the care of his parents and the neon lights of the city.</baseDesc>
+
+  </AlienRace.AlienBackstoryDef>
+
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstoryChild_NonPsychic">
+    <defName>SR_Child_Engineer</defName>
+    <title>child studied mechanoids</title>
+	  <titleShort>delving child</titleShort>
+    <baseDesc>When child, [PAWN_nameDef] learned how to make simple mechanoids through the Internet and a large number of electronic magazines and periodicals, and even drew the blueprints of "spider foxes" and "mechanical snakes". However, these ingenious ideas eventually came to nothing because they wasted resources and were scolded by {PAWN_possessive} parents.</baseDesc>
+	
+	  <skillGains>
+      <Crafting>4</Crafting>
+      <Intellectual>2</Intellectual>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstoryChild_NonPsychic">
+    <defName>SR_Child_MilitaryEnthusiast</defName>
+    <title>little military enthusiast</title>
+	  <titleShort>military enthusiast</titleShort>
+    <baseDesc>[PAWN_nameDef] grew up in a military family. The identities of his parents made {PAWN_pronoun} have boundless aspirations for being a soldier, but his parents were always reluctant to let {PAWN_objective} join the military, which greatly troubled {PAWN_objective}.</baseDesc>
+	
+	  <skillGains>
+      <Shooting>4</Shooting>
+      <Melee>4</Melee>
+
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+</Defs>

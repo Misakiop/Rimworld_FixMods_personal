@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AlienRace.AlienBackstoryDef ParentName="Miho_BaseBackstoryChild_Urban" Name="SR_BaseBackstoryChild_Psychic" Abstract="True">
+	  <slot>Childhood</slot>
+
+	  <spawnCategories>
+	    <!-- <li>SR_Psychic</li> -->
+       <li>SR_Corp_Elite</li>
+    </spawnCategories>
+    <disallowedTraits>
+      <PsychicSensitivity>-2</PsychicSensitivity>
+    </disallowedTraits>
+
+    <!-- 
+    <forcedTraits>
+    </forcedTraits>
+    <passions>
+      <Shooting></Shooting>
+      <Melee></Melee>
+      <Construction></Construction>
+      <Mining></Mining>
+      <Cooking></Cooking>
+      <Plants></Plants>
+      <Animals></Animals>
+      <Crafting></Crafting>
+      <Artistic></Artistic>
+      <Medicine></Medicine>
+      <Social></Social>
+      <Intellectual></Intellectual>
+    </passions>
+    <skillGains>
+      <Shooting></Shooting>
+      <Melee></Melee>
+      <Construction></Construction>
+      <Mining></Mining>
+      <Cooking></Cooking>
+      <Plants></Plants>
+      <Animals></Animals>
+      <Crafting></Crafting>
+      <Artistic></Artistic>
+      <Medicine></Medicine>
+      <Social></Social>
+      <Intellectual></Intellectual>
+	  </skillGains>
+    -->
+  </AlienRace.AlienBackstoryDef>
+  
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstoryChild_Psychic">
+    <defName>SR_Child_Mechanitor_Psychic</defName>
+    <title>miho little mechanitor</title>
+	  <titleShort>little mechanitor</titleShort>
+    <baseDesc>[PAWN_nameDef] was born in the miho fleet and has been interested in various mechanoids on ships since childhood. Often observing mechanitors doing repairs beside them gradually cultivated a strong interest in mechanoids structures. For {PAWN_pronoun}, the mechanoids is the best friend. Precisely because of this, {PAWN_pronoun} doesn't have many friends.</baseDesc>
+	
+    <forcedHediffs>
+      <li>Miho_Tinker_V_Hediff</li>
+      <!-- <li>Miho_Skill_I_StunTalisman_Hediff</li>
+      <li>Miho_Skill_I_Repair_Hediff</li>
+      <li>Miho_Skill_II_Accuracy_Hediff</li>
+      <li>Miho_Skill_II_Armor_Hediff</li>
+      <li>Miho_Skill_III_Overclock_Hediff</li>
+      <li>Miho_Skill_III_HackingSlow_Hediff</li>
+      <li>Miho_Skill_IV_BulletHell_Hediff</li>
+      <li>Miho_Skill_IV_SpawnGenerator_Hediff</li> -->
+		</forcedHediffs>
+    <passions>
+      <Crafting>2</Crafting>
+      <Intellectual>1</Intellectual>
+    </passions>
+	  <skillGains>
+      <Crafting>4</Crafting>
+      <Social>-4</Social>
+      <Intellectual>2</Intellectual>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstoryChild_Psychic">
+    <defName>SR_Child_Shooter_Psychic</defName>
+    <title>miho shooting champion</title>
+	  <titleShort>shooting champion</titleShort>
+    <baseDesc>[PAWN_nameDef]'s parents were members of the Orbit Commando in the miho fleet, which gave {PAWN_pronoun} plenty of time to come into contact with and practice various firearms since childhood. Through continuous training, {PAWN_pronoun} won his first gold medal in the shooting competition on one of his birthdays.</baseDesc>
+	
+    <forcedHediffs>
+      <li>Miho_Huntress_V_Hediff</li>
+      <!-- <li>Miho_Skill_I_StunTalisman_Hediff</li>
+      <li>Miho_Skill_I_Hawk_Hediff</li>
+      <li>Miho_Skill_II_FireballSmall_Hediff</li>
+      <li>Miho_Skill_III_Inspiration_Hediff</li>
+      <li>Miho_Skill_II_Ensnare_Hediff</li>
+      <li>Miho_Skill_III_Fireball_Hediff</li>
+      <li>Miho_Skill_IV_Thunder_Hediff</li>
+      <li>Miho_Skill_IV_FireballAdept_Hediff</li> -->
+    </forcedHediffs>
+    <forcedTraits>
+      <ShootingAccuracy>1</ShootingAccuracy>
+    </forcedTraits>
+    <passions>
+      <Shooting>2</Shooting>
+    </passions>
+	  <skillGains>
+      <Shooting>8</Shooting>
+	  </skillGains>
+    <workDisables>
+      <li>ManualDumb</li>
+    </workDisables>
+  </AlienRace.AlienBackstoryDef>
+
+
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstoryChild_Psychic">
+    <defName>SR_Child_FireLover_Psychic</defName>
+    <title>miho fire lover</title>
+	  <titleShort>fire lover</titleShort>
+    <baseDesc>[PAWN_nameDef] have always felt that flames are both powerful and beautiful since {PAWN_pronoun} was a child. It was precisely this obsession with flames that got {PAWN_pronoun} into trouble at school and even led to his expulsion.</baseDesc>
+
+    <forcedHediffs>
+      <li>Miho_Celestial_V_Hediff</li>
+      <!-- <li>Miho_Skill_I_StunTalisman_Hediff</li>
+      <li>Miho_Skill_I_Sunlamp_Hediff</li>
+      <li>Miho_Skill_II_MakeSteel_Hediff</li>
+      <li>Miho_Skill_II_HotFirespew_Hediff</li>
+      <li>Miho_Skill_III_HeatArmor_Hediff</li>
+      <li>Miho_Skill_III_HotFireball_Hediff</li>
+      <li>Miho_Skill_IV_SpawnGenerator_Hediff</li>
+      <li>Miho_Skill_IV_MakePlasteel_Hediff</li> -->
+    </forcedHediffs>
+	  <skillGains>
+      <Artistic>4</Artistic>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstoryChild_Psychic">
+    <defName>SR_Child_Courtesan_Psychic</defName>
+    <title>courtesan of miho fleet</title>
+	  <titleShort>courtesan</titleShort>
+    <baseDesc>[PAWN_nameDef] is extremely popular in the miho fleet and enjoys attending all kinds of parties and gatherings. Whenever the other little foxes weren't paying attention, {PAWN_pronoun} would quietly catch their ears and tails, give them a mischievous pull, and then pretend that nothing had happened.</baseDesc>
+
+    <forcedHediffs>
+      <li>Miho_Shamaness_V_Hediff</li>
+      <!-- <li>Miho_Skill_I_StunTalisman_Hediff</li>
+      <li>Miho_Skill_I_Love_Hediff</li>
+      <li>Miho_Skill_II_FireballSmall_Hediff</li>
+      <li>Miho_Skill_III_Inspiration_Hediff</li>
+      <li>Miho_Skill_III_Fireball_Hediff</li>
+      <li>Miho_Skill_IV_Heal_Hediff</li>
+      <li>Miho_Skill_IV_Serenity_Hediff</li> -->
+    </forcedHediffs>
+    <forcedTraits>
+      <Kind>0</Kind>
+    </forcedTraits>
+    <passions>
+      <Social>2</Social>
+    </passions>
+	  <skillGains>
+      <Shooting>-4</Shooting>
+      <Melee>-4</Melee>
+      <Artistic>4</Artistic>
+      <Social>8</Social>
+      <Intellectual>2</Intellectual>
+	  </skillGains>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <spawnCategories>
+       <li>SR_Corp_Diplomat</li>
+    </spawnCategories>
+  </AlienRace.AlienBackstoryDef>
+
+
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstoryChild_Psychic">
+    <defName>SR_Child_Dreamer_Psychic</defName>
+    <title>miho longing child</title>
+	  <titleShort>fleet child</titleShort>
+    <baseDesc>[PAWN_nameDef] witnessed the tragedy that occurred on Plyusade -10b in his childhood and was rescued by a Star Ring orbital Commando. After that, {PAWN_pronoun} began to dream of joining the fleet. For this purpose, {PAWN_pronoun} also learned a lot of mechanical and medical knowledge.</baseDesc>
+	
+    <forcedHediffs>
+      <li>Miho_Temptress_V_Hediff</li>
+      <!-- <li>Miho_Skill_I_StunTalisman_Hediff</li>
+      <li>Miho_Skill_I_Powerstrike_Hediff</li>
+      <li>Miho_Skill_II_Jump_Hediff</li>
+      <li>Miho_Skill_III_Defence_Hediff</li>
+      <li>Miho_Skill_IV_Batto_Hediff</li> -->
+    </forcedHediffs>
+    <forcedTraits>
+      <Nerves>2</Nerves>
+    </forcedTraits>
+	  <skillGains>
+      <Shooting>2</Shooting>
+      <Melee>4</Melee>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstoryChild_Psychic">
+    <defName>SR_Child_MilitaryEnthusiast_Psychic</defName>
+    <title>little military enthusiast</title>
+	  <titleShort>military enthusiast</titleShort>
+    <baseDesc>[PAWN_nameDef] grew up in a military family. The identities of his parents made {PAWN_pronoun} have boundless aspirations for being a soldier, but his parents were always reluctant to let {PAWN_objective} join the military, which greatly troubled {PAWN_objective}.</baseDesc>
+	
+    <forcedHediffs>
+      <li>Miho_Temptress_V_Hediff</li>
+      <!-- <li>Miho_Skill_I_StunTalisman_Hediff</li>
+      <li>Miho_Skill_I_Powerstrike_Hediff</li>
+      <li>Miho_Skill_II_Jump_Hediff</li>
+      <li>Miho_Skill_III_Defence_Hediff</li>
+      <li>Miho_Skill_IV_Batto_Hediff</li> -->
+    </forcedHediffs>
+	  <skillGains>
+      <Shooting>4</Shooting>
+      <Melee>4</Melee>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+</Defs>

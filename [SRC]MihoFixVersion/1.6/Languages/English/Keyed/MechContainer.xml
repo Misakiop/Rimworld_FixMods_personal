@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<LanguageData>
+
+    <!-- 整备架 -->
+    <SR_NotAMechanoid>Not mechanoid</SR_NotAMechanoid>
+    <SR_NotColonyMechPlayerControlled>Uncontrollable mechanoid</SR_NotColonyMechPlayerControlled>
+
+    <SR_CommandRelease>Release mechanoid</SR_CommandRelease>
+    <SR_CommandReleaseDesc>Release the mechanoid from the maintenance rack.</SR_CommandReleaseDesc>
+
+    <SR_CommandToggleAutoRelease>Auto release</SR_CommandToggleAutoRelease>
+    <SR_CommandToggleAutoReleaseDesc>After the maintenance is completed, the mechanoid will leave the maintenance rack by itself.</SR_CommandToggleAutoReleaseDesc>
+
+    <SR_CommandMechContainerSetOwnerDesc>Allocate this preparation frame to the specific mechanoid.</SR_CommandMechContainerSetOwnerDesc>
+    
+
+    <SR_CannotCarryToMechContainer>Cannot carry {PAWN_labelShort} to maintenance rack</SR_CannotCarryToMechContainer>
+    <SR_CannotCarryToMechContainerNoneAvailable>No available maintenance rack</SR_CannotCarryToMechContainerNoneAvailable>
+    <SR_CarryToMechContainerOrdered>Carry {PAWN_labelShort} to maintenance rack</SR_CarryToMechContainerOrdered>
+</LanguageData>

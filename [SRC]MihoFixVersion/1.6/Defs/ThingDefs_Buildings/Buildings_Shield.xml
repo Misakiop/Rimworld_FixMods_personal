@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <ThingDef ParentName="BuildingBase">
+        <defName>SR_AirDrop_ShieldFullDirection</defName>
+        <label>support shield</label>
+        <description>A one-time shield with a limited lifespan can intercept projectiles from all angles simultaneously, provided that it still has remaining shield capacity. The shield capacity of this kind of shield will decrease slowly.</description>
+        <altitudeLayer>BuildingOnTop</altitudeLayer>
+        <drawerType>MapMeshAndRealTime</drawerType>
+        <pathCost>0</pathCost>
+        <passability>Standable</passability>
+        <fillPercent>0.35</fillPercent>
+        <graphicData>
+            <texPath>Things/Building/Security/BroadshieldProjector</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>0.7</drawSize>
+            <shadowData>
+                <volume>(0.3, 0.2, 0.3)</volume>
+                <offset>(0,0,-0.1)</offset>
+            </shadowData>
+            <damageData>
+                <rect>(0.2,0.2,0.6,0.6)</rect>
+            </damageData>
+        </graphicData>
+        <statBases>
+            <MaxHitPoints>250</MaxHitPoints>
+            <Flammability>0.5</Flammability>
+        </statBases>
+        <tickerType>Normal</tickerType>
+        <killedLeavings/>
+        <rotatable>false</rotatable>
+        <selectable>true</selectable>
+        <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+        <soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
+        <repairEffect>ConstructMetal</repairEffect>
+        <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+        <building>
+            <claimable>false</claimable>
+            <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+            <ai_chillDestination>false</ai_chillDestination>
+            <isEdifice>false</isEdifice>
+            <destroyEffecter>Broadshield_Burnout</destroyEffecter>
+        </building>
+        <comps>
+            <li Class="CompProperties_ProjectileInterceptor">
+                <radius>7.2</radius>
+                <interceptGroundProjectiles>true</interceptGroundProjectiles>
+                <interceptAirProjectiles>true</interceptAirProjectiles>
+                <interceptNonHostileProjectiles>true</interceptNonHostileProjectiles>
+                <interceptOutgoingProjectiles>false</interceptOutgoingProjectiles>
+                <color>(0.6, 0.6, 0.8)</color>
+                <idlePulseSpeed>3</idlePulseSpeed>
+                <minIdleAlpha>0.05</minIdleAlpha>
+                <disarmedByEmpForTicks>0</disarmedByEmpForTicks>
+                <hitPoints>2500</hitPoints>
+                <rechargeHitPointsIntervalTicks>10000000</rechargeHitPointsIntervalTicks>
+                <activeSound>Broadshield_Ambience</activeSound>
+                <alwaysShowHitpointsGizmo>true</alwaysShowHitpointsGizmo>
+            </li>
+            <li Class="SRM.CompProperties_ReduceShieldHitpoint">
+                <secondReducePoint>10</secondReducePoint>
+            </li>
+        </comps>
+    </ThingDef>
+</Defs>

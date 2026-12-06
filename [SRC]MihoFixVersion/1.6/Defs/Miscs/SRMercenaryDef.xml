@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+    <SRM.SR_MercenaryDef>
+        <defName>SR_Mercenary_Diplomat</defName>
+        <label>Diplomat</label>
+        <description>Hire a temp Diplomat</description>
+        <pawnKindDef>SR_Corp_Diplomat</pawnKindDef>
+        <silverCost>1500</silverCost>
+        <stampCost>5</stampCost>
+        <grandTotalLimit>0</grandTotalLimit>
+        <wagePerDay>0</wagePerDay>
+        <hireTimeLimit>24</hireTimeLimit>
+        <hireCountLimit>1</hireCountLimit>
+        <hirePermanent>true</hirePermanent>
+    </SRM.SR_MercenaryDef>
+
+    <SRM.SR_MercenaryDef>
+        <defName>SR_Mercenary_Professor</defName>
+        <label>Professor</label>
+        <description>Hire a professor to help the colony with the research</description>
+        <pawnKindDef>SR_Corp_Professor</pawnKindDef>
+        <silverCost>500</silverCost>
+        <stampCost>0</stampCost>
+        <wagePerDay>50</wagePerDay>
+        <hireTimeLimit>60</hireTimeLimit>
+        <hireCountLimit>2</hireCountLimit>
+        <hirePermanent>false</hirePermanent>
+        <grandTotalLimit>2000</grandTotalLimit>
+    </SRM.SR_MercenaryDef>
+
+    <SRM.SR_MercenaryDef>
+        <defName>SR_Mercenary_Hercules</defName>
+        <label>Hercules</label>
+        <description>Hire an Hercules from SRC</description>
+        <pawnKindDef>SR_Hercules</pawnKindDef>
+        <silverCost>100</silverCost>
+        <stampCost>0</stampCost>
+        <wagePerDay>20</wagePerDay>
+        <hireTimeLimit>60</hireTimeLimit>
+        <hireCountLimit>10</hireCountLimit>
+        <grandTotalLimit>0</grandTotalLimit>
+        <penaltyMultiplier>0.5</penaltyMultiplier>
+    </SRM.SR_MercenaryDef>
+
+    <SRM.SR_MercenaryDef>
+        <defName>SR_Mercenary_Seginus_guard</defName>
+        <label>Seginus</label>
+        <description>Hire an Seginus from SRC</description>
+        <pawnKindDef>SR_Seginus_guard</pawnKindDef>
+        <silverCost>100</silverCost>
+        <stampCost>0</stampCost>
+        <wagePerDay>25</wagePerDay>
+        <hireTimeLimit>60</hireTimeLimit>
+        <hireCountLimit>5</hireCountLimit>
+        <grandTotalLimit>1000</grandTotalLimit>
+        <penaltyMultiplier>0.5</penaltyMultiplier>
+    </SRM.SR_MercenaryDef>
+
+    <SRM.SR_MercenaryDef Name="BaseMercenary_Sirius">
+        <defName>SR_Mercenary_Sirius_MB</defName>
+        <label>MB Drone</label>
+        <description>Hire an AM9T Sirius-A Main Battle Drone from SRC</description>
+        <pawnKindDef>SR_Sirius_MB</pawnKindDef>
+        <silverCost>500</silverCost>
+        <stampCost>1</stampCost>
+        <wagePerDay>50</wagePerDay>
+        <hireTimeLimit>60</hireTimeLimit>
+        <hireCountLimit>1</hireCountLimit>
+        <grandTotalLimit>6000</grandTotalLimit>
+        <penaltyMultiplier>0.5</penaltyMultiplier>
+    </SRM.SR_MercenaryDef>
+
+    <SRM.SR_MercenaryDef ParentName="BaseMercenary_Sirius">
+        <defName>SR_Mercenary_Sirius_FS</defName>
+        <label>FS Drone</label>
+        <description>Hire an AM9T Sirius-A Fire Support Drone from SRC</description>
+        <pawnKindDef>SR_Sirius_FS</pawnKindDef>
+    </SRM.SR_MercenaryDef>
+
+    <SRM.SR_MercenaryDef ParentName="BaseMercenary_Sirius">
+        <defName>SR_Mercenary_Sirius_AC</defName>
+        <label>AC Drone</label>
+        <description>Hire an AM9T Sirius-A Artillery-Carrying Drone from SRC</description>
+        <pawnKindDef>SR_Sirius_AC</pawnKindDef>
+    </SRM.SR_MercenaryDef>
+
+    <SRM.SR_MercenaryDef>
+        <defName>SR_Mercenary_Recon</defName>
+        <label>recon</label>
+        <description>Hire an infantry from SRC</description>
+        <pawnKindDef>SR_Corp_Recon</pawnKindDef>
+        <silverCost>100</silverCost>
+        <stampCost>0</stampCost>
+        <wagePerHour>2</wagePerHour>
+        <hireTimeLimit>240</hireTimeLimit>
+        <hireCountLimit>6</hireCountLimit>
+        <grandTotalLimit>500</grandTotalLimit>
+    </SRM.SR_MercenaryDef>
+
+    <SRM.SR_MercenaryDef>
+        <defName>SR_Mercenary_Infantry</defName>
+        <label>infantry</label>
+        <description>Hire an infantry from SRC</description>
+        <pawnKindDef>SR_Corp_Infantry</pawnKindDef>
+        <silverCost>200</silverCost>
+        <stampCost>0</stampCost>
+        <wagePerHour>3</wagePerHour>
+        <hireTimeLimit>240</hireTimeLimit>
+        <hireCountLimit>4</hireCountLimit>
+        <grandTotalLimit>2000</grandTotalLimit>
+    </SRM.SR_MercenaryDef>
+
+    <SRM.SR_MercenaryDef>
+        <defName>SR_Mercenary_TAC</defName>
+        <label>"Pheromone"</label>
+        <description>Hire a "Pheromone" infantry from SRC</description>
+        <pawnKindDef>SR_Corp_TAC</pawnKindDef>
+        <silverCost>200</silverCost>
+        <stampCost>1</stampCost>
+        <wagePerHour>4</wagePerHour>
+        <hireTimeLimit>48</hireTimeLimit>
+        <hireCountLimit>2</hireCountLimit>
+        <grandTotalLimit>8000</grandTotalLimit>
+    </SRM.SR_MercenaryDef>
+    
+    <SRM.SR_MercenaryDef>
+        <defName>SR_Mercenary_ROA</defName>
+        <label>"Asclepius"</label>
+        <description>Hire an "Asclepius" infantry from SRC</description>
+        <pawnKindDef>SR_Corp_ROA</pawnKindDef>
+        <silverCost>300</silverCost>
+        <stampCost>1</stampCost>
+        <wagePerHour>6</wagePerHour>
+        <hireTimeLimit>48</hireTimeLimit>
+        <hireCountLimit>1</hireCountLimit>
+        <grandTotalLimit>8000</grandTotalLimit>
+    </SRM.SR_MercenaryDef>
+</Defs>

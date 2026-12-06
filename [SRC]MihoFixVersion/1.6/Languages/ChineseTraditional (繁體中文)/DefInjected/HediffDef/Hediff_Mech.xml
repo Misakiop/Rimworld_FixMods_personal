@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: mercenary mechanoid -->
+  <SR_MercenaryMech.label>傭兵機械體</SR_MercenaryMech.label>
+  <!-- EN: This mech's bandwidth cost was afford by S.R.C. -->
+  <SR_MercenaryMech.description>該機械體的帶寬消耗由星環承擔。</SR_MercenaryMech.description>
+  
+</LanguageData>

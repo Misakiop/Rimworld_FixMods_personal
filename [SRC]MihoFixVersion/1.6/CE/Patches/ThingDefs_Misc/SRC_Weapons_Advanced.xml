@@ -1,0 +1,1137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+    <!-- ========== Remove other verbs =========== -->
+
+    <Operation Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[
+            defName="SR_A15RRK" or
+            defName="SR_A17RR" or
+            defName="SR_A32_Advanced" or
+            defName="SR_A32_Type" or
+            defName="SR_A5_Type" or
+            defName="SR_A5M2_Type" or
+            defName="SR_A7_Type" or
+            defName="SR_D2LB_S" or
+            defName="SR_D2N_AR" or
+            defName="SR_D2N_MG" or
+            defName="SR_D2N_SMG" or
+            defName="SR_D2N_SG" or
+            defName="SR_MihoDefenceRifle_LongBow" or
+            defName="SR_MihoRifleOld" or
+            defName="SR_PE3030_Pistol" or 
+            defName="SR_A121_Type" or 
+            defName="SR_A17LSW"
+            ]/comps/li[@Class="AzWeaponLib.AmmoSystem.CompProperties_Ammo"]</xpath>
+    </Operation>
+
+    <!-- ========== Melee =========== -->
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[
+            defName="SR_A15RRK" or
+            defName="SR_A17RR" or
+            defName="SR_A32_Advanced" or
+            defName="SR_A32_Type" or
+            defName="SR_A5_Type" or
+            defName="SR_A5M2_Type" or
+            defName="SR_A7_Type" or
+            defName="SR_D2LB_S" or
+            defName="SR_D2N_AR" or
+            defName="SR_D2N_MG" or
+            defName="SR_D2N_SMG" or
+            defName="SR_D2N_SG" or
+            defName="SR_MihoDefenceRifle_LongBow" or
+            defName="SR_MihoRifleOld" or
+            defName="SR_PE3030_Pistol" or 
+            defName="SR_A121_Type" or 
+            defName="SR_A17LSW"
+            ]/tools</xpath>
+        <value>
+            <tools>
+                <li Class="CombatExtended.ToolCE">
+                    <label>stock</label>
+                    <capacities>
+                        <li>Blunt</li>
+                    </capacities>
+                    <power>10</power>
+                    <cooldownTime>1.3</cooldownTime>
+                    <chanceFactor>1.5</chanceFactor>
+                    <armorPenetrationBlunt>3</armorPenetrationBlunt>
+                    <linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+                </li>
+                <li Class="CombatExtended.ToolCE">
+                    <label>barrel</label>
+                    <capacities>
+                        <li>Blunt</li>
+                    </capacities>
+                    <power>6</power>
+                    <cooldownTime>1.8</cooldownTime>
+                    <armorPenetrationBlunt>2</armorPenetrationBlunt>
+                    <linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+                </li>
+                <li Class="CombatExtended.ToolCE">
+                    <label>muzzle</label>
+                    <capacities>
+                        <li>Poke</li>
+                    </capacities>
+                    <power>10</power>
+                    <cooldownTime>1.3</cooldownTime>
+                    <armorPenetrationBlunt>3</armorPenetrationBlunt>
+                    <linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+                </li>
+            </tools>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_PE3030_Pistol"]/tools</xpath>
+        <value>
+            <tools>
+                <li Class="CombatExtended.ToolCE">
+                    <label>stock</label>
+                    <capacities>
+                        <li>Blunt</li>
+                    </capacities>
+                    <power>10</power>
+                    <cooldownTime>1.3</cooldownTime>
+                    <chanceFactor>1.5</chanceFactor>
+                    <armorPenetrationBlunt>3</armorPenetrationBlunt>
+                    <linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+                </li>
+                <li Class="CombatExtended.ToolCE">
+                    <label>muzzle</label>
+                    <capacities>
+                        <li>Poke</li>
+                    </capacities>
+                    <power>10</power>
+                    <cooldownTime>1.3</cooldownTime>
+                    <armorPenetrationBlunt>3</armorPenetrationBlunt>
+                    <linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+                </li>
+            </tools>
+        </value>
+    </Operation>
+
+    <!-- ========== SR_A15RRK =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_A15RRK</defName>
+        <statBases>
+            <SightsEfficiency>1</SightsEfficiency>
+            <ShotSpread>0.1</ShotSpread>
+            <SwayFactor>1</SwayFactor>
+            <Bulk>8</Bulk>
+            <Mass>3.3</Mass>
+            <RangedWeapon_Cooldown>0.3</RangedWeapon_Cooldown>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>30</magazineSize>
+            <reloadTime>4</reloadTime>
+            <ammoSet>AmmoSet_4mmRailgun_S</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aimedBurstShotCount>3</aimedBurstShotCount>
+            <aiUseBurstMode>FALSE</aiUseBurstMode>
+            <aiAimMode>Snapshot</aiAimMode>
+        </FireModes>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_A15RRK"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>1.2</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_4mmRailgun_Sabot_S</defaultProjectile>
+                    <warmupTime>1</warmupTime>
+                    <burstShotCount>6</burstShotCount>
+                    <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+                    <range>47</range>
+                    <soundCast>SR_RailLight</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>9</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="SR_A15RRK"]/comps/li[@Class="AzWeaponLib.MultiVerb.CompProperties_MultiVerb"]</xpath>
+    </Operation>
+
+    <!-- ========== SR_A17RR =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_A17RR</defName>
+        <statBases>
+            <SightsEfficiency>1.5</SightsEfficiency>
+            <ShotSpread>0.05</ShotSpread>
+            <SwayFactor>1.2</SwayFactor>
+            <Bulk>12</Bulk>
+            <Mass>3.5</Mass>
+            <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>30</magazineSize>
+            <reloadTime>4</reloadTime>
+            <ammoSet>AmmoSet_4mmRailgun_L</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aimedBurstShotCount>3</aimedBurstShotCount>
+            <aiUseBurstMode>FALSE</aiUseBurstMode>
+            <aiAimMode>Snapshot</aiAimMode>
+        </FireModes>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_A17RR"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>0.8</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_4mmRailgun_Sabot_L</defaultProjectile>
+                    <warmupTime>1.3</warmupTime>
+                    <burstShotCount>5</burstShotCount>
+                    <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+                    <range>63</range>
+                    <soundCast>SR_RailLight</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>9</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="SR_A17RR"]/comps/li[@Class="AzWeaponLib.MultiVerb.CompProperties_MultiVerb"]</xpath>
+    </Operation>
+
+    <!-- ========== SR_A32_Type =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_A32_Type</defName>
+        <statBases>
+            <SightsEfficiency>2.8</SightsEfficiency>
+            <ShotSpread>0.04</ShotSpread>
+            <SwayFactor>1.2</SwayFactor>
+            <Bulk>12</Bulk>
+            <Mass>4</Mass>
+            <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+            <NightVisionEfficiency_Weapon>0.4</NightVisionEfficiency_Weapon>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>12</magazineSize>
+            <reloadTime>4</reloadTime>
+            <ammoSet>AmmoSet_62x102mmRail</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aiUseBurstMode>FALSE</aiUseBurstMode>
+            <aiAimMode>Snapshot</aiAimMode>
+        </FireModes>
+        <weaponTags>
+            <li>CE_AI_SR</li>
+            <li>Bipod_Miho_SR</li>
+        </weaponTags>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_A32_Type"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>1.4</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_62x102mmRail_AP</defaultProjectile>
+                    <warmupTime>1.7</warmupTime>
+                    <ticksBetweenBurstShots>15</ticksBetweenBurstShots>
+                    <range>75</range>
+                    <soundCast>SR_A32Shoot</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>15</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+    <!-- ========== SR_A32_Advanced =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_A32_Advanced</defName>
+        <statBases>
+            <SightsEfficiency>3.2</SightsEfficiency>
+            <ShotSpread>0.03</ShotSpread>
+            <SwayFactor>1.1</SwayFactor>
+            <Bulk>12</Bulk>
+            <Mass>4</Mass>
+            <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+            <NightVisionEfficiency_Weapon>0.6</NightVisionEfficiency_Weapon>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>12</magazineSize>
+            <reloadTime>4</reloadTime>
+            <ammoSet>AmmoSet_62x102mmRail_Plus</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aimedBurstShotCount>2</aimedBurstShotCount>
+            <aiUseBurstMode>FALSE</aiUseBurstMode>
+            <aiAimMode>Snapshot</aiAimMode>
+        </FireModes>
+        <weaponTags>
+            <li>CE_AI_SR</li>
+            <li>Bipod_Miho_SR</li>
+        </weaponTags>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_A32_Advanced"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>1.1</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_65x112mmRail_AP</defaultProjectile>
+                    <warmupTime>1.5</warmupTime>
+                    <burstShotCount>3</burstShotCount>
+                    <ticksBetweenBurstShots>15</ticksBetweenBurstShots>
+                    <range>80</range>
+                    <soundCast>SR_A32Shoot</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>15</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+    <!-- ========== SR_A5_Type =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_A5_Type</defName>
+        <statBases>
+            <SightsEfficiency>1.5</SightsEfficiency>
+            <ShotSpread>0.05</ShotSpread>
+            <SwayFactor>1.2</SwayFactor>
+            <Bulk>12</Bulk>
+            <Mass>4</Mass>
+            <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>30</magazineSize>
+            <reloadTime>4</reloadTime>
+            <ammoSet>AmmoSet_875x52mmRail</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aimedBurstShotCount>3</aimedBurstShotCount>
+            <aiUseBurstMode>FALSE</aiUseBurstMode>
+            <aiAimMode>Snapshot</aiAimMode>
+        </FireModes>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_A5_Type"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>1.2</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_875x52mmRail_EAC</defaultProjectile>
+                    <warmupTime>1</warmupTime>
+                    <burstShotCount>6</burstShotCount>
+                    <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+                    <range>60</range>
+                    <soundCast>SR_RailCharged</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>9</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+    <!-- ========== SR_A5M2_Type =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_A5M2_Type</defName>
+        <statBases>
+            <SightsEfficiency>1.75</SightsEfficiency>
+            <ShotSpread>0.02</ShotSpread>
+            <SwayFactor>0.8</SwayFactor>
+            <Bulk>12</Bulk>
+            <Mass>3.5</Mass>
+            <RangedWeapon_Cooldown>0.3</RangedWeapon_Cooldown>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>30</magazineSize>
+            <reloadTime>4</reloadTime>
+            <ammoSet>AmmoSet_72x58mmRail</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aimedBurstShotCount>3</aimedBurstShotCount>
+            <aiUseBurstMode>FALSE</aiUseBurstMode>
+            <aiAimMode>Snapshot</aiAimMode>
+        </FireModes>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_A5M2_Type"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>0.9</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_72x58mmRail_HPC</defaultProjectile>
+                    <warmupTime>0.8</warmupTime>
+                    <burstShotCount>5</burstShotCount>
+                    <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+                    <range>65</range>
+                    <soundCast>SR_RailCharged</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>9</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="SR_A5M2_Type"]/comps/li[@Class="AzWeaponLib.MultiVerb.CompProperties_MultiVerb"]</xpath>
+    </Operation>
+
+    <!-- ========== SR_A7_Type =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_A7_Type</defName>
+        <statBases>
+            <SightsEfficiency>3.5</SightsEfficiency>
+            <ShotSpread>0.03</ShotSpread>
+            <SwayFactor>1.6</SwayFactor>
+            <Bulk>15</Bulk>
+            <Mass>10</Mass>
+            <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+            <NightVisionEfficiency_Weapon>0.7</NightVisionEfficiency_Weapon>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>70</magazineSize>
+            <reloadTime>4</reloadTime>
+            <ammoSet>AmmoSet_A7_SRCPlasma</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aiAimMode>AimedShot</aiAimMode>
+        </FireModes>
+        <weaponTags>
+            <li>CE_AI_SR</li>
+            <li>Bipod_Miho_SR</li>
+        </weaponTags>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_A7_Type"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>2.2</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_A7_SRCPlasma</defaultProjectile>
+                    <warmupTime>3.3</warmupTime>
+                    <ammoConsumedPerShotCount>10</ammoConsumedPerShotCount>
+                    <ticksBetweenBurstShots>15</ticksBetweenBurstShots>
+                    <range>82</range>
+                    <minRange>14.9</minRange>
+                    <soundCast>SR_A7Shoot</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>15</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+    <!-- ========== SR_D2LB_S =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_D2LB_S</defName>
+        <statBases>
+            <SightsEfficiency>4</SightsEfficiency>
+            <ShotSpread>0.02</ShotSpread>
+            <SwayFactor>1.3</SwayFactor>
+            <Bulk>12</Bulk>
+            <Mass>8</Mass>
+            <RangedWeapon_Cooldown>0.5</RangedWeapon_Cooldown>
+            <NightVisionEfficiency_Weapon>0.8</NightVisionEfficiency_Weapon>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>5</magazineSize>
+            <reloadTime>4</reloadTime>
+            <ammoSet>AmmoSet_12x72mmCharged</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aiAimMode>AimedShot</aiAimMode>
+        </FireModes>
+        <weaponTags>
+            <li>CE_AI_SR</li>
+            <li>Bipod_Miho_SR</li>
+        </weaponTags>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_D2LB_S"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>1.5</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_12x72mmCharged</defaultProjectile>
+                    <warmupTime>3</warmupTime>
+                    <ticksBetweenBurstShots>15</ticksBetweenBurstShots>
+                    <range>90</range>
+                    <soundCast>ChargeLance_Fire</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>15</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+    <!-- ========== SR_D2N_AR =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_D2N_AR</defName>
+        <statBases>
+            <SightsEfficiency>1.5</SightsEfficiency>
+            <ShotSpread>0.05</ShotSpread>
+            <SwayFactor>1.1</SwayFactor>
+            <Bulk>9.6</Bulk>
+            <Mass>4</Mass>
+            <RangedWeapon_Cooldown>0.22</RangedWeapon_Cooldown>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>42</magazineSize>
+            <reloadTime>4</reloadTime>
+            <ammoSet>AmmoSet_8x50mmCharged_SRC</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aimedBurstShotCount>3</aimedBurstShotCount>
+            <aiUseBurstMode>FALSE</aiUseBurstMode>
+            <aiAimMode>Snapshot</aiAimMode>
+        </FireModes>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_D2N_AR"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>1.1</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_8x50mmCharged_SRC</defaultProjectile>
+                    <warmupTime>1</warmupTime>
+                    <burstShotCount>6</burstShotCount>
+                    <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+                    <range>60</range>
+                    <soundCast>SR_RailMed</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>9</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="SR_D2N_AR"]/comps/li[@Class="AzWeaponLib.MultiVerb.CompProperties_MultiVerb"]</xpath>
+    </Operation>
+
+    <!-- ========== SR_D2N_MG =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_D2N_MG</defName>
+        <statBases>
+            <SightsEfficiency>1.2</SightsEfficiency>
+            <ShotSpread>0.05</ShotSpread>
+            <SwayFactor>1.4</SwayFactor>
+            <Bulk>14</Bulk>
+            <Mass>6</Mass>
+            <RangedWeapon_Cooldown>0.5</RangedWeapon_Cooldown>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>100</magazineSize>
+            <reloadTime>8</reloadTime>
+            <ammoSet>AmmoSet_8x50mmCharged_SRC_CA</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aimedBurstShotCount>6</aimedBurstShotCount>
+            <aiUseBurstMode>TRUE</aiUseBurstMode>
+            <aiAimMode>Snapshot</aiAimMode>
+        </FireModes>
+        <weaponTags>
+            <li>CE_MachineGun</li>
+            <li>CE_AI_LMG</li>
+            <li>Bipod_LMG</li>
+        </weaponTags>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_D2N_MG"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>1.25</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_8x50mmCharged_SRC_CA</defaultProjectile>
+                    <warmupTime>1.1</warmupTime>
+                    <burstShotCount>12</burstShotCount>
+                    <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+                    <range>65</range>
+                    <soundCast>SR_RailMed</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>15</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="SR_D2N_MG"]/comps/li[@Class="AzWeaponLib.MultiVerb.CompProperties_MultiVerb"]</xpath>
+    </Operation>
+
+    <!-- ========== SR_D2N_SMG =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_D2N_SMG</defName>
+        <statBases>
+            <SightsEfficiency>1.1</SightsEfficiency>
+            <ShotSpread>0.1</ShotSpread>
+            <SwayFactor>0.75</SwayFactor>
+            <Bulk>5</Bulk>
+            <Mass>2.5</Mass>
+            <RangedWeapon_Cooldown>0.2</RangedWeapon_Cooldown>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>50</magazineSize>
+            <reloadTime>4</reloadTime>
+            <ammoSet>AmmoSet_8x35mmCharged_SRC</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aimedBurstShotCount>3</aimedBurstShotCount>
+            <aiUseBurstMode>TRUE</aiUseBurstMode>
+            <aiAimMode>Snapshot</aiAimMode>
+        </FireModes>
+        <weaponTags>
+            <li>CE_SMG</li>
+            <li>CE_AI_BROOM</li>
+            <li>CE_OneHandedWeapon</li>
+        </weaponTags>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_D2N_SMG"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>1.35</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_8x35mmCharged_SRC</defaultProjectile>
+                    <warmupTime>0.5</warmupTime>
+                    <burstShotCount>6</burstShotCount>
+                    <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
+                    <range>33</range>
+                    <soundCast>SR_LightChargeshoot</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>9</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+    <!-- ========== SR_D2N_SG =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_D2N_SG</defName>
+        <statBases>
+            <SightsEfficiency>1.5</SightsEfficiency>
+            <ShotSpread>0.07</ShotSpread>
+            <SwayFactor>0.7</SwayFactor>
+            <Bulk>5</Bulk>
+            <Mass>3.5</Mass>
+            <RangedWeapon_Cooldown>0.2</RangedWeapon_Cooldown>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>30</magazineSize>
+            <reloadTime>5</reloadTime>
+            <ammoSet>AmmoSet_12GaugeCharged_SRC</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aimedBurstShotCount>3</aimedBurstShotCount>
+            <aiUseBurstMode>TRUE</aiUseBurstMode>
+            <aiAimMode>Snapshot</aiAimMode>
+        </FireModes>
+        <weaponTags>
+        </weaponTags>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_D2N_SG"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>1.35</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_12GaugeCharged_SRC</defaultProjectile>
+                    <warmupTime>0.5</warmupTime>
+                    <burstShotCount>5</burstShotCount>
+                    <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+                    <range>31</range>
+                    <soundCast>SR_LightChargeshoot</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>9</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+<![CDATA[ 
+    <!-- ========== SR_D2UE_MachineGun =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_D2UE_MachineGun</defName>
+        <statBases>
+            <SightsEfficiency>1.1</SightsEfficiency>
+            <ShotSpread>0.06</ShotSpread>
+            <SwayFactor>1.8</SwayFactor>
+            <Bulk>14</Bulk>
+            <Mass>8</Mass>
+            <RangedWeapon_Cooldown>0.5</RangedWeapon_Cooldown>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>80</magazineSize>
+            <reloadTime>8</reloadTime>
+            <ammoSet>AmmoSet_7x35mmCharged</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aimedBurstShotCount>10</aimedBurstShotCount>
+            <aiUseBurstMode>TRUE</aiUseBurstMode>
+            <aiAimMode>Snapshot</aiAimMode>
+        </FireModes>
+        <weaponTags>
+            <li>CE_MachineGun</li>
+            <li>CE_AI_LMG</li>
+            <li>Bipod_LMG</li>
+        </weaponTags>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_D2UE_MachineGun"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>1.3</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_7x35mmCharged</defaultProjectile>
+                    <warmupTime>1.1</warmupTime>
+                    <burstShotCount>20</burstShotCount>
+                    <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+                    <range>60</range>
+                    <soundCast>SR_Chargeshoot</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>15</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="SR_D2UE_MachineGun"]/comps/li[@Class="AzWeaponLib.MultiVerb.CompProperties_MultiVerb"]</xpath>
+    </Operation>
+
+    <!-- ========== SR_D2UE_Normal =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_D2UE_Normal</defName>
+        <statBases>
+            <SightsEfficiency>1.2</SightsEfficiency>
+            <ShotSpread>0.07</ShotSpread>
+            <SwayFactor>1.5</SwayFactor>
+            <Bulk>10</Bulk>
+            <Mass>6</Mass>
+            <RangedWeapon_Cooldown>0.3</RangedWeapon_Cooldown>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>30</magazineSize>
+            <reloadTime>4</reloadTime>
+            <ammoSet>AmmoSet_7x35mmCharged</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aimedBurstShotCount>3</aimedBurstShotCount>
+            <aiUseBurstMode>FALSE</aiUseBurstMode>
+            <aiAimMode>Snapshot</aiAimMode>
+        </FireModes>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_D2UE_Normal"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>1.2</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_7x35mmCharged</defaultProjectile>
+                    <warmupTime>1.1</warmupTime>
+                    <burstShotCount>6</burstShotCount>
+                    <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+                    <range>49</range>
+                    <soundCast>SR_RailMed</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>9</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="SR_D2UE_Normal"]/comps/li[@Class="AzWeaponLib.MultiVerb.CompProperties_MultiVerb"]</xpath>
+    </Operation>
+
+    <!-- ========== SR_D2UE_Short =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_D2UE_Short</defName>
+        <statBases>
+            <SightsEfficiency>1.1</SightsEfficiency>
+            <ShotSpread>0.12</ShotSpread>
+            <SwayFactor>0.85</SwayFactor>
+            <Bulk>7</Bulk>
+            <Mass>4</Mass>
+            <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>36</magazineSize>
+            <reloadTime>4</reloadTime>
+            <ammoSet>AmmoSet_6x18mmCharged</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aimedBurstShotCount>6</aimedBurstShotCount>
+            <aiUseBurstMode>TRUE</aiUseBurstMode>
+            <aiAimMode>Snapshot</aiAimMode>
+        </FireModes>
+        <weaponTags>
+            <li>CE_SMG</li>
+            <li>CE_AI_BROOM</li>
+            <li>CE_OneHandedWeapon</li>
+        </weaponTags>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_D2UE_Short"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>1.45</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_6x18mmCharged</defaultProjectile>
+                    <warmupTime>0.6</warmupTime>
+                    <burstShotCount>12</burstShotCount>
+                    <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
+                    <range>30</range>
+                    <soundCast>SR_LightChargeshoot</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>9</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+    ]]>
+    <!-- ========== SR_MihoDefenceRifle_LongBow =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_MihoDefenceRifle_LongBow</defName>
+        <statBases>
+            <SightsEfficiency>1.2</SightsEfficiency>
+            <ShotSpread>0.06</ShotSpread>
+            <SwayFactor>1.15</SwayFactor>
+            <Bulk>8.15</Bulk>
+            <Mass>3.60</Mass>
+            <RangedWeapon_Cooldown>0.37</RangedWeapon_Cooldown>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>24</magazineSize>
+            <reloadTime>4</reloadTime>
+            <ammoSet>AmmoSet_65x50mmSRArisaka</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aimedBurstShotCount>3</aimedBurstShotCount>
+            <aiUseBurstMode>FALSE</aiUseBurstMode>
+            <aiAimMode>AimedShot</aiAimMode>
+        </FireModes>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_MihoDefenceRifle_LongBow"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>1.7</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_65x50mmSRArisaka_FMJ</defaultProjectile>
+                    <warmupTime>1</warmupTime>
+                    <burstShotCount>6</burstShotCount>
+                    <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+                    <range>55</range>
+                    <soundCast>Miho_DefenceRifle</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>9</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+    <!-- ========== SR_MihoRifleOld =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_MihoRifleOld</defName>
+        <statBases>
+            <RangedWeapon_Cooldown>0.35</RangedWeapon_Cooldown>
+            <SightsEfficiency>1.5</SightsEfficiency>
+            <ShotSpread>0.04</ShotSpread>
+            <SwayFactor>1.4</SwayFactor>
+            <Bulk>10.73</Bulk>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>10</magazineSize>
+            <reloadTime>4</reloadTime>
+            <ammoSet>AmmoSet_77x58mmArisaka</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aiUseBurstMode>FALSE</aiUseBurstMode>
+            <aiAimMode>AimedShot</aiAimMode>
+        </FireModes>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_MihoRifleOld"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>1.7</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_77x58mmArisaka_FMJ</defaultProjectile>
+                    <warmupTime>1</warmupTime>
+                    <range>70</range>
+                    <soundCast>Miho_SevenSevenRifle</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>9</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+    <!-- ========== SR_PE3030_Pistol =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_PE3030_Pistol</defName>
+        <statBases>
+            <RangedWeapon_Cooldown>0.3</RangedWeapon_Cooldown>
+            <SightsEfficiency>10</SightsEfficiency>
+            <ShotSpread>0.01</ShotSpread>
+            <SwayFactor>0.1</SwayFactor>
+            <Bulk>2</Bulk>
+            <Mass>1</Mass>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>15</magazineSize>
+            <reloadTime>1.5</reloadTime>
+            <ammoSet>AmmoSet_6x18mmCharged</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aimedBurstShotCount>3</aimedBurstShotCount>
+            <aiUseBurstMode>FALSE</aiUseBurstMode>
+            <aiAimMode>Snapshot</aiAimMode>
+        </FireModes>
+        <weaponTags>
+            <li>CE_OneHandedWeapon</li>
+        </weaponTags>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_PE3030_Pistol"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>0.8</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_6x18mmCharged</defaultProjectile>
+                    <warmupTime>0.3</warmupTime>
+                    <burstShotCount>5</burstShotCount>
+                    <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+                    <range>16</range>
+                    <soundCast>SR_PE3030shoot</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>9</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="SR_PE3030_Pistol"]</xpath>
+        <value>
+            <equippedStatOffsets>
+                <ShootingAccuracyPawn>3</ShootingAccuracyPawn>
+            </equippedStatOffsets>
+        </value>
+    </Operation>
+
+    <!-- ========== SR_AT120_Launcher =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_AT120_Launcher</defName>
+        <statBases>
+            <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+            <SightsEfficiency>2.5</SightsEfficiency>
+            <ShotSpread>0.1</ShotSpread>
+            <SwayFactor>1</SwayFactor>
+            <Bulk>10</Bulk>
+            <Mass>10</Mass>
+        </statBases>
+        <FireModes>
+            <aiAimMode>Snapshot</aiAimMode>
+        </FireModes>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_AT120_Launcher"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>1</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCEOneUse</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_120AT</defaultProjectile>
+                    <warmupTime>1.5</warmupTime>
+                    <range>42</range>
+                    <soundCast>SR_AT120shoot</soundCast>
+                    <soundCastTail>GunTail_Heavy</soundCastTail>
+                    <muzzleFlashScale>20</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+    <!-- ========== SR_A121_Type =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_A121_Type</defName>
+        <statBases>
+            <SightsEfficiency>1.2</SightsEfficiency>
+            <ShotSpread>0.01</ShotSpread>
+            <SwayFactor>1</SwayFactor>
+            <Bulk>6</Bulk>
+            <Mass>3</Mass>
+            <RangedWeapon_Cooldown>0.25</RangedWeapon_Cooldown>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>42</magazineSize>
+            <reloadTime>4</reloadTime>
+            <ammoSet>AmmoSet_A121_SRCPlasma</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aimedBurstShotCount>3</aimedBurstShotCount>
+            <aiUseBurstMode>FALSE</aiUseBurstMode>
+            <aiAimMode>Snapshot</aiAimMode>
+        </FireModes>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_A121_Type"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>0.8</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_A121_SRCPlasma</defaultProjectile>
+                    <warmupTime>0.8</warmupTime>
+                    <burstShotCount>6</burstShotCount>
+                    <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+                    <range>60</range>
+                    <soundCast>SR_SRA121Shoot</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>9</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="SR_A121_Type"]/comps/li[@Class="AzWeaponLib.MultiVerb.CompProperties_MultiVerb"]</xpath>
+    </Operation>
+
+    <!-- ========== SR_A17LSW =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_A17LSW</defName>
+        <statBases>
+            <SightsEfficiency>1.5</SightsEfficiency>
+            <ShotSpread>0.03</ShotSpread>
+            <SwayFactor>1</SwayFactor>
+            <Bulk>12</Bulk>
+            <Mass>6.8</Mass>
+            <RangedWeapon_Cooldown>0.25</RangedWeapon_Cooldown>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>100</magazineSize>
+            <reloadTime>5</reloadTime>
+            <ammoSet>AmmoSet_4mmRailgun_L</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aimedBurstShotCount>10</aimedBurstShotCount>
+            <aiUseBurstMode>FALSE</aiUseBurstMode>
+            <aiAimMode>SuppressFire</aiAimMode>
+        </FireModes>
+        <weaponTags>
+            <li>CE_MachineGun</li>
+            <li>Bipod_LMG</li>
+        </weaponTags>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_A17LSW"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>1.3</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_4mmRailgun_Sabot_L</defaultProjectile>
+                    <warmupTime>1.1</warmupTime>
+                    <burstShotCount>20</burstShotCount>
+                    <ticksBetweenBurstShots>2</ticksBetweenBurstShots>
+                    <range>70</range>
+                    <soundCast>SR_RailLight</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>9</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="SR_A17LSW"]/comps/li[@Class="AzWeaponLib.MultiVerb.CompProperties_MultiVerb"]</xpath>
+    </Operation>
+
+</Patch>

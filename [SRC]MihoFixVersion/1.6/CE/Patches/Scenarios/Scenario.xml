@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ScenarioDef[defName="SR_Student"]/scenario/parts/li[@Class="SRM.ScenPart_SR_Goods"]/transportGoodsRecord/thingGoodItems</xpath>
+        <value>
+            <li>
+                <thingDef>Ammo_48x28mmTalon_AP</thingDef>
+                <goodsInfo>
+                  <purchaseCount>500</purchaseCount>
+                </goodsInfo>
+              </li>
+              <li>
+                <thingDef>SR_A17RR</thingDef>
+                <goodsInfo>
+                  <purchaseCount>1</purchaseCount>
+                </goodsInfo>
+              </li>
+              <li>
+                <thingDef>Ammo_4mmRailgun_Sabot</thingDef>
+                <goodsInfo>
+                  <purchaseCount>500</purchaseCount>
+                </goodsInfo>
+              </li>
+        </value>
+    </Operation>
+
+</Patch>

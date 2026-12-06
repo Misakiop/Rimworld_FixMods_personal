@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+    <!-- EN: Enter site -->
+  <SR_CaravanStoreEnter>进入地点</SR_CaravanStoreEnter>
+    <!-- EN: Entering -->
+  <SR_CaravanStoreEntering>进入中</SR_CaravanStoreEntering>
+    <!-- EN: Enter the site. -->
+  <SR_CaravanStoreEnterDesc>进入该地点。</SR_CaravanStoreEnterDesc>
+    <!-- EN: Cannot enter the site right now. -->
+  <SR_CaravanStoreCannotEnterNow>现在无法进入该地点。</SR_CaravanStoreCannotEnterNow>
+    <!-- EN: Split -->
+  <SR_CaravanStoreSplit>拆分</SR_CaravanStoreSplit>
+    <!-- EN: Split this caravan into another group. -->
+  <SR_CaravanStoreSplitDesc>将这支远行队拆分成另一个队伍。</SR_CaravanStoreSplitDesc>
+    <!-- EN: No pawns in internal caravan. -->
+  <SR_NoPawnsInInternalCaravan>内部远行队中没有人员。</SR_NoPawnsInInternalCaravan>
+    <!-- EN: Send transport pod -->
+  <SR_TransportPodSendLabel>发射运输舱</SR_TransportPodSendLabel>
+    <!-- EN: Send caravan via transport pod.\nCost:{COST} stamp. -->
+  <SR_TransportPodSendDesc>通过运输舱发送远行队。\n消耗：{COST} 印花。</SR_TransportPodSendDesc>
+    <!-- EN: Send via shuttle -->
+  <SR_ShuttleSendLabel>通过穿梭机发送</SR_ShuttleSendLabel>
+    <!-- EN: Send caravan via shuttle.\nCost:{COST} stamp. -->
+  <SR_ShuttleSendDesc>通过穿梭机发送远行队。\n消耗：{COST} 印花。</SR_ShuttleSendDesc>
+    <!-- EN: Receive via shuttle -->
+  <SR_ShuttleReceiveLabel>通过穿梭机接收</SR_ShuttleReceiveLabel>
+    <!-- EN: Receive caravan via shuttle.\nCost:{COST} stamp. -->
+  <SR_ShuttleReceiveDesc>通过穿梭机接收远行队。\n消耗：{COST} 印花。</SR_ShuttleReceiveDesc>
+    <!-- EN: {PAWN} has been healed. -->
+  <SR_HosptalPawnHealed>{PAWN} 已被治愈。</SR_HosptalPawnHealed>
+    <!-- EN: {CUR}/{MAX} ({PROGRESS}) -->
+  <SR_PawnLend_Progress>{CUR}/{MAX} ({PROGRESS})</SR_PawnLend_Progress>
+    <!-- EN: {SPEED} work/s -->
+  <SR_PawnLend_Speed>{SPEED} 工作量/秒</SR_PawnLend_Speed>
+    <!-- EN: Time to complete: {TIME} -->
+  <SR_PawnLend_TimeToComplete>完成所需时间：{TIME}</SR_PawnLend_TimeToComplete>
+    <!-- EN: Skill required: {SKILL} -->
+  <SR_PawnLend_Skill>需求技能：{SKILL}</SR_PawnLend_Skill>
+
+</LanguageData>

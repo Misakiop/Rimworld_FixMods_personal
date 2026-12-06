@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>r_logentry->SR_Combat_Interception TODO.</li>
+  -->
+  <SR_Combat_Interception.rulePack.rulesStrings>
+    <!-- 击毁 -->
+    <li>r_logentry(STATE==DESTROYED)->[INITIATOR_definite]的[projectile][accurate][verb_intercept]并[destroyed_present]了[RECIPIENT_definite]的[RECIPIENT_PROJECTILE_indefinite]。</li>
+    <li>r_logentry(STATE==DESTROYED)->[INITIATOR_definite]的[projectile]将[RECIPIENT_definite]的[RECIPIENT_PROJECTILE_indefinite]彻底[destroyed_past]。</li>
+    <li>r_logentry(STATE==DESTROYED)->在[RECIPIENT_PROJECTILE_indefinite]触及目标前，[INITIATOR_definite]的[projectile]成功将其[destroyed_past]。</li>
+    <!-- 没能击中 -->
+    <li>r_logentry(STATE==MISSED)->[INITIATOR_definite]的[projectile]尝试[verb_intercept]，但未能成功击毁[RECIPIENT_definite]的[RECIPIENT_PROJECTILE_indefinite]。</li>
+    <li>r_logentry(STATE==MISSED)->尽管[INITIATOR_definite]迅速反应，其[projectile]仍未能与[RECIPIENT_definite]的[RECIPIENT_PROJECTILE_indefinite]发生有效[hit]，[end_intercept_failure]。</li>
+    <li>r_logentry(STATE==MISSED)->[INITIATOR_definite]的[noun_intercept]未能如愿，[projectile]与[RECIPIENT_PROJECTILE_indefinite][miss]，[end_intercept_failure]。</li>
+    <li>r_logentry(STATE==MISSED)->在[noun_intercept]中，[INITIATOR_definite]的[projectile]未能有效[hit]并[destroyed_present][RECIPIENT_definite]的[RECIPIENT_PROJECTILE_indefinite]，[end_intercept_failure]。</li>
+    <!-- 没能击毁 -->
+    <li>r_logentry(STATE==HIT)->[INITIATOR_definite]的[projectile]成功[hit][RECIPIENT_definite]的[RECIPIENT_PROJECTILE_indefinite]，但未能将其[destroyed_past]，[RECIPIENT_PROJECTILE_indefinite][keep_going]。</li>
+    <li>r_logentry(STATE==HIT)->尽管[projectile][accurate][hit]了[RECIPIENT_PROJECTILE_indefinite]，但仅造成轻微损伤，[end_intercept_failure]。</li>
+    <li>r_logentry(STATE==HIT)->[INITIATOR_definite]的[noun_intercept]虽然[accurate]，但[projectile]的爆炸威力不足以[destroyed_present][RECIPIENT_definite]的[RECIPIENT_PROJECTILE_indefinite]，[end_intercept_failure]。</li>
+    <li>r_logentry(STATE==HIT)->在[noun_intercept]中，[projectile]成功接触[RECIPIENT_PROJECTILE_indefinite]，但未能造成致命伤害，[RECIPIENT_PROJECTILE_indefinite]依然[keep_going]。</li>
+    <li>projectile(p=0.05)->射击</li>
+    <li>verb_intercept->拦截</li>
+    <li>verb_intercept->击中对方</li>
+    <li>noun_intercept->本次拦截</li>
+    <li>noun_intercept->拦截行动</li>
+    <li>end_intercept_failure->拦截未果</li>
+    <li>end_intercept_failure->拦截效果有限</li>
+    <li>end_intercept_failure->未能造成实质性损害</li>
+    <li>end_intercept_failure->未能阻止其继续执行任务</li>
+    <li>end_intercept_success->成功将其摧毁</li>
+    <li>end_intercept_success->成功将其失能</li>
+    <li>hit->击中</li>
+    <li>hit->命中</li>
+    <li>accurate->准确</li>
+    <li>accurate->精准</li>
+    <!-- 中文没这么多时态，全部都是一样的 -->
+    <li>destroyed_past->[destroyed_present]</li>
+    <li>destroyed_present->[destroy]</li>
+    <li>destroy->击碎</li>
+    <li>destroy->轰飞</li>
+    <li>destroy->带走</li>
+    <li>destroy->摧毁</li>
+    <li>destroy->射穿</li>
+    <li>destroy->贯穿</li>
+    <li>destroy->轰穿</li>
+    <li>miss->擦肩而过</li>
+    <li>miss->错过</li>
+    <li>keep_going->继续飞行</li>
+    <li>keep_going->保持完整并继续前行</li>
+  </SR_Combat_Interception.rulePack.rulesStrings>
+  
+</LanguageData>

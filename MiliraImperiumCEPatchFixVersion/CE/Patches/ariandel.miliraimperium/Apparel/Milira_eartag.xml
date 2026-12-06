@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira Faction: Milira Imperium</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_eartag"]/statBases</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_eartag"]</xpath>
+            <value>
+              <statBases />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_eartag"]/statBases</xpath>
+          <value>
+            <statBases Inherit="False">
+              <MaxHitPoints>120</MaxHitPoints>
+              <Flammability>0</Flammability>
+              <DeteriorationRate>0</DeteriorationRate>
+              <Beauty>1</Beauty>
+              <Mass>0.1</Mass>
+              <EquipDelay>0.5</EquipDelay>
+              <Bulk>1</Bulk>
+              <WornBulk>0.5</WornBulk>
+              <WorkToMake>36000</WorkToMake>
+              <ArmorRating_Sharp>15.3</ArmorRating_Sharp>
+              <ArmorRating_Blunt>33.2</ArmorRating_Blunt>
+              <ArmorRating_Heat>1</ArmorRating_Heat>
+              <StuffEffectMultiplierArmor>5</StuffEffectMultiplierArmor>
+              <Insulation_Cold>60</Insulation_Cold>
+              <Insulation_Heat>50</Insulation_Heat>
+            </statBases>
+          </value>
+        </li>
+        <li Class="PatchOperationAddModExtension">
+          <xpath>Defs/ThingDef[defName="Milira_eartag"]</xpath>
+          <value>
+            <li Class="CombatExtended.PartialArmorExt">
+              <stats />
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_eartag"]/equippedStatOffsets</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_eartag"]</xpath>
+            <value>
+              <equippedStatOffsets />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_eartag"]/equippedStatOffsets</xpath>
+          <value>
+            <equippedStatOffsets Inherit="False">
+              <PsychicSensitivity>8</PsychicSensitivity>
+              <AL_ShroudPotential>0.3</AL_ShroudPotential>
+            </equippedStatOffsets>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_eartag"]/apparel</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_eartag"]</xpath>
+            <value>
+              <apparel />
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--Explosive Reactive Armor-->
+  <HediffDef>
+    <defName>SR_ERA</defName>
+    <label>explosive reactive armor</label>
+    <description>Installed Explosive Reactive Armor.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <defaultLabelColor>(1, 1, 1)</defaultLabelColor>
+    <isBad>false</isBad>
+    <priceImpact>true</priceImpact>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <comps>
+      <li Class="SRM.HediffCompProperties_ConsumArmor">
+        <hitpoints>250</hitpoints>
+        <completelyResistDamage>
+          <li>Bomb</li>
+        </completelyResistDamage>
+        <resistExlosive>true</resistExlosive>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <damageFactors>
+          <Bomb>0.05</Bomb>
+          <Burn>0.5</Burn>
+        </damageFactors>
+        <statOffsets>
+          <MoveSpeed>-0.2</MoveSpeed>
+          <ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <!--Eglin Armor-->
+  <HediffDef>
+    <defName>SR_AE</defName>
+    <label>eglin armor</label>
+    <description>Installed eglin Armor.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <defaultLabelColor>(1, 1, 1)</defaultLabelColor>
+    <isBad>false</isBad>
+    <priceImpact>true</priceImpact>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <comps>
+      <li Class="SRM.HediffCompProperties_ConsumArmor">
+        <hitpoints>500</hitpoints>
+        <completelyResistDamage />
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <damageFactors>
+          <Bomb>0.5</Bomb>
+          <Burn>0.5</Burn>
+          <Bullet>0.5</Bullet>
+        </damageFactors>
+        <statOffsets>
+          <MoveSpeed>-0.5</MoveSpeed>
+          <ArmorRating_Sharp>0.3</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.3</ArmorRating_Blunt>
+          <IncomingDamageFactor>-0.2</IncomingDamageFactor>
+          <MeleeDodgeChance>-0.6</MeleeDodgeChance>
+          <Flammability>-1</Flammability>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <!--Cera Armor-->
+  <HediffDef>
+    <defName>SR_AC</defName>
+    <label>ceramium armor</label>
+    <description>Installed ceramium armor.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <defaultLabelColor>(1, 1, 1)</defaultLabelColor>
+    <isBad>false</isBad>
+    <priceImpact>true</priceImpact>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <comps>
+      <li Class="SRM.HediffCompProperties_ConsumArmor">
+        <hitpoints>300</hitpoints>
+        <completelyResistDamage />
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <damageFactors>
+          <Bomb>0.75</Bomb>
+          <Burn>0.75</Burn>
+          <Bullet>0.75</Bullet>
+        </damageFactors>
+        <statOffsets>
+          <MoveSpeed>-0.2</MoveSpeed>
+          <ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+          <ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+          <IncomingDamageFactor>-0.05</IncomingDamageFactor>
+          <MeleeDodgeChance>-0.3</MeleeDodgeChance>
+          <Flammability>-1</Flammability>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <!--SuperCharger-->
+  <HediffDef>
+    <defName>SR_SC</defName>
+    <label>reactor super-charger</label>
+    <description>Installed reactor super-charger.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <defaultLabelColor>(1, 1, 1)</defaultLabelColor>
+    <isBad>false</isBad>
+    <priceImpact>true</priceImpact>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <stages>
+      <li>
+        <statOffsets>
+          <MechEnergyUsageFactor>0.15</MechEnergyUsageFactor>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>BloodPumping</capacity>
+            <offset>0.5</offset>
+          </li>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>0.5</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+  <!--Fire Control System-->
+  <HediffDef>
+    <defName>SR_FCS</defName>
+    <label>advanced fire control system</label>
+    <description>Installed advanced fire control system.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <defaultLabelColor>(1, 1, 1)</defaultLabelColor>
+    <isBad>false</isBad>
+    <priceImpact>true</priceImpact>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <stages>
+      <li>
+        <statOffsets>
+          <MechEnergyUsageFactor>0.5</MechEnergyUsageFactor>
+          <AimingDelayFactor>-0.3</AimingDelayFactor>
+          <ShootingAccuracyPawn>2</ShootingAccuracyPawn>
+          <RangedCooldownFactor>-0.5</RangedCooldownFactor>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <!--Ground Nail-->
+  <HediffDef>
+    <defName>SR_GN</defName>
+    <label>ground nail</label>
+    <description>Installed ground nail.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <defaultLabelColor>(1, 1, 1)</defaultLabelColor>
+    <isBad>false</isBad>
+    <priceImpact>true</priceImpact>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>-0.3</MoveSpeed>
+          <AimingDelayFactor>-0.1</AimingDelayFactor>
+          <ShootingAccuracyPawn>0.5</ShootingAccuracyPawn>
+          <RangedCooldownFactor>-0.15</RangedCooldownFactor>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <!--Hydraulic Skeleton-->
+  <HediffDef>
+    <defName>SR_HS</defName>
+    <label>hydraulic skeleton</label>
+    <description>Installed hydraulic skeleton.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <defaultLabelColor>(1, 1, 1)</defaultLabelColor>
+    <isBad>false</isBad>
+    <priceImpact>true</priceImpact>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <stages>
+      <li>
+        <statOffsets>
+          <MechEnergyUsageFactor>0.05</MechEnergyUsageFactor>
+        </statOffsets>
+        <capMods>
+          <li>
+            <capacity>Moving</capacity>
+            <offset>0.25</offset>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+  <!-- Interceptor Unit -->
+  <SRM.HediffDef_Interceptor>
+    <defName>SR_IU</defName>
+    <label>interceptor unit</label>
+    <description>Installed interceptor unit.</description>
+    <hediffClass>SRM.Hediff_Interceptor</hediffClass>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <defaultLabelColor>(1, 1, 1)</defaultLabelColor>
+    <isBad>false</isBad>
+    <priceImpact>true</priceImpact>
+    <!-- 本质是BuildingProperties，炮塔的xml可以直接使用 -->
+    <turret>
+      <combatPower>45</combatPower>
+      <ai_combatDangerous>true</ai_combatDangerous>
+      <turretGunDef>Gun_Interceptor</turretGunDef>
+      <turretBurstCooldownTime>0.1</turretBurstCooldownTime><!-- 炮台内置后摇 -->
+      <turretBurstWarmupTime>0</turretBurstWarmupTime><!-- 炮台内置前摇 -->
+    </turret>
+    <!-- 开启时获得的Hediff -->
+    <hediffDefsWhenActivate>
+      <li>SR_HighPowerLoad</li>
+    </hediffDefsWhenActivate>
+    <!-- 缺省值代表不使用弹药系统 -->
+    <defaultAmmoCapacity>40</defaultAmmoCapacity>
+    <!-- 弹药系统装填消耗 -->
+    <ammoFilter>
+      <thingDefs>
+        <li>Uranium</li>
+      </thingDefs>
+    </ammoFilter>
+  </SRM.HediffDef_Interceptor>
+
+  <!-- Interceptor Unit Grenade -->
+  <SRM.HediffDef_Interceptor>
+    <defName>SR_IUG</defName>
+    <label>interceptor unit (grenade)</label>
+    <description>Installed interceptor unit (grenade).</description>
+    <hediffClass>SRM.Hediff_Interceptor</hediffClass>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <defaultLabelColor>(1, 1, 1)</defaultLabelColor>
+    <isBad>false</isBad>
+    <priceImpact>true</priceImpact>
+    <!-- 本质是BuildingProperties，炮塔的xml可以直接使用 -->
+    <turret>
+      <combatPower>45</combatPower>
+      <ai_combatDangerous>true</ai_combatDangerous>
+      <turretGunDef>Gun_GrenadeInterceptor</turretGunDef>
+      <turretBurstCooldownTime>2</turretBurstCooldownTime><!-- 炮台内置后摇 -->
+      <turretBurstWarmupTime>0</turretBurstWarmupTime><!-- 炮台内置前摇 -->
+    </turret>
+    <!-- 开启时获得的Hediff -->
+    <hediffDefsWhenActivate>
+      <li>SR_HighPowerLoad</li>
+    </hediffDefsWhenActivate>
+    <!-- 缺省值代表不使用弹药系统 -->
+    <defaultAmmoCapacity>20</defaultAmmoCapacity>
+    <!-- 弹药系统装填消耗 -->
+    <ammoFilter>
+      <thingDefs>
+        <li>Uranium</li>
+      </thingDefs>
+    </ammoFilter>
+  </SRM.HediffDef_Interceptor>
+
+  <!-- Interceptor Unit Laser -->
+  <SRM.HediffDef_Interceptor>
+    <defName>SR_IUL</defName>
+    <label>interceptor unit (laser)</label>
+    <description>Installed interceptor unit (laser).</description>
+    <hediffClass>SRM.Hediff_Interceptor</hediffClass>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <defaultLabelColor>(1, 1, 1)</defaultLabelColor>
+    <isBad>false</isBad>
+    <priceImpact>true</priceImpact>
+    <!-- 本质是BuildingProperties，炮塔的xml可以直接使用 -->
+    <turret>
+      <combatPower>45</combatPower>
+      <ai_combatDangerous>true</ai_combatDangerous>
+      <turretGunDef>Gun_BeamInterceptor</turretGunDef>
+      <turretBurstCooldownTime>0.1</turretBurstCooldownTime><!-- 炮台内置后摇 -->
+      <turretBurstWarmupTime>0</turretBurstWarmupTime><!-- 炮台内置前摇 -->
+    </turret>
+    <!-- 开启时获得的Hediff -->
+    <hediffDefsWhenActivate>
+      <li>SR_HighPowerLoad</li>
+    </hediffDefsWhenActivate>
+    <!-- 缺省值代表不消耗能量 -->
+    <energyCostPreBurst>1</energyCostPreBurst>
+  </SRM.HediffDef_Interceptor>
+
+  <HediffDef>
+    <defName>SR_HighPowerLoad</defName>
+    <label>high power load</label>
+    <description>Some functions of this unit are significantly consuming energy allocation.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <defaultLabelColor>(1, 1, 1)</defaultLabelColor>
+    <isBad>false</isBad>
+    <priceImpact>true</priceImpact>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <stages>
+      <li>
+        <statOffsets>
+          <MechEnergyUsageFactor>1</MechEnergyUsageFactor>
+          <AimingDelayFactor>0.3</AimingDelayFactor>
+          <ShootingAccuracyPawn>-0.2</ShootingAccuracyPawn>
+          <RangedCooldownFactor>0.1</RangedCooldownFactor>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <![CDATA[ 
+  <!--SR_Upgrade_Compartment-->
+  <HediffDef>
+    <defName>SR_EPC</defName>
+    <label>explosion proof compartment</label>
+    <description>Installed explosion proof compartment.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <defaultLabelColor>(1, 1, 1)</defaultLabelColor>
+    <isBad>false</isBad>
+    <priceImpact>true</priceImpact>
+    <countsAsAddedPartOrImplant>true</countsAsAddedPartOrImplant>
+    <defaultInstallPart>SR_AmmoRack</defaultInstallPart>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>-0.3</MoveSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <!--Active explosion suppression system-->
+  <HediffDef>
+    <defName>SR_AESS</defName>
+    <label>active explosion suppression system</label>
+    <description>Installed active explosion suppression system.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <defaultLabelColor>(1, 1, 1)</defaultLabelColor>
+    <isBad>false</isBad>
+    <priceImpact>true</priceImpact>
+    <defaultInstallPart>SR_AmmoRack</defaultInstallPart>
+    <stages>
+      <li>
+        <statOffsets>
+          <MoveSpeed>-0.1</MoveSpeed>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  ]]>
+<!--Loader-->
+  <HediffDef>
+    <defName>SR_Loader</defName>
+    <label>auxiliary ammo loader</label>
+    <description>Installed ammo loader.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <scenarioCanAdd>true</scenarioCanAdd>
+    <defaultLabelColor>(1, 1, 1)</defaultLabelColor>
+    <isBad>false</isBad>
+    <priceImpact>true</priceImpact>
+    <defaultInstallPart>SR_AmmoRack</defaultInstallPart>
+    <stages>
+      <li>
+        <statOffsets>
+          <AWL_ReloadingTimeFactor>-0.25</AWL_ReloadingTimeFactor>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+</Defs>

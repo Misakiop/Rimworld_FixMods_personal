@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira Faction: Milira Imperium</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_Arteria"]/tools</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_Arteria"]</xpath>
+            <value>
+              <tools />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Arteria"]/tools</xpath>
+          <value>
+            <tools Inherit="False">
+              <li Class="CombatExtended.ToolCE">
+                <label>顺劈</label>
+                <capacities>
+                  <li>MI_Cut_Arteria</li>
+                  <li>Milira_SlashCharged</li>
+                </capacities>
+                <surpriseAttack>
+                  <extraMeleeDamages />
+                </surpriseAttack>
+                <extraMeleeDamages>
+                  <li>
+                    <def>MI_Cut_Arteria</def>
+                    <amount>100</amount>
+                    <chance>100</chance>
+                  </li>
+                </extraMeleeDamages>
+                <armorPenetrationBlunt>6</armorPenetrationBlunt>
+                <armorPenetrationSharp>32</armorPenetrationSharp>
+                <power>150</power>
+                <cooldownTime>1.25</cooldownTime>
+                <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
+              </li>
+              <li Class="CombatExtended.ToolCE">
+                <label>下砸</label>
+                <capacities>
+                  <li>MI_Cut_Arteria</li>
+                </capacities>
+                <surpriseAttack>
+                  <extraMeleeDamages />
+                </surpriseAttack>
+                <extraMeleeDamages>
+                  <li>
+                    <def>Stun</def>
+                    <amount>50</amount>
+                    <chance>40</chance>
+                  </li>
+                </extraMeleeDamages>
+                <armorPenetrationBlunt>28</armorPenetrationBlunt>
+                <armorPenetrationSharp>24</armorPenetrationSharp>
+                <power>160</power>
+                <cooldownTime>2</cooldownTime>
+                <linkedBodyPartsGroup>Head</linkedBodyPartsGroup>
+              </li>
+            </tools>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_Arteria"]/equippedStatOffsets</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_Arteria"]</xpath>
+            <value>
+              <equippedStatOffsets />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Arteria"]/equippedStatOffsets</xpath>
+          <value>
+            <equippedStatOffsets Inherit="False">
+              <MeleeHitChance>50</MeleeHitChance>
+              <PsychicSensitivity>5</PsychicSensitivity>
+              <PsychicEntropyRecoveryRate>0.1</PsychicEntropyRecoveryRate>
+            </equippedStatOffsets>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_Arteria"]/comps</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_Arteria"]</xpath>
+            <value>
+              <comps />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_Arteria"]/statBases</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_Arteria"]</xpath>
+            <value>
+              <statBases />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Arteria"]/statBases</xpath>
+          <value>
+            <statBases Inherit="False">
+              <MaxHitPoints>10000</MaxHitPoints>
+              <Flammability>0</Flammability>
+              <DeteriorationRate>0</DeteriorationRate>
+              <Beauty>65</Beauty>
+              <SellPriceFactor>0.2</SellPriceFactor>
+              <WorkToMake>84000</WorkToMake>
+              <Mass>1</Mass>
+              <Ancot_WeaponMaxCharge>100</Ancot_WeaponMaxCharge>
+              <Ancot_WeaponChargeTick>1800</Ancot_WeaponChargeTick>
+              <Ancot_EnergyWeaponCorrectionFactor>0.2</Ancot_EnergyWeaponCorrectionFactor>
+              <Bulk>10.03</Bulk>
+            </statBases>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_Arteria"]/weaponTags</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_Arteria"]</xpath>
+            <value>
+              <weaponTags />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Arteria"]/weaponTags</xpath>
+          <value>
+            <weaponTags Inherit="False">
+              <li>Milira_Arteria</li>
+              <li>Milira_ImperiumMelee</li>
+            </weaponTags>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

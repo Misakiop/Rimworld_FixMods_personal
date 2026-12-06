@@ -1,0 +1,506 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <ThingCategoryDef>
+        <defName>SR_OnSkin</defName>
+        <label>Star Ring Middle</label>
+        <parent>Miho_Apparel</parent>
+    </ThingCategoryDef>
+    <![CDATA[ 
+    <!--SR_Apparel_OnSkinUniformCivil-->
+<ThingDef ParentName="ApparelMakeableBase">
+<defName>SR_Apparel_OnSkinUniformCivil</defName>
+<label>SR Corp. uniform(Civil)</label>
+<description>A uniform with distinct Star Ring Corporation features, indicating that the wearer holds a civilian position. Sometimes, on weekend evenings, everyone gathers in the ship’s atrium garden, dressed in these uniforms, singing and dancing around an electronic bonfire and sharing their stash of snacks.</description>
+<graphicData>
+<texPath>Apparel/OnSkinUniformCivil/OnSkinUniformCivil</texPath>
+<graphicClass>Graphic_Single</graphicClass>
+</graphicData>
+<costStuffCount>25</costStuffCount>
+<costList>
+<Miho_Ebony_SilkCloth>90</Miho_Ebony_SilkCloth>
+</costList>
+<recipeMaker>
+<researchPrerequisite>SR_SRCClothes</researchPrerequisite>
+<recipeUsers Inherit="false">
+<li>Miho_TableMachining</li>
+</recipeUsers>
+</recipeMaker>
+<thingCategories>
+<li>SR_OnSkin</li>
+</thingCategories>
+<stuffCategories>
+<li>Fabric</li>
+<li>Leathery</li>
+</stuffCategories>
+<statBases>
+<MaxHitPoints>420</MaxHitPoints>
+<WorkToMake>65000</WorkToMake>
+<Mass>0.3</Mass>
+<ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+<StuffEffectMultiplierArmor>0.1</StuffEffectMultiplierArmor>
+<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+<ArmorRating_Heat>0.8</ArmorRating_Heat>
+
+<Insulation_Heat>18</Insulation_Heat>
+<Insulation_Cold>12</Insulation_Cold>
+
+<EquipDelay>2</EquipDelay>
+</statBases>
+<equippedStatOffsets>
+<GlobalLearningFactor>0.5</GlobalLearningFactor>
+<PawnBeauty>0.5</PawnBeauty>
+<WorkSpeedGlobal>0.1</WorkSpeedGlobal>
+</equippedStatOffsets>
+<apparel>
+<bodyPartGroups>
+<li>Shoulders</li>
+<li>Arms</li>
+<li>Torso</li>
+<li>Legs</li>
+</bodyPartGroups>
+<wornGraphicPath>Apparel/OnSkinUniformCivil/OnSkinUniformCivil</wornGraphicPath>
+<layers>
+<li>OnSkin</li>
+</layers>
+<tags>
+</tags>
+<defaultOutfitTags>
+<li>Worker</li>
+</defaultOutfitTags>
+</apparel>
+<colorGenerator Class="ColorGenerator_Options">
+<options>
+<li>
+<weight>10</weight>
+<only>(255,255,255)</only>
+</li>
+<li>
+<weight>15</weight>
+<only>(255,255,255)</only>
+</li>
+<li>
+<weight>20</weight>
+<only>(255,255,255)</only>
+</li>
+</options>
+</colorGenerator>
+</ThingDef>
+<!--SR_Apparel_OnSkinUniformMilitary-->
+<ThingDef ParentName="ApparelMakeableBase">
+<defName>SR_Apparel_OnSkinUniformMilitary</defName>
+<label>SR Corp. uniform(Military)</label>
+<description>A uniform with distinct Star Ring Corporation features, indicating that the wearer holds a military position. Except in extreme environments, the majority of Star Ring Corporation’s combat personnel choose not to wear their combat suits when off-duty. Moreover, this type of uniform is a hot commodity in the second-hand market.</description>
+<graphicData>
+<texPath>Apparel/OnSkinUniformMilitary/OnSkinUniformMilitary</texPath>
+<graphicClass>Graphic_Single</graphicClass>
+</graphicData>
+<costList>
+<Miho_Ebony_SilkCloth>90</Miho_Ebony_SilkCloth>
+<SR_Fiber>15</SR_Fiber>
+</costList>
+<recipeMaker>
+<researchPrerequisite>SR_SRCClothes</researchPrerequisite>
+<recipeUsers Inherit="false">
+<li>Miho_TableMachining</li>
+</recipeUsers>
+</recipeMaker>
+<thingCategories>
+<li>SR_OnSkin</li>
+</thingCategories>
+<costStuffCount>30</costStuffCount>
+<stuffCategories>
+<li>Fabric</li>
+<li>Leathery</li>
+</stuffCategories>
+<statBases>
+<MaxHitPoints>450</MaxHitPoints>
+<WorkToMake>65000</WorkToMake>
+<Mass>0.3</Mass>
+<ArmorRating_Sharp>0.4</ArmorRating_Sharp>
+<StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+<ArmorRating_Heat>0.8</ArmorRating_Heat>
+
+<Insulation_Heat>16</Insulation_Heat>
+<Insulation_Cold>18</Insulation_Cold>
+<EquipDelay>2</EquipDelay>
+</statBases>
+<equippedStatOffsets>
+<PawnBeauty>0.5</PawnBeauty>
+<MoveSpeed>0.3</MoveSpeed>
+<IncomingDamageFactor>-0.05</IncomingDamageFactor>
+<MeditationFocusGain>0.25</MeditationFocusGain>
+</equippedStatOffsets>
+<apparel>
+<bodyPartGroups>
+<li>Shoulders</li>
+<li>Arms</li>
+<li>Torso</li>
+<li>Legs</li>
+</bodyPartGroups>
+<wornGraphicPath>Apparel/OnSkinUniformMilitary/OnSkinUniformMilitary</wornGraphicPath>
+<layers>
+<li>OnSkin</li>
+</layers>
+<tags>
+</tags>
+<defaultOutfitTags>
+<li>Soldier</li>
+</defaultOutfitTags>
+</apparel>
+<colorGenerator Class="ColorGenerator_Options">
+<options>
+<li>
+<weight>10</weight>
+<only>(255,255,255)</only>
+</li>
+<li>
+<weight>15</weight>
+<only>(255,255,255)</only>
+</li>
+<li>
+<weight>20</weight>
+<only>(255,255,255)</only>
+</li>
+</options>
+</colorGenerator>
+</ThingDef>
+<!--SR_Apparel_OnSkinUniformMilitaryOfficer-->
+<ThingDef ParentName="ApparelMakeableBase">
+<defName>SR_Apparel_OnSkinUniformMilitaryOfficer</defName>
+<label>SR Corp. uniform(Officer)</label>
+<description>The uniform with distinct Star Ring Corporation features, the style of which indicates the wearer holds a senior officer position. This handsome, neither warm nor breathable dress-like uniform is used exclusively for ceremonies or gatherings. Moreover, this type of uniform is highly sought after in the second-hand market.</description>
+<graphicData>
+<texPath>Apparel/OnSkinUniformMilitaryOfficer/OnSkinUniformMilitaryOfficer</texPath>
+<graphicClass>Graphic_Single</graphicClass>
+</graphicData>
+<costStuffCount>50</costStuffCount>
+<costList>
+<Gold>10</Gold>
+<Miho_Ebony_SilkCloth>90</Miho_Ebony_SilkCloth>
+<SR_Fiber>20</SR_Fiber>
+</costList>
+<recipeMaker>
+<researchPrerequisite>SR_SRCClothes</researchPrerequisite>
+<recipeUsers Inherit="false">
+<li>Miho_TableMachining</li>
+</recipeUsers>
+</recipeMaker>
+<thingCategories>
+<li>SR_OnSkin</li>
+</thingCategories>
+<stuffCategories>
+<li>Fabric</li>
+<li>Leathery</li>
+</stuffCategories>
+<statBases>
+<MaxHitPoints>400</MaxHitPoints>
+<WorkToMake>65000</WorkToMake>
+<Mass>0.3</Mass>
+<ArmorRating_Sharp>0.3</ArmorRating_Sharp>
+<StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+<ArmorRating_Blunt>0.05</ArmorRating_Blunt>
+<ArmorRating_Heat>0.8</ArmorRating_Heat>
+
+<Insulation_Heat>10</Insulation_Heat>
+<Insulation_Cold>10</Insulation_Cold>
+
+<EquipDelay>2</EquipDelay>
+</statBases>
+<equippedStatOffsets>
+<PawnBeauty>1</PawnBeauty>
+<PsychicEntropyRecoveryRate>0.25</PsychicEntropyRecoveryRate>
+<PsychicEntropyMax>15</PsychicEntropyMax>
+<MeditationFocusGain>0.75</MeditationFocusGain>
+<SocialImpact>0.5</SocialImpact>
+</equippedStatOffsets>
+<apparel>
+<bodyPartGroups>
+<li>Shoulders</li>
+<li>Arms</li>
+<li>Torso</li>
+<li>Legs</li>
+</bodyPartGroups>
+<wornGraphicPath>Apparel/OnSkinUniformMilitaryOfficer/OnSkinUniformMilitaryOfficer</wornGraphicPath>
+<layers>
+<li>OnSkin</li>
+</layers>
+<tags>
+</tags>
+<defaultOutfitTags>
+<li>Worker</li>
+</defaultOutfitTags>
+</apparel>
+<colorGenerator Class="ColorGenerator_Options">
+<options>
+<li>
+<weight>10</weight>
+<only>(255,255,255)</only>
+</li>
+<li>
+<weight>15</weight>
+<only>(255,255,255)</only>
+</li>
+<li>
+<weight>20</weight>
+<only>(255,255,255)</only>
+</li>
+</options>
+</colorGenerator>
+</ThingDef>
+    ]]>
+    <!--SR_Apparel_OnSkinPoliceSuit-->
+    <ThingDef ParentName="ApparelMakeableBase">
+        <defName>SR_Apparel_OnSkinPoliceSuit</defName>
+        <label>riot uniform</label>
+        <description>The size is relatively small, designed as a special clothing for the Mihos, indicating that the wearer's identity is a riot police officer. The special fabric makes it not easy to burn and not easily damaged. Every fox wearing this outfit will feel a genuine sense of pride and mission.</description>
+        <graphicData>
+            <texPath>Apparel/OnSkinPoliceSuit/OnSkinPoliceSuit</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <costStuffCount>50</costStuffCount>
+        <costList>
+            <Miho_Ebony_SilkCloth>85</Miho_Ebony_SilkCloth>
+        </costList>
+        <recipeMaker>
+            <researchPrerequisite>SR_SRCClothes</researchPrerequisite>
+            <recipeUsers Inherit="false">
+                <li>Miho_TableMachining</li>
+            </recipeUsers>
+        </recipeMaker>
+        <thingCategories>
+            <li>SR_OnSkin</li>
+        </thingCategories>
+        <stuffCategories>
+            <li>Fabric</li>
+            <li>Leathery</li>
+        </stuffCategories>
+        <statBases>
+            <MaxHitPoints>450</MaxHitPoints>
+            <WorkToMake>65000</WorkToMake>
+            <Mass>3</Mass>
+            <ArmorRating_Sharp>0.35</ArmorRating_Sharp>
+            <StuffEffectMultiplierArmor>0.3</StuffEffectMultiplierArmor>
+            <ArmorRating_Blunt>0.2</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.8</ArmorRating_Heat>
+
+            <Insulation_Heat>12</Insulation_Heat>
+            <Insulation_Cold>12</Insulation_Cold>
+
+            <Flammability>-10</Flammability>
+
+            <EquipDelay>4</EquipDelay>
+        </statBases>
+        <equippedStatOffsets>
+            <PawnBeauty>0.5</PawnBeauty>
+            <ShootingAccuracyPawn>0.1</ShootingAccuracyPawn>
+            <MeleeDamageFactor>0.1</MeleeDamageFactor>
+            <RangedCooldownFactor>-0.1</RangedCooldownFactor>
+            <StaggerDurationFactor>-0.1</StaggerDurationFactor>
+            <MentalBreakThreshold>-0.05</MentalBreakThreshold>
+            <ArrestSuccessChance>0.5</ArrestSuccessChance>
+        </equippedStatOffsets>
+        <apparel>
+            <bodyPartGroups>
+                <li>Shoulders</li>
+                <li>Arms</li>
+                <li>Torso</li>
+                <li>Legs</li>
+            </bodyPartGroups>
+            <wornGraphicPath>Apparel/OnSkinPoliceSuit/OnSkinPoliceSuit</wornGraphicPath>
+            <layers>
+                <li>OnSkin</li>
+            </layers>
+            <tags>
+                <li>SR_Police</li>
+            </tags>
+            <defaultOutfitTags>
+                <li>Soldier</li>
+            </defaultOutfitTags>
+        </apparel>
+        <colorGenerator Class="ColorGenerator_Options">
+            <options>
+                <li>
+                    <weight>10</weight>
+                    <only>(255,255,255)</only>
+                </li>
+                <li>
+                    <weight>15</weight>
+                    <only>(255,255,255)</only>
+                </li>
+                <li>
+                    <weight>20</weight>
+                    <only>(255,255,255)</only>
+                </li>
+            </options>
+        </colorGenerator>
+        <thingSetMakerTags>
+            <li>SR_Apparel</li>
+        </thingSetMakerTags>
+    </ThingDef>
+
+    <ThingDef Name="SR_OnSkinBase" ParentName="ApparelMakeableBase" Abstract="True">
+        <costStuffCount>75</costStuffCount>
+        <costList>
+            <Miho_Ebony_SilkCloth>25</Miho_Ebony_SilkCloth>
+        </costList>
+        <recipeMaker>
+            <researchPrerequisite>SR_SRCClothes</researchPrerequisite>
+            <recipeUsers Inherit="false">
+                <li>Miho_TableMachining</li>
+            </recipeUsers>
+        </recipeMaker>
+        <thingCategories>
+            <li>SR_OnSkin</li>
+        </thingCategories>
+        <stuffCategories>
+            <li>Fabric</li>
+            <li>Leathery</li>
+        </stuffCategories>
+        <statBases>
+            <MaxHitPoints>140</MaxHitPoints>
+            <WorkToMake>5000</WorkToMake>
+            <Mass>1.5</Mass>
+            <StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+            <StuffEffectMultiplierInsulation_Cold>0.50</StuffEffectMultiplierInsulation_Cold>
+            <StuffEffectMultiplierInsulation_Heat>0.60</StuffEffectMultiplierInsulation_Heat>
+            <EquipDelay>1.5</EquipDelay>
+        </statBases>
+        <apparel>
+            <bodyPartGroups>
+                <li>Shoulders</li>
+                <li>Arms</li>
+                <li>Torso</li>
+                <li>Legs</li>
+            </bodyPartGroups>
+            <layers>
+                <li>OnSkin</li>
+            </layers>
+            <defaultOutfitTags>
+                <li>Worker</li>
+            </defaultOutfitTags>
+        </apparel>
+        <colorGenerator Class="ColorGenerator_Options">
+            <options>
+                <li>
+                    <weight>10</weight>
+                    <only>(255,255,255)</only>
+                </li>
+            </options>
+        </colorGenerator>
+        <thingSetMakerTags>
+            <li>SR_Apparel</li>
+        </thingSetMakerTags>
+    </ThingDef>
+    <!--SR_Apparel_OnSkinResearcher-->
+    <ThingDef ParentName="SR_OnSkinBase">
+        <defName>SR_Apparel_OnSkinResearcher</defName>
+        <label>S.R.C staff uniform</label>
+        <description>The staff uniforms of Star Ring Company are usually worn by researchers. This traditional style of employee uniform is very common in the miho city located in Plyusade.</description>
+        <graphicData>
+            <texPath>Apparel/OnSkinUniformResearcher/OnSkinUniformResearcher</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <equippedStatOffsets>
+            <ResearchSpeed>0.25</ResearchSpeed>
+            <WorkSpeedGlobal>0.1</WorkSpeedGlobal>
+            <GlobalLearningFactor>0.15</GlobalLearningFactor>
+            <EntityStudyRate MayRequire="Ludeon.RimWorld.Anomaly">0.25</EntityStudyRate>
+        </equippedStatOffsets>
+        <apparel>
+            <wornGraphicPath>Apparel/OnSkinUniformResearcher/OnSkinUniformResearcher</wornGraphicPath>
+        </apparel>
+    </ThingDef>
+    <!--SR_Apparel_OnSkinStudent-->
+    <ThingDef ParentName="SR_OnSkinBase">
+        <defName>SR_Apparel_OnSkinStudent</defName>
+        <label>S.R.C student uniform</label>
+        <description>The uniforms distributed to the trainees by Star Ring Company are suitable for foxes of all body sizes.</description>
+        <graphicData>
+            <texPath>Apparel/OnSkinUniformStudent/OnSkinUniformStudent</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <equippedStatOffsets>
+            <GlobalLearningFactor>0.50</GlobalLearningFactor>
+        </equippedStatOffsets>
+        <apparel>
+            <wornGraphicPath>Apparel/OnSkinUniformStudent/OnSkinUniformStudent</wornGraphicPath>
+        </apparel>
+    </ThingDef>
+    <!--SR_Apparel_OnSkinUniformCraftsman-->
+    <ThingDef ParentName="SR_OnSkinBase">
+        <defName>SR_Apparel_OnSkinUniformCraftsman</defName>
+        <label>miho craftsman uniform</label>
+        <description>The professional uniform in the style of a craftsman's uniform, which is often worn by miho craftsmen at work, has a pocket on it where a wrench or some chewing gum can be held.</description>
+        <graphicData>
+            <texPath>Apparel/OnSkinUniformCraftsman/OnSkinUniformCraftsman</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <equippedStatOffsets>
+            <GeneralLaborSpeed>0.1</GeneralLaborSpeed>
+            <SmoothingSpeed>0.2</SmoothingSpeed>
+            <WorkSpeedGlobalOffsetMech>0.2</WorkSpeedGlobalOffsetMech>
+            <ConstructionSpeed>0.15</ConstructionSpeed>
+            <ConstructSuccessChance>0.1</ConstructSuccessChance>
+            <FixBrokenDownBuildingSuccessChance>0.1</FixBrokenDownBuildingSuccessChance>
+        </equippedStatOffsets>
+        <apparel>
+            <wornGraphicPath>Apparel/OnSkinUniformCraftsman/OnSkinUniformCraftsman</wornGraphicPath>
+        </apparel>
+    </ThingDef>
+    <!--SR_Apparel_OnSkinUniformCook-->
+    <ThingDef ParentName="SR_OnSkinBase">
+        <defName>SR_Apparel_OnSkinUniformCook</defName>
+        <label>miho cook uniform</label>
+        <description>The professional attire in the style of chef uniforms, which is often worn by miho chefs during cooking, is simple, eye-catching and spotless.</description>
+        <graphicData>
+            <texPath>Apparel/OnSkinUniformCook/OnSkinUniformCook</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <equippedStatOffsets>
+            <DrugCookingSpeed>0.3</DrugCookingSpeed>
+            <FoodPoisonChance>-0.70</FoodPoisonChance>
+            <ButcheryFleshSpeed>0.2</ButcheryFleshSpeed>
+            <ButcheryFleshEfficiency>0.05</ButcheryFleshEfficiency>
+        </equippedStatOffsets>
+        <apparel>
+            <wornGraphicPath>Apparel/OnSkinUniformCook/OnSkinUniformCook</wornGraphicPath>
+        </apparel>
+    </ThingDef>
+    <!--SR_Apparel_OnSkinUniformGardener-->
+    <ThingDef ParentName="SR_OnSkinBase">
+        <defName>SR_Apparel_OnSkinUniformGardener</defName>
+        <label>miho gardener uniform</label>
+        <description>The classic style of garden clothing, which is often worn by the miho gardeners at work, comes with an apron to prevent soil from splashing onto the clothes.</description>
+        <graphicData>
+            <texPath>Apparel/OnSkinUniformGardener/OnSkinUniformGardener</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <equippedStatOffsets>
+            <PlantWorkSpeed>0.45</PlantWorkSpeed>
+            <PlantHarvestYield>0.25</PlantHarvestYield>
+        </equippedStatOffsets>
+        <apparel>
+            <wornGraphicPath>Apparel/OnSkinUniformGardener/OnSkinUniformGardener</wornGraphicPath>
+        </apparel>
+    </ThingDef>
+    <!--SR_Apparel_OnSkinUniformCaregiver-->
+    <ThingDef ParentName="SR_OnSkinBase">
+        <defName>SR_Apparel_OnSkinUniformCaregiver</defName>
+        <label>miho caregiver uniform</label>
+        <description>The professional uniform in the style of a craftsman's uniform, which is often worn by miho craftsmen at work, has a pocket on it where a wrench or some chewing gum can be held.</description>
+        <graphicData>
+            <texPath>Apparel/OnSkinUniformCaregiver/OnSkinUniformCaregiver</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <equippedStatOffsets>
+            <MedicalOperationSpeed>0.25</MedicalOperationSpeed>
+            <MedicalSurgerySuccessChance>0.2</MedicalSurgerySuccessChance>
+            <MedicalTendQuality>0.1</MedicalTendQuality>
+            <MedicalTendSpeed>0.8</MedicalTendSpeed>
+        </equippedStatOffsets>
+        <apparel>
+            <wornGraphicPath>Apparel/OnSkinUniformCaregiver/OnSkinUniformCaregiver</wornGraphicPath>
+        </apparel>
+    </ThingDef>
+</Defs>

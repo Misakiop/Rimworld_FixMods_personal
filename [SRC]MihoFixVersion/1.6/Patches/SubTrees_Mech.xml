@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/ThinkTreeDef[defName='MechConstant']/thinkRoot/subNodes/li[@Class="ThinkNode_ConditionalPlayerMech"][2]/subNodes</xpath>
+        <value>
+            <!-- Smokepop -->
+            <li Class="ThinkNode_ConditionalHasAbility">
+                <ability>SR_MechSmoke</ability>
+                <subNodes>
+                    <li Class="ThinkNode_ConditionalShotRecently">
+                        <thresholdTicks>600</thresholdTicks>
+                        <subNodes>
+                            <li Class="ThinkNode_ConditionalTotalDamage">
+                                <thresholdPercent>0.10</thresholdPercent>
+                                <subNodes>
+                                    <li Class="SRM.JobGiver_AILaunchProjectile">
+                                        <ability>SR_MechSmoke</ability>
+                                    </li>
+                                </subNodes>
+                            </li>
+                        </subNodes>
+                    </li>
+                </subNodes>
+            </li>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationInsert">
+        <!-- <xpath>Defs/ThinkTreeDef[defName="Mechanoid"]/thinkRoot/subNodes/li[@Class="ThinkNode_ConditionalPlayerControlledMech"]/subNodes/li[@Class="ThinkNode_ConditionalNotFormingCaravan"]/subNodes/li/subNodes/li[@Class="JobGiver_GetEnergy_Charger"]</xpath> -->
+        <xpath>//li[@Class="JobGiver_GetEnergy_Charger"]</xpath>
+        <order>Append</order>
+        <value>
+            <li Class="SRM.JobGiver_EnterMechContainer" />
+        </value>
+    </Operation>
+</Patch>

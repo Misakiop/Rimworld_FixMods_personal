@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Milira Imperium ranged — shared CE prep (loads before category weapon defs).
+  · ToolCE melee tools
+  · Remove Ancot charge / sustained-shoot / vanilla verbs
+  Per-weapon stats: Ranged/{Kinetic,Plasma,Energy,Special}/Weapons.xml
+-->
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira Faction: Milira Imperium</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+    <operations>
+
+        <!-- Kinetic + energy: stock / barrel ToolCE -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[
+            defName="Milira_MarksmanGaussrifle" or
+            defName="Milira_GaussAutorifle" or
+            defName="Milira_GaussMachinegun" or
+            defName="Milira_RailShotgun" or
+            defName="Milira_AntiMaterielRailgun" or
+            defName="Milira_AstesiaAutoCannon" or
+            defName="Milira_AstesiaAutoCannon_II" or
+            defName="Milira_LeverRailgun" or
+            defName="Milira_CiGaussAutorifle" or
+            defName="Milira_GaussRevolver" or
+            defName="Milira_DBSIIShotgun" or
+            defName="Milira_HAVOCRifle" or defName="Milira_HAVOCRifle_II" or
+            defName="Milira_DevotionLMG" or defName="Milira_DevotionLMG_II" or
+            defName="Milira_VoltSMG" or defName="Milira_VoltSMG_II" or
+            defName="Milira_ChargeRifle" or defName="Milira_ChargeRifle_II" or
+            defName="Milira_PrinterGun" or
+            defName="Milira_Rifle_Katia_II" or
+            defName="PLAMiliraSariel_Gun"
+          ]/tools</xpath>
+          <value>
+            <tools>
+              <li Class="CombatExtended.ToolCE">
+                <label>stock</label>
+                <capacities><li>Blunt</li></capacities>
+                <power>10</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetrationBlunt>5</armorPenetrationBlunt>
+                <linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+              </li>
+              <li Class="CombatExtended.ToolCE">
+                <label>barrel</label>
+                <capacities><li>Blunt</li><li>Poke</li></capacities>
+                <power>8</power>
+                <cooldownTime>1.8</cooldownTime>
+                <armorPenetrationBlunt>4</armorPenetrationBlunt>
+                <linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+              </li>
+            </tools>
+          </value>
+        </li>
+
+        <!-- Plasma: heavier stock / barrel -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_TaranPlasmaGun"]/tools</xpath>
+          <value>
+            <tools>
+              <li Class="CombatExtended.ToolCE">
+                <label>stock</label>
+                <capacities><li>Blunt</li></capacities>
+                <power>12</power>
+                <cooldownTime>1.7</cooldownTime>
+                <armorPenetrationBlunt>5</armorPenetrationBlunt>
+                <linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+              </li>
+              <li Class="CombatExtended.ToolCE">
+                <label>barrel</label>
+                <capacities><li>Blunt</li></capacities>
+                <power>12</power>
+                <cooldownTime>1.7</cooldownTime>
+                <armorPenetrationBlunt>5</armorPenetrationBlunt>
+                <linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+              </li>
+            </tools>
+          </value>
+        </li>
+
+        <!-- Special: bow limb -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[
+            defName="Milira_DragonslayerGreatbow" or
+            defName="Milira_DragonslayerGreatbow_II"
+          ]/tools</xpath>
+          <value>
+            <tools>
+              <li Class="CombatExtended.ToolCE">
+                <label>limb</label>
+                <capacities><li>Blunt</li></capacities>
+                <power>12</power>
+                <cooldownTime>1.9</cooldownTime>
+                <armorPenetrationBlunt>4</armorPenetrationBlunt>
+              </li>
+            </tools>
+          </value>
+        </li>
+
+        <!-- Strip ALL Ancot/vanilla verbs before MakeGunCECompatible (category Weapons.xml) -->
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[
+            defName="Milira_MarksmanGaussrifle" or
+            defName="Milira_GaussAutorifle" or
+            defName="Milira_GaussMachinegun" or
+            defName="Milira_RailShotgun" or
+            defName="Milira_AntiMaterielRailgun" or
+            defName="Milira_AstesiaAutoCannon" or
+            defName="Milira_AstesiaAutoCannon_II" or
+            defName="Milira_LeverRailgun" or
+            defName="Milira_CiGaussAutorifle" or
+            defName="Milira_GaussRevolver" or
+            defName="Milira_DBSIIShotgun" or
+            defName="Milira_TaranPlasmaGun" or
+            defName="Milira_HAVOCRifle" or defName="Milira_HAVOCRifle_II" or
+            defName="Milira_DevotionLMG" or defName="Milira_DevotionLMG_II" or
+            defName="Milira_VoltSMG" or defName="Milira_VoltSMG_II" or
+            defName="Milira_ChargeRifle" or defName="Milira_ChargeRifle_II" or
+            defName="Milira_PrinterGun" or
+            defName="Milira_DragonslayerGreatbow" or
+            defName="Milira_DragonslayerGreatbow_II" or
+            defName="Milira_Rifle_Katia_II" or
+            defName="PLAMiliraSariel_Gun"
+          ]/verbs</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/ThingDef[
+              defName="Milira_MarksmanGaussrifle" or
+              defName="Milira_GaussAutorifle" or
+              defName="Milira_GaussMachinegun" or
+              defName="Milira_RailShotgun" or
+              defName="Milira_AntiMaterielRailgun" or
+              defName="Milira_AstesiaAutoCannon" or
+              defName="Milira_AstesiaAutoCannon_II" or
+              defName="Milira_LeverRailgun" or
+              defName="Milira_CiGaussAutorifle" or
+              defName="Milira_GaussRevolver" or
+              defName="Milira_DBSIIShotgun" or
+              defName="Milira_TaranPlasmaGun" or
+              defName="Milira_HAVOCRifle" or defName="Milira_HAVOCRifle_II" or
+              defName="Milira_DevotionLMG" or defName="Milira_DevotionLMG_II" or
+              defName="Milira_VoltSMG" or defName="Milira_VoltSMG_II" or
+              defName="Milira_Peacekeeper" or
+              defName="Milira_ChargeRifle" or defName="Milira_ChargeRifle_II" or
+              defName="Milira_PrinterGun" or
+              defName="Milira_DragonslayerGreatbow" or
+              defName="Milira_DragonslayerGreatbow_II" or
+              defName="Milira_Rifle_Katia_II" or
+              defName="PLAMiliraSariel_Gun"
+            ]/verbs</xpath>
+          </match>
+        </li>
+
+        <!-- Ancot charge / sustained comps (ZZZ_StripWeaponCharge is backup) -->
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[
+            defName="Milira_MarksmanGaussrifle" or
+            defName="Milira_GaussAutorifle" or
+            defName="Milira_GaussMachinegun" or
+            defName="Milira_RailShotgun" or
+            defName="Milira_AntiMaterielRailgun" or
+            defName="Milira_AstesiaAutoCannon" or
+            defName="Milira_LeverRailgun" or
+            defName="Milira_CiGaussAutorifle" or
+            defName="Milira_GaussRevolver" or
+            defName="Milira_DBSIIShotgun" or
+            defName="Milira_TaranPlasmaGun" or
+            defName="Milira_HAVOCRifle" or defName="Milira_HAVOCRifle_II" or
+            defName="Milira_DevotionLMG" or defName="Milira_DevotionLMG_II" or
+            defName="Milira_VoltSMG" or defName="Milira_VoltSMG_II" or
+            defName="Milira_ChargeRifle" or defName="Milira_ChargeRifle_II" or
+            defName="Milira_PrinterGun" or
+            defName="Milira_DragonslayerGreatbow" or
+            defName="Milira_DragonslayerGreatbow_II"
+          ]/comps/li[
+            @Class="AncotLibrary.CompProperties_WeaponCharge" or
+            @Class="AncotLibrary.CompProperties_SustainedShoot"
+          ]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/ThingDef[
+              defName="Milira_MarksmanGaussrifle" or
+              defName="Milira_GaussAutorifle" or
+              defName="Milira_GaussMachinegun" or
+              defName="Milira_RailShotgun" or
+              defName="Milira_AntiMaterielRailgun" or
+              defName="Milira_AstesiaAutoCannon" or
+              defName="Milira_LeverRailgun" or
+              defName="Milira_CiGaussAutorifle" or
+              defName="Milira_GaussRevolver" or
+              defName="Milira_DBSIIShotgun" or
+              defName="Milira_TaranPlasmaGun" or
+              defName="Milira_HAVOCRifle" or defName="Milira_HAVOCRifle_II" or
+              defName="Milira_DevotionLMG" or defName="Milira_DevotionLMG_II" or
+              defName="Milira_VoltSMG" or defName="Milira_VoltSMG_II" or
+              defName="Milira_Peacekeeper" or
+              defName="Milira_ChargeRifle" or defName="Milira_ChargeRifle_II" or
+              defName="Milira_PrinterGun" or
+              defName="Milira_DragonslayerGreatbow" or
+              defName="Milira_DragonslayerGreatbow_II"
+            ]/comps/li[
+              @Class="AncotLibrary.CompProperties_WeaponCharge" or
+              @Class="AncotLibrary.CompProperties_SustainedShoot"
+            ]</xpath>
+          </match>
+        </li>
+
+        <!-- Verb-switch comp: strip for Astesia I (ZZZ re-adds CE version). II uses Weapons_Astesia_II UnderBarrel. -->
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[
+            defName="Milira_AstesiaAutoCannon"
+          ]/comps/li[@Class="AncotLibrary.CompProperties_RangeWeaponVerbSwitch"]</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/ThingDef[
+              defName="Milira_AstesiaAutoCannon"
+            ]/comps/li[@Class="AncotLibrary.CompProperties_RangeWeaponVerbSwitch"]</xpath>
+          </match>
+        </li>
+    </operations>
+  </match>
+  </Operation>
+</Patch>

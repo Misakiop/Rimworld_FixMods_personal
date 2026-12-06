@@ -1,0 +1,113 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Huh? Another strange signal? Spam communications? Did PMC sell my personal info?!\nIf that’s true, I really need to put you in check, PMC.\nHey?! Who are you? -->
+  <SR_StoryNode_Stage3_A.choices.0.choiceText>嗯？怎么又有陌生通讯？骚扰通讯吗？难道PMC公司把我个人信息卖了？！\n真这样我可真得控制一下你了PMC公司。喂？！你是什么东西？</SR_StoryNode_Stage3_A.choices.0.choiceText>
+  <!-- EN: A strange communication signal suddenly flickers—another new frequency.\n\nThis time it’s different from before. It seems to come from an individual, and after decoding, there’s no sign of any corporate tags. -->
+  <SR_StoryNode_Stage3_A.Text>一段陌生的通讯信号突然闪烁起来，又是新的通讯频段。这次与上次不一样，好像是来自个人，通过解码，好像并没有看到与公司有关的字样。</SR_StoryNode_Stage3_A.Text>
+  
+  <!-- EN: ?! It’s you? Sorry, I thought it was spam.\nBut why are you using a personal frequency this time? Did the company line break again? -->
+  <SR_StoryNode_Stage3_AA.choices.0.choiceText>？！怎么是你，不好意思，我以为是骚扰通讯。\n不过，你这次怎么用个人频段了？公司频段又坏了？</SR_StoryNode_Stage3_AA.choices.0.choiceText>
+  <!-- EN: “?! What?! What?! How can you be so rude?! I’m definitely coming to your colony to twist your head off!!!” -->
+  <SR_StoryNode_Stage3_AA.Text>「？！什么？！什么？！你怎么这么没有礼貌？！我一定要去你的殖民地拧掉你的头！！！」</SR_StoryNode_Stage3_AA.Text>
+  
+  <!-- EN: Sigh, you’re so stubborn. Who uses personal lines to call a client?\nIf you’re going to lie, at least make up something reasonable. Come on, what’s really going on? -->
+  <SR_StoryNode_Stage3_AAA.choices.0.choiceText>唉，你这人嘴真硬，谁没事用个人频段给客户通讯？\n撒谎也找个合理的理由好吧。说吧，咋了。</SR_StoryNode_Stage3_AAA.choices.0.choiceText>
+  <!-- EN: “Well... it’s not broken.”\n\n“I... I just didn’t want to use the company frequency, okay? Can’t I use my personal frequency to talk to you once in a while?” -->
+  <SR_StoryNode_Stage3_AAA.Text>「这个....这个嘛，倒不是坏了...」 「我....我只是不想用公司频段，不行吗？偶尔用个人频段跟你通讯也无所谓的吧？」</SR_StoryNode_Stage3_AAA.Text>
+  
+  <!-- EN: Eh? Sounds like you just want free food.\nDon’t joke around, I’m busy. If that’s all, I’m hanging up. -->
+  <SR_StoryNode_Stage3_AAAA.choices.0.choiceText>欸，你这话我怎么觉得你要来蹭吃蹭喝啊。别开玩笑了，我很忙的，没什么事就挂了啊。</SR_StoryNode_Stage3_AAAA.choices.0.choiceText>
+  <!-- EN: “It’s... nothing really. I just wanted to chat, to hear about your colony.”\n\n“Maybe you’re short on people, or supplies, or... maybe you wouldn’t mind one or two more mouths to feed?” -->
+  <SR_StoryNode_Stage3_AAAA.Text>「就.....没事啊，没事，想跟你聊聊天而已，了解一下你们殖民地的情况。」 「有没有什么缺人手，或者说缺物资啥的，或者.....或者不介意多一两个人吃饭之类的？」</SR_StoryNode_Stage3_AAAA.Text>
+  
+  <!-- EN: Expelled? Blacklisted? That’s a pretty heavy punishment. Too many complaints?\nThat can’t be it... Are you hiding something from me? -->
+  <SR_StoryNode_Stage3_AAAAA.choices.0.choiceText>？除名？黑名单？这处罚有点大啊，投诉太多了？那也不至于吧，你是不是有什么事瞒着我？</SR_StoryNode_Stage3_AAAAA.choices.0.choiceText>
+  <!-- EN: “W-wait, don’t hang up! I’ll tell you, okay? The truth is...”\n\n“Sigh... My sister and I got expelled from the company and blacklisted...”\n\n“We could go back home, but we wanted to see if there was another place for us. That’s why I thought of you, so I came to ask...” -->
+  <SR_StoryNode_Stage3_AAAAA.Text>「欸欸欸，别，别挂，我说，我说还不行吗，其实.....」 「唉，我，我和姐姐被公司除名了，还被拉了黑名单....」 「虽然说也可以回老家，但还是想想看有没有其他的地方去，就想到了你，所以就来问问....」</SR_StoryNode_Stage3_AAAAA.Text>
+  
+  <!-- EN: Alright, I’m all ears. Go ahead. -->
+  <SR_StoryNode_Stage3_AAAAAA.choices.0.choiceText>嗯，洗耳恭听，说吧。</SR_StoryNode_Stage3_AAAAAA.choices.0.choiceText>
+  <!-- EN: Hold on, I’m really busy right now. I’ll hang up first. -->
+  <SR_StoryNode_Stage3_AAAAAA.choices.1.choiceText>且慢，现在实在是太忙了，我先挂了。</SR_StoryNode_Stage3_AAAAAA.choices.1.choiceText>
+  <!-- EN: I don’t care about that right now. The colony desperately needs people.\nOne or two more mouths to feed is nothing—get over here, quick. -->
+  <SR_StoryNode_Stage3_AAAAAA.choices.2.choiceText>我管你这的那的，现在殖民地建设很缺人啊。也就是多一两张嘴吃饭罢了，快点过来。</SR_StoryNode_Stage3_AAAAAA.choices.2.choiceText>
+  <!-- EN: “Ha... do you really want to hear this?”\n\n“It’s not a happy story—in fact...”\n\n“Are you sure? It’s a long tale, but let me warn you first: don’t you dare try to comfort me after! Otherwise, I’ll twist your head off!” -->
+  <SR_StoryNode_Stage3_AAAAAA.Text>「哈.....你真的想听吗？」 「这可并不是什么开心的事，倒不如说...」 「你确定吗？这些说来话长了，先说好啊，听完可不许安慰我啊！不然我一定要拧掉你的头！」</SR_StoryNode_Stage3_AAAAAA.Text>
+  
+  <!-- EN: ... -->
+  <SR_StoryNode_Stage3_AAAAAAA.choices.0.choiceText>...</SR_StoryNode_Stage3_AAAAAAA.choices.0.choiceText>
+  <!-- EN: “Ha... all of this was for avenging my parents...”\n\n“With PMC’s intel network, I found that organization and sought revenge...”\n\n“My parents met in the darkest corners of the black market. Back then, they were just nobodies, surviving on shady jobs.”\n\n“From petty theft to assassination, drug smuggling, secret deals... their work grew more dangerous, and their reputation grew.”\n\n“In the black market, reputation only means more trouble.”\n\n“Eventually, a mysterious organization approached them. I don’t know what terms they offered... maybe money, maybe power. Either way, they joined without hesitation.” -->
+  <SR_StoryNode_Stage3_AAAAAAA.Text>「哈...这一切都是为我的父母报仇...」 「利用PMC公司的情报网，找到那个组织，向他们复仇...」 「我的父母...是在黑市最阴暗的角落相遇的。那时候他们都还只是无名小卒，靠着接些见不得光的委托维生。」 「从最初的小偷小摸，到后来的暗杀、毒品走私、机密交易...他们手上的活计越来越危险，名声也越来越大。」 「在黑市那种地方，名声往往意味着更多的麻烦。」 「后来有个神秘组织找上了他们。具体开出了什么条件我不清楚...也许是巨额报酬，也许是权力地位。总之，他们毫不犹豫地加入了。」</SR_StoryNode_Stage3_AAAAAAA.Text>
+  
+  <!-- EN: ... -->
+  <SR_StoryNode_Stage3_AAAAAAAA.choices.0.choiceText>...</SR_StoryNode_Stage3_AAAAAAAA.choices.0.choiceText>
+  <!-- EN: “Under the organization’s protection, their ‘business’ grew... but they became less and less human.”\n\n“Until... I was born.”\n\n“Ironically, two cold-blooded mercenaries were shaken by a baby...”\n\n“They started refusing missions, even wanting to leave the organization.”\n\n(A sudden cold laugh)\n“Of course, in that world, ‘retirement’ is nothing but a joke.” -->
+  <SR_StoryNode_Stage3_AAAAAAAA.Text>「在组织的庇护下，他们的'生意'越做越大...但也变得越来越不像人」 「直到...我的出生。」 「说来讽刺，两个冷血的黑市佣兵，居然会因为一个婴儿动摇了...」 「他们开始拒绝某些任务，甚至想要退出组织。」 （突然的冷笑） 「当然，在那种世界里，'金盆洗手'从来都只是个笑话。」</SR_StoryNode_Stage3_AAAAAAAA.Text>
+  
+  <!-- EN: ... -->
+  <SR_StoryNode_Stage3_AAAAAAAAA.choices.0.choiceText>...</SR_StoryNode_Stage3_AAAAAAAAA.choices.0.choiceText>
+  <!-- EN: “After I was born, they changed completely. They abandoned all shady dealings and hid with me in an old house deep in the mountains...”\n\n(chuckles softly) “Can you imagine? Two mercenaries with blood on their hands spending their days figuring out how to change diapers.”\n\n“In my memories, Dad always loved puzzle games with me. He said it would ‘train my observation’...”\n\n“Mom would secretly give me hints when I was stuck, and the maid-sister always cared for me.”\n\n“Those were the happiest days of my life.” -->
+  <SR_StoryNode_Stage3_AAAAAAAAA.Text>「我出生后，他们就像变了个人。突然间抛弃了所有见不得光的勾当，带着我躲进了深山里的老宅...」 （轻笑）「你能想象吗？两个手上沾满血的佣兵，每天在研究怎么换尿布。」 「记忆中，爸爸总爱和我玩解谜游戏。他总说这能'培养观察力'...」 「妈妈会在我解不出题时偷偷给我提示，女仆姐姐...也无时不刻在我身边关怀我」 「那是我一生中最幸福的时光」</SR_StoryNode_Stage3_AAAAAAAAA.Text>
+  
+  <!-- EN: ... -->
+  <SR_StoryNode_Stage3_AAAAAAAAAA.choices.0.choiceText>...</SR_StoryNode_Stage3_AAAAAAAAAA.choices.0.choiceText>
+  <!-- EN: “But once you’re tainted by darkness, it will eventually consume you no matter where you run.”\n\n“That day, Mom and Dad went shopping for supplies and visiting a friend, leaving only the maid-sister to watch me.”\n\n“I’ll never forget the sound of the door being kicked open. The warmth of blood dripping on my face as the maid-sister shoved me into a secret passage...”\n\n“My frightened sounds gave me away, and they took me, leaving only a note. They dragged me to a dark room in an abandoned factory.” -->
+  <SR_StoryNode_Stage3_AAAAAAAAAA.Text>「可是沾染黑暗的人，无论逃到哪里，最后都会被黑暗吞噬」 「那天爸爸妈妈去采购生活物资，顺路去拜访一下朋友，家里只有女仆姐姐照料我」 「我永远记得大门被踹开的声音。女仆姐姐把我塞进密道时，血滴在我脸上的温度...」 「因为害怕而发出的声音被那群人发现，之后他们就把我带走，留下一个纸条，带到了某个废弃工厂的小黑屋中」</SR_StoryNode_Stage3_AAAAAAAAAA.Text>
+  
+  <!-- EN: ... -->
+  <SR_StoryNode_Stage3_AAAAAAAAAAA.choices.0.choiceText>...</SR_StoryNode_Stage3_AAAAAAAAAAA.choices.0.choiceText>
+  <!-- EN: “I lived in hunger, fear, and darkness. I don’t know how much time passed when I finally heard my parents calling.”\n\n“I screamed with all my strength, hoping they’d find me.”\n\n“The door creaked open, light shone in. I shouted for Mom and Dad.”\n\n“But when I saw them, I felt fear—they were injured.”\n\n“Even so, they smiled and said, ‘Sorry, little Owl, we’re late.’ And behind them was an uncle.”\n\n“I used the last of my strength to throw myself into their arms. That warmth, that safety... I still remember it vividly.” -->
+  <SR_StoryNode_Stage3_AAAAAAAAAAA.Text>「在饥饿，害怕，黑暗中度过，不知过了多长时间，我仿佛听到了爸妈的呼喊声」 「我拼尽全力呼喊着，希望他们能发现我，找到我」 「昏暗房间的大门传来被打开的声音，一道光亮照射进来，我竭尽全力，呼喊着爸爸妈妈」 「可当我看到爸爸妈妈的时候，我感到了害怕，他们身上受了伤」 「可就算如此依然微笑着对我说，对不起啊，小鸮，爸爸妈妈来晚了，跟在他们身后的还有一位叔叔」 「我用尽最后的力量拥入他们的怀中，那种温暖，安心感，现在依然让我记忆犹新」</SR_StoryNode_Stage3_AAAAAAAAAAA.Text>
+  
+  <!-- EN: ... -->
+  <SR_StoryNode_Stage3_AAAAAAAAAAAA.choices.0.choiceText>...</SR_StoryNode_Stage3_AAAAAAAAAAAA.choices.0.choiceText>
+  <!-- EN: “The uncle urged us to hurry; time was running out. Dad handed me into his arms. I was terrified—I didn’t want to leave my parents.”\n\n“But they still smiled. Dad said, ‘This is a new puzzle. Do you want to know the answer, little Owl? Then go and find it. If you don’t know, ask Uncle.’”\n\n“I cried, asking why I couldn’t ask Mom, where they were going.”\n\n“They only smiled and said, ‘It’s fine. You go ahead, we’ll catch up soon.’” -->
+  <SR_StoryNode_Stage3_AAAAAAAAAAAA.Text>「叔叔催促着时间紧迫，不能再耽搁了，爸爸把我抱到叔叔的怀中，我很害怕，我不想离开爸爸妈妈」 「可爸爸妈妈依然微笑着，爸爸说，这是一张新的谜题，小鸮想知道是什么吗？那就去找出来吧，不懂得问问叔叔」 「我吵闹着，为什么不是问妈妈，我想问他们去哪」 「他们只是笑着说，没关系，你先去找吧，爸爸跟妈妈随后就会赶到」</SR_StoryNode_Stage3_AAAAAAAAAAAA.Text>
+  
+  <!-- EN: Do you hate them? -->
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAA.choices.0.choiceText>你恨他们吗？</SR_StoryNode_Stage3_AAAAAAAAAAAAA.choices.0.choiceText>
+  <!-- EN: “The last thing Mom whispered in my ear... I still remember...”\n\n“‘Here’s a hint... the answer is with Uncle... so be good and solve it.’ Their fingers... were trembling... yet they still hooked pinkies with me...”\n\n“When Uncle ran with me, I looked back... I saw them going in another direction...”\n\n“Uncle brought me to a stranger’s house, where I met my sister Shion. From then on, Mom and Dad never returned for me.”\n\n“Later, with the butler and Shion, I found the treasure my parents left behind and learned the whole story.” -->
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAA.Text>「妈妈最后在我耳边说的话...我至今都记得...」 「'这次妈妈给提示哦...答案就在叔叔那里...要乖乖解谜...'他们的手指...明明在发抖...却还是...和我拉钩...」 「叔叔抱着我跑出去时...我回头看见...他们...往另一个方向去了...」 「叔叔把我带到了一个陌生人家，在哪里我遇到了我的姐姐，诗音。而在那之后爸妈再也没有回来找我」 「再之后管家和诗音陪我找到了爸妈埋藏的宝藏，得知了整件事」</SR_StoryNode_Stage3_AAAAAAAAAAAAA.Text>
+  
+  <!-- EN: ... -->
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAA.choices.0.choiceText>...</SR_StoryNode_Stage3_AAAAAAAAAAAAAA.choices.0.choiceText>
+  <!-- EN: “I hate them...”\n\n“I hate that they left me to endure everything alone... I hate their hands covered in sin...”\n\n“But...”\n\n“The days playing puzzles with Dad, being spoiled by Mom, laughing with the maid-sister...”\n\n“Those memories, like starlight... were the happiest moments of my life.” -->
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAA.Text>「我恨他们...」 「恨他们让我一个人承受这一切...恨他们沾满罪恶的双手...」 「可是...」 「那些与爸爸一起玩游戏的日子，向妈妈撒娇的日子，与女仆姐姐一起嬉笑打闹的日子...」 「那些星光般的记忆...是我一生中最幸福的时光」</SR_StoryNode_Stage3_AAAAAAAAAAAAAA.Text>
+  
+  <!-- EN: Did you never think of exposing the truth? -->
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAAA.choices.0.choiceText>难道你就没有想着把这个件事散出去吗</SR_StoryNode_Stage3_AAAAAAAAAAAAAAA.choices.0.choiceText>
+  <!-- EN: “As I dug deeper, I found that the organization itself was one of PMC’s biggest shareholders. PMC always claimed it would ‘never use weapons for aggression.’”\n\n“When the organization’s actions started to surface, PMC realized it had been eaten away for years. So they wanted to cut ties. And I... was their perfect pawn.”\n\n“Once I finished the job, they could just find an excuse to expel me. It was flawless—keeping their hands clean, destroying the dark group, and gaining even more reputation and investment.” -->
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAAA.Text>「随着追查的深入，最后发现那个组织本身就是PMC最大的股东之一。PMC一向标榜'绝不将武器用于主动攻击'的准则」 「当这个组织的行为开始暴露时，PMC才发现自己被蚕食已久，因此PMC就想摆脱控制。而我，就是他们选中的完美棋子」 「等我完成任务，他们就能随便找个借口把我除名。这个计划天衣无缝——既不用亲自动手玷污声誉，还能以歼灭黑暗组织的名义，赢得更多声誉和投资」</SR_StoryNode_Stage3_AAAAAAAAAAAAAAA.Text>
+  
+  <!-- EN: You’re really strong... this world is truly unfair. -->
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAAAA.choices.0.choiceText>你真的很坚强，这个世界也真的不公平啊</SR_StoryNode_Stage3_AAAAAAAAAAAAAAAA.choices.0.choiceText>
+  <!-- EN: “That would be pointless.”\n\n“PMC’s internal censorship is airtight. The outside world doesn’t know the truth. Even if the dark organization vanished, people would just think PMC was preserving peace.”\n\n“If someone suddenly jumped out claiming ‘I did it,’ the public would call them crazy.”\n\n“No one would believe an ordinary person could fight such a massive group.”\n\n“In the end, it would just be dismissed as nonsense.” -->
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAAAA.Text>「那只是白费力气」 「PMC对内部消息的封锁滴水不漏。外界根本不知道真相，就算那个黑暗组织被消灭，人们也只会以为是PMC在维护世界和平」 「要是突然有人跳出来邀功说'是我干的'，大众只会当他是疯子。」 「毕竟没人会相信，一个普通人能对抗如此庞大的组织。」 「最终，这事只会被当作无稽之谈，不了了之」</SR_StoryNode_Stage3_AAAAAAAAAAAAAAAA.Text>
+  
+  <!-- EN: Calm down! I was just sighing at the unfairness. So... you’re planning to settle down somewhere new now? -->
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAA.choices.0.choiceText>冷静点！我只是在感慨而已。所以...你现在的打算是找个新地方安顿下来？</SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAA.choices.0.choiceText>
+  <!-- EN: “The world was never fair to begin with...”\n\n“And wait—you just comforted me, didn’t you?! I told you from the start: no comforting me! I’ll twist your head off!!” -->
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAA.Text>「这个世界本来就不是公平的...」 「还有你刚才安慰我了是吧？！我从最开始就说了，听我说完不许安慰我的！！我要拧掉你的头哦！」</SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAA.Text>
+  
+  <!-- EN: Heh... it’s just another pair of chopsticks at the table.\nCome on, welcome to my colony—from today, this is your new home. -->
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAAA.choices.0.choiceText>呵...无非就是家里多双筷子的事。来吧，欢迎加入我的殖民地——从今天起，这里就是你的新家了。</SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAAA.choices.0.choiceText>
+  <!-- EN: “Mm... I could return home with my sister, but I want to keep seeing the world. My old grudges are settled, and I want to start anew.”\n\n“So... you won’t refuse to take me in, will you?” (her voice trails off, testing) -->
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAAA.Text>「嗯...虽然说可以和姐姐一起回老家的，但我想继续看看这个世界。过去的执念已经了结，我想重新开始我的人生。」 「所以...你应该不会拒绝收留我的吧？」（声音渐弱，带着试探）</SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAAA.Text>
+  
+  <!-- EN: End transmission -->
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAAAA.choices.0.choiceText>关闭通讯</SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAAAA.choices.0.choiceText>
+  <!-- EN: “I knew you wouldn’t refuse!” (her voice suddenly brightens)\n\n“Oh right, my sister might come too. She needs to go back home to handle some things first—” -->
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAAAA.Text>「我就知道你不会拒绝的！」（声音突然雀跃起来） 「哦对了，姐姐可能也会过来，目前她得先回老家处理点事情——」</SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAAAA.Text>
+  
+  <!-- EN: End transmission -->
+  <SR_StoryNode_Stage3_AAAAAAB.choices.0.choiceText>结束通讯</SR_StoryNode_Stage3_AAAAAAB.choices.0.choiceText>
+  <!-- EN: “Alright then, in that case, my sister and I will just head home.”\n\n“There are some leftover supplies from our squad—we don’t need them anymore since we’ve disbanded. It’s not much, but I hope you’ll accept them. Bye~” -->
+  <SR_StoryNode_Stage3_AAAAAAB.Text>「也好，那既然这样我跟姐姐还是回老家吧」 「还有这边有一些我们小队剩下的补给品，小队也解散了，之后已经用不到了，虽然不多吧，希望你不嫌弃，就收下吧，拜拜~」</SR_StoryNode_Stage3_AAAAAAB.Text>
+  
+  <!-- EN: Cut the chatter. Get over here—right now, immediately! -->
+  <SR_StoryNode_Stage3_AAAAAAC.choices.0.choiceText>少废话，快点给我过来，现在立刻马上！</SR_StoryNode_Stage3_AAAAAAC.choices.0.choiceText>
+  <!-- EN: “Eh...? I thought... you would refuse.” -->
+  <SR_StoryNode_Stage3_AAAAAAC.Text>「欸.？我还以为....你会拒绝的」</SR_StoryNode_Stage3_AAAAAAC.Text>
+  
+</LanguageData>

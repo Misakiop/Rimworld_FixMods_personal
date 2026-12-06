@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+
+  Milira_AstesiaAutoCannon_II — 35x228 AP / disruptor shells, Astesia-II-only projectiles.
+
+  AP and disruptor share one ammo set; CE ammo switch selects shell type. Charged variants in chargedAmmoSet.
+
+  Requires: Milira CE Patch (pntfvur) for MiliraCE chargable verb/comp.
+
+-->
+
+<Defs>
+
+
+
+  <CombatExtended.AmmoSetDef>
+
+    <defName>AmmoSet_MiliraImperium_AstesiaII</defName>
+
+    <label>Milira 35x228mm cannon shell (Astesia II)</label>
+
+    <ammoTypes>
+
+      <Ammo_Milira_35x228_AP>Bullet_MiliraImperium_AstesiaII_AP</Ammo_Milira_35x228_AP>
+
+      <Ammo_Milira_35x228_Disruptor>Bullet_MiliraImperium_AstesiaII_Disruptor</Ammo_Milira_35x228_Disruptor>
+
+    </ammoTypes>
+
+  </CombatExtended.AmmoSetDef>
+
+
+
+  <CombatExtended.AmmoSetDef>
+
+    <defName>AmmoSet_MiliraImperium_AstesiaII_Charged</defName>
+
+    <label>Milira 35x228mm cannon shell (Astesia II, charged)</label>
+
+    <ammoTypes>
+
+      <Ammo_Milira_35x228_AP>Bullet_MiliraImperium_AstesiaII_APCharged</Ammo_Milira_35x228_AP>
+
+      <Ammo_Milira_35x228_Disruptor>Bullet_MiliraImperium_AstesiaII_DisruptorCharged</Ammo_Milira_35x228_Disruptor>
+
+    </ammoTypes>
+
+  </CombatExtended.AmmoSetDef>
+
+
+
+</Defs>

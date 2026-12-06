@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: haul core to nuclear power plant -->
+  <SR_HaulToNuclearPowerPlant.label>搬運核心</SR_HaulToNuclearPowerPlant.label>
+  <!-- EN: hauling to -->
+  <SR_HaulToNuclearPowerPlant.gerund>搬運至</SR_HaulToNuclearPowerPlant.gerund>
+  <!-- EN: haul to -->
+  <SR_HaulToNuclearPowerPlant.verb>搬運至</SR_HaulToNuclearPowerPlant.verb>
+  
+  <!-- EN: reload mech interceptor -->
+  <SR_ReloadInterceptorViaMechContainer.label>整備機械體攔截器</SR_ReloadInterceptorViaMechContainer.label>
+  <!-- EN: reloading -->
+  <SR_ReloadInterceptorViaMechContainer.gerund>整備機械體</SR_ReloadInterceptorViaMechContainer.gerund>
+  <!-- EN: reload -->
+  <SR_ReloadInterceptorViaMechContainer.verb>整備機械體</SR_ReloadInterceptorViaMechContainer.verb>
+  
+  <!-- EN: reload mech interceptor -->
+  <SR_ReloadMechInterceptor.label>整備機械體攔截器</SR_ReloadMechInterceptor.label>
+  <!-- EN: reloading -->
+  <SR_ReloadMechInterceptor.gerund>整備(攔截)</SR_ReloadMechInterceptor.gerund>
+  <!-- EN: reload -->
+  <SR_ReloadMechInterceptor.verb>整備機械體</SR_ReloadMechInterceptor.verb>
+  
+  <!-- EN: stop nuclear power plant -->
+  <SR_StopNuclearPowerPlant.label>停止反應堆</SR_StopNuclearPowerPlant.label>
+  <!-- EN: flicking switch on -->
+  <SR_StopNuclearPowerPlant.gerund>開關</SR_StopNuclearPowerPlant.gerund>
+  <!-- EN: flick switch on -->
+  <SR_StopNuclearPowerPlant.verb>開關</SR_StopNuclearPowerPlant.verb>
+  
+  <!-- EN: reload mech weapon -->
+  <SR_WorkGiver_ReloadWeaponViaMechContainer.label>整備機械體武器</SR_WorkGiver_ReloadWeaponViaMechContainer.label>
+  <!-- EN: reloading -->
+  <SR_WorkGiver_ReloadWeaponViaMechContainer.gerund>整備(備彈)</SR_WorkGiver_ReloadWeaponViaMechContainer.gerund>
+  <!-- EN: reload -->
+  <SR_WorkGiver_ReloadWeaponViaMechContainer.verb>整備機械體</SR_WorkGiver_ReloadWeaponViaMechContainer.verb>
+  
+  <!-- EN: attaching upgrade -->
+  <SR_WorkGiver_UpgradeOperation.label>使用整備架吊裝升級配件</SR_WorkGiver_UpgradeOperation.label>
+  <!-- EN: upgrading -->
+  <SR_WorkGiver_UpgradeOperation.gerund>吊裝升級配件</SR_WorkGiver_UpgradeOperation.gerund>
+  <!-- EN: upgrade -->
+  <SR_WorkGiver_UpgradeOperation.verb>使用整備架</SR_WorkGiver_UpgradeOperation.verb>
+  
+</LanguageData>

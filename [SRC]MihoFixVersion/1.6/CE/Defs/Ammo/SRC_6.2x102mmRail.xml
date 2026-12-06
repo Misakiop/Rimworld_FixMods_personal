@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingCategoryDef>
+        <defName>AmmoCategory62x102mmRail</defName>
+        <label>6.2x102mmRail</label>
+        <parent>AmmoAdvanced</parent>
+        <iconPath>UI/Icons/ThingCategories/CaliberRailgunHighCaliber</iconPath>
+    </ThingCategoryDef>
+
+    <!-- ==================== AmmoSet ========================== -->
+
+    <CombatExtended.AmmoSetDef>
+        <defName>AmmoSet_62x102mmRail</defName>
+        <label>6.2x102mmRail</label>
+        <ammoTypes>
+            <Ammo_62x102mmRail_AP>Bullet_62x102mmRail_AP</Ammo_62x102mmRail_AP>
+            <Ammo_62x102mmRail_APHE>Bullet_62x102mmRail_APHE</Ammo_62x102mmRail_APHE>
+            <Ammo_62x102mmRail_API>Bullet_62x102mmRail_API</Ammo_62x102mmRail_API>
+        </ammoTypes>
+    </CombatExtended.AmmoSetDef>
+
+    <CombatExtended.AmmoSetDef>
+        <defName>AmmoSet_62x102mmRail_Plus</defName>
+        <label>6.2x102mmRail</label>
+        <ammoTypes>
+            <Ammo_62x102mmRail_AP>Bullet_65x112mmRail_AP</Ammo_62x102mmRail_AP>
+            <Ammo_62x102mmRail_APHE>Bullet_62x102mmRail_APHE</Ammo_62x102mmRail_APHE>
+            <Ammo_62x102mmRail_API>Bullet_62x102mmRail_API</Ammo_62x102mmRail_API>
+        </ammoTypes>
+    </CombatExtended.AmmoSetDef>
+
+    <!-- ==================== Ammo ========================== -->
+
+    <ThingDef Class="CombatExtended.AmmoDef" Name="Ammo_62x102mmRail_Base" ParentName="SmallAmmoBase" Abstract="True">
+        <description>用于小型磁轨步枪的弹药。经由磁轨加速后能够轻松达到数倍音速。</description>
+        <tradeTags>
+            <li>CE_AutoEnableTrade</li>
+            <li>CE_AutoEnableCrafting</li>
+            <li>CE_AutoEnableCrafting_SR_WorkBench</li>
+        </tradeTags>
+        <statBases>
+            <MarketValue>0.08</MarketValue>
+            <Mass>0.02</Mass>
+            <Bulk>0.02</Bulk>
+        </statBases>
+        <thingCategories>
+            <li>AmmoCategory62x102mmRail</li>
+        </thingCategories>
+    </ThingDef>
+
+    <ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo_62x102mmRail_Base">
+        <defName>Ammo_62x102mmRail_AP</defName>
+        <label>6.2x102mm Rail (AP)</label>
+        <graphicData>
+            <texPath>Things/Items/Ammo/6.2x102mmRail/AP</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+        </graphicData>
+        <ammoClass>Ammo62x102mmRailAP</ammoClass>
+    </ThingDef>
+
+    <CombatExtended.AmmoCategoryDef>
+        <defName>Ammo62x102mmRailAP</defName>
+        <label>6.2x102mmRail (AP)</label>
+        <labelShort>AP</labelShort>
+        <description>用于小型磁轨步枪的弹药。经由磁轨加速后能够轻松达到数倍音速。</description>
+    </CombatExtended.AmmoCategoryDef>
+
+    <ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo_62x102mmRail_Base">
+        <defName>Ammo_62x102mmRail_APHE</defName>
+        <label>6.2x102mm Rail (APHE)</label>
+        <graphicData>
+            <texPath>Things/Items/Ammo/6.2x102mmRail/APHE</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+        </graphicData>
+        <ammoClass>Ammo62x102mmRailAPHE</ammoClass>
+    </ThingDef>
+
+    <CombatExtended.AmmoCategoryDef>
+        <defName>Ammo62x102mmRailAPHE</defName>
+        <label>6.2x102mmRail (APHE)</label>
+        <labelShort>APHE</labelShort>
+        <description>用于小型磁轨步枪的弹药。经由磁轨加速后能够轻松达到数倍音速。这个版本的弹体由压爆金属构成，撞击后能够引发一次小型爆炸，但对装甲的穿透能力大大减弱。</description>
+    </CombatExtended.AmmoCategoryDef>
+
+    <ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo_62x102mmRail_Base">
+        <defName>Ammo_62x102mmRail_API</defName>
+        <label>6.2x102mm Rail (API)</label>
+        <graphicData>
+            <texPath>Things/Items/Ammo/6.2x102mmRail/API</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+        </graphicData>
+        <ammoClass>Ammo62x102mmRailAPI</ammoClass>
+    </ThingDef>
+
+    <CombatExtended.AmmoCategoryDef>
+        <defName>Ammo62x102mmRailAPI</defName>
+        <label>6.2x102mmRail (API)</label>
+        <labelShort>API</labelShort>
+        <description>用于小型磁轨步枪的弹药。经由磁轨加速后能够轻松达到数倍音速。这个版本的弹体表面涂有易燃涂层。</description>
+    </CombatExtended.AmmoCategoryDef>
+
+    <!-- ================== Projectiles ================== -->
+
+    <ThingDef Name="Base62x102mmRailBullet" ParentName="BaseBulletCE" Abstract="true">
+        <graphicData>
+            <texPath>Things/Projectile/ChargeLanceShot</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageDef>Bullet</damageDef>
+            <speed>200</speed>
+            <dropsCasings>true</dropsCasings>
+        </projectile>
+    </ThingDef>
+
+    <ThingDef ParentName="Base62x102mmRailBullet">
+        <defName>Bullet_62x102mmRail_AP</defName>
+        <label>6.2x102mmRail (AP)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>19</damageAmountBase>
+            <armorPenetrationSharp>58</armorPenetrationSharp>
+            <armorPenetrationBlunt>280</armorPenetrationBlunt>
+            <secondaryDamage>
+                <li>
+                    <def>EMP</def>
+                    <amount>6</amount>
+                </li>
+            </secondaryDamage>
+        </projectile>
+        <thingClass>SRMCE.PiercingProjectileCE</thingClass>
+        <modExtensions>
+            <li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+                <penetratingPower>6</penetratingPower>
+                <penetratingPowerCostByShield>0</penetratingPowerCostByShield>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="Base62x102mmRailBullet">
+        <defName>Bullet_62x102mmRail_APHE</defName>
+        <label>6.2x102mmRail (APHE)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>31</damageAmountBase>
+            <armorPenetrationSharp>30</armorPenetrationSharp>
+            <armorPenetrationBlunt>300</armorPenetrationBlunt>
+            <secondaryDamage>
+                <li>
+                    <def>Bomb_Secondary</def>
+                    <amount>8</amount>
+                </li>
+                <li>
+                    <def>EMP</def>
+                    <amount>4</amount>
+                </li>
+            </secondaryDamage>
+        </projectile>
+        <thingClass>SRMCE.PiercingProjectileCE</thingClass>
+        <modExtensions>
+            <li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+                <penetratingPower>2</penetratingPower>
+                <penetratingPowerCostByShield>1</penetratingPowerCostByShield>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="Base62x102mmRailBullet">
+        <defName>Bullet_62x102mmRail_API</defName>
+        <label>6.2x102mmRail (API)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>19</damageAmountBase>
+            <armorPenetrationSharp>58</armorPenetrationSharp>
+            <armorPenetrationBlunt>280</armorPenetrationBlunt>
+            <secondaryDamage>
+                <li>
+                    <def>EMP</def>
+                    <amount>6</amount>
+                </li>
+                <li>
+                    <def>Flame_Secondary</def>
+                    <amount>8</amount>
+                </li>
+            </secondaryDamage>
+        </projectile>
+        <thingClass>SRMCE.PiercingProjectileCE</thingClass>
+        <modExtensions>
+			<li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+				<penetratingPower>4</penetratingPower>
+				<penetratingPowerCostByShield>1</penetratingPowerCostByShield>
+			</li>
+		</modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="Base62x102mmRailBullet">
+        <defName>Bullet_65x112mmRail_AP</defName>
+        <label>6.5x112mmRail (AP)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>22</damageAmountBase>
+            <armorPenetrationSharp>63</armorPenetrationSharp>
+            <armorPenetrationBlunt>310</armorPenetrationBlunt>
+        </projectile>
+        <thingClass>SRMCE.PiercingProjectileCE</thingClass>
+        <modExtensions>
+			<li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+				<penetratingPower>5</penetratingPower>
+				<penetratingPowerCostByShield>1</penetratingPowerCostByShield>
+			</li>
+		</modExtensions>
+    </ThingDef>
+
+    <!-- ==================== Recipes ========================== -->
+
+    <RecipeDef ParentName="AmmoRecipeBase">
+        <defName>MakeAmmo_62x102mmRail_AP</defName>
+        <label>make 6.2x102mmRail(AP) x500</label>
+        <description>制造6.2*102mm磁轨弹(AP) x500.</description>
+        <jobString>正在制造6.2*102mm磁轨弹(AP).</jobString>
+        <workAmount>2100</workAmount>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Plasteel</li>
+                    </thingDefs>
+                </filter>
+                <count>20</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Steel</li>
+                    </thingDefs>
+                </filter>
+                <count>15</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>ComponentIndustrial</li>
+                    </thingDefs>
+                </filter>
+                <count>2</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>Steel</li>
+                <li>Plasteel</li>
+                <li>ComponentIndustrial</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <Ammo_62x102mmRail_AP>500</Ammo_62x102mmRail_AP>
+        </products>
+    </RecipeDef>
+
+    <RecipeDef ParentName="AmmoRecipeBase">
+        <defName>MakeAmmo_62x102mmRail_API</defName>
+        <label>make 6.2x102mmRail(AP-I) x500</label>
+        <description>制造6.2*102mm磁轨弹(AP-I) x500.</description>
+        <jobString>正在制造6.2*102mm磁轨弹(AP-I).</jobString>
+        <workAmount>2100</workAmount>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Plasteel</li>
+                    </thingDefs>
+                </filter>
+                <count>20</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Steel</li>
+                    </thingDefs>
+                </filter>
+                <count>15</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>ComponentIndustrial</li>
+                    </thingDefs>
+                </filter>
+                <count>2</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Prometheum</li>
+                    </thingDefs>
+                </filter>
+                <count>3</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>Steel</li>
+                <li>Plasteel</li>
+                <li>ComponentIndustrial</li>
+                <li>Prometheum</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <Ammo_62x102mmRail_API>500</Ammo_62x102mmRail_API>
+        </products>
+    </RecipeDef>
+
+    <RecipeDef ParentName="AmmoRecipeBase">
+        <defName>MakeAmmo_62x102mmRail_APHE</defName>
+        <label>make 6.2x102mmRail(APHE) x500</label>
+        <description>制造6.2*102mm磁轨弹(APHE) x500.</description>
+        <jobString>正在制造6.2*102mm磁轨弹(APHE).</jobString>
+        <workAmount>2100</workAmount>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Plasteel</li>
+                    </thingDefs>
+                </filter>
+                <count>20</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Steel</li>
+                    </thingDefs>
+                </filter>
+                <count>15</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>ComponentIndustrial</li>
+                    </thingDefs>
+                </filter>
+                <count>2</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FSX</li>
+                    </thingDefs>
+                </filter>
+                <count>9</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>Steel</li>
+                <li>Plasteel</li>
+                <li>ComponentIndustrial</li>
+                <li>FSX</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <Ammo_62x102mmRail_APHE>500</Ammo_62x102mmRail_APHE>
+        </products>
+    </RecipeDef>
+
+</Defs>

@@ -1,0 +1,890 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 太阳帆发射台前哨建设任务 -->
+  <QuestScriptDef>
+    <defName>SR_OutpostBuild_SolarSailLaunchStation</defName>
+    <autoAccept>true</autoAccept>
+    <randomlySelectable>false</randomlySelectable>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Solar Sail Launch Station Construction</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->"Have you ever thought that if we could harvest our local star's energy, we wouldn't have to worry about power?"\n\n"No — this is not fantasy. The star of Prissade is already enclosed by a Dyson shell. We intend to undertake a similar project here."</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <questAvailableLetterTextIsDescription>true</questAvailableLetterTextIsDescription>
+    <root Class="SRMisson.QuestNodes.QuestNode_Root_General">
+      <requiredSubquestsGiven>8</requiredSubquestsGiven>
+      <nodes>
+        <li Class="QuestNode_GetMap">
+          <canBeSpace>true</canBeSpace>
+        </li>
+        <li Class="QuestNode_Set">
+          <name>siteDistRange</name>
+          <value>5~13</value>
+        </li>
+        <li Class="QuestNode_GetSiteTile">
+          <storeAs>tile</storeAs>
+          <preferCloserTiles>true</preferCloserTiles>
+          <selectLandmarkChance>0.5</selectLandmarkChance>
+          <allowedLandmarks>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Oasis</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Lake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIslands</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Pond</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">DryLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">ToxicLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Wetland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">HotSprings</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Archipelago</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">CoastalIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Peninsula</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Bay</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Valley</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cavern</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Chasm</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cliffs</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Hollow</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">TerraformingScar</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LavaLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Dunes</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">AncientHeatVent</li>
+          </allowedLandmarks>
+          <allowCaravans>true</allowCaravans>
+        </li>
+        <li Class="QuestNode_GenerateWorldObject">
+          <def>SR_SolarSailLaunchStation</def>
+          <tile>$tile</tile>
+          <storeAs>worldObject</storeAs>
+        </li>
+        <li Class="QuestNode_SpawnWorldObjects">
+          <worldObjects>$worldObject</worldObjects>
+        </li>
+        <li Class="SRMisson.QuestNodes.QuestNode_EndParent">
+          <inSignal>worldObject.PawnLendBuildCompleted</inSignal>
+          <outcome>Success</outcome>
+          <sendStandardLetter>true</sendStandardLetter>
+        </li>
+      </nodes>
+    </root>
+  </QuestScriptDef>
+
+  <!-- 军事前哨建设任务 -->
+  <QuestScriptDef>
+    <defName>SR_OutpostBuild_Military</defName>
+    <autoAccept>true</autoAccept>
+    <randomlySelectable>false</randomlySelectable>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Military Outpost Construction</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->"We need to build a military force to protect our ground facilities. Is anyone interested in becoming a contracted instructor? Payment will be in stamps."</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <questAvailableLetterTextIsDescription>true</questAvailableLetterTextIsDescription>
+    <root Class="SRMisson.QuestNodes.QuestNode_Root_General">
+      <requiredSubquestsGiven>5</requiredSubquestsGiven>
+      <nodes>
+        <li Class="QuestNode_GetMap">
+          <canBeSpace>true</canBeSpace>
+        </li>
+        <li Class="QuestNode_Set">
+          <name>siteDistRange</name>
+          <value>5~13</value>
+        </li>
+        <li Class="QuestNode_GetSiteTile">
+          <storeAs>tile</storeAs>
+          <preferCloserTiles>true</preferCloserTiles>
+          <selectLandmarkChance>0.5</selectLandmarkChance>
+          <allowedLandmarks>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Oasis</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Lake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIslands</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Pond</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">DryLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">ToxicLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Wetland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">HotSprings</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Archipelago</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">CoastalIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Peninsula</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Bay</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Valley</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cavern</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Chasm</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cliffs</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Hollow</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">TerraformingScar</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LavaLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Dunes</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">AncientHeatVent</li>
+          </allowedLandmarks>
+          <allowCaravans>true</allowCaravans>
+        </li>
+        <li Class="QuestNode_RandomNode">
+          <nodes>
+            <li Class="QuestNode_GenerateWorldObject">
+              <def>SR_MilitaryOutpostA</def>
+              <tile>$tile</tile>
+              <storeAs>worldObject</storeAs>
+              <selectionWeight>1</selectionWeight>
+            </li>
+            <li Class="QuestNode_GenerateWorldObject">
+              <def>SR_MilitaryOutpostB</def>
+              <tile>$tile</tile>
+              <storeAs>worldObject</storeAs>
+              <selectionWeight>1</selectionWeight>
+            </li>
+          </nodes>
+        </li>
+        <li Class="QuestNode_SpawnWorldObjects">
+          <worldObjects>$worldObject</worldObjects>
+        </li>
+        <li Class="QuestNode_End">
+          <inSignal>worldObject.PawnLendBuildCompleted</inSignal>
+          <outcome>Success</outcome>
+          <sendStandardLetter>true</sendStandardLetter>
+        </li>
+      </nodes>
+    </root>
+  </QuestScriptDef>
+
+  <!-- 采矿前哨建设任务 -->
+  <QuestScriptDef>
+    <defName>SR_OutpostBuild_Mining</defName>
+    <autoAccept>true</autoAccept>
+    <randomlySelectable>false</randomlySelectable>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Mining Outpost Construction</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->"We need the mineral resources in this area for construction. Help us build a mining outpost. We will provide technical assistance, and if you have skilled miners to send, that's fine — we'll share a portion of the mining yields with you."</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <questAvailableLetterTextIsDescription>true</questAvailableLetterTextIsDescription>
+    <root Class="SRMisson.QuestNodes.QuestNode_Root_General">
+      <requiredSubquestsGiven>0</requiredSubquestsGiven>
+      <nodes>
+        <li Class="QuestNode_GetMap">
+          <canBeSpace>true</canBeSpace>
+        </li>
+        <li Class="QuestNode_Set">
+          <name>siteDistRange</name>
+          <value>5~13</value>
+        </li>
+        <li Class="QuestNode_GetSiteTile">
+          <storeAs>tile</storeAs>
+          <preferCloserTiles>true</preferCloserTiles>
+          <selectLandmarkChance>0.5</selectLandmarkChance>
+          <allowedLandmarks>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Oasis</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Lake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIslands</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Pond</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">DryLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">ToxicLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Wetland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">HotSprings</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Archipelago</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">CoastalIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Peninsula</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Bay</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Valley</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cavern</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Chasm</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cliffs</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Hollow</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">TerraformingScar</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LavaLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Dunes</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">AncientHeatVent</li>
+          </allowedLandmarks>
+          <allowCaravans>true</allowCaravans>
+        </li>
+        <li Class="QuestNode_GenerateWorldObject">
+          <def>SR_MiningOutpost</def>
+          <tile>$tile</tile>
+          <storeAs>worldObject</storeAs>
+        </li>
+        <li Class="QuestNode_SpawnWorldObjects">
+          <worldObjects>$worldObject</worldObjects>
+        </li>
+        <li Class="QuestNode_End">
+          <inSignal>worldObject.PawnLendBuildCompleted</inSignal>
+          <outcome>Success</outcome>
+          <sendStandardLetter>true</sendStandardLetter>
+        </li>
+      </nodes>
+    </root>
+  </QuestScriptDef>
+
+  <!-- 中央厨房前哨建设任务 -->
+  <QuestScriptDef>
+    <defName>SR_OutpostBuild_CentralKitchen</defName>
+    <autoAccept>true</autoAccept>
+    <randomlySelectable>false</randomlySelectable>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Central Kitchen Construction</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->"Everyone is fed up with field rations; we need a standardized kitchen. If your colony has an available cook, send them to take over here — Prissade's nutritional recipes aren't easy to learn elsewhere."</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <questAvailableLetterTextIsDescription>true</questAvailableLetterTextIsDescription>
+    <root Class="SRMisson.QuestNodes.QuestNode_Root_General">
+      <requiredSubquestsGiven>0</requiredSubquestsGiven>
+      <nodes>
+        <li Class="QuestNode_GetMap">
+          <canBeSpace>true</canBeSpace>
+        </li>
+        <li Class="QuestNode_Set">
+          <name>siteDistRange</name>
+          <value>5~13</value>
+        </li>
+        <li Class="QuestNode_GetSiteTile">
+          <storeAs>tile</storeAs>
+          <preferCloserTiles>true</preferCloserTiles>
+          <selectLandmarkChance>0.5</selectLandmarkChance>
+          <allowedLandmarks>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Oasis</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Lake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIslands</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Pond</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">DryLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">ToxicLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Wetland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">HotSprings</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Archipelago</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">CoastalIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Peninsula</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Bay</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Valley</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cavern</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Chasm</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cliffs</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Hollow</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">TerraformingScar</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LavaLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Dunes</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">AncientHeatVent</li>
+          </allowedLandmarks>
+          <allowCaravans>true</allowCaravans>
+        </li>
+        <li Class="QuestNode_GenerateWorldObject">
+          <def>SR_CentralKitchenOutpost</def>
+          <tile>$tile</tile>
+          <storeAs>worldObject</storeAs>
+        </li>
+        <li Class="QuestNode_SpawnWorldObjects">
+          <worldObjects>$worldObject</worldObjects>
+        </li>
+        <li Class="QuestNode_End">
+          <inSignal>worldObject.PawnLendBuildCompleted</inSignal>
+          <outcome>Success</outcome>
+          <sendStandardLetter>true</sendStandardLetter>
+        </li>
+      </nodes>
+    </root>
+  </QuestScriptDef>
+
+  <!-- 农场前哨建设任务 -->
+  <QuestScriptDef>
+    <defName>SR_OutpostBuild_Farming</defName>
+    <autoAccept>true</autoAccept>
+    <randomlySelectable>false</randomlySelectable>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Farming Construction</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->"Our Helianto petal reserves are depleted. Can you help us construct a farm? We'll provide technical guidance; if you want to send people to tend it, the harvest will be partially shared with you."</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <questAvailableLetterTextIsDescription>true</questAvailableLetterTextIsDescription>
+    <root Class="SRMisson.QuestNodes.QuestNode_Root_General">
+      <requiredSubquestsGiven>0</requiredSubquestsGiven>
+      <nodes>
+        <li Class="QuestNode_GetMap">
+          <canBeSpace>true</canBeSpace>
+        </li>
+        <li Class="QuestNode_Set">
+          <name>siteDistRange</name>
+          <value>5~13</value>
+        </li>
+        <li Class="QuestNode_GetSiteTile">
+          <storeAs>tile</storeAs>
+          <preferCloserTiles>true</preferCloserTiles>
+          <selectLandmarkChance>0.5</selectLandmarkChance>
+          <allowedLandmarks>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Oasis</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Lake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIslands</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Pond</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">DryLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">ToxicLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Wetland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">HotSprings</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Archipelago</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">CoastalIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Peninsula</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Bay</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Valley</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cavern</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Chasm</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cliffs</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Hollow</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">TerraformingScar</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LavaLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Dunes</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">AncientHeatVent</li>
+          </allowedLandmarks>
+          <allowCaravans>true</allowCaravans>
+        </li>
+        <li Class="QuestNode_GenerateWorldObject">
+          <def>SR_FarmingOutpost</def>
+          <tile>$tile</tile>
+          <storeAs>worldObject</storeAs>
+        </li>
+        <li Class="QuestNode_SpawnWorldObjects">
+          <worldObjects>$worldObject</worldObjects>
+        </li>
+        <li Class="QuestNode_End">
+          <inSignal>worldObject.PawnLendBuildCompleted</inSignal>
+          <outcome>Success</outcome>
+          <sendStandardLetter>true</sendStandardLetter>
+        </li>
+      </nodes>
+    </root>
+  </QuestScriptDef>
+
+  <!-- 牧场前哨建设任务 -->
+  <QuestScriptDef>
+    <defName>SR_OutpostBuild_Ranch</defName>
+    <autoAccept>true</autoAccept>
+    <randomlySelectable>false</randomlySelectable>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Ranch Construction</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->"The Miho people must have meat!!! We plan to build a ranch to raise animals, but lack enough shamans. Do you have people who don't mind working with animals? Skins and other products can be given entirely to you; and of course, meat too."</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <questAvailableLetterTextIsDescription>true</questAvailableLetterTextIsDescription>
+    <root Class="SRMisson.QuestNodes.QuestNode_Root_General">
+      <requiredSubquestsGiven>0</requiredSubquestsGiven>
+      <nodes>
+        <li Class="QuestNode_GetMap">
+          <canBeSpace>true</canBeSpace>
+        </li>
+        <li Class="QuestNode_Set">
+          <name>siteDistRange</name>
+          <value>5~13</value>
+        </li>
+        <li Class="QuestNode_GetSiteTile">
+          <storeAs>tile</storeAs>
+          <preferCloserTiles>true</preferCloserTiles>
+          <selectLandmarkChance>0.5</selectLandmarkChance>
+          <allowedLandmarks>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Oasis</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Lake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIslands</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Pond</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">DryLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">ToxicLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Wetland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">HotSprings</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Archipelago</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">CoastalIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Peninsula</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Bay</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Valley</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cavern</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Chasm</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cliffs</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Hollow</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">TerraformingScar</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LavaLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Dunes</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">AncientHeatVent</li>
+          </allowedLandmarks>
+          <allowCaravans>true</allowCaravans>
+        </li>
+        <li Class="QuestNode_GenerateWorldObject">
+          <def>SR_RanchOutpost</def>
+          <tile>$tile</tile>
+          <storeAs>worldObject</storeAs>
+        </li>
+        <li Class="QuestNode_SpawnWorldObjects">
+          <worldObjects>$worldObject</worldObjects>
+        </li>
+        <li Class="QuestNode_End">
+          <inSignal>worldObject.PawnLendBuildCompleted</inSignal>
+          <outcome>Success</outcome>
+          <sendStandardLetter>true</sendStandardLetter>
+        </li>
+      </nodes>
+    </root>
+  </QuestScriptDef>
+
+  <!-- 工厂前哨建设任务 -->
+  <QuestScriptDef>
+    <defName>SR_OutpostBuild_Factory</defName>
+    <autoAccept>true</autoAccept>
+    <randomlySelectable>false</randomlySelectable>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Factory Construction</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->"The StarRing blueprints' dimensions don't match ours at all! Could you come help build the factory? We'll share some of the products with you. Just don't tell HQ."</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <questAvailableLetterTextIsDescription>true</questAvailableLetterTextIsDescription>
+    <root Class="SRMisson.QuestNodes.QuestNode_Root_General">
+      <requiredSubquestsGiven>3</requiredSubquestsGiven>
+      <nodes>
+        <li Class="QuestNode_GetMap">
+          <canBeSpace>true</canBeSpace>
+        </li>
+        <li Class="QuestNode_Set">
+          <name>siteDistRange</name>
+          <value>5~13</value>
+        </li>
+        <li Class="QuestNode_GetSiteTile">
+          <storeAs>tile</storeAs>
+          <preferCloserTiles>true</preferCloserTiles>
+          <selectLandmarkChance>0.5</selectLandmarkChance>
+          <allowedLandmarks>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Oasis</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Lake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIslands</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Pond</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">DryLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">ToxicLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Wetland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">HotSprings</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Archipelago</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">CoastalIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Peninsula</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Bay</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Valley</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cavern</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Chasm</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cliffs</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Hollow</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">TerraformingScar</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LavaLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Dunes</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">AncientHeatVent</li>
+          </allowedLandmarks>
+          <allowCaravans>true</allowCaravans>
+        </li>
+        <li Class="QuestNode_GenerateWorldObject">
+          <def>SR_FactoryOutpost</def>
+          <tile>$tile</tile>
+          <storeAs>worldObject</storeAs>
+        </li>
+        <li Class="QuestNode_SpawnWorldObjects">
+          <worldObjects>$worldObject</worldObjects>
+        </li>
+        <li Class="QuestNode_End">
+          <inSignal>worldObject.PawnLendBuildCompleted</inSignal>
+          <outcome>Success</outcome>
+          <sendStandardLetter>true</sendStandardLetter>
+        </li>
+      </nodes>
+    </root>
+  </QuestScriptDef>
+
+  <!-- 剧院前哨建设任务 -->
+  <QuestScriptDef>
+    <defName>SR_OutpostBuild_TVStation</defName>
+    <autoAccept>true</autoAccept>
+    <randomlySelectable>false</randomlySelectable>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->TV Station Construction</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->"We really miss having entertainment—there's no broadcast signal here. Any artists among you? Come help us write scripts; we'll waive TV fees once the signal is restored."</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <questAvailableLetterTextIsDescription>true</questAvailableLetterTextIsDescription>
+    <root Class="SRMisson.QuestNodes.QuestNode_Root_General">
+      <requiredSubquestsGiven>3</requiredSubquestsGiven>
+      <nodes>
+        <li Class="QuestNode_GetMap">
+          <canBeSpace>true</canBeSpace>
+        </li>
+        <li Class="QuestNode_Set">
+          <name>siteDistRange</name>
+          <value>5~13</value>
+        </li>
+        <li Class="QuestNode_GetSiteTile">
+          <storeAs>tile</storeAs>
+          <preferCloserTiles>true</preferCloserTiles>
+          <selectLandmarkChance>0.5</selectLandmarkChance>
+          <allowedLandmarks>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Oasis</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Lake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIslands</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Pond</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">DryLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">ToxicLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Wetland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">HotSprings</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Archipelago</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">CoastalIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Peninsula</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Bay</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Valley</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cavern</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Chasm</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cliffs</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Hollow</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">TerraformingScar</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LavaLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Dunes</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">AncientHeatVent</li>
+          </allowedLandmarks>
+          <allowCaravans>true</allowCaravans>
+        </li>
+        <li Class="QuestNode_GenerateWorldObject">
+          <def>SR_TVStationOutpost</def>
+          <tile>$tile</tile>
+          <storeAs>worldObject</storeAs>
+        </li>
+        <li Class="QuestNode_SpawnWorldObjects">
+          <worldObjects>$worldObject</worldObjects>
+        </li>
+        <li Class="QuestNode_End">
+          <inSignal>worldObject.PawnLendBuildCompleted</inSignal>
+          <outcome>Success</outcome>
+          <sendStandardLetter>true</sendStandardLetter>
+        </li>
+      </nodes>
+    </root>
+  </QuestScriptDef>
+
+    <!-- 医院建设任务 -->
+  <QuestScriptDef>
+    <defName>SR_OutpostBuild_Hospital</defName>
+    <autoAccept>true</autoAccept>
+    <randomlySelectable>false</randomlySelectable>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Hospital Construction</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->"We've been here long enough—it's time for a hospital. Do you have skilled doctors to send? We'll provide free medical care in return."</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <questAvailableLetterTextIsDescription>true</questAvailableLetterTextIsDescription>
+    <root Class="SRMisson.QuestNodes.QuestNode_Root_General">
+      <requiredSubquestsGiven>3</requiredSubquestsGiven>
+      <nodes>
+        <li Class="QuestNode_GetMap">
+          <canBeSpace>true</canBeSpace>
+        </li>
+        <li Class="QuestNode_Set">
+          <name>siteDistRange</name>
+          <value>5~13</value>
+        </li>
+        <li Class="QuestNode_GetSiteTile">
+          <storeAs>tile</storeAs>
+          <preferCloserTiles>true</preferCloserTiles>
+          <selectLandmarkChance>0.5</selectLandmarkChance>
+          <allowedLandmarks>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Oasis</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Lake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIslands</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Pond</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">DryLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">ToxicLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Wetland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">HotSprings</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Archipelago</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">CoastalIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Peninsula</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Bay</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Valley</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cavern</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Chasm</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cliffs</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Hollow</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">TerraformingScar</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LavaLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Dunes</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">AncientHeatVent</li>
+          </allowedLandmarks>
+          <allowCaravans>true</allowCaravans>
+        </li>
+        <li Class="QuestNode_GenerateWorldObject">
+          <def>SR_Hospital</def>
+          <tile>$tile</tile>
+          <storeAs>worldObject</storeAs>
+        </li>
+        <li Class="QuestNode_SpawnWorldObjects">
+          <worldObjects>$worldObject</worldObjects>
+        </li>
+        <li Class="QuestNode_End">
+          <inSignal>worldObject.PawnLendBuildCompleted</inSignal>
+          <outcome>Success</outcome>
+          <sendStandardLetter>true</sendStandardLetter>
+        </li>
+      </nodes>
+    </root>
+  </QuestScriptDef>
+
+  <!-- 集会前哨建设任务 -->
+  <QuestScriptDef>
+    <defName>SR_OutpostBuild_Gathering</defName>
+    <autoAccept>true</autoAccept>
+    <randomlySelectable>false</randomlySelectable>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Gathering Construction</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->"We're planning to invite all factions for a large gathering. If you have goods to sell, bring them and trade with us."</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <questAvailableLetterTextIsDescription>true</questAvailableLetterTextIsDescription>
+    <root Class="SRMisson.QuestNodes.QuestNode_Root_General">
+      <requiredSubquestsGiven>3</requiredSubquestsGiven>
+      <nodes>
+        <li Class="QuestNode_GetMap">
+          <canBeSpace>true</canBeSpace>
+        </li>
+        <li Class="QuestNode_Set">
+          <name>siteDistRange</name>
+          <value>5~13</value>
+        </li>
+        <li Class="QuestNode_GetSiteTile">
+          <storeAs>tile</storeAs>
+          <preferCloserTiles>true</preferCloserTiles>
+          <selectLandmarkChance>0.5</selectLandmarkChance>
+          <allowedLandmarks>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Oasis</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Lake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIslands</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Pond</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">DryLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">ToxicLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Wetland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">HotSprings</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Archipelago</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">CoastalIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Peninsula</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Bay</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Valley</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cavern</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Chasm</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cliffs</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Hollow</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">TerraformingScar</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LavaLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Dunes</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">AncientHeatVent</li>
+          </allowedLandmarks>
+          <allowCaravans>true</allowCaravans>
+        </li>
+        <li Class="QuestNode_GenerateWorldObject">
+          <def>SR_GatheringOutpost</def>
+          <tile>$tile</tile>
+          <storeAs>worldObject</storeAs>
+        </li>
+        <li Class="QuestNode_SpawnWorldObjects">
+          <worldObjects>$worldObject</worldObjects>
+        </li>
+        <li Class="QuestNode_End">
+          <inSignal>worldObject.PawnLendBuildCompleted</inSignal>
+          <outcome>Success</outcome>
+          <sendStandardLetter>true</sendStandardLetter>
+        </li>
+      </nodes>
+    </root>
+  </QuestScriptDef>
+
+  <!-- 外交所前哨建设任务 -->
+  <QuestScriptDef>
+    <defName>SR_OutpostBuild_Diplomacy</defName>
+    <autoAccept>true</autoAccept>
+    <randomlySelectable>false</randomlySelectable>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Diplomacy Outpost Construction</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->"We're planning to establish a UN-like organization where factions can negotiate diplomatic affairs. Would you like to join?"</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <questAvailableLetterTextIsDescription>true</questAvailableLetterTextIsDescription>
+    <root Class="SRMisson.QuestNodes.QuestNode_Root_General">
+      <requiredSubquestsGiven>5</requiredSubquestsGiven>
+      <nodes>
+        <li Class="QuestNode_GetMap">
+          <canBeSpace>true</canBeSpace>
+        </li>
+        <li Class="QuestNode_Set">
+          <name>siteDistRange</name>
+          <value>5~13</value>
+        </li>
+        <li Class="QuestNode_GetSiteTile">
+          <storeAs>tile</storeAs>
+          <preferCloserTiles>true</preferCloserTiles>
+          <selectLandmarkChance>0.5</selectLandmarkChance>
+          <allowedLandmarks>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Oasis</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Lake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIslands</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Pond</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">DryLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">ToxicLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Wetland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">HotSprings</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Archipelago</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">CoastalIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Peninsula</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Bay</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Valley</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cavern</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Chasm</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cliffs</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Hollow</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">TerraformingScar</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LavaLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Dunes</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">AncientHeatVent</li>
+          </allowedLandmarks>
+          <allowCaravans>true</allowCaravans>
+        </li>
+        <li Class="QuestNode_GenerateWorldObject">
+          <def>SR_DiplomacyOutpost</def>
+          <tile>$tile</tile>
+          <storeAs>worldObject</storeAs>
+        </li>
+        <li Class="QuestNode_SpawnWorldObjects">
+          <worldObjects>$worldObject</worldObjects>
+        </li>
+        <li Class="QuestNode_End">
+          <inSignal>worldObject.PawnLendBuildCompleted</inSignal>
+          <outcome>Success</outcome>
+          <sendStandardLetter>true</sendStandardLetter>
+        </li>
+      </nodes>
+    </root>
+  </QuestScriptDef>
+
+  <!-- 研究院前哨建设任务 -->
+  <QuestScriptDef>
+    <defName>SR_OutpostBuild_ResearchInstitute</defName>
+    <autoAccept>true</autoAccept>
+    <randomlySelectable>false</randomlySelectable>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Research Institute Construction</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->"The original blueprints don't suit this planet's environment... Do you have clever minds to help us? We'll share some technology with you."</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <questAvailableLetterTextIsDescription>true</questAvailableLetterTextIsDescription>
+    <root Class="SRMisson.QuestNodes.QuestNode_Root_General">
+      <requiredSubquestsGiven>5</requiredSubquestsGiven>
+      <nodes>
+        <li Class="QuestNode_GetMap">
+          <canBeSpace>true</canBeSpace>
+        </li>
+        <li Class="QuestNode_Set">
+          <name>siteDistRange</name>
+          <value>5~13</value>
+        </li>
+        <li Class="QuestNode_GetSiteTile">
+          <storeAs>tile</storeAs>
+          <preferCloserTiles>true</preferCloserTiles>
+          <selectLandmarkChance>0.5</selectLandmarkChance>
+          <allowedLandmarks>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Oasis</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Lake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIslands</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Pond</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">DryLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">ToxicLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Wetland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">HotSprings</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Archipelago</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">CoastalIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Peninsula</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Bay</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Valley</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cavern</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Chasm</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cliffs</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Hollow</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">TerraformingScar</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LavaLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Dunes</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">AncientHeatVent</li>
+          </allowedLandmarks>
+          <allowCaravans>true</allowCaravans>
+        </li>
+        <li Class="QuestNode_GenerateWorldObject">
+          <def>SR_ResearchInstitute</def>
+          <tile>$tile</tile>
+          <storeAs>worldObject</storeAs>
+        </li>
+        <li Class="QuestNode_SpawnWorldObjects">
+          <worldObjects>$worldObject</worldObjects>
+        </li>
+        <li Class="QuestNode_End">
+          <inSignal>worldObject.PawnLendBuildCompleted</inSignal>
+          <outcome>Success</outcome>
+          <sendStandardLetter>true</sendStandardLetter>
+        </li>
+      </nodes>
+    </root>
+  </QuestScriptDef>
+</Defs>

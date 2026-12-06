@@ -1,0 +1,115 @@
+<Defs>
+	<!-- ==================== AmmoSet ========================== -->
+
+	<CombatExtended.AmmoSetDef>
+		<defName>AmmoSet_23x75mmR_SRC</defName>
+		<label>23x75mmR</label>
+		<ammoTypes>
+			<Ammo_23x75mmR_Buck>Bullet_23x75mmR_Buck</Ammo_23x75mmR_Buck>
+			<Ammo_23x75mmR_Slug>Bullet_23x75mmR_Slug</Ammo_23x75mmR_Slug>
+			<Ammo_23x75mmR_Beanbag>Bullet_23x75mmR_Beanbag</Ammo_23x75mmR_Beanbag>
+			<Ammo_23x75mmR_ElectroSlug>Bullet_23x75mmR_ElectroSlug</Ammo_23x75mmR_ElectroSlug>
+			<Ammo_23x75mmR_BombBuck>Bullet_23x75mmR_BombBuck</Ammo_23x75mmR_BombBuck>
+		</ammoTypes>
+		<similarTo>AmmoSet_Shotgun</similarTo>
+	</CombatExtended.AmmoSetDef>
+
+	<!-- ==================== Ammo ========================== -->
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="23x75mmRBase">
+		<defName>Ammo_23x75mmR_BombBuck</defName>
+		<label>23x75mmR shell (BombBuck)</label>
+		<graphicData>
+			<texPath>Things/Ammo/Shotgun/Shot</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>0.5</MarketValue>
+			<Mass>0.1</Mass>
+		</statBases>
+		<ammoClass>Ammo23x75mmRBombBuck</ammoClass>
+	</ThingDef>
+
+	 <CombatExtended.AmmoCategoryDef>
+        <defName>Ammo23x75mmRBombBuck</defName>
+        <label>23x75mmRBombBuck</label>
+        <labelShort>BombBuck</labelShort>
+        <description>美狐特色爆裂霰弹，命中后可以点燃受害者并对装甲造成损伤。</description>
+    </CombatExtended.AmmoCategoryDef>
+
+	<!-- ================== Projectiles ================== -->
+
+	<ThingDef ParentName="Base23x75mmRBullet">
+		<defName>Bullet_23x75mmR_BombBuck</defName>
+		<label>buckshot Bomb</label>
+		<graphicData>
+			<texPath>Things/Projectile/Shotgun_Pellet</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>SR_EXP_Heat</damageDef>
+			<damageAmountBase>10</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>Bomb_Secondary</def>
+					<amount>4</amount>
+				</li>
+				<li>
+					<def>EMP</def>
+					<amount>4</amount>
+				</li>
+			</secondaryDamage>
+			<pelletCount>14</pelletCount>
+			<armorPenetrationSharp>6</armorPenetrationSharp>
+			<armorPenetrationBlunt>50</armorPenetrationBlunt>
+			<spreadMult>7.9</spreadMult>
+		</projectile>
+	</ThingDef>
+
+	<!-- ==================== Recipes ========================== -->
+
+	<RecipeDef ParentName="AmmoRecipeBase">
+		<defName>MakeAmmo_23x75mmR_BombBuck</defName>
+		<label>make 23x75mmR (BombBuck) shell x200</label>
+		<description>Craft 200 23x75mmR (BombBuck) shells.</description>
+		<jobString>Making 23x75mmR (BombBuck) shells.</jobString>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>40</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>FSX</li>
+					</thingDefs>
+				</filter>
+				<count>8</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Steel</li>
+				<li>SR_RefinedNanoDust</li>
+				<li>FSX</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_23x75mmR_BombBuck>200</Ammo_23x75mmR_BombBuck>
+		</products>
+		<workAmount>5000</workAmount>
+	</RecipeDef>
+
+</Defs>

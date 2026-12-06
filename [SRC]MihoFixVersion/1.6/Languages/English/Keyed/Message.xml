@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<LanguageData>
+
+    <!-- 娑堟伅鏄剧ず -->
+    <SR_EmergencyStop>A reactor has shut down</SR_EmergencyStop>
+
+    <SR_MustPlaceNearReactor>Must be placed next to the reactor</SR_MustPlaceNearReactor>
+    <SR_WrongRotate>Must face the reactor directly</SR_WrongRotate>
+
+    <SR_CosumArmorBroke>The armor installed on {0} is completely damaged</SR_CosumArmorBroke>
+    <SR_DamageAbsorbed>The armor installed on {0} absorbed the damage</SR_DamageAbsorbed>
+
+    <SR_AmmoRackDisabledTip>The ammunition rack of {0} malfunctioned, preventing it from being loaded.</SR_AmmoRackDisabledTip>
+    <SR_AmmoRackEnabled>The fault of the ammunition rack of {0} has been eliminated and it can now be loaded</SR_AmmoRackEnabled>
+
+
+    <SR_OrderArrived>Your order has been delivered</SR_OrderArrived>
+    <SR_NotEnoughSilver>There aren't enough silver</SR_NotEnoughSilver>
+    <SR_NotEnoughResource>There aren't enough resources</SR_NotEnoughResource>
+    <SR_GoodsRefreshed>The goods have been refreshed.</SR_GoodsRefreshed>
+
+    <SR_OrbitStrikeStart>Orbital strike begins</SR_OrbitStrikeStart>
+    <SR_OrbitStrikeEnd>The orbital strike has ended</SR_OrbitStrikeEnd>
+
+    <SR_OrbitAirDrop>The orbital airdrop has arrived</SR_OrbitAirDrop>
+    <SR_OrbitShockWaveStart>The orbital shock wave has arrived</SR_OrbitShockWaveStart>
+
+    <SR_MercenaryArriveFail>Your mercenary didn't find any pick-up personnel after arriving at the destination. Now they have returned.</SR_MercenaryArriveFail>
+
+    <SR_CodeAlreadyOwned>promo code already used</SR_CodeAlreadyOwned>
+    <SR_CodeExpired>promo code expired</SR_CodeExpired>
+    <SR_CodeActivated>promo code activated!</SR_CodeActivated>
+    <SR_CodeNotFound>unknown promo code</SR_CodeNotFound>
+    <SR_StaticPromoCodeUsed>promo code already used</SR_StaticPromoCodeUsed>
+    <SR_UnavailableStaticPromoCode>unknown promo code</SR_UnavailableStaticPromoCode>
+    <SR_PercentageDiscount>{0}% off</SR_PercentageDiscount>
+    <SR_SpendAndSave>spend {0} save {1}</SR_SpendAndSave>
+    <SR_FixedAmount>fixed discount of {0} silver</SR_FixedAmount>
+    <SR_FreeShipping>free shipping</SR_FreeShipping>
+
+
+    <SR_DeepResourceFound>Deep scan completed: located underground {0}.</SR_DeepResourceFound>
+    <SR_DeepResourceScanFailed>Deep scan failed: no suitable underground deposit could be marked near the target.</SR_DeepResourceScanFailed>
+</LanguageData>

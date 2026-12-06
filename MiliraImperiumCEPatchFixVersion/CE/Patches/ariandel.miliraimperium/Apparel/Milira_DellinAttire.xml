@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira Faction: Milira Imperium</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_DellinAttire"]/statBases</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_DellinAttire"]</xpath>
+            <value>
+              <statBases />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_DellinAttire"]/statBases</xpath>
+          <value>
+            <statBases Inherit="False">
+              <MaxHitPoints>2000</MaxHitPoints>
+              <Flammability>0</Flammability>
+              <DeteriorationRate>0</DeteriorationRate>
+              <Beauty>1</Beauty>
+              <Mass>0.6</Mass>
+              <EquipDelay>1.6</EquipDelay>
+              <Bulk>1.5</Bulk>
+              <WornBulk>1</WornBulk>
+              <WorkToMake>600000</WorkToMake>
+              <ArmorRating_Sharp>12.6</ArmorRating_Sharp>
+              <ArmorRating_Blunt>22.4</ArmorRating_Blunt>
+              <ArmorRating_Heat>1</ArmorRating_Heat>
+              <Insulation_Cold>80</Insulation_Cold>
+              <Insulation_Heat>80</Insulation_Heat>
+            </statBases>
+          </value>
+        </li>
+        <li Class="PatchOperationAddModExtension">
+          <xpath>Defs/ThingDef[defName="Milira_DellinAttire"]</xpath>
+          <value>
+            <li Class="CombatExtended.PartialArmorExt">
+              <stats />
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_DellinAttire"]/equippedStatOffsets</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_DellinAttire"]</xpath>
+            <value>
+              <equippedStatOffsets />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_DellinAttire"]/equippedStatOffsets</xpath>
+          <value>
+            <equippedStatOffsets Inherit="False">
+              <MedicalSurgerySuccessChance>0.1</MedicalSurgerySuccessChance>
+              <FoodPoisonChance>-0.5</FoodPoisonChance>
+              <WorkSpeedGlobal>0.1</WorkSpeedGlobal>
+              <GlobalLearningFactor>0.65</GlobalLearningFactor>
+            </equippedStatOffsets>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_DellinAttire"]/apparel</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_DellinAttire"]</xpath>
+            <value>
+              <apparel />
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

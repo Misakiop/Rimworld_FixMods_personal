@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  
+  <!-- 发电乘数 -->
+  <StatDef>
+    <defName>SR_PowerYield</defName>
+    <label>power yield</label>
+    <description>A multiplier on the power yield.</description>
+    <category>Building</category>
+    <toStringStyle>PercentZero</toStringStyle>
+    <defaultBaseValue>1</defaultBaseValue>
+    <hideAtValue>1</hideAtValue>
+    <valueIfMissing>1</valueIfMissing>
+    <minValue>0</minValue>
+    <!-- <showIfUndefined>false</showIfUndefined> -->
+    <displayPriorityInCategory>3500</displayPriorityInCategory>
+  </StatDef>
+
+  <!-- 燃料消耗 -->
+  <StatDef>
+    <defName>SR_FuelConsumingSpeed</defName>
+    <label>fuel consuming speed</label>
+    <description>A multiplier on the fuel consuming speed.</description>
+    <category>Building</category>
+    <toStringStyle>PercentZero</toStringStyle>
+    <defaultBaseValue>1</defaultBaseValue>
+    <hideAtValue>1</hideAtValue>
+    <valueIfMissing>1</valueIfMissing>
+    <minValue>0</minValue>
+    <!-- <showIfUndefined>false</showIfUndefined> -->
+    <displayPriorityInCategory>3600</displayPriorityInCategory>
+  </StatDef>
+  
+</Defs>

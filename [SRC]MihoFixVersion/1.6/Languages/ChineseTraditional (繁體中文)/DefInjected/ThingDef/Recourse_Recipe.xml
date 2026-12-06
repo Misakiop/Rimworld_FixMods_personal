@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: alloy slag block -->
+  <SR_AlloySlagBlock.label>合金渣塊</SR_AlloySlagBlock.label>
+  <!-- EN: An alloy slag block. -->
+  <SR_AlloySlagBlock.description>未完成的合金渣塊</SR_AlloySlagBlock.description>
+  
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: CC chip -->
+  <SR_CCchip.label>CC驗證芯片</SR_CCchip.label>
+  <!-- EN: CC chip in brain -->
+  <SR_CCchip.description>腦中的CC芯片</SR_CCchip.description>
+  
+</LanguageData>

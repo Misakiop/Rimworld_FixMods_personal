@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <HediffDef Abstract="True" Name="SR_MissleLauncherBase">
+    <hediffClass>SRM.Hediff_MissleLauncher</hediffClass>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_RemoveIfApparelDropped" />
+    </comps>
+  </HediffDef>
+  <ThingDef Abstract="True" Name="Gun_MissleBase" ParentName="BaseWeaponTurret">
+    <tradeability>None</tradeability>
+    <destroyOnDrop>true</destroyOnDrop>
+    <graphicData>
+      <texPath>Things/Item/Equipment/WeaponRanged/ChargeBlasterTurret</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>2.6</Mass>
+      <AccuracyTouch>0.60</AccuracyTouch>
+      <AccuracyShort>0.80</AccuracyShort>
+      <AccuracyMedium>0.90</AccuracyMedium>
+      <AccuracyLong>0.85</AccuracyLong>
+    </statBases>
+  </ThingDef>
+
+  <HediffDef ParentName="SR_MissleLauncherBase">
+    <defName>SR_MissleLauncher_DMG</defName>
+    <label>missle launcher</label>
+    <description>A launching device equipped with conventional missiles.</description>
+    <modExtensions>
+      <li Class="AzWeaponLib.HediffTurret.HediffDef_TurretGun">
+        <!-- 本质是BuildingProperties，炮塔的xml可以直接使用 -->
+        <turret>
+          <turretGunDef>Gun_Missle_DMG</turretGunDef>
+          <turretBurstCooldownTime>3.0</turretBurstCooldownTime>          <!-- 炮台内置后摇 -->
+          <turretBurstWarmupTime>0</turretBurstWarmupTime>          <!-- 炮台内置前摇 -->
+        </turret>
+      </li>
+    </modExtensions>
+  </HediffDef>
+  <ThingDef ParentName="Gun_MissleBase">
+    <defName>Gun_Missle_DMG</defName>
+    <label>missle launcher</label>
+    <description>A launching device equipped with conventional missiles.</description>
+    <verbs>
+      <li Class="AzWeaponLib.AmmoSystem.VerbProperties_ShootWithAmmo">
+        <verbClass>AzWeaponLib.AmmoSystem.Verb_ShootWithAmmo</verbClass>
+        <defaultProjectile>SR_Missle_DMG</defaultProjectile>
+        <range>55.9</range>
+        <soundCast>Shot_ChargeBlaster</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <ticksBetweenBurstShots>150</ticksBetweenBurstShots>
+        <bulletsPerShot>2</bulletsPerShot>
+        <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+        <burstShotCount>2</burstShotCount>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <HediffDef ParentName="SR_MissleLauncherBase">
+    <defName>SR_MissleLauncher_EA</defName>
+    <label>missle launcher(EA)</label>
+    <description>A launching device equipped with electric arc missiles.</description>
+    <modExtensions>
+      <li Class="AzWeaponLib.HediffTurret.HediffDef_TurretGun">
+        <!-- 本质是BuildingProperties，炮塔的xml可以直接使用 -->
+        <turret>
+          <turretGunDef>Gun_Missle_EA</turretGunDef>
+          <turretBurstCooldownTime>3</turretBurstCooldownTime>          <!-- 炮台内置后摇 -->
+          <turretBurstWarmupTime>0</turretBurstWarmupTime>          <!-- 炮台内置前摇 -->
+        </turret>
+      </li>
+    </modExtensions>
+  </HediffDef>
+  <ThingDef ParentName="Gun_MissleBase">
+    <defName>Gun_Missle_EA</defName>
+    <label>missle launcher(EA)</label>
+    <description>A launching device equipped with electric arc missiles.</description>
+    <verbs>
+      <li Class="AzWeaponLib.AmmoSystem.VerbProperties_ShootWithAmmo">
+        <verbClass>AzWeaponLib.AmmoSystem.Verb_ShootWithAmmo</verbClass>
+        <defaultProjectile>SR_Missle_EA</defaultProjectile>
+        <range>55.9</range>
+        <soundCast>Shot_ChargeBlaster</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+        <burstShotCount>3</burstShotCount>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <HediffDef ParentName="SR_MissleLauncherBase">
+    <defName>SR_MissleLauncher_PD</defName>
+    <label>missle launcher(PD)</label>
+    <description>A launching device equipped with pyrolytic decomposition missiles.</description>
+    <modExtensions>
+      <li Class="AzWeaponLib.HediffTurret.HediffDef_TurretGun">
+        <!-- 本质是BuildingProperties，炮塔的xml可以直接使用 -->
+        <turret>
+          <turretGunDef>Gun_Missle_PD</turretGunDef>
+          <turretBurstCooldownTime>3</turretBurstCooldownTime>          <!-- 炮台内置后摇 -->
+          <turretBurstWarmupTime>0</turretBurstWarmupTime>          <!-- 炮台内置前摇 -->
+        </turret>
+      </li>
+    </modExtensions>
+  </HediffDef>
+  <ThingDef ParentName="Gun_MissleBase">
+    <defName>Gun_Missle_PD</defName>
+    <label>missle launcher(PD)</label>
+    <description>A launching device equipped with pyrolytic decomposition missiles.</description>
+    <verbs>
+      <li Class="AzWeaponLib.AmmoSystem.VerbProperties_ShootWithAmmo">
+        <verbClass>AzWeaponLib.AmmoSystem.Verb_ShootWithAmmo</verbClass>
+        <defaultProjectile>SR_Missle_PD</defaultProjectile>
+        <range>55.9</range>
+        <soundCast>Shot_ChargeBlaster</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <ticksBetweenBurstShots>150</ticksBetweenBurstShots>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <HediffDef>
+    <defName>SR_ElegansOverload</defName>
+    <label>elegans overload</label>
+    <description>This miho has instructed the elegans to cool the equipment.</description>
+    <hediffClass>SRM.Hediff_Overload</hediffClass>
+    <maxSeverity>1.5</maxSeverity>
+    <comps>
+      <li Class="HediffCompProperties_DisappearsOnDeath"/>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-0.25</severityPerDay>
+        <showHoursToRecover>true</showHoursToRecover>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>safe</label>
+        <minSeverity>0</minSeverity>
+      </li>
+      <li>
+        <label>overloaded</label>
+        <minSeverity>0.25</minSeverity>
+        <restFallFactorOffset>2</restFallFactorOffset>
+      </li>
+      <li>
+        <label>very overloaded</label>
+        <minSeverity>0.5</minSeverity>
+        <painOffset>0.4</painOffset>
+        <naturalHealingFactor>0.5</naturalHealingFactor>
+        <restFallFactorOffset>5</restFallFactorOffset>
+        <blocksSleeping>true</blocksSleeping>
+      </li>
+      <li>
+        <label>extreme</label>
+        <minSeverity>0.75</minSeverity>
+        <painOffset>0.5</painOffset>
+        <naturalHealingFactor>0</naturalHealingFactor>
+        <blocksSleeping>true</blocksSleeping>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.5</setMax>
+          </li>
+          <li>
+            <capacity>Sight</capacity>
+            <setMax>0.5</setMax>
+          </li>
+        </capMods>
+      </li>
+      <li>
+        <label>overwhelming</label>
+        <minSeverity>1.0</minSeverity>
+        <naturalHealingFactor>0</naturalHealingFactor>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <setMax>0.1</setMax>
+          </li>
+        </capMods>
+      </li>
+    </stages>
+  </HediffDef>
+  <ThoughtDef>
+    <defName>SR_ElegansOverload_Thought</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>SR_ElegansOverload</hediff>
+    <stages>
+      <li>
+        <label>elegans overload</label>
+        <description>I feels nothing bad.</description>
+        <baseMoodEffect>0</baseMoodEffect>
+        <visible>false</visible>
+      </li>
+      <li>
+        <label>elegans overload</label>
+        <description>I feel extremely weak all over, but still bearable.</description>
+        <baseMoodEffect>-5</baseMoodEffect>
+      </li>
+      <li>
+        <label>elegans overload</label>
+        <description>I feel a bit cold and also a bit hot, something is not right.</description>
+        <baseMoodEffect>-12</baseMoodEffect>
+      </li>
+      <li>
+        <label>elegans overload</label>
+        <description>My heart began to ache faintly and my vision became blurry. Maybe I should stop?</description>
+        <baseMoodEffect>-40</baseMoodEffect>
+      </li>
+      <li>
+        <label>elegans overload</label>
+        <description>The pain makes me unable to think.</description>
+        <baseMoodEffect>-60</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <HediffDef>
+    <defName>SR_TurretTargeted</defName>
+    <label>targeted</label>
+    <description>This pawn was targeted.</description>
+    <hediffClass>SRM.Hediff_TurretTargeted</hediffClass>
+    <comps>
+      <li Class="HediffCompProperties_SeverityPerDay">
+        <severityPerDay>-1</severityPerDay>
+        <showHoursToRecover>false</showHoursToRecover>
+      </li>
+      <li Class="SRM.HediffCompProperties_AttachMoteBySeverity">
+        <moteDefs>
+          <li>SR_Mote_TargetedA</li>
+          <li>SR_Mote_TargetedB</li>
+          <li>SR_Mote_TargetedC</li>
+        </moteDefs>
+      </li>
+    </comps>
+    <stages>
+      <li>
+        <label>I</label>
+      </li>
+      <li>
+        <label>II</label>
+        <minSeverity>0.5</minSeverity>
+      </li>
+      <li>
+        <label>III</label>
+        <minSeverity>0.99</minSeverity>
+      </li>
+    </stages>
+  </HediffDef>
+  <ThingDef Abstract="True" Name="SR_MoteTargetedBase" ParentName="MoteBase">
+    <thingClass>MoteAttached</thingClass>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <mote>
+      <fadeInTime>0</fadeInTime>
+      <fadeOutTime>0</fadeOutTime>
+      <solidTime>999999</solidTime>
+      <needsMaintenance>True</needsMaintenance>
+    </mote>
+    <graphicData>
+      <!-- <texPath>Things/Mote/MoteHellfireCannon_Target</texPath> -->
+      <graphicClass>Graphic_Mote</graphicClass>
+      <shaderType>Mote</shaderType>
+      <drawSize>(2.5, 2.5)</drawSize>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="SR_MoteTargetedBase">
+    <defName>SR_Mote_TargetedA</defName>
+    <graphicData>
+      <texPath>Things/Mote/Targeted/stageA</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="SR_MoteTargetedBase">
+    <defName>SR_Mote_TargetedB</defName>
+    <graphicData>
+      <texPath>Things/Mote/Targeted/stageB</texPath>
+    </graphicData>
+  </ThingDef>
+  <ThingDef ParentName="SR_MoteTargetedBase">
+    <defName>SR_Mote_TargetedC</defName>
+    <graphicData>
+      <texPath>Things/Mote/Targeted/stageC</texPath>
+    </graphicData>
+  </ThingDef>
+</Defs>

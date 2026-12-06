@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- UNUSED -->
+  <SR_Page_Cover_Label>主页面</SR_Page_Cover_Label>
+  <SR_Page_Cover_Label_Desc>回到主界面</SR_Page_Cover_Label_Desc>
+  <SR_Page_Trade_Label>贸易</SR_Page_Trade_Label>
+  <SR_Page_Trade_Desc>前往星环公司™线上交易平台订购货物</SR_Page_Trade_Desc>
+  <SR_Page_Support_Label>支援</SR_Page_Support_Label>
+  <SR_Page_Support_Desc>校准坐标并呼叫星环公司™在轨驱逐舰对本地进行打击或支援</SR_Page_Support_Desc>
+  <SR_Page_Mercenary_Label>人事</SR_Page_Mercenary_Label>
+  <SR_Page_Mercenary_Desc>校准坐标并呼叫星环公司™在轨人员运输舰进行人事调度</SR_Page_Mercenary_Desc>
+  <SR_Logistics_Label>物流</SR_Logistics_Label>
+  <SR_Logistics_Desc>访问星环公司™物流网络查看物资或者人员运输进度</SR_Logistics_Desc>
+  <SR_PromoCode_Label>激活码</SR_PromoCode_Label>
+  <SR_PromoCode_Desc>点击并在暴露出的文本框中输入星环公司™官方提供的激活码</SR_PromoCode_Desc>
+  <SR_guideLabel>下滑以查看更多星环公司™提供的服务资源</SR_guideLabel>
+  <SR_TradeFilter>调整过滤器</SR_TradeFilter>
+  <SR_Filter_Searcher>从商品中搜索(label/defname)</SR_Filter_Searcher>
+  <SR_Filter_Sort>以方法排序</SR_Filter_Sort>
+  <SR_Filter_Level>以商品等级搜索</SR_Filter_Level>
+  <SR_Trade_ViewMode_Grid>网格视图</SR_Trade_ViewMode_Grid>
+  <SR_Trade_ViewMode_Row>列表视图</SR_Trade_ViewMode_Row>
+  <SR_TradeFilter_SortMethod_Price>按价格排序</SR_TradeFilter_SortMethod_Price>
+  <SR_TradeFilter_SortMethod_Level>按级类排序</SR_TradeFilter_SortMethod_Level>
+  <SR_TradeFilter_SortMethod_Name>按名称排序</SR_TradeFilter_SortMethod_Name>
+  <SR_TradeFilter_SortMethod_Default>按默认方法排序</SR_TradeFilter_SortMethod_Default>
+  <SR_Filter_Buyable>仅查看有库存</SR_Filter_Buyable>
+  <SR_Filter_Affordable>仅查看可支付</SR_Filter_Affordable>
+  <SR_Filter_StockRange>以库存余量区间筛选</SR_Filter_StockRange>
+  <SR_Filter_MassRange>以商品质量区间筛选</SR_Filter_MassRange>
+  <SR_Filter_OnlyFavorite>仅显示愿望单中商品</SR_Filter_OnlyFavorite>
+  <SR_Filter_Reset>重置过滤器</SR_Filter_Reset>
+  <SR_Inventory>库存余量</SR_Inventory>
+  <SR_Trade_Title>本期商店商品 - 刷新于：{0}</SR_Trade_Title>
+  <SR_UseGoldSettlement>启用黄金结算</SR_UseGoldSettlement>
+  <SR_GoldAvailable>库存中可使用的黄金</SR_GoldAvailable>
+  <SR_ConfirmGoldPayment>您确定使用{0}单位黄金在交易中抵扣{1}银？</SR_ConfirmGoldPayment>
+  <SR_SavedValue>由激活码节省的费用：</SR_SavedValue>
+  <SR_GoodsValue>货物价值：</SR_GoodsValue>
+  <SR_ArriveTime_New>预计抵达于：</SR_ArriveTime_New>
+  <SR_TotalCost_New>需支付：</SR_TotalCost_New>
+  <SR_CreateOrder>创建订单</SR_CreateOrder>
+  <SR_StampCountExpected_New>订单抵达后可获得印花：</SR_StampCountExpected_New>
+  <SR_AddToCart>添加</SR_AddToCart>
+  
+</LanguageData>

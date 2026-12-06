@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+    <SR_Faction_SRC_Researcher.label>星環科研隊</SR_Faction_SRC_Researcher.label>
+    <SR_Faction_SRC_Researcher.description>一支來自普利薩德-10b 的科研團隊剛剛抵達這個邊緣世界，他們的真實目的被掩蓋在一項神秘任務之下。\n\n鑑於對方展現出的友好態度，若我們協助他們達成某些目標，這將是換取先進技術饋贈與長期回報的穩健契機。</SR_Faction_SRC_Researcher.description>
+    <SR_Faction_SRC_Researcher.leaderTitle>星環科研隊隊長</SR_Faction_SRC_Researcher.leaderTitle>
+    <SR_Faction_SRC_Researcher.messageDefendersAttacking>從 {1} 來的 {0} 正在攻擊你的 {2}。</SR_Faction_SRC_Researcher.messageDefendersAttacking>
+    <SR_Faction_SRC_Researcher.pawnSingular>美狐族</SR_Faction_SRC_Researcher.pawnSingular>
+    <SR_Faction_SRC_Researcher.pawnsPlural>美狐族</SR_Faction_SRC_Researcher.pawnsPlural>
+  
+</LanguageData>

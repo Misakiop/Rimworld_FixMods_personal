@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Milira Imperium energy ranged — CE laser charge packs (MiliraCE chargable + UnderBarrel where dual-mode).
+  Shared prep: Ranged/Common/Ranged_Common.xml
+  Ammo: Ranged/Energy/{AmmoSets,Projectiles,Recipes}.xml
+-->
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+
+        <!-- HAVOC · 32 · original ticksBetweenBurstShots 6 -->
+        <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+          <defName>Milira_HAVOCRifle</defName>
+          <statBases>
+            <Bulk>8.5</Bulk>
+            <SightsEfficiency>1.1</SightsEfficiency>
+            <ShotSpread>0.08</ShotSpread>
+            <SwayFactor>1.2</SwayFactor>
+            <RangedWeapon_Cooldown>0.6</RangedWeapon_Cooldown>
+            <TicksBetweenBurstShots>6</TicksBetweenBurstShots>
+            <BurstShotCount>4</BurstShotCount>
+          </statBases>
+          <Properties>
+            <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <recoilAmount>0</recoilAmount>
+            <defaultProjectile>Bullet_Milira_LaserHAVOC</defaultProjectile>
+            <warmupTime>0.8</warmupTime>
+            <range>73</range>
+            <burstShotCount>4</burstShotCount>
+            <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+            <soundCast>Milira_Shot_HAVOC</soundCast>
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+            <muzzleFlashScale>8</muzzleFlashScale>
+          </Properties>
+          <AmmoUser>
+            <magazineSize>60</magazineSize>
+            <reloadTime>4.5</reloadTime>
+            <ammoSet>AmmoSet_MiliraImperium_HAVOCRifle</ammoSet>
+            <AmmoGenPerMagOverride>256</AmmoGenPerMagOverride>
+          </AmmoUser>
+          <FireModes>
+            <aiAimMode>Snapshot</aiAimMode>
+            <aiUseBurstMode>true</aiUseBurstMode>
+            <noSingleShot>true</noSingleShot>
+            <aimedBurstShotCount>2</aimedBurstShotCount>
+          </FireModes>
+        </li>
+
+        <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+          <defName>Milira_HAVOCRifle_II</defName>
+          <statBases>
+            <Bulk>8.5</Bulk>
+            <SightsEfficiency>1.1</SightsEfficiency>
+            <ShotSpread>0.08</ShotSpread>
+            <SwayFactor>1.2</SwayFactor>
+            <RangedWeapon_Cooldown>0.6</RangedWeapon_Cooldown>
+            <TicksBetweenBurstShots>6</TicksBetweenBurstShots>
+            <BurstShotCount>4</BurstShotCount>
+          </statBases>
+          <Properties>
+            <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <recoilAmount>0</recoilAmount>
+            <defaultProjectile>Bullet_Milira_LaserHAVOC_Red</defaultProjectile>
+            <warmupTime>0.8</warmupTime>
+            <range>73</range>
+            <burstShotCount>4</burstShotCount>
+            <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+            <soundCast>Milira_Shot_HAVOC</soundCast>
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+            <muzzleFlashScale>8</muzzleFlashScale>
+          </Properties>
+          <AmmoUser>
+            <magazineSize>60</magazineSize>
+            <reloadTime>4.5</reloadTime>
+            <ammoSet>AmmoSet_MiliraImperium_HAVOCRifle_Red</ammoSet>
+            <AmmoGenPerMagOverride>256</AmmoGenPerMagOverride>
+          </AmmoUser>
+          <FireModes>
+            <aiAimMode>Snapshot</aiAimMode>
+            <aiUseBurstMode>true</aiUseBurstMode>
+            <noSingleShot>true</noSingleShot>
+            <aimedBurstShotCount>2</aimedBurstShotCount>
+          </FireModes>
+        </li>
+
+        <!-- Devotion · 100 · original ticksBetweenBurstShots 4 -->
+        <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+          <defName>Milira_DevotionLMG</defName>
+          <statBases>
+            <Bulk>14</Bulk>
+            <SightsEfficiency>1.05</SightsEfficiency>
+            <ShotSpread>0.1</ShotSpread>
+            <SwayFactor>1.45</SwayFactor>
+            <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+            <TicksBetweenBurstShots>3</TicksBetweenBurstShots>
+            <BurstShotCount>25</BurstShotCount>
+          </statBases>
+          <Properties>
+            <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <recoilAmount>1.15</recoilAmount>
+            <defaultProjectile>Bullet_Milira_LaserDevotion</defaultProjectile>
+            <warmupTime>0.5</warmupTime>
+            <range>66</range>
+            <burstShotCount>25</burstShotCount>
+            <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
+            <soundCast>Milira_Shot_Devotion</soundCast>
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+            <muzzleFlashScale>9</muzzleFlashScale>
+          </Properties>
+          <AmmoUser>
+            <magazineSize>100</magazineSize>
+            <reloadTime>6</reloadTime>
+            <ammoSet>AmmoSet_MiliraImperium_DevotionLMG</ammoSet>
+            <AmmoGenPerMagOverride>800</AmmoGenPerMagOverride>
+          </AmmoUser>
+          <FireModes>
+            <aiAimMode>Snapshot</aiAimMode>
+            <aiUseBurstMode>true</aiUseBurstMode>
+            <noSingleShot>true</noSingleShot>
+            <aimedBurstShotCount>15</aimedBurstShotCount>
+          </FireModes>
+        </li>
+
+        <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+          <defName>Milira_DevotionLMG_II</defName>
+          <statBases>
+            <Bulk>14</Bulk>
+            <SightsEfficiency>1.05</SightsEfficiency>
+            <ShotSpread>0.1</ShotSpread>
+            <SwayFactor>1.45</SwayFactor>
+            <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+            <TicksBetweenBurstShots>3</TicksBetweenBurstShots>
+            <BurstShotCount>25</BurstShotCount>
+          </statBases>
+          <Properties>
+            <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <recoilAmount>1.15</recoilAmount>
+            <defaultProjectile>Bullet_Milira_LaserDevotion_Red</defaultProjectile>
+            <warmupTime>0.5</warmupTime>
+            <range>70</range>
+            <burstShotCount>25</burstShotCount>
+            <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
+            <soundCast>Milira_Shot_Devotion</soundCast>
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+            <muzzleFlashScale>9</muzzleFlashScale>
+          </Properties>
+          <AmmoUser>
+            <magazineSize>100</magazineSize>
+            <reloadTime>6</reloadTime>
+            <ammoSet>AmmoSet_MiliraImperium_DevotionLMG_Red</ammoSet>
+            <AmmoGenPerMagOverride>800</AmmoGenPerMagOverride>
+          </AmmoUser>
+          <FireModes>
+            <aiAimMode>Snapshot</aiAimMode>
+            <aiUseBurstMode>true</aiUseBurstMode>
+            <noSingleShot>true</noSingleShot>
+            <aimedBurstShotCount>15</aimedBurstShotCount>
+          </FireModes>
+        </li>
+
+        <!-- Volt SMG · 26 · original ticksBetweenBurstShots 5 -->
+        <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+          <defName>Milira_VoltSMG</defName>
+          <statBases>
+            <Bulk>4.2</Bulk>
+            <SightsEfficiency>1</SightsEfficiency>
+            <ShotSpread>0.06</ShotSpread>
+            <SwayFactor>1.1</SwayFactor>
+            <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+            <TicksBetweenBurstShots>3</TicksBetweenBurstShots>
+            <BurstShotCount>6</BurstShotCount>
+          </statBases>
+          <Properties>
+            <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <recoilAmount>0</recoilAmount>
+            <defaultProjectile>Bullet_Milira_LaserVolt</defaultProjectile>
+            <warmupTime>0.8</warmupTime>
+            <range>34.9</range>
+            <burstShotCount>6</burstShotCount>
+            <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
+            <soundCast>Milira_Shot_VoltSMG</soundCast>
+            <soundCastTail>GunTail_Medium</soundCastTail>
+            <muzzleFlashScale>8</muzzleFlashScale>
+          </Properties>
+          <AmmoUser>
+            <magazineSize>52</magazineSize>
+            <reloadTime>3.5</reloadTime>
+            <ammoSet>AmmoSet_MiliraImperium_VoltSMG</ammoSet>
+            <AmmoGenPerMagOverride>208</AmmoGenPerMagOverride>
+          </AmmoUser>
+          <FireModes>
+            <aiAimMode>Snapshot</aiAimMode>
+            <aiUseBurstMode>true</aiUseBurstMode>
+            <aimedBurstShotCount>3</aimedBurstShotCount>
+          </FireModes>
+        </li>
+
+        <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+          <defName>Milira_VoltSMG_II</defName>
+          <statBases>
+            <Bulk>4.2</Bulk>
+            <SightsEfficiency>1</SightsEfficiency>
+            <ShotSpread>0.12</ShotSpread>
+            <SwayFactor>1.1</SwayFactor>
+            <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+            <TicksBetweenBurstShots>3</TicksBetweenBurstShots>
+            <BurstShotCount>6</BurstShotCount>
+          </statBases>
+          <Properties>
+            <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <recoilAmount>0</recoilAmount>
+            <defaultProjectile>Bullet_Milira_LaserVolt_Red</defaultProjectile>
+            <warmupTime>0.8</warmupTime>
+            <range>34.9</range>
+            <burstShotCount>6</burstShotCount>
+            <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
+            <soundCast>Milira_Shot_VoltSMG</soundCast>
+            <soundCastTail>GunTail_Medium</soundCastTail>
+            <muzzleFlashScale>8</muzzleFlashScale>
+          </Properties>
+          <AmmoUser>
+            <magazineSize>52</magazineSize>
+            <reloadTime>3.5</reloadTime>
+            <ammoSet>AmmoSet_MiliraImperium_VoltSMG_Red</ammoSet>
+            <AmmoGenPerMagOverride>208</AmmoGenPerMagOverride>
+          </AmmoUser>
+          <FireModes>
+            <aiAimMode>Snapshot</aiAimMode>
+            <aiUseBurstMode>true</aiUseBurstMode>
+            <aimedBurstShotCount>3</aimedBurstShotCount>
+          </FireModes>
+        </li>
+
+        <!-- Peacekeeper · dual mode · MiliraCE chargable + CE UnderBarrel -->
+        <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+          <defName>Milira_Peacekeeper</defName>
+          <statBases>
+            <Bulk>6.5</Bulk>
+            <SightsEfficiency>1</SightsEfficiency>
+            <ShotSpread>0.02</ShotSpread>
+            <RangedWeapon_Cooldown>0.23</RangedWeapon_Cooldown>
+            <SwayFactor>1.15</SwayFactor>
+          </statBases>
+          <Properties>
+            <verbClass>MiliraCE.Verb_ShootCEChargable</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <recoilAmount>1.5</recoilAmount>
+            <defaultProjectile>Bullet_Milira_LaserPeacekeeper</defaultProjectile>
+            <warmupTime>0.2</warmupTime>
+            <range>23.9</range>
+            <burstShotCount>1</burstShotCount>
+            <soundCast>Milira_Shot_Peacekeeper</soundCast>
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+            <muzzleFlashScale>9</muzzleFlashScale>
+          </Properties>
+          <AmmoUser>
+            <magazineSize>12</magazineSize>
+            <reloadTime>1.8</reloadTime>
+            <ammoSet>AmmoSet_MiliraImperium_Peacekeeper</ammoSet>
+            <chargedAmmoSet>AmmoSet_MiliraImperium_Peacekeeper</chargedAmmoSet>
+            <AmmoGenPerMagOverride>64</AmmoGenPerMagOverride>
+          </AmmoUser>
+          <FireModes>
+            <aiAimMode>Snapshot</aiAimMode>
+          </FireModes>
+        </li>
+
+        <li Class="PatchOperationAttributeSet">
+          <xpath>Defs/ThingDef[defName="Milira_Peacekeeper"]/comps/li[@Class="CombatExtended.CompProperties_AmmoUser"]</xpath>
+          <attribute>Class</attribute>
+          <value>MiliraCE.CompProperties_AmmoUserChargable</value>
+        </li>
+
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Peacekeeper"]/comps/li[@Class="AncotLibrary.CompProperties_RangeWeaponVerbSwitch"]</xpath>
+          <value>
+            <li Class="CombatExtended.CompProperties_UnderBarrel">
+              <standardLabel>Switch to rapid mode.</standardLabel>
+              <underBarrelLabel>Switch to concentrate mode.</underBarrelLabel>
+              <standardIconTexPath>AncotLibrary/Gizmos/Switch_II</standardIconTexPath>
+              <underBarrelIconTexPath>AncotLibrary/Gizmos/Switch_I</underBarrelIconTexPath>
+              <oneAmmoHolder>true</oneAmmoHolder>
+              <verbPropsUnderBarrel>
+                <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                <isPrimary>true</isPrimary>
+                <hasStandardCommand>true</hasStandardCommand>
+                <recoilAmount>1.5</recoilAmount>
+                <defaultProjectile>Bullet_Milira_LaserPeacekeeperFocused</defaultProjectile>
+                <warmupTime>1.15</warmupTime>
+                <range>53</range>
+                <burstShotCount>1</burstShotCount>
+                <soundCast>Milira_Shot_Peacekeeper</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>9</muzzleFlashScale>
+              </verbPropsUnderBarrel>
+              <propsUnderBarrel Class="MiliraCE.CompProperties_AmmoUserChargable">
+                <magazineSize>12</magazineSize>
+                <reloadTime>1.8</reloadTime>
+                <ammoSet>AmmoSet_MiliraImperium_Peacekeeper_Focused</ammoSet>
+                <chargedAmmoSet>AmmoSet_MiliraImperium_Peacekeeper_Focused</chargedAmmoSet>
+              </propsUnderBarrel>
+              <propsFireModesUnderBarrel>
+                <aiAimMode>AimedShot</aiAimMode>
+                <aiUseBurstMode>false</aiUseBurstMode>
+                <aimedBurstShotCount>1</aimedBurstShotCount>
+              </propsFireModesUnderBarrel>
+            </li>
+          </value>
+        </li>
+
+        <!-- Atian 修 2026-12-06：原为无条件 Replace。CE 的 MakeGunCECompatible 会重写 comps，
+             把 AncotLibrary.CompProperties_WeaponCharge 摘掉，xpath 随即无命中 → Replace 失败 →
+             整个 PatchOperationSequence(count=15) 报 failed。改为命中才跑，未命中返回 true。
+             改的是 RimArcho 的锁定副本，不是工坊原件。 -->
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_Peacekeeper"]/comps/li[@Class="AncotLibrary.CompProperties_WeaponCharge"]/projectileCharged</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/ThingDef[defName="Milira_Peacekeeper"]/comps/li[@Class="AncotLibrary.CompProperties_WeaponCharge"]/projectileCharged</xpath>
+            <value><projectileCharged>Bullet_Milira_LaserPeacekeeper_Charged</projectileCharged></value>
+          </match>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_Peacekeeper"]/comps/li[@Class="AncotLibrary.CompProperties_WeaponCharge"]/projectileCharged_Switched</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/ThingDef[defName="Milira_Peacekeeper"]/comps/li[@Class="AncotLibrary.CompProperties_WeaponCharge"]/projectileCharged_Switched</xpath>
+            <value><projectileCharged_Switched>Bullet_Milira_LaserPeacekeeperFocused_Charged</projectileCharged_Switched></value>
+          </match>
+        </li>
+
+        <!-- Charge Rifle · 33 · strip Ancot extension before CE (Verb_ChargeRifle already removed in Ranged_Common) -->
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[
+            defName="Milira_ChargeRifle" or defName="Milira_ChargeRifle_II"
+          ]/modExtensions/li[@Class="MiliraImperium.ChargeRifleExtension"]</xpath>
+        </li>
+
+        <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+          <defName>Milira_ChargeRifle</defName>
+          <statBases>
+            <Bulk>7.8</Bulk>
+            <SightsEfficiency>1.2</SightsEfficiency>
+            <ShotSpread>0.04</ShotSpread>
+            <SwayFactor>1.05</SwayFactor>
+            <RangedWeapon_Cooldown>0.95</RangedWeapon_Cooldown>
+            <TicksBetweenBurstShots>2</TicksBetweenBurstShots>
+            <BurstShotCount>11</BurstShotCount>
+          </statBases>
+          <Properties>
+            <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <recoilAmount>1.38</recoilAmount>
+            <defaultProjectile>Bullet_Milira_LaserChargeRifle</defaultProjectile>
+            <warmupTime>0.7</warmupTime>
+            <range>66</range>
+            <burstShotCount>11</burstShotCount>
+            <ticksBetweenBurstShots>2</ticksBetweenBurstShots>
+            <soundCast>Milira_Shot_ChargeRifle</soundCast>
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+            <muzzleFlashScale>9</muzzleFlashScale>
+          </Properties>
+          <AmmoUser>
+            <magazineSize>33</magazineSize>
+            <reloadTime>2.25</reloadTime>
+            <ammoSet>AmmoSet_MiliraImperium_ChargeRifle</ammoSet>
+            <AmmoGenPerMagOverride>264</AmmoGenPerMagOverride>
+          </AmmoUser>
+          <FireModes>
+            <aiAimMode>AimedShot</aiAimMode>
+            <aiUseBurstMode>true</aiUseBurstMode>
+            <noSingleShot>true</noSingleShot>
+            <aimedBurstShotCount>11</aimedBurstShotCount>
+          </FireModes>
+        </li>
+
+        <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+          <defName>Milira_ChargeRifle_II</defName>
+          <statBases>
+            <Bulk>7.8</Bulk>
+            <SightsEfficiency>1.2</SightsEfficiency>
+            <ShotSpread>0.04</ShotSpread>
+            <SwayFactor>1.05</SwayFactor>
+            <RangedWeapon_Cooldown>0.95</RangedWeapon_Cooldown>
+            <TicksBetweenBurstShots>2</TicksBetweenBurstShots>
+            <BurstShotCount>11</BurstShotCount>
+          </statBases>
+          <Properties>
+            <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <recoilAmount>1.38</recoilAmount>
+            <defaultProjectile>Bullet_Milira_LaserChargeRifle_Red</defaultProjectile>
+            <warmupTime>0.7</warmupTime>
+            <range>66</range>
+            <burstShotCount>11</burstShotCount>
+            <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+            <soundCast>Milira_Shot_ChargeRifle</soundCast>
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+            <muzzleFlashScale>9</muzzleFlashScale>
+          </Properties>
+          <AmmoUser>
+            <magazineSize>33</magazineSize>
+            <reloadTime>2.25</reloadTime>
+            <ammoSet>AmmoSet_MiliraImperium_ChargeRifle_Red</ammoSet>
+            <AmmoGenPerMagOverride>264</AmmoGenPerMagOverride>
+          </AmmoUser>
+          <FireModes>
+            <aiAimMode>AimedShot</aiAimMode>
+            <aiUseBurstMode>true</aiUseBurstMode>
+            <noSingleShot>true</noSingleShot>
+            <aimedBurstShotCount>11</aimedBurstShotCount>
+          </FireModes>
+        </li>
+
+        <!-- Printer gun · 15 -->
+        <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+          <defName>Milira_PrinterGun</defName>
+          <statBases>
+            <Bulk>2.2</Bulk>
+            <SightsEfficiency>1</SightsEfficiency>
+            <ShotSpread>0.02</ShotSpread>
+            <SwayFactor>0.12</SwayFactor>
+            <RangedWeapon_Cooldown>0.23</RangedWeapon_Cooldown>
+          </statBases>
+          <Properties>
+            <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <recoilAmount>0.5</recoilAmount>
+            <defaultProjectile>Bullet_Milira_LaserPistol</defaultProjectile>
+            <warmupTime>0.5</warmupTime>
+            <range>21.9</range>
+            <burstShotCount>1</burstShotCount>
+            <soundCast>Milira_Shot_RayRifle</soundCast>
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+            <muzzleFlashScale>8</muzzleFlashScale>
+          </Properties>
+          <AmmoUser>
+            <magazineSize>15</magazineSize>
+            <reloadTime>1.5</reloadTime>
+            <ammoSet>AmmoSet_MiliraImperium_PrinterGun</ammoSet>
+            <AmmoGenPerMagOverride>120</AmmoGenPerMagOverride>
+          </AmmoUser>
+          <FireModes>
+            <aiAimMode>Snapshot</aiAimMode>
+          </FireModes>
+        </li>
+    </operations>
+  </Operation>
+</Patch>

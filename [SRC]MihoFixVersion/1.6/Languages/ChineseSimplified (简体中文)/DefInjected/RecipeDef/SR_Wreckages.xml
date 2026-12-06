@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: disassemble from mech wreckages -->
+  <SR_ExtractCompFromSlag.label>从星环机械残块中回收零件</SR_ExtractCompFromSlag.label>
+  <!-- EN: Disassemble mech wreckages to extract useful component. -->
+  <SR_ExtractCompFromSlag.description>回收机械残块中有用的零件</SR_ExtractCompFromSlag.description>
+  <!-- EN: disassembling mech wreckages. -->
+  <SR_ExtractCompFromSlag.jobString>正在回收零件。</SR_ExtractCompFromSlag.jobString>
+  
+  <!-- EN: smelt metal from mech wreckages -->
+  <SR_ExtractMetalFromSlag.label>从星环机械残块中回收金属</SR_ExtractMetalFromSlag.label>
+  <!-- EN: Use heat and strong electromagnets to extract useful metal from mech wreckages. -->
+  <SR_ExtractMetalFromSlag.description>回收机械残块中有用的金属</SR_ExtractMetalFromSlag.description>
+  <!-- EN: Smelting metal from mech wreckages. -->
+  <SR_ExtractMetalFromSlag.jobString>正在回收金属。</SR_ExtractMetalFromSlag.jobString>
+  
+</LanguageData>

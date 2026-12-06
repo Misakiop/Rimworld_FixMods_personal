@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: RangeOffset -->
+  <RangeOffset.label>機械體控制距離偏移</RangeOffset.label>
+  <!-- EN: An offset on the maximum range at which a mechanitor can control a mechanoid. -->
+  <RangeOffset.description>機械師控制機械體的最大范圍的偏移量。</RangeOffset.description>
+  
+</LanguageData>

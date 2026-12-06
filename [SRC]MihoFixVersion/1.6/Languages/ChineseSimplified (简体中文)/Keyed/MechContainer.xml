@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+    <!-- 整备架 -->
+    <!-- EN: Not mechanoid -->
+  <SR_NotAMechanoid>非机械体</SR_NotAMechanoid>
+    <!-- EN: Uncontrollable mechanoid -->
+  <SR_NotColonyMechPlayerControlled>非玩家控制的机械体</SR_NotColonyMechPlayerControlled>
+
+    <!-- EN: Release mechanoid -->
+  <SR_CommandRelease>释放机械体</SR_CommandRelease>
+    <!-- EN: Release the mechanoid from the maintenance rack. -->
+  <SR_CommandReleaseDesc>将机械体从整备架上释放。</SR_CommandReleaseDesc>
+
+    <!-- EN: Auto release -->
+  <SR_CommandToggleAutoRelease>自动释放</SR_CommandToggleAutoRelease>
+    <!-- EN: After the maintenance is completed, the mechanoid will leave the maintenance rack by itself. -->
+  <SR_CommandToggleAutoReleaseDesc>维护完成后，机械体将自行离开整备架。</SR_CommandToggleAutoReleaseDesc>
+
+    <!-- EN: Allocate this preparation frame to the specific mechanoid. -->
+  <SR_CommandMechContainerSetOwnerDesc>将此整备架分配给特定机械体所有。</SR_CommandMechContainerSetOwnerDesc>
+    
+
+    <!-- EN: Cannot carry {PAWN_labelShort} to maintenance rack -->
+  <SR_CannotCarryToMechContainer>携带{PAWN_labelShort}至机械整备架</SR_CannotCarryToMechContainer>
+    <!-- EN: No available maintenance rack -->
+  <SR_CannotCarryToMechContainerNoneAvailable>无法携带{PAWN_labelShort}至机械整备架</SR_CannotCarryToMechContainerNoneAvailable>
+    <!-- EN: Carry {PAWN_labelShort} to maintenance rack -->
+  <SR_CarryToMechContainerOrdered>携带{PAWN_labelShort}至机械整备架</SR_CarryToMechContainerOrdered>
+</LanguageData>

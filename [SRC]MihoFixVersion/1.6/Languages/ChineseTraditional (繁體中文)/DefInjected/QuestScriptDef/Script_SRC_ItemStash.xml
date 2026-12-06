@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>questDescription->Star Ring Corp informed us that due to force majeure interference, there has been a deviation in the delivery location of our goods. We can reach the target point and retrieve our belongings within a certain period of time.</li>
+  -->
+  <SR_ItemStash.questDescriptionRules.rulesStrings>
+    <li>questDescription->    星環公司通知我們，由于不可抗力的干擾，貨物的交貨地點發生了偏差。\n\n我們可以在一定的時間內到達目標點并取回我們的物品。</li>
+  </SR_ItemStash.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->Unaccepted goods</li>
+  -->
+  <SR_ItemStash.questNameRules.rulesStrings>
+    <li>questName->未能交付的貨物</li>
+  </SR_ItemStash.questNameRules.rulesStrings>
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <SR_ItemStash.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>任務超時: [resolvedQuestName]</SR_ItemStash.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+  <!-- EN: Your goods had been token by others.The quest [resolvedQuestName] has expired. -->
+  <SR_ItemStash.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>你買的貨物被人捷足先登了，任務[resolvedQuestName]已過期。</SR_ItemStash.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  
+  
+</LanguageData>

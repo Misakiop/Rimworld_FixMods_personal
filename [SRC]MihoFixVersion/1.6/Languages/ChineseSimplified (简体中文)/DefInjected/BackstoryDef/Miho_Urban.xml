@@ -1,0 +1,151 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: [PAWN_nameDef] is a highly praised children's book author. With the emergence of more and more similar works, {PAWN_pronoun} found that the popularity of its own works began to decline. This is also why later {PAWN_pronoun} chose to go to the peripheral world for inspiration. -->
+  <SR_Author.description>[PAWN_nameDef]是一位广受好评的儿童读物作家。随着越来越多的同类作品出现，{PAWN_pronoun}发现自己的作品热度开始下降了。这也是为什么后来{PAWN_pronoun}选择前往边缘世界采风找寻灵感。</SR_Author.description>
+  <!-- EN:  miho children's book author -->
+  <SR_Author.title>美狐族儿童读物作者</SR_Author.title>
+  <!-- EN: children's book author -->
+  <SR_Author.titleShort>儿童读物作者</SR_Author.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] is a senior executive of a certain company in the urban world of the miho. Logically, he should be sitting in the office, drinking tea and reading newspapers. This was the case at least until {PAWN_pronoun} laughed at the boss's ears and tail. -->
+  <SR_Babu.description>[PAWN_nameDef]是美狐族都市世界中某一公司的高层，按理说应该坐在办公室中喝茶看报。至少在{PAWN_pronoun}嘲笑老板的耳朵和尾巴以前是都是如此。</SR_Babu.description>
+  <!-- EN: miho staff -->
+  <SR_Babu.title>美狐族职员</SR_Babu.title>
+  <!-- EN: staff -->
+  <SR_Babu.titleShort>白领</SR_Babu.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] liked camping and adventuring everywhere when growing up. Such thoughts drove {PAWN_objective} to travel to countless planets and meet countless faces. However, what {PAWN_pronoun} likes best is still to walk around in the drizzling rain wearing a rain season jacket. -->
+  <SR_Backpacker.description>[PAWN_nameDef]在长大后喜欢到处露营冒险。这样的念头驱使着{PAWN_pronoun}游历了无数星球，也遇见了无数的面孔。不过，{PAWN_pronoun}最喜欢的还是穿着雨季夹克在绵绵细雨中转圈圈。</SR_Backpacker.description>
+  <!-- EN: miho survival enthusiasts -->
+  <SR_Backpacker.title>美狐族生存爱好者</SR_Backpacker.title>
+  <!-- EN: backpacker -->
+  <SR_Backpacker.titleShort>生存爱好者</SR_Backpacker.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] is a botanist on the ship, but has always been troubled by the yield of sunflowers. In order to find plants with better traits, {PAWN_pronoun} boarded the shuttle to the rimworld. -->
+  <SR_Botanist.description>[PAWN_nameDef]是舰船上的一名植物学家，却一直为向日葵的产量而苦恼。为了寻找性状更优的植株，{PAWN_pronoun}登上了前往边缘世界的穿梭机。</SR_Botanist.description>
+  <!-- EN: miho botanist -->
+  <SR_Botanist.title>美狐族植物学家</SR_Botanist.title>
+  <!-- EN: botanist -->
+  <SR_Botanist.titleShort>植物学家</SR_Botanist.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] is an urban cleaner, responsible for maintaining the tidiness of the urban environment. Although this is a job that is not valued, {PAWN_pronoun} can always find a sense of achievement in this simple job. In order to maintain the beauty of the city, {PAWN_pronoun} always strives to do its best, whether it is cleaning the streets or taking care of the plants in the city park. -->
+  <SR_Cleaner.description>[PAWN_nameDef]是一名市区清洁员，负责维持都市环境的整洁。尽管这是一项不被看重的工作，但{PAWN_pronoun}总能在这项简单的工作中找到成就感。为了保持城市的美观，{PAWN_pronoun}总是努力做到最好，不论是清扫街道，还是照顾城市公园的植物。</SR_Cleaner.description>
+  <!-- EN: miho urban cleaner -->
+  <SR_Cleaner.title>美狐族市区清洁员</SR_Cleaner.title>
+  <!-- EN: cleaner -->
+  <SR_Cleaner.titleShort>清洁员</SR_Cleaner.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] became a policeman after graduating from school. {PAWN_pronoun} is well aware of the ways to make money. In the area {PAWN_pronoun} is in charge of, {PAWN_pronoun} often accepts bribes and gives criminals a way out, which also helps {PAWN_objective} make enemies everywhere. Ultimately, {PAWN_pronoun} was knocked unconscious and thrown into the rimworld. -->
+  <SR_Cop.description>[PAWN_nameDef]从学校毕业后成为了一名警察。{PAWN_pronoun}很了解赚钱的门路，在{PAWN_pronoun}负责的片区，{PAWN_pronoun}经常接受贿赂而放犯罪分子一条生路，这也为{PAWN_pronoun}四处树敌。最终，{PAWN_pronoun}被打晕丢到了边缘世界。</SR_Cop.description>
+  <!-- EN: miho cop -->
+  <SR_Cop.title>美狐都市警察</SR_Cop.title>
+  <!-- EN: cop -->
+  <SR_Cop.titleShort>条子</SR_Cop.titleShort>
+  
+  <!-- EN: As a mechanical designer, [PAWN_nameDef] once passionately designed innovative machinery for every production project in the Fox tribe city. However, as the workload increases and customers' demands become more and more utilitarian, design is forced to sacrifice quality and aesthetics to meet the market's demand for low prices. Although the designed works can be put into production quickly, {PAWN_pronoun} has gradually lost its passion for creation. -->
+  <SR_Designer.description>作为一名机械设计师，[PAWN_nameDef]曾充满热情地为美狐族都市的每一个生产项目设计创新的机械。然而，随着工作越来越多，客户的需求变得越来越功利，设计被迫要以牺牲质量和美学为代价，以迎合市场的低价需求。虽然设计的作品能快速投入生产，但{PAWN_pronoun}渐渐失去了对创造的激情。</SR_Designer.description>
+  <!-- EN: miho mechanical designer -->
+  <SR_Designer.title>美狐族机械设计师</SR_Designer.title>
+  <!-- EN: designer -->
+  <SR_Designer.titleShort>设计师</SR_Designer.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] is a reactor operator, responsible for the daily fuel management of the cold fusion reactor and the start-up and shutdown of the reactor. According to {PAWN_objective}, this job is not only safe but also easy. -->
+  <SR_Fireman.description>[PAWN_nameDef]是一名反应堆司炉，负责日常的冷聚变反应堆的燃料管理和反应堆的启停。据{PAWN_pronoun}说，这份工作不仅安全还轻松。</SR_Fireman.description>
+  <!-- EN: miho reactor operator -->
+  <SR_Fireman.title>美狐族反应堆司炉</SR_Fireman.title>
+  <!-- EN: reactor operator -->
+  <SR_Fireman.titleShort>反应堆司炉</SR_Fireman.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] once participated in the Twenty-One-Day-War of Plyusade -10b. The company where {PAWN_pronoun} was located successfully repelled the last force of the empire, which was also the sign of the end of this war. After the war ended, {PAWN_pronoun} returned to the city where he used to live, although there were no familiar people there anymore. -->
+  <SR_Hero.description>[PAWN_nameDef]曾经参加过普利萨德-10b的二十一日战争。{PAWN_pronoun}所在的连队成功击退了帝国的最后一支部队，这也是这场战争结束的标志。战争结束后，{PAWN_pronoun}回到了以前居住的城市，尽管那里已经没有任何熟识的人了。</SR_Hero.description>
+  <!-- EN: miho war hero -->
+  <SR_Hero.title>美狐族战争英雄</SR_Hero.title>
+  <!-- EN: war hero -->
+  <SR_Hero.titleShort>战争英雄</SR_Hero.titleShort>
+  
+  <!-- EN: [PAWN_nameDef], who has been unemployed for a long time, is facing the pressure of not being able to find a new job and often falls into negative emotions due to low self-esteem and anxiety. Once, after participating in an expansion program, {PAWN_pronoun} decided to start anew in the rimworld and gave up his failed past in the city. -->
+  <SR_Jobless.description>失业已久的[PAWN_nameDef]面临着无法找到新工作的压力，时常因为自卑和焦虑而陷入消极情绪。一次在参加一个开拓计划后，{PAWN_pronoun}决定去边缘世界重新开始，放弃了在都市中失败的过去。</SR_Jobless.description>
+  <!-- EN: miho unemployed -->
+  <SR_Jobless.title>美狐族都市失业者</SR_Jobless.title>
+  <!-- EN: unemployed -->
+  <SR_Jobless.titleShort>失业者</SR_Jobless.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] is a lawyer in an urban world of miho, owning a small law firm of his own, specializing in providing legal consultation and defense services for citizens. With rigorous legal knowledge and proficient debating skills, {PAWN_pronoun} made a lot of money. One day, {PAWN_pronoun} was knocked unconscious by a competitor or a former defendant in an alley and stuffed into a transport warehouse bound for the rimworld. -->
+  <SR_Lawyer.description>[PAWN_nameDef]在一座美狐族的都市世界中是一名律师，拥有者自己的一家小小的律所，专门为市民提供法律咨询和辩护服务。凭借严谨的法律知识和娴熟的辩论技巧，{PAWN_pronoun}捞取了大把大把的钞票。直到有一天{PAWN_pronoun}在巷子里被竞争对手或是前被告人打晕，塞进了前往边缘世界的运输仓。</SR_Lawyer.description>
+  <!-- EN: miho urban lawyer -->
+  <SR_Lawyer.title>美狐族都市律师</SR_Lawyer.title>
+  <!-- EN: lawyer -->
+  <SR_Lawyer.titleShort>美狐律师</SR_Lawyer.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] has been working at a mechanoid assembly plant in an miho industrial city. Until one day, {PAWN_pronoun} dozed off and mistakenly stuck the wrench into the machine. The chain reaction led to the failure of the entire production line. {PAWN_pronoun} was thus dismissed. -->
+  <SR_MechAssembler.description>[PAWN_nameDef]一直在美狐族工业都市的一家机械体装配厂工作。直到有一天，{PAWN_pronoun}打瞌睡把扳手错误卡进了机器中，连锁反应导致了一整条生产线的故障。{PAWN_pronoun}也因此被辞退。</SR_MechAssembler.description>
+  <!-- EN: miho mech assembler -->
+  <SR_MechAssembler.title>美狐族机械装配工</SR_MechAssembler.title>
+  <!-- EN: factory technician -->
+  <SR_MechAssembler.titleShort>工厂技工</SR_MechAssembler.titleShort>
+  
+  <!-- EN: Because of good figure, [PAWN_nameDef] chose to become a fashion model when she grew up. But soon, the unwritten rules of the workplace forced {PAWN_objective} to give up this job and choose to travel around. -->
+  <SR_Model.description>因为自己身材姣好，[PAWN_nameDef]在长大后选择成为了一位时装模特。但很快，职场的潜规则迫使正直的{PAWN_pronoun}放弃了这份工作而选择四处游历。</SR_Model.description>
+  <!-- EN: miho fashion model -->
+  <SR_Model.title>美狐时装模特</SR_Model.title>
+  <!-- EN: fashion model -->
+  <SR_Model.titleShort>时装模特</SR_Model.titleShort>
+  
+  <!-- EN: Working in the news media of the urban world, [PAWN_nameDef] is responsible for screening and editing the daily news content. However, {PAWN_pronoun} gradually discovered that the editing of news content was no longer for truthfully conveying events, but for catering to the demands of advertisers and political forces. Whether it is the reports on poverty-stricken areas or the investigations into corporate scandals, they are all influenced by various pressures. Every time one has to correct the reported facts or hide some unfavorable information, it will deal a heavy blow to {PAWN_possessive} conscience, but {PAWN_pronoun} can no longer easily shake off the high salary and reputation brought by this job. -->
+  <SR_NewsEditor.description>在都市世界的新闻媒体中工作，[PAWN_nameDef]负责筛选和编辑每日的新闻内容。但是，{PAWN_pronoun}渐渐发现，新闻内容的编辑已不再是为了真实地传达事件，而是为迎合广告商和政治势力的需求。无论是针对贫困区的报道，还是关于公司丑闻的调查，都被各种压力所左右。每一次不得不修正报道的事实，或者隐瞒一些不利信息，都会让{PAWN_pronoun}的良知受到重创，但{PAWN_pronoun}已经无法轻易摆脱这份工作带来的高薪和名声。</SR_NewsEditor.description>
+  <!-- EN: miho news editor -->
+  <SR_NewsEditor.title>美狐族新闻编辑</SR_NewsEditor.title>
+  <!-- EN: news editor -->
+  <SR_NewsEditor.titleShort>新闻编辑</SR_NewsEditor.titleShort>
+  
+  <!-- EN: After rigorous training, [PAWN_nameDef] finally fulfilled his dream and became a police officer. {PAWN_pronoun} fighting against corruption every day, catching thieves and the like in the city. One day, {PAWN_possessive} pocket was stuffed with banknotes sufficient for conviction by someone unknown, and {PAWN_pronoun} was thus exiled to the peripheral world. -->
+  <SR_PoliceOfficer.description>经过严苛的训练，[PAWN_nameDef]终于实现自己的梦想成为了一名警察。{PAWN_pronoun}每天都在与腐败做斗争，抓抓都市里的小偷之类的。直到有一天，[PAWN_nameDef]的口袋被不知何人塞入了足以定罪的钞票，{PAWN_pronoun}也因此被放逐到边缘世界。</SR_PoliceOfficer.description>
+  <!-- EN: miho police officer -->
+  <SR_PoliceOfficer.title>美狐都市警察</SR_PoliceOfficer.title>
+  <!-- EN: police officer -->
+  <SR_PoliceOfficer.titleShort>警官</SR_PoliceOfficer.titleShort>
+  
+  <!-- EN: After going through numerous training tests, [PAWN_nameDef] became a senior intelligence spy. But a very simple mistake caused {PAWN_objective} to be beaten up and thrown to the rimworld. -->
+  <SR_Spy.description>在经历重重训练考核后，[PAWN_nameDef]成为了一位高级情报间谍。但是一次很简单的失误使{PAWN_pronoun}在被痛扁一顿后被丢到了边缘世界。</SR_Spy.description>
+  <!-- EN: miho spy -->
+  <SR_Spy.title>美狐族情报间谍</SR_Spy.title>
+  <!-- EN: spy -->
+  <SR_Spy.titleShort>间谍</SR_Spy.titleShort>
+  
+  <!-- EN: After graduating from the medical university, [PAWN_nameDef] chose to pursue further studies and eventually became a surgeon in a large hospital. But an accident made {PAWN_objective} change his temperament greatly and thus become aggressive. This also led to {PAWN_objective} being dismissed by the hospital. After that, [PAWN_nameDef] opened a small clinic and has maintained a zero rate of medical disturbances to this day. -->
+  <SR_Surgeon.description>从医科大学毕业后，[PAWN_nameDef]选择继续深造并最终成为了一名大医院的外科大夫。但一次意外让{PAWN_pronoun}性情大变，从而变得咄咄逼人。这也导致了{PAWN_pronoun}被医院辞退。这之后，[PAWN_nameDef]开了一家小诊所，至今保持医闹率为零。</SR_Surgeon.description>
+  <!-- EN: miho surgeon -->
+  <SR_Surgeon.title>美狐族外科医生</SR_Surgeon.title>
+  <!-- EN: surgeon -->
+  <SR_Surgeon.titleShort>外科医生</SR_Surgeon.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] once participated in the Twenty-One-Day-War of Plyusade -10b and was fortunate enough to survive, but this caused {PAWN_objective} to suffer from severe PTSD. These experiences remind {PAWN_objective} of those terrifying things from time to time and also make {PAWN_objective} reluctant to communicate with others all day long. -->
+  <SR_Survivor.description>[PAWN_nameDef]曾经参加过普利萨德-10b的二十一日战争并幸运地活下来，但这让{PAWN_pronoun}患上了严重的PTSD。这些经历让{PAWN_pronoun}时不时想起那些可怕的事，也使{PAWN_pronoun}终日不愿与他人交流。</SR_Survivor.description>
+  <!-- EN: miho war survivor -->
+  <SR_Survivor.title>美狐族战争幸存者</SR_Survivor.title>
+  <!-- EN: survivor -->
+  <SR_Survivor.titleShort>幸存者</SR_Survivor.titleShort>
+  
+  <!-- EN: The fluffy big tails of the American fox tribe often shed hair, so many foxes worry about their tails. This is also the reason why [PAWN_nameDef] works. {PAWN_pronoun} also likes to privately collect some tail hairs of old customers and make them into artworks to give to their original owners. -->
+  <SR_TailCaregiver.description>美狐族毛茸茸的大尾巴经常会掉毛，所以很多狐狸会担心自己的尾巴，这也是[PAWN_nameDef]的工作的来由。{PAWN_pronoun}也喜欢私下里收集一些老客户的尾巴毛，做成艺术品送给原主人。</SR_TailCaregiver.description>
+  <!-- EN: miho tail caregiver -->
+  <SR_TailCaregiver.title>美狐族尾巴护理员</SR_TailCaregiver.title>
+  <!-- EN: tail caregiver -->
+  <SR_TailCaregiver.titleShort>尾巴护理员</SR_TailCaregiver.titleShort>
+  
+  <!-- EN: When he grew up, [PAWN_nameDef] entered the central bank as a bank teller through his own talent. {PAWN_possessive} daily job is to wear a work uniform that just barely covers her bottom, sit cross-legged on an uncomfortable office chair, and work for twelve hours under the surveillance of three surveillance cameras through bulletproof glass. In a few years, {PAWN_pronoun} resigned. -->
+  <SR_Teller.description>长大后，[PAWN_nameDef]通过自己的天赋进入了中央银行作为一名银行柜员。{PAWN_pronoun}每天的工作就是穿着勉强遮住自己屁股的工作制服，盘着尾巴坐在一点都不舒服的办公椅上，隔着防弹玻璃，在三个监控摄像头的监视下工作十二小时。不出几年，{PAWN_pronoun}就辞职不干了。</SR_Teller.description>
+  <!-- EN: miho bank teller -->
+  <SR_Teller.title>美狐族银行柜员</SR_Teller.title>
+  <!-- EN: bank teller -->
+  <SR_Teller.titleShort>银行柜员</SR_Teller.titleShort>
+  
+  <!-- EN: After graduating from university, [PAWN_nameDef] experienced a wave of unemployment. By chance, the depressed {PAWN_pronoun} at home discovered his talent for writing. After accumulating a certain number of fans, {PAWN_pronoun} chose to sign a contract with an online platform, but was then brutally extorted and went bankrupt completely. -->
+  <SR_Writer.description>从大学毕业后，[PAWN_nameDef]经历了一波失业潮。偶然的，颓丧在家的{PAWN_pronoun}发现了自己的写作天赋。在积累了一定量的粉丝以后，{PAWN_pronoun}选择与网络平台签约，但是随后被狠狠地敲诈了一笔而彻底破产了。</SR_Writer.description>
+  <!-- EN: miho writer -->
+  <SR_Writer.title>美狐族作家</SR_Writer.title>
+  <!-- EN: writer -->
+  <SR_Writer.titleShort>作家</SR_Writer.titleShort>
+  
+</LanguageData>

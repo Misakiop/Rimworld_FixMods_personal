@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <RecipeDef ParentName="MI_AmmoRecipeSpecial">
+    <defName>MakeAmmo_Milira_DragonslayerArrow</defName>
+    <label>make dragonslayer arrow x100</label>
+    <description>Craft 100 dragonslayer arrows.</description>
+    <jobString>Making dragonslayer arrows.</jobString>
+    <workAmount>2400</workAmount>
+    <ingredients>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>Milira_SplendidSteel</li></thingDefs></filter><count>6</count></li>
+      <li><filter><thingDefs><li>Milira_SunPlateSteel</li></thingDefs></filter><count>2</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs><li>Steel</li><li>Milira_SplendidSteel</li><li>Milira_SunPlateSteel</li></thingDefs>
+    </fixedIngredientFilter>
+    <products><Ammo_Milira_DragonslayerArrow>100</Ammo_Milira_DragonslayerArrow></products>
+  </RecipeDef>
+
+</Defs>

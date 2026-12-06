@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Legacy: trade-tag patch when pntfvur also defines Ammo_MiliraLaserChargePack.
+  Local def in Energy/AmmoSets.xml already includes SunBlastFurnace / GravityLoom tags.
+  Kept as optional merge if both mods are active.
+-->
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>pntfvur.RimPatches.Milira.CE</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="Ammo_MiliraLaserChargePack"]/tradeTags</xpath>
+          <value>
+            <li>CE_AutoEnableCrafting_Milira_SunBlastFurnace</li>
+            <li>CE_AutoEnableCrafting_Milira_GravityLoom</li>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

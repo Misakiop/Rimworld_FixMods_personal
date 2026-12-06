@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <StatDef ParentName="MechanitorStatBase">
+        <defName>MechRemoteControlDistanceOffset</defName>
+        <label>mech remote control distance offset</label>
+        <description>An offset on the maximum range at which a mechanitor can control a mechanoid.</description>
+        <showIfUndefined>false</showIfUndefined>
+    </StatDef>
+    <HediffDef>
+        <defName>SR_CAP</defName>
+        <label>CAP</label>
+        <description>CAP now is working</description>
+        <hediffClass>HediffWithComps</hediffClass>
+        <scenarioCanAdd>False</scenarioCanAdd>
+        <maxSeverity>1.0</maxSeverity>
+        <isBad>false</isBad>
+        <comps>
+            <li Class="HediffCompProperties_RemoveIfApparelDropped" />
+            <li Class="HediffCompProperties_Effecter">
+                <stateEffecter>CAPPulse</stateEffecter>
+                <severityIndices>0~9</severityIndices>
+            </li>
+		</comps>
+        <stages>
+            <li>
+                <minSeverity>0</minSeverity>
+                <label>ON</label>
+                <statOffsets>
+                    <AimingDelayFactor>+0.2</AimingDelayFactor>
+                    <MoveSpeed>-0.1</MoveSpeed>
+                    <PsychicSensitivityOffset>+0.2</PsychicSensitivityOffset>
+                    <ShootingAccuracyFactor_Touch>+0.01</ShootingAccuracyFactor_Touch>
+                    <ShootingAccuracyFactor_Short>+0.01</ShootingAccuracyFactor_Short>
+                    <ShootingAccuracyFactor_Medium>+0.01</ShootingAccuracyFactor_Medium>
+                    <ShootingAccuracyFactor_Long>+0.01</ShootingAccuracyFactor_Long>
+                    <MeleeDodgeChance>-0.5</MeleeDodgeChance>
+                    <PsychicEntropyGain>-0.1</PsychicEntropyGain>
+                    <RangeOffset>75</RangeOffset>
+                </statOffsets>
+                <statFactors>
+			        <MechBandwidth>1.5</MechBandwidth>
+		        </statFactors>
+            </li>
+        </stages>
+    </HediffDef>
+</Defs>

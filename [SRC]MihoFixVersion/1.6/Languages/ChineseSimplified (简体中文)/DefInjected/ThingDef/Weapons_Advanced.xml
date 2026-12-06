@@ -1,0 +1,335 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Activated Targeted Projectile -->
+  <Bullet_A121burst.label>激化靶向弹</Bullet_A121burst.label>
+  
+  <!-- EN: Activated Targeted Projectile -->
+  <Bullet_A121shoot.label>裂解靶向弹</Bullet_A121shoot.label>
+  
+  <!-- EN: Railgun Bullet -->
+  <Bullet_A15RRKshoot.label>磁轨弹</Bullet_A15RRKshoot.label>
+  
+  <!-- EN: Railgun Bullet(FAP) -->
+  <Bullet_A15RRKshoot_FAP.label>磁轨弹（瓷金弹芯）</Bullet_A15RRKshoot_FAP.label>
+  
+  <!-- EN: Railgun Bullet(FAP) -->
+  <Bullet_A17RRKshoot_FAP.label>磁轨弹（瓷金弹芯）</Bullet_A17RRKshoot_FAP.label>
+  
+  <!-- EN: Railgun Bullet -->
+  <Bullet_A17RRshoot.label>磁轨弹</Bullet_A17RRshoot.label>
+  
+  <!-- EN: 6.2x102mm railgun cartridge -->
+  <Bullet_A32Count.label>6.2X102mm 磁轨弹</Bullet_A32Count.label>
+  
+  <!-- EN: 6.5x112mm railgun cartridge -->
+  <Bullet_A32Heavy.label>6.5x112mm 磁轨弹</Bullet_A32Heavy.label>
+  
+  <!-- EN: 7.2x58mm Kinetic Ion Round -->
+  <Bullet_A5M2shoot.label>7.2x58mm 动能离子弹</Bullet_A5M2shoot.label>
+  
+  <!-- EN: 7.2x58mm Kinetic Ion Round(Charged) -->
+  <Bullet_A5M2shootExp.label>7.2x58mm 释能离子弹</Bullet_A5M2shootExp.label>
+  
+  <!-- EN: 8.75x52mm Kinetic Ion Round -->
+  <Bullet_A5shoot.label>8.75x52mm 动能离子弹</Bullet_A5shoot.label>
+  
+  <!-- EN: Dense Fusion Round -->
+  <Bullet_A7shoot.label>高密度离子束</Bullet_A7shoot.label>
+  
+  <!-- EN: 10X55mm Chargedshot -->
+  <Bullet_D2LBS.label>12x72mm 电荷弹</Bullet_D2LBS.label>
+  
+  <!-- EN: 8X50mm Chargedshot -->
+  <Bullet_D2N_AR.label>8X50mm 电荷弹</Bullet_D2N_AR.label>
+  
+  <!-- EN: 8X50mm CA Chargedshot -->
+  <Bullet_D2N_MG.label>8X50mm CA电荷弹</Bullet_D2N_MG.label>
+  
+  <!-- EN: 8X35mm Chargedshot -->
+  <Bullet_D2N_PDW.label>8X35mm 电荷弹</Bullet_D2N_PDW.label>
+  
+  <!-- EN: 10 gauge Chargedshot -->
+  <Bullet_D2N_SG.label>12号电荷鹿弹</Bullet_D2N_SG.label>
+  
+  <!-- EN: 6x18mm Conversion Charge Round -->
+  <Bullet_PE3030shoot.label>9x19mm 扩散电荷弹</Bullet_PE3030shoot.label>
+  
+  <!-- EN: Homing Bullet -->
+  <Bullet_Quantum_Heavy.label>中型智能破片弹</Bullet_Quantum_Heavy.label>
+  
+  <!-- EN: Homing Bullet -->
+  <Bullet_Quantum_Light.label>小型智能榴弹</Bullet_Quantum_Light.label>
+  
+  <!-- EN: Homing Bullet -->
+  <Bullet_Quantum_SG.label>小型智能霰弹</Bullet_Quantum_SG.label>
+  
+  <!-- EN: Homing Bullet -->
+  <Bullet_Quantum_SG_STUN.label>小型智能人群控制弹</Bullet_Quantum_SG_STUN.label>
+  
+  <!-- EN: A121 Pulse Rifle -->
+  <SR_A121_Type.label>A121“门扉”脉冲步枪</SR_A121_Type.label>
+  <!-- EN: The multi-purpose pulse rifle designed and manufactured by the Star Ring Corporation, with the internal codename "Door." Energy is released through a super parallel capacitor bypass channel, converging it on the main acceleration rail along the gun's axial line. After multiple speed stages, the pulse energy activates the inert target material, propelling it as a projectile. The rifle's ballistic performance is entirely dependent on the level of acceleration energy. When the target material is fully transformed, the projectile will begin to disintegrate and fragment at the muzzle, functioning more like a shotgun capable of melting enemy armor. When the acceleration energy is below a certain threshold, the target material will not be transformed but will be propelled by high-pressure energy, making the rifle function more like a conventional rifle. The power of the acceleration rail can be adjusted at any time. -->
+  <SR_A121_Type.description>星环公司设计制造的多用途脉冲步枪。由超级并联电容旁路通道释放能量，汇聚于枪身轴线上的主加速轨道，经过层层变速，脉冲能量将激化惰性靶材，推动其作为射弹射出。这把枪的弹道性能完全取决于加速能量的高低，当靶材完全被转化时，射弹将会在枪口处开始瓦解崩裂，此时这把枪更倾向于一把能够熔解敌人护甲的霰弹枪。当加速能量小于某个阈值时，靶材将不会转化，但是会被高压能量推出，此时这把枪更倾向于一把实弹步枪。加速轨道功率是可以随时调节的。</SR_A121_Type.description>
+  <!-- EN: Use the stable mode to fire -->
+  <SR_A121_Type.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>使用稳定模式射击</SR_A121_Type.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>
+  <!-- EN: stable mode -->
+  <SR_A121_Type.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>稳定模式</SR_A121_Type.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>
+  <!-- EN: Use the burst mode to fire -->
+  <SR_A121_Type.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>使用爆裂模式射击</SR_A121_Type.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>
+  <!-- EN: burst mode -->
+  <SR_A121_Type.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>爆裂模式</SR_A121_Type.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>
+  <!-- EN: Stock -->
+  <SR_A121_Type.tools.Stock.label>枪托</SR_A121_Type.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_A121_Type.tools.Barrel.label>枪管</SR_A121_Type.tools.Barrel.label>
+  
+  <!-- EN: A15RRK short rifle -->
+  <SR_A15RRK.label>A15-RRK“湍流”磁钢步枪</SR_A15RRK.label>
+  <!-- EN: The Star Ring Corporation's old standard-issue assault rifle was not widely deployed due to certain issues. This short-barreled rifle uses the same caliber magnetically charged nail-shaped rounds as the A17-RR assault rifle, but the shorter barrel limits the projectile's muzzle velocity, allowing it to deliver ammunition at a more intense rate of fire.\n\nToday, you can still find this weapon in places like shooting ranges, where it is available for people to experience. -->
+  <SR_A15RRK.description>星环公司的旧型制式突击步枪，由于某些问题并没有得到过大规模列装。这把短管步枪使用与A17-RR突击步枪同等口径的磁钢钉形弹，但较短的枪管限制了弹丸初速，也使其能以更猛烈的射速倾泻弹药。\n\n如今，你仍能在类似于靶场之类的地方体验到这种武器。</SR_A15RRK.description>
+  <!-- EN: Shoot with armor-piercing magnetic track projectiles that have high penetration but low aftereffect -->
+  <SR_A15RRK.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>使用高穿透性但低后效的穿甲磁轨弹射击</SR_A15RRK.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>
+  <!-- EN: railgun bullet -->
+  <SR_A15RRK.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>穿甲磁轨弹</SR_A15RRK.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>
+  <!-- EN: Shoot with fragile ceramic projectiles that have low penetration but high aftereffect -->
+  <SR_A15RRK.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>使用低穿透性但高后效的易碎陶瓷弹射击</SR_A15RRK.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>
+  <!-- EN: ceramic bullet -->
+  <SR_A15RRK.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>易碎陶瓷弹</SR_A15RRK.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>
+  <!-- EN: Stock -->
+  <SR_A15RRK.tools.Stock.label>枪托</SR_A15RRK.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_A15RRK.tools.Barrel.label>枪管</SR_A15RRK.tools.Barrel.label>
+  <SR_A15RRK.verbs.Verb_ShootWithAmmo-0.label>“湍流”A15-RRK磁钢步枪</SR_A15RRK.verbs.Verb_ShootWithAmmo-0.label>
+  
+  <!-- EN: A17LSW light machine gun -->
+  <SR_A17LSW.label>A17-LSW“涡流”磁钢轻机枪</SR_A17LSW.label>
+  <!-- EN: A former standard-issue light machine gun of Star Ring Corporation, this is a department-customized model. Its expanded drum magazine and heavy barrel significantly enhance firepower density while maintaining precision. -->
+  <SR_A17LSW.description>星环公司的旧型制式轻机枪，这是一种部门定制型号。其加大的弹鼓和重型枪管在保证精度的同时极大幅度提升火力密度。</SR_A17LSW.description>
+  <!-- EN: Shoot with armor-piercing magnetic track projectiles that have high penetration but low aftereffect -->
+  <SR_A17LSW.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>使用高穿透性但低后效的穿甲磁轨弹射击</SR_A17LSW.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>
+  <!-- EN: railgun bullet -->
+  <SR_A17LSW.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>穿甲磁轨弹</SR_A17LSW.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>
+  <!-- EN: Shoot with fragile ceramic projectiles that have low penetration but high aftereffect -->
+  <SR_A17LSW.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>使用低穿透性但高后效的易碎陶瓷弹射击</SR_A17LSW.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>
+  <!-- EN: ceramic bullet -->
+  <SR_A17LSW.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>易碎陶瓷弹</SR_A17LSW.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>
+  <!-- EN: Stock -->
+  <SR_A17LSW.tools.Stock.label>枪托</SR_A17LSW.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_A17LSW.tools.Barrel.label>枪管</SR_A17LSW.tools.Barrel.label>
+  
+  <!-- EN: A17RR rifle -->
+  <SR_A17RR.label>A17-RR“层流”磁钢步枪</SR_A17RR.label>
+  <!-- EN: The Star Ring Corporation's old standard-issue assault rifle was once widely issued but was later replaced by the more capable A5 rifle. This rifle uses electromagnetic acceleration technology to fire magnetically charged nail-shaped rounds. The extremely high muzzle velocity offers unparalleled penetration capabilities; however, it also leads to a tendency to over-penetrate targets, resulting in reduced effectiveness in terms of causing damage after the initial impact. -->
+  <SR_A17RR.description>星环公司旧型制式突击步枪，曾经被大量列装，后来被性能更优秀的A5步枪替代。这把步枪使用电磁加速技术发射磁钢钉形弹，极高的初速提供了无与伦比的穿透能力，但也导致其极易过度击穿敌人而无法造成有效后效。</SR_A17RR.description>
+  <!-- EN: Shoot with armor-piercing magnetic track projectiles that have high penetration but low aftereffect -->
+  <SR_A17RR.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>使用高穿透性但低后效的穿甲磁轨弹射击</SR_A17RR.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>
+  <!-- EN: railgun bullet -->
+  <SR_A17RR.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>穿甲磁轨弹</SR_A17RR.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>
+  <!-- EN: Shoot with fragile ceramic projectiles that have low penetration but high aftereffect -->
+  <SR_A17RR.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>使用低穿透性但高后效的易碎陶瓷弹射击</SR_A17RR.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>
+  <!-- EN: ceramic bullet -->
+  <SR_A17RR.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>易碎陶瓷弹</SR_A17RR.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>
+  <!-- EN: Stock -->
+  <SR_A17RR.tools.Stock.label>枪托</SR_A17RR.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_A17RR.tools.Barrel.label>枪管</SR_A17RR.tools.Barrel.label>
+  <SR_A17RR.verbs.Verb_ShootWithAmmo-0.label>“层流”A17-RR磁钢步枪</SR_A17RR.verbs.Verb_ShootWithAmmo-0.label>
+  
+  <!-- EN: A32 Sniper Rifle Cruised Kit -->
+  <SR_A32_Advanced.label>A32磁轨步枪（巡弋套件）</SR_A32_Advanced.label>
+  <!-- EN: The upgraded kit applied to the old-style A32 railgun has significantly outperformed the original rifle. The double trigger group of the rifle has been replaced with a competition-grade trigger group, and the ammunition caliber has been upgraded to the more powerful 6.5x112mm ferromagnetic fusion rounds. The upgraded stock is adjustable within a certain range, making it more comfortable than the original one-piece stock. The railgun also utilizes a new generation of small cold fusion capacitor arrays as its power source. Additionally, the sight mounted on top is not included in the kit's modification contents and is subject to an additional charge. -->
+  <SR_A32_Advanced.description>套用了升级套件的老式A32磁轨步枪，在性能上碾压原枪。步枪的双扳机组被替换为竞赛级扳机组，使用弹药口径也更换为威力更大的磁钢融合弹。升级后的枪托在一定范围内可调，相较原版的一体枪托更为舒适。磁轨也采用了新一代的小型冷聚变电容阵列作为动力。另外，上面的瞄准具不在套件的改装内容之中，这是要额外收费的。</SR_A32_Advanced.description>
+  <!-- EN: Stock -->
+  <SR_A32_Advanced.tools.Stock.label>枪托</SR_A32_Advanced.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_A32_Advanced.tools.Barrel.label>枪管</SR_A32_Advanced.tools.Barrel.label>
+  <!-- EN: A32 Sniper Rifle Cruised Kit -->
+  <SR_A32_Advanced.verbs.Verb_ShootWithAmmo.label>A32通用磁轨步枪巡弋套件</SR_A32_Advanced.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: A32 Combat Rail Sniper Rifle -->
+  <SR_A32_Type.label>A32磁轨步枪</SR_A32_Type.label>
+  <!-- EN: The A32 Combat Rail Rifle is produced by the Star Ring Corporation. It features a cold fusion bipolar railgun that accelerates high-speed, accurate electromagnetic rounds, which are coated with a charge that produces a small EMP pulse upon impact, in addition to its high long-range lethality and penetration power. Designed for its user demographic, the rifle's receiver and rails come with an ample supply of Picatinny rails for attaching various accessories. The rifle is shipped with an advanced combat scope, which houses a weak AI personality that analyzes, locks onto enemies, and provides potential optimal ballistic suggestions and predictions. If the A32 in your possession lacks any accessories, please contact your local agent or retailer for an upgrade immediately. -->
+  <SR_A32_Type.description>星环公司出品的战斗磁轨步枪。由冷聚变双极磁轨加速发射高速准确的电磁弹额外附有电荷涂层，能在具有高远距离杀伤力和穿透力的同时在击中时产生少量EMP脉冲，由于该种涂层的电磁特性，这种涂层子弹能够有效地穿透护盾。基于该武器面向的用户群体，枪械的机匣和导轨附带了量大管饱的皮卡汀尼导轨。原枪出厂附带先进战斗瞄准镜，内置的弱AI人格将会分析锁定敌人，并提供潜在最优弹道建议和预测。如果您手上的这把没有任何配件，请立刻联系本地代理销售商换购。</SR_A32_Type.description>
+  <!-- EN: Stock -->
+  <SR_A32_Type.tools.Stock.label>枪托</SR_A32_Type.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_A32_Type.tools.Barrel.label>枪管</SR_A32_Type.tools.Barrel.label>
+  <!-- EN: A32 Combat Rail Sniper Rifle -->
+  <SR_A32_Type.verbs.Verb_ShootWithAmmo.label>A32通用磁轨步枪</SR_A32_Type.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: A5 Combat Rail Rifle -->
+  <SR_A5_Type.label>A5战斗磁轨步枪</SR_A5_Type.label>
+  <!-- EN: The A5 Combat Rail Rifle is a heavy railgun rifle, with the internal codename "Wild Hunt," first fitted out during the Hundred Days War. It does not use the old-school dart-shaped railgun rounds; instead, it employs 8.75x52mm rounds coated with a charge layer. When fired, a high-energy battery generates a pulse that drives the electromagnetic firingpin to accelerate and eject the round, Crushing and disintegration through soft targets. Thanks to the heavy rail, the bullet's spread is very minimal after leaving the barrel, resulting in exceptionally high accuracy, a fact that has been validated in combat. Behind the polymer integrated grip, there is a high-density power cell that provides the high-energy pulses required for the electromagnetic firingpin and drive mechanism to ensure the weapon functions properly. Under normal usage, this battery should not pose any significant danger. This rifle is very effective in the hands of a skilled shooter. -->
+  <SR_A5_Type.description>重型磁轨步枪，内部代号为“狂猎”，首次列装于二十一日战争中。其并没有使用刻板印象中的镖型或箭形磁轨弹，而是使用了带有电荷涂层的8.75X52MM口径弹药。发射时高能电池产生脉冲驱动电磁撞针将弹药加速抛射出，打击撕裂软目标。得益于重型磁轨，弹丸出膛后的扩散非常地小，使得它的精度异常高，这点已经在实战中被证实了。在聚合物一体式握把后面装有高密度动力电池，为电磁撞针和驱动结构提供所需的高能脉冲，以确保枪支能正常使用，一般使用情况下这块电池应该不会有什么太大的危险。这把枪在合格的射手手中非常的高效。</SR_A5_Type.description>
+  <!-- EN: Stock -->
+  <SR_A5_Type.tools.Stock.label>枪托</SR_A5_Type.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_A5_Type.tools.Barrel.label>枪管</SR_A5_Type.tools.Barrel.label>
+  <!-- EN: A5 Combat Rail Rifle -->
+  <SR_A5_Type.verbs.Verb_ShootWithAmmo.label>A5战斗磁轨步枪</SR_A5_Type.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: A5M2 Combat Rail Rifle -->
+  <SR_A5M2_Type.label>A5M2战斗磁轨步枪</SR_A5M2_Type.label>
+  <!-- EN: The upgraded and modified A5 combat rifle has been designed to replace the older A5 combat rifle models, incorporating more advanced acceleration rail technology. The higher energy density pulse batteries reduce the additional weight and provide exceptional cycling speeds. The fusion charge rounds it uses bring about superior destructive effects, inflicting additional thermal damage upon impact with the target. This makes the rifle not only more efficient in terms of rate of fire but also more lethal in combat situations. -->
+  <SR_A5M2_Type.description>经过升级改造的A5战斗步枪，被设计用来替换老旧的A5战斗步枪，采取了更先进的加速轨道技术。能量密度更高的脉冲电池降低了附加的重量，并提供极为优秀的循环速度。其采用的融合电荷弹更是带来了优秀的毁伤效果，在命中目标时能够额外附加热损伤。</SR_A5M2_Type.description>
+  <!-- EN: Shoot with a charge round that has high penetration but average aftereffect -->
+  <SR_A5M2_Type.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>使用高穿电荷弹射击</SR_A5M2_Type.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>
+  <!-- EN: high penetration -->
+  <SR_A5M2_Type.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>高穿电荷弹</SR_A5M2_Type.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>
+  <!-- EN: Shoot with a charge round that has relatively low penetration but excellent aftereffect -->
+  <SR_A5M2_Type.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>使用高爆电荷弹射击</SR_A5M2_Type.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>
+  <!-- EN: high explosion -->
+  <SR_A5M2_Type.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>高爆电荷弹</SR_A5M2_Type.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>
+  <!-- EN: Stock -->
+  <SR_A5M2_Type.tools.Stock.label>枪托</SR_A5M2_Type.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_A5M2_Type.tools.Barrel.label>枪管</SR_A5M2_Type.tools.Barrel.label>
+  <SR_A5M2_Type.verbs.Verb_ShootWithAmmo-0.label>A5M2战斗磁轨步枪</SR_A5M2_Type.verbs.Verb_ShootWithAmmo-0.label>
+  
+  <!-- EN: A7 Heavy Linear Particle Sniper Cannon -->
+  <SR_A7_Type.label>A7重型线粒子狙击炮</SR_A7_Type.label>
+  <!-- EN: The Star Ring Corporation's ultra-heavy sniper cannon, designed for anti-bunker purposes, with the internal codename "furnace." This weapon employs revolutionary anti-particle drive technology, using advanced magnetic confinement rings to fire an unremarkable high-density particle beam, effectively obliterating enemy fortifications. Due to the inevitable heating during continuous firing, the weapon's rate of fire has been limited to ensure complete cooling, preventing the shooter from being melted by the heated rails or soiling their clothes.\n- "I don't know why it's still on the banned list for marksmanship competitions." -->
+  <SR_A7_Type.description>星环公司出品超重型狙击炮，被设计用来反掩体，内部代号为“熔炉”。这把武器采用了革命性的反粒子驱动技术，通过先进的磁场约束环，能够发射平平无奇高密度粒子束，抹除敌人平平无奇的掩体。由于在持续射击中会不可避免的发热，为了防止射手被融化的轨道烧焦或者弄脏衣服之类的，这把武器被限制了射速以确保能够达到完全冷却。\n-“不知道为什么直到现在还在射手技能比赛的禁止使用名单中。”</SR_A7_Type.description>
+  <!-- EN: Stock -->
+  <SR_A7_Type.tools.Stock.label>枪托</SR_A7_Type.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_A7_Type.tools.Barrel.label>枪管</SR_A7_Type.tools.Barrel.label>
+  <!-- EN: A7 Heavy Linear Particle Sniper Cannon -->
+  <SR_A7_Type.verbs.Verb_ShootWithAmmo.label>A7重型线粒子狙击炮</SR_A7_Type.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: D2LB-S -->
+  <SR_D2LB_S.label>“猎户座”长导轨步枪</SR_D2LB_S.label>
+  <!-- EN: A modular space combat sniper rifle equipped with a long barrel stabilizer, this improved model uses large-caliber 12x72mm ammunition. The wide trigger guard can effectively accommodate shooters wearing various types of gloves. The special receiver design allows for rapid fire while maintaining accuracy. -->
+  <SR_D2LB_S.description>D2LB-S是配备长枪管稳定器的模块化太空作战狙击步枪，这个改进型号使用大口径的12x72mm弹药。宽大的扳机护圈能够有效容纳穿戴各种手套的射手操作。特殊的机匣能够在保证精度的情况下进行连射。</SR_D2LB_S.description>
+  <!-- EN: Stock -->
+  <SR_D2LB_S.tools.Stock.label>枪托</SR_D2LB_S.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_D2LB_S.tools.Barrel.label>枪管</SR_D2LB_S.tools.Barrel.label>
+  <!-- EN: D2LB-S -->
+  <SR_D2LB_S.verbs.Verb_ShootWithAmmo.label>D2LB-S</SR_D2LB_S.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: D2N-AR -->
+  <SR_D2N_AR.label>D2N“正电荷”突击步枪</SR_D2N_AR.label>
+  <!-- EN: Standard modular space combat rifle, firing 8x50mm caliber charge rounds. The wide trigger guard can effectively accommodate shooters wearing various types of gloves. Compared to the D2UE series, it does not have many rail mounts on the handguard, possibly due to considerations for heat dissipation. -->
+  <SR_D2N_AR.description>标准的模块化太空作战步枪，发射8x50mm口径电荷弹。宽大的扳机护圈能够有效容纳穿戴各种手套的射手操作。与D2UE系列相比，并没有很多的护木导轨，可能是出于散热考虑。</SR_D2N_AR.description>
+  <!-- EN: Conduct a round of rapid shooting in the fully automatic mode -->
+  <SR_D2N_AR.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>使用全自动模式射击目标</SR_D2N_AR.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>
+  <!-- EN: rapid shooting -->
+  <SR_D2N_AR.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>快速射击</SR_D2N_AR.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>
+  <!-- EN: Conduct a round of rapid shooting in semi-automatic mode -->
+  <SR_D2N_AR.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>仔细瞄准后快速点射目标</SR_D2N_AR.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>
+  <!-- EN: semi-automatic shooting -->
+  <SR_D2N_AR.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>精确射击</SR_D2N_AR.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>
+  <!-- EN: Stock -->
+  <SR_D2N_AR.tools.Stock.label>枪托</SR_D2N_AR.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_D2N_AR.tools.Barrel.label>枪管</SR_D2N_AR.tools.Barrel.label>
+  <SR_D2N_AR.verbs.Verb_ShootWithAmmo-0.label>D2N-AR</SR_D2N_AR.verbs.Verb_ShootWithAmmo-0.label>
+  
+  <!-- EN: D2N-MG -->
+  <SR_D2N_MG.label>D2N“正电荷”火力支援型</SR_D2N_MG.label>
+  <!-- EN: The modular space combat light machine gun equipped with a heavy brake uses the CA version of the 8x50mm caliber ammunition, which stands for Cryogenic Additive. In emergency situations, it can also use standard rounds, but this will significantly reduce the barrel's durability and may lead to issues such as jams. The enlarged and widened trigger guard effectively accommodates shooters wearing various types of gloves. Worth mentioning is that it has been modified with a machine gun version of the receiver, which means it can only be fed from the left side and cooled from the right side. This feature has been criticized by many left-handed soldiers. -->
+  <SR_D2N_MG.description>拥有重型制退器的模块化太空作战轻机枪，这个改进型号使用8X50MM口径的CA版本弹药，即冷媒附加版本。在紧急情况下也可使用普通弹，但这会大大降低枪管耐久，继而引发卡壳等一系列问题。加大加宽的扳机护圈能够有效容纳穿戴各种手套的射手操作。值得一提的是，它改装了机匣，替换为机枪版本，这使得它只能通过左侧供弹，右侧散热，这一点被众多左利手士兵所诟病。</SR_D2N_MG.description>
+  <!-- EN: Aim at a target and hold the trigger until the target falls or runs out of ammunition -->
+  <SR_D2N_MG.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>扣住扳机不放对着一个目标压制射击</SR_D2N_MG.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>
+  <!-- EN: suppression shooting -->
+  <SR_D2N_MG.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>压制射击</SR_D2N_MG.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>
+  <!-- EN: Without careful aiming, shoot a controlled burst -->
+  <SR_D2N_MG.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>快速对目标进行一轮射击</SR_D2N_MG.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>
+  <!-- EN: controlled burst -->
+  <SR_D2N_MG.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>快速射击</SR_D2N_MG.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>
+  <!-- EN: Stock -->
+  <SR_D2N_MG.tools.Stock.label>枪托</SR_D2N_MG.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_D2N_MG.tools.Barrel.label>枪管</SR_D2N_MG.tools.Barrel.label>
+  <SR_D2N_MG.verbs.Verb_ShootWithAmmo.label>D2N-MG</SR_D2N_MG.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: D2N-SG -->
+  <SR_D2N_SG.label>D2N“正电荷”霰射型</SR_D2N_SG.label>
+  <!-- EN: Space combat shotgun. It is the only weapon in the entire D2N series that is compatible with both kinetic energy rounds and charge rounds. It only requires the installation of a specific vacuum environment modification kit. This gun is equipped with three fast and slow modes. In the fully automatic mode, it can quickly fire No. 12 shotgun shells and tear the enemy apart at close range. In Star Ring Corporation, soldiers equipped with the D2N-SG are in the minority, and they usually choose to fire kinetic energy rounds to save usage costs, although this is an advanced weapon. Of course, there are also those who choose to use charge bullets. After all, charge bullets are lighter and the drum can carry more ammunition.\n\nDue to the installation of the full-choke muzzle, it boasts a level of accuracy and range far superior to other shotgun weapons. -->
+  <SR_D2N_SG.description>太空作战霰弹枪。它是D2N全系列唯一一款兼容动能弹和电荷弹的武器，只需要加装特定的真空环境改装套件即可。这把枪拥有三档快慢机，在全自动模式下能够快速发射十二号霰弹，在近距离上把敌人撕碎。在星环公司中，装备D2N-SG的士兵属于少数，而且他们一般会为了节省使用成本选择发射动能弹，尽管这是一把先进的武器。当然，也有选择使用电荷弹的，毕竟电荷弹更轻，而且弹鼓能装载更多的弹药。\n\n由于安装了全喉缩枪口，其拥有着远超其他霰弹武器的精度和射程。</SR_D2N_SG.description>
+  <!-- EN: Stock -->
+  <SR_D2N_SG.tools.Stock.label>枪托</SR_D2N_SG.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_D2N_SG.tools.Barrel.label>枪管</SR_D2N_SG.tools.Barrel.label>
+  <!-- EN: D2N-SG -->
+  <SR_D2N_SG.verbs.Verb_ShootWithAmmo.label>D2N-SG</SR_D2N_SG.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: D2N-SMG -->
+  <SR_D2N_SMG.label>D2N“正电荷”防卫型</SR_D2N_SMG.label>
+  <!-- EN: The compact and handy modular space combat submachine gun fires 8x35mm caliber charge rounds. The wide trigger guard effectively accommodates shooters wearing various types of gloves. This weapon features a peculiar but effective muzzle device that prevents plasma burns to the shooter or damage to the shooter's life support equipment when charge rounds are discharged. In space boarding actions involving the Star Ring Corporation or in defensive landing combat, the visibility of this weapon is very high. Particularly in narrow indoor spaces, this weapon can quickly eliminate enemies. -->
+  <SR_D2N_SMG.description>短而趁手的模块化太空作战冲锋枪，发射8x35mm口径电荷弹。宽大的扳机护圈能够有效容纳穿戴各种手套的射手操作。这把枪有一个奇怪但有效的膛口装置，能够防止电荷弹激发时的等离子体灼伤射手或者损坏射手的维生装备。在涉及星环公司的太空跳帮战或者防御登陆战中，这把武器的出镜率非常高。特别是在狭窄的室内，这把武器能够迅速融化敌人。</SR_D2N_SMG.description>
+  <!-- EN: Stock -->
+  <SR_D2N_SMG.tools.Stock.label>枪托</SR_D2N_SMG.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_D2N_SMG.tools.Barrel.label>枪管</SR_D2N_SMG.tools.Barrel.label>
+  <!-- EN: D2N-SMG -->
+  <SR_D2N_SMG.verbs.Verb_ShootWithAmmo.label>D2N-PDW</SR_D2N_SMG.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: "HeavenlyFire"launcher -->
+  <SR_HFLauncher.label>“天火”发射器</SR_HFLauncher.label>
+  <!-- EN: The experimental ion sidearm developed by the Star Ring Corporation at the end of the last century ultimately did not see deployment due to various reasons. This weapon is capable of discharging a large amount of superheated plasma to scorch enemies in a single shot. The loaded cold fusion core generates plasma through high-energy particle collisions, which is then confined and accelerated by magnetic fields to form a beam of plasma with extremely high temperature and energy. When in use, the shooter only needs to roughly aim at the target and pull the trigger to create a sea of fire. Typically, each cold fusion core can only support the full energy of one shot. -->
+  <SR_HFLauncher.description>上个世纪末星环公司的实验性离子手炮，最终由于种种原因没能得到装备。这把武器能够一次性发射大量超温等离子体灼烧敌人。装载的冷聚变核心利用高能粒子碰撞产生等离子体，再通过磁场约束和加速，形成一束具有极高温度和能量的等离子射流。使用时，射手只需粗略瞄准目标，扣下扳机，就能产生一大片火海。一般来说，每个冷聚变核心最多只能支持一次射击的全部能量。</SR_HFLauncher.description>
+  <!-- EN: charges -->
+  <SR_HFLauncher.comps.CompEquippableAbilityReloadable.chargeNoun>充能</SR_HFLauncher.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <SR_HFLauncher.comps.CompEquippableAbilityReloadable.cooldownGerund>冷却中</SR_HFLauncher.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: Barrel -->
+  <SR_HFLauncher.tools.Barrel.label>枪管</SR_HFLauncher.tools.Barrel.label>
+  
+  <!-- EN: OverHeated Plasma -->
+  <SR_OverHeatedPlasma.label>过热等离子体</SR_OverHeatedPlasma.label>
+  
+  <!-- EN: P-E3030 -->
+  <SR_PE3030_Pistol.label>P-E3030“格斗剑”</SR_PE3030_Pistol.label>
+  <!-- EN: This is an intelligent charge pistol as a feasible solution. I'm not sure when you would need it. It fires what seems to be light charge rounds that, upon hitting an enemy, can spread into plasma to ablate them. This pistol is ingeniously equipped with a weak artificial intelligence, ensuring that every shot you take hits the right person. -->
+  <SR_PE3030_Pistol.description>智能电荷手枪，我不知道什么情况下你会需要它。它发射看起来和听起来应该是电荷弹的轻型弹药，在击中敌人后能扩散成等离子体烧蚀敌人。这把手枪天才地内置了弱人工智能，确保你的每一发都能正确的击中正确的人。</SR_PE3030_Pistol.description>
+  <!-- EN: Barrel -->
+  <SR_PE3030_Pistol.tools.Barrel.label>枪管</SR_PE3030_Pistol.tools.Barrel.label>
+  <!-- EN: P-E3030 -->
+  <SR_PE3030_Pistol.verbs.Verb_ShootWithAmmo.label>P-E3030</SR_PE3030_Pistol.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: Key-22 -->
+  <SR_Quantum_Heavy.label>钥22-R</SR_Quantum_Heavy.label>
+  <!-- EN: The weapon, evolved from the Quantum-20 series, appears more like a rifle. The ammunition it uses is capable of autonomously tracking enemies marked by an indicator without the need for continuous illumination by the indicator. Upon approaching the target or upon impact, the bullet releases its payload, causing an implosion that is highly effective at neutralizing enemies.\n\nHowever, this approach comes with trade-offs: the increased mass of the ammunition reduces its flight distance and speed, and significantly increases the probability of losing the lock during tracking. Smart weapons with indicators are generally very expensive, not to mention the cost of the ammunition they use. -->
+  <SR_Quantum_Heavy.description>由权20系列武器改进而来，看起来更像一把步枪。其使用的中口径智能弹药能够自主追踪被指示器标记的敌人，而不需要指示器持续照射。弹头在接近目标后，会提前引爆，产生大量高速预制破片。但这样做的代价是弹药质量增加，降低了弹药飞行距离和速度并大大增加了追踪过程中脱锁的概率。这种带指示器的智能武器一般来说非常昂贵，更别提其使用的弹药了。</SR_Quantum_Heavy.description>
+  <!-- EN: Stock -->
+  <SR_Quantum_Heavy.tools.Stock.label>枪托</SR_Quantum_Heavy.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_Quantum_Heavy.tools.Barrel.label>枪管</SR_Quantum_Heavy.tools.Barrel.label>
+  <!-- EN: Key-22 -->
+  <SR_Quantum_Heavy.verbs.Verb_ShootWithAmmo.label>钥22-R</SR_Quantum_Heavy.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: Quantum-20 -->
+  <SR_Quantum_Light.label>权20-S</SR_Quantum_Light.label>
+  <!-- EN: The Star Ring Corporation has designed an intelligent weapon for its security department, which is loaded with smart programming explosive ammunition capable of independently tracking targets with each round. This type of intelligent weapon effectively compensates for the visual impairments of the Meihu race, showing promising prospects in many areas. When folded, the weapon is only the length of an adult Meihu's forearm, allowing it to be equipped alongside a shield (if available).\n\nDue to the explosive nature of the ammunition, it is not recommended for use in indoor environments. -->
+  <SR_Quantum_Light.description>星环公司为安保部门设计的智能武器，其装载的智能编程爆炸弹药每发都能够独立追踪目标。这种智能武器很好地弥补了美狐族视力上的缺陷，在很多方面有着良好的前景。这把武器折叠后只有成年美狐族小臂长度，可以与盾牌一起装备（如有）。\n\n由于弹药的爆炸性，不建议在室内使用。</SR_Quantum_Light.description>
+  <!-- EN: Stock -->
+  <SR_Quantum_Light.tools.Stock.label>枪托</SR_Quantum_Light.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_Quantum_Light.tools.Barrel.label>枪管</SR_Quantum_Light.tools.Barrel.label>
+  <!-- EN: Quantum-20 -->
+  <SR_Quantum_Light.verbs.Verb_ShootWithAmmo.label>权20-S</SR_Quantum_Light.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: Mesh-18 -->
+  <SR_Quantum_SG.label>目18-K</SR_Quantum_SG.label>
+  <!-- EN: The multi-barrel intelligent shotgun developed in the early stage of the intelligent weapon project, allowed for the selection of either intelligent small-caliber crowd control rounds or intelligent small-caliber proximity-fused grenades. With a single shot, it could strike multiple enemies. However, due to the size of the warhead and the limitations of the indicator, compared to later intelligent weapons, this weapon had a shorter range of lock-on and a longer lock-on duration. \n\nThis weapon, with its extremely violent appearance and performance, was highly favored by wealthy miho from the PMC. -->
+  <SR_Quantum_SG.description>在智能武器项目早期研发的多枪管智能霰弹枪，可选发射智能小口径人群控制弹或者自追踪弹。其一次射击可以打击多个敌人，但是由于战斗部尺寸和指示器限制，相比后来的智能武器，这个锁定的距离比较近且锁定的时间更长。\n\n这种外观和性能都非常暴力的武器深受富有的美狐PMC们的青睐。</SR_Quantum_SG.description>
+  <!-- EN: Launch small-caliber intelligent proximity fragmentation grenades -->
+  <SR_Quantum_SG.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>发射自追踪弹</SR_Quantum_SG.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>
+  <!-- EN: suppression shooting -->
+  <SR_Quantum_SG.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>自追踪弹</SR_Quantum_SG.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>
+  <!-- EN: Launch small-caliber intelligent crowd control grenades -->
+  <SR_Quantum_SG.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>发射小口径智能人群控制榴弹</SR_Quantum_SG.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>
+  <!-- EN: controlled burst -->
+  <SR_Quantum_SG.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>人群控制弹</SR_Quantum_SG.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>
+  <!-- EN: Barrel -->
+  <SR_Quantum_SG.tools.Barrel.label>枪管</SR_Quantum_SG.tools.Barrel.label>
+  <SR_Quantum_SG.verbs.Verb_ShootWithAmmo-0.label>目18-K</SR_Quantum_SG.verbs.Verb_ShootWithAmmo-0.label>
+  
+  <!-- EN: Split plasma -->
+  <SR_SplitPlasma.label>等离子射流</SR_SplitPlasma.label>
+  
+</LanguageData>

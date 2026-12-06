@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+
+  MakeGunCECompatible only strips vanilla Verb_Shoot / LaunchProjectile — NOT Ancot verbs.
+
+  Runs after Ranged/*/Weapons.xml. Conditional remove — no error if already stripped.
+
+-->
+
+<Patch>
+
+  <Operation Class="PatchOperationSequence">
+
+    <operations>
+
+
+
+      <li Class="PatchOperationConditional">
+
+        <xpath>Defs/ThingDef[
+
+          defName="Milira_MarksmanGaussrifle" or
+
+          defName="Milira_GaussAutorifle" or
+
+          defName="Milira_GaussMachinegun" or
+
+          defName="Milira_RailShotgun" or
+
+          defName="Milira_AntiMaterielRailgun" or
+
+          defName="Milira_AstesiaAutoCannon" or
+
+          defName="Milira_AstesiaAutoCannon_II" or
+
+          defName="Milira_LeverRailgun" or
+
+          defName="Milira_CiGaussAutorifle" or
+
+          defName="Milira_GaussRevolver" or
+
+          defName="Milira_DBSIIShotgun" or
+
+          defName="Milira_TaranPlasmaGun" or
+
+          defName="Milira_HAVOCRifle" or defName="Milira_HAVOCRifle_II" or
+
+          defName="Milira_DevotionLMG" or defName="Milira_DevotionLMG_II" or
+
+          defName="Milira_VoltSMG" or defName="Milira_VoltSMG_II" or
+
+          defName="Milira_Peacekeeper" or
+
+          defName="Milira_ChargeRifle" or defName="Milira_ChargeRifle_II" or
+
+          defName="Milira_PrinterGun" or
+
+          defName="Milira_DragonslayerGreatbow" or
+
+          defName="Milira_DragonslayerGreatbow_II"
+
+        ]/verbs/li[
+
+          verbClass="AncotLibrary.Verb_ChargeShootSustained" or
+
+          verbClass="AncotLibrary.Verb_ChargeShoot" or
+
+          verbClass="AncotLibrary.Verb_ChargeShootMultiple_FullCharge" or
+
+          verbClass="MiliraImperium.Verb_DevotionSustained" or
+
+          verbClass="MiliraImperium.Verb_ChargeRifle"
+
+        ]</xpath>
+
+        <match Class="PatchOperationRemove">
+
+          <xpath>Defs/ThingDef[
+
+            defName="Milira_MarksmanGaussrifle" or
+
+            defName="Milira_GaussAutorifle" or
+
+            defName="Milira_GaussMachinegun" or
+
+            defName="Milira_RailShotgun" or
+
+            defName="Milira_AntiMaterielRailgun" or
+
+            defName="Milira_AstesiaAutoCannon" or
+
+            defName="Milira_AstesiaAutoCannon_II" or
+
+            defName="Milira_LeverRailgun" or
+
+            defName="Milira_CiGaussAutorifle" or
+
+            defName="Milira_GaussRevolver" or
+
+            defName="Milira_DBSIIShotgun" or
+
+            defName="Milira_TaranPlasmaGun" or
+
+            defName="Milira_HAVOCRifle" or defName="Milira_HAVOCRifle_II" or
+
+            defName="Milira_DevotionLMG" or defName="Milira_DevotionLMG_II" or
+
+            defName="Milira_VoltSMG" or defName="Milira_VoltSMG_II" or
+
+            defName="Milira_Peacekeeper" or
+
+            defName="Milira_ChargeRifle" or defName="Milira_ChargeRifle_II" or
+
+            defName="Milira_PrinterGun" or
+
+            defName="Milira_DragonslayerGreatbow" or
+
+            defName="Milira_DragonslayerGreatbow_II"
+
+          ]/verbs/li[
+
+            verbClass="AncotLibrary.Verb_ChargeShootSustained" or
+
+            verbClass="AncotLibrary.Verb_ChargeShoot" or
+
+            verbClass="AncotLibrary.Verb_ChargeShootMultiple_FullCharge" or
+
+            verbClass="MiliraImperium.Verb_DevotionSustained" or
+
+            verbClass="MiliraImperium.Verb_ChargeRifle"
+
+          ]</xpath>
+
+        </match>
+
+      </li>
+
+
+
+      <li Class="PatchOperationConditional">
+
+        <xpath>Defs/ThingDef[
+
+          defName="Milira_MarksmanGaussrifle" or
+
+          defName="Milira_GaussAutorifle" or
+
+          defName="Milira_GaussMachinegun" or
+
+          defName="Milira_RailShotgun" or
+
+          defName="Milira_AntiMaterielRailgun" or
+
+          defName="Milira_AstesiaAutoCannon" or
+
+          defName="Milira_AstesiaAutoCannon_II" or
+
+          defName="Milira_LeverRailgun" or
+
+          defName="Milira_CiGaussAutorifle" or
+
+          defName="Milira_GaussRevolver" or
+
+          defName="Milira_DBSIIShotgun" or
+
+          defName="Milira_TaranPlasmaGun" or
+
+          defName="Milira_HAVOCRifle" or defName="Milira_HAVOCRifle_II" or
+
+          defName="Milira_DevotionLMG" or defName="Milira_DevotionLMG_II" or
+
+          defName="Milira_VoltSMG" or defName="Milira_VoltSMG_II" or
+
+          defName="Milira_Peacekeeper" or
+
+          defName="Milira_ChargeRifle" or defName="Milira_ChargeRifle_II" or
+
+          defName="Milira_PrinterGun" or
+
+          defName="Milira_DragonslayerGreatbow" or
+
+          defName="Milira_DragonslayerGreatbow_II"
+
+        ]/verbs/li[@Class="AncotLibrary.VerbProperties_Custom"]</xpath>
+
+        <match Class="PatchOperationRemove">
+
+          <xpath>Defs/ThingDef[
+
+            defName="Milira_MarksmanGaussrifle" or
+
+            defName="Milira_GaussAutorifle" or
+
+            defName="Milira_GaussMachinegun" or
+
+            defName="Milira_RailShotgun" or
+
+            defName="Milira_AntiMaterielRailgun" or
+
+            defName="Milira_AstesiaAutoCannon" or
+
+            defName="Milira_AstesiaAutoCannon_II" or
+
+            defName="Milira_LeverRailgun" or
+
+            defName="Milira_CiGaussAutorifle" or
+
+            defName="Milira_GaussRevolver" or
+
+            defName="Milira_DBSIIShotgun" or
+
+            defName="Milira_TaranPlasmaGun" or
+
+            defName="Milira_HAVOCRifle" or defName="Milira_HAVOCRifle_II" or
+
+            defName="Milira_DevotionLMG" or defName="Milira_DevotionLMG_II" or
+
+            defName="Milira_VoltSMG" or defName="Milira_VoltSMG_II" or
+
+            defName="Milira_Peacekeeper" or
+
+            defName="Milira_ChargeRifle" or defName="Milira_ChargeRifle_II" or
+
+            defName="Milira_PrinterGun" or
+
+            defName="Milira_DragonslayerGreatbow" or
+
+            defName="Milira_DragonslayerGreatbow_II"
+
+          ]/verbs/li[@Class="AncotLibrary.VerbProperties_Custom"]</xpath>
+
+        </match>
+
+      </li>
+
+
+
+    </operations>
+
+  </Operation>
+
+</Patch>
+

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Unstable plasma cluster -->
+  <Bullet_ROA.label>不穩定電荷彈</Bullet_ROA.label>
+  
+  <!-- EN: "Pheromone" shot -->
+  <Bullet_TAC.label>追獵炮彈</Bullet_TAC.label>
+  
+  <!-- EN: "Rod of Asclepius" charged cannon -->
+  <SR_ROA.label>“靈蛇權杖”多用途機炮</SR_ROA.label>
+  <!-- EN: A self-powered heavy individual support firepower that can also be powered by an external power source. Its signature four unidirectional beam plates at the muzzle provide plasma stabilization and full acceleration. Each beam of plasma can quickly melt and strip off the enemy's armor. After a brief aiming charge, it can burst out firing until the nuclear energy of the reaction is exhausted, although soldiers hardly do that. The sight on it cannot be used directly like the ordinary one. Instead, it is transmitted to a screen or the head-mounted display of the matching device through an internal link. The priority self-locking mechanism of the protection mechanism of the reaction nuclear interface leads to a rather slow recharging speed of this weapon.\n\nDue to its excessive weight and recoating force, it is necessary to wear the matching exoskeleton and helmet to use it. -->
+  <SR_ROA.description>一種自供能的重型單兵支援火力，也可以外接電源供能。它標志性的四塊單向束流極板在炮口指向提供等離子體的穩定化和完全加速，每一束等離子體都能快速熔解剝離敵人的裝甲。在短暫瞄準充能后便可爆發射擊直至反應核能量耗盡，盡管一般人不會扣住扳機不放。其上的瞄準具無法和普通的一樣直接使用，而是通過內部鏈路傳輸到一個屏幕或者配套設備的頭顯上。反應核接口的保護機制的優先級自鎖機制導致這把武器重新充能的速度相當慢。\n\n由于過重且后坐力過大，需要穿戴配套外骨骼和頭盔才能使用。</SR_ROA.description>
+  <!-- EN: stock -->
+  <SR_ROA.tools.stock.label>槍托</SR_ROA.tools.stock.label>
+  <!-- EN: barrel -->
+  <SR_ROA.tools.barrel.label>槍管</SR_ROA.tools.barrel.label>
+  <!-- EN: "Rod of Asclepius" charged cannon -->
+  <SR_ROA.verbs.Verb_ShootWithAmmoConstantly.label>“靈蛇權杖”多用途機炮</SR_ROA.verbs.Verb_ShootWithAmmoConstantly.label>
+  
+  <!-- EN: "Pheromone" tracking auto cannon -->
+  <SR_TAC.label>“費洛蒙”追獵機炮</SR_TAC.label>
+  <!-- EN: The prototype is a rapid-fire auto cannon developed in the early 50th century, which can provide relatively intensive fire support for large targets. However, due to its weight, soldiers cannot use it without the assistance of an exoskeleton. However, in the past few decades since the practical application of energy weapons, the firepower of this cannon at the same weight is far inferior to that of the "Rod of Asclepius" charged cannon.\n\nBut in fact, the characteristics of the bullet give engineers room for modification - the ammunition it fires can help the missile quickly lock onto the target, making it possible to significantly improve the efficiency of battlefield support armor. -->
+  <SR_TAC.description>原型為上世紀初研制的速射機炮，可以對大型目標提供較為密集的火力支援。但由于其重量，士兵無法在脫離外骨骼輔助的前提下使用它。但在能量武器實用化的近幾十年，該機炮在同等重量下的火力遠遠遜色于“靈蛇權杖”。\n\n但其實彈的特性給予了工程師改造的空間——其發射的彈藥能幫助飛彈快速鎖定目標，使得戰場支援護甲的效率有了大幅提升的可能。</SR_TAC.description>
+  <!-- EN: stock -->
+  <SR_TAC.tools.stock.label>槍托</SR_TAC.tools.stock.label>
+  <!-- EN: barrel -->
+  <SR_TAC.tools.barrel.label>槍管</SR_TAC.tools.barrel.label>
+  <!-- EN: "Pheromone" tracking auto cannon -->
+  <SR_TAC.verbs.Verb_ShootWithAmmoConstantly.label>“費洛蒙”追獵機炮</SR_TAC.verbs.Verb_ShootWithAmmoConstantly.label>
+  
+</LanguageData>

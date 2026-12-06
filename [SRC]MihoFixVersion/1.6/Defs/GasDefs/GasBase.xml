@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--=============== Bases ==============-->
+
+  <ThingDef Name="GasBase" Abstract="True">
+    <thingClass>Gas</thingClass>
+    <label>Gas</label>
+    <category>Gas</category>
+    <graphicData>
+      <graphicClass>Graphic_Gas</graphicClass>
+      <shaderType>Mote</shaderType>
+    </graphicData>
+    <altitudeLayer>Gas</altitudeLayer>
+    <tickerType>Normal</tickerType>
+    <useHitPoints>false</useHitPoints>
+    <rotatable>false</rotatable>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+
+  <SR_ElegansOverload.label>秘蘭靈腺超載</SR_ElegansOverload.label>
+
+  <SR_ElegansOverload.description>這個美狐在使用秘蘭靈腺冷卻裝備。</SR_ElegansOverload.description>
+
+  <SR_ElegansOverload.stages.safe.label>安全</SR_ElegansOverload.stages.safe.label>
+
+  <SR_ElegansOverload.stages.overloaded.label>高壓</SR_ElegansOverload.stages.overloaded.label>
+
+  <SR_ElegansOverload.stages.very_overloaded.label>過載</SR_ElegansOverload.stages.very_overloaded.label>
+
+  <SR_ElegansOverload.stages.extreme.label>超負荷</SR_ElegansOverload.stages.extreme.label>
+
+  <SR_ElegansOverload.stages.overwhelming.label>崩壞</SR_ElegansOverload.stages.overwhelming.label>
+
+  <!-- EN: missle launcher -->
+  <SR_MissleLauncher_DMG.label>飛彈發射器</SR_MissleLauncher_DMG.label>
+  <!-- EN: A launching device equipped with conventional missiles. -->
+  <SR_MissleLauncher_DMG.description>裝有常規飛彈的發射裝置。</SR_MissleLauncher_DMG.description>
+
+  <!-- EN: missle launcher(EA) -->
+  <SR_MissleLauncher_EA.label>飛彈發射器（電弧）</SR_MissleLauncher_EA.label>
+  <!-- EN: A launching device equipped with electric arc missiles. -->
+  <SR_MissleLauncher_EA.description>裝有電弧飛彈的發射裝置。</SR_MissleLauncher_EA.description>
+
+  <!-- EN: missle launcher(PD) -->
+  <SR_MissleLauncher_PD.label>飛彈發射器（燃解）</SR_MissleLauncher_PD.label>
+  <!-- EN: A launching device equipped with pyrolytic decomposition missiles. -->
+  <SR_MissleLauncher_PD.description>裝有燃解飛彈的發射裝置。</SR_MissleLauncher_PD.description>
+
+  <!-- EN: targeted -->
+  <SR_TurretTargeted.label>被鎖定</SR_TurretTargeted.label>
+  <!-- EN: This pawn was targeted. -->
+  <SR_TurretTargeted.description>這個單位被鎖定了</SR_TurretTargeted.description>
+  <!-- EN: I -->
+  <SR_TurretTargeted.stages.I.label>I</SR_TurretTargeted.stages.I.label>
+  <!-- EN: II -->
+  <SR_TurretTargeted.stages.II.label>II</SR_TurretTargeted.stages.II.label>
+  <!-- EN: III -->
+  <SR_TurretTargeted.stages.III.label>III</SR_TurretTargeted.stages.III.label>
+
+</LanguageData>

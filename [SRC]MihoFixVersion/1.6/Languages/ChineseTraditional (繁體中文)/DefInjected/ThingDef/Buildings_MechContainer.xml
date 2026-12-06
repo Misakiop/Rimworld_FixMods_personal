@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: maintenance rack -->
+  <SR_MechContainer.label>機械整備架</SR_MechContainer.label>
+  <!-- EN: A maintenance facility that integrates charging and repair devices, capable of accommodating meches of various sizes, it can be said to be a resting station for mechanoid. The maintenance rack usually comes with a set of small gantry crane facilities. Meches entering the maintenance rack will have their weapons removed for easier maintenance. Additionally, some heavy-duty upgrade kits can be relatively conveniently installed with the help of hoisting equipment.. -->
+  <SR_MechContainer.description>集成了充電和維修裝置的維護設施，能夠容納各種大小的機械體，堪稱機械體的休息站。整備架一般會帶有一套小型的龍門架設施，進入其中的機械體會被拆除武器以方便進行維護，一些重型的升級套件也能在吊裝設備的幫助下得以相對便捷的安裝。</SR_MechContainer.description>
+  
+</LanguageData>

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: gravitational lens -->
+  <SR_GravitationalLen.label>引力透鏡</SR_GravitationalLen.label>
+  <!-- EN: A processed chunk of neutron-star matter sealed inside a containment unit that shields its warped, powerful gravity. It is commonly used to manipulate and alter spatial structures, though some people even use it to focus sunlight and ignite things. -->
+  <SR_GravitationalLen.description>一塊經過加工後被封裝的中子星物質，其扭曲而強大的引力場被屏蔽在容器中。通常會利用它來加工和改變空間結構，但也不妨礙有些人會拿它聚焦陽光點火玩。</SR_GravitationalLen.description>
+  
+</LanguageData>

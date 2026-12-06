@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <FleckDef ParentName="FleckBase_Thrown">
+        <defName>SR_EngineFire</defName>
+        <graphicData>
+            <texPath>Things/Mote/FireGlow</texPath>
+            <shaderType>MoteGlow</shaderType>
+        </graphicData>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <fadeInTime>0.1</fadeInTime>
+        <solidTime>0.1</solidTime>
+    </FleckDef>
+
+    <FleckDef ParentName="FleckBase_Thrown">
+        <defName>SR_EngineTail</defName>
+        <graphicData>
+            <texPath>Things/Mote/AirPuff</texPath>
+            <renderInstanced>true</renderInstanced>
+        </graphicData>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <fadeInTime>0.04</fadeInTime>
+        <solidTime>10</solidTime>
+        <fadeOutTime>1</fadeOutTime>
+    </FleckDef>
+</Defs>

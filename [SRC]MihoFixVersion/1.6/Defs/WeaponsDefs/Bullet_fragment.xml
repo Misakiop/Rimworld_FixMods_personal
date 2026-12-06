@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <ThingDef ParentName="BaseBullet" Name="SR_BaseFragment" Abstract="True">
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <speed>60</speed>
+    </projectile>
+    <thingClass>AzWeaponLib.SpecialProjectile.PiercingProjectile</thingClass>
+    <comps>
+      <li Class="SRM.CompProperties_FleckOnHit">
+        <hitEffecterDef>SR_HittingSparks</hitEffecterDef>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="SR_BaseFragment">
+    <defName>SR_Bullet_Fragment_Small</defName>
+    <label>small fragment</label>
+    <graphicData>
+      <texPath>Things/Projectile/Needle</texPath>
+      <drawSize>0.4</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <speed>120</speed>
+      <damageAmountBase>10</damageAmountBase>
+    </projectile>
+    <thingClass>AzWeaponLib.SpecialProjectile.PiercingProjectile</thingClass>
+    <modExtensions>
+      <li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+        <rangeOverride IsNull="true" />       <!-- 强制子弹射程 -->
+        <penetratingPower>1</penetratingPower>        <!-- 可以对多少thing造成伤害 -->
+        <reachMaxRangeAlways>false</reachMaxRangeAlways>        <!-- 始终到达射程极限 -->
+        <minDistanceToAffectAlly>0</minDistanceToAffectAlly>        <!-- 友军无伤范围 -->
+        <minDistanceToAffectAny>0</minDistanceToAffectAny>        <!-- 最短作用范围 -->
+        <penetratingPowerCostByShield>255</penetratingPowerCostByShield>        <!-- 碰到护盾的能量削减 -->
+        <alwaysHitStandingEnemy>false</alwaysHitStandingEnemy>        <!-- 无视敌方体型修正 -->
+      </li>
+    </modExtensions>
+    <comps>
+      <li Class="SRM.CompProperties_FleckOnHit">
+        <hitEffecterDef>SR_HittingSparks</hitEffecterDef>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="SR_BaseFragment">
+    <defName>SR_Bullet_Fragment_Middle</defName>
+    <label>middle fragment</label>
+    <graphicData>
+      <texPath>Things/Projectile/Needle</texPath>
+      <drawSize>0.6</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <speed>100</speed>
+      <damageAmountBase>20</damageAmountBase>
+    </projectile>
+    <thingClass>AzWeaponLib.SpecialProjectile.PiercingProjectile</thingClass>
+    <modExtensions>
+      <li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+        <rangeOverride IsNull="true" />       <!-- 强制子弹射程 -->
+        <penetratingPower>2</penetratingPower>        <!-- 可以对多少thing造成伤害 -->
+        <reachMaxRangeAlways>false</reachMaxRangeAlways>        <!-- 始终到达射程极限 -->
+        <minDistanceToAffectAlly>0</minDistanceToAffectAlly>        <!-- 友军无伤范围 -->
+        <minDistanceToAffectAny>0</minDistanceToAffectAny>        <!-- 最短作用范围 -->
+        <penetratingPowerCostByShield>255</penetratingPowerCostByShield>        <!-- 碰到护盾的能量削减 -->
+        <alwaysHitStandingEnemy>false</alwaysHitStandingEnemy>        <!-- 无视敌方体型修正 -->
+      </li>
+    </modExtensions>
+    <comps>
+      <li Class="SRM.CompProperties_FleckOnHit">
+        <hitEffecterDef>SR_HittingSparks</hitEffecterDef>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="SR_BaseFragment">
+    <defName>SR_Bullet_Fragment_Big</defName>
+    <label>big fragment</label>
+    <graphicData>
+      <texPath>Things/Projectile/Needle</texPath>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <speed>80</speed>
+      <damageAmountBase>70</damageAmountBase>
+    </projectile>
+    <thingClass>AzWeaponLib.SpecialProjectile.PiercingProjectile</thingClass>
+    <modExtensions>
+      <li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+        <rangeOverride IsNull="true" />       <!-- 强制子弹射程 -->
+        <penetratingPower>2</penetratingPower>        <!-- 可以对多少thing造成伤害 -->
+        <reachMaxRangeAlways>false</reachMaxRangeAlways>        <!-- 始终到达射程极限 -->
+        <minDistanceToAffectAlly>0</minDistanceToAffectAlly>        <!-- 友军无伤范围 -->
+        <minDistanceToAffectAny>0</minDistanceToAffectAny>        <!-- 最短作用范围 -->
+        <penetratingPowerCostByShield>255</penetratingPowerCostByShield>        <!-- 碰到护盾的能量削减 -->
+        <alwaysHitStandingEnemy>false</alwaysHitStandingEnemy>        <!-- 无视敌方体型修正 -->
+      </li>
+    </modExtensions>
+    <comps>
+      <li Class="SRM.CompProperties_FleckOnHit">
+        <hitEffecterDef>SR_HittingSparks</hitEffecterDef>
+      </li>
+    </comps>
+  </ThingDef>
+
+
+</Defs>

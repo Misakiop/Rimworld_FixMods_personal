@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <!--Hercules-->
+  <ThingDef ParentName="HeavyMechanoid" Name="SR_Hercules_Thing_Base">
+    <defName>SR_Hercules</defName>
+    <label>"Hercules" Infantry Combat Drone</label>
+    <description>humanoid mech combat mech designed and manufactured by the Star Ring Corp. Its name is derived from its complex composite optical sensors. The body of the mech is not heavily armored; only its mechanical arms and torso are covered with heavy protective armor. It is worth mentioning that the other parts of the mech are not as hard.</description>
+    <fillPercent>0.8</fillPercent>
+    <statBases>
+      <MoveSpeed>3.2</MoveSpeed>
+      <ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.4</ArmorRating_Sharp>
+      <BandwidthCost>2</BandwidthCost>
+      <WorkSpeedGlobal>1.0</WorkSpeedGlobal>
+      <WastepacksPerRecharge>0</WastepacksPerRecharge>
+      <CaravanRidingSpeedFactor>1.6</CaravanRidingSpeedFactor>
+    </statBases>
+    <race>
+      <body>Hercules</body>
+      <baseBodySize>1.5</baseBodySize>
+      <baseHealthScale>2</baseHealthScale>
+      <intelligence>ToolUser</intelligence>
+      <thinkTreeMain>Mechanoid</thinkTreeMain>
+      <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+      <mechWeightClass>Heavy</mechWeightClass>
+      <lifeStageAges>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_Pikeman_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Pikeman_Death</soundDeath>
+          <soundCall>Pawn_Mech_Pikeman_Call</soundCall>
+        </li>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>100</minAge>
+          <soundWounded>Pawn_Mech_Pikeman_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Pikeman_Death</soundDeath>
+          <soundCall>Pawn_Mech_Pikeman_Call</soundCall>
+        </li>
+      </lifeStageAges>
+      <bulletStaggerDelayTicks>120</bulletStaggerDelayTicks>
+      <bulletStaggerSpeedFactor>0.2</bulletStaggerSpeedFactor>
+      <bulletStaggerIgnoreBodySize>true</bulletStaggerIgnoreBodySize>
+      <bulletStaggerEffecterDef>TunnelerSlowedDown</bulletStaggerEffecterDef>
+      <mechEnabledWorkTypes>
+        <li>Hauling</li>
+      </mechEnabledWorkTypes>
+      <mechWorkTypePriorities>
+        <Hauling>2</Hauling>
+      </mechWorkTypePriorities>
+      <detritusLeavings>
+        <li>
+          <def>SR_Wreckages</def>
+          <spawnChance>0.2</spawnChance>
+        </li>
+      </detritusLeavings>
+    </race>
+    <butcherProducts>
+      <SR_Wreckages>1</SR_Wreckages>
+      <Plasteel>30</Plasteel>
+    </butcherProducts>
+    <tools>
+      <li>
+        <label>Left mech-Arm</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+      <li>
+        <label>Right mech-Arm</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+    </tools>
+
+  </ThingDef>
+  <PawnKindDef ParentName="SR_HeavyMechanoidKind">
+    <defName>SR_Hercules</defName>
+    <label>"Hercules" Infantry Combat Drone</label>
+    <labelPlural>"Hercules" Infantry Combat Drone</labelPlural>
+    <race>SR_Hercules</race>
+    <combatPower>200</combatPower>
+    <maxPerGroup>20</maxPerGroup>
+    <allowInMechClusters>false</allowInMechClusters>
+    <lifeStages>
+      <li MayRequire="Ludeon.Rimworld.Biotech">
+        <bodyGraphicData>
+          <texPath>Mech/Argus/Argus</texPath>
+          <maskPath>Mech/Argus/Mask/Argus</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.5</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Mech/Argus/Argus</texPath>
+          <maskPath>Mech/Argus/Mask/Argus</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.5</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags>
+      <li>Starring_HAR</li>
+    </weaponTags>
+    <controlGroupPortraitZoom>1</controlGroupPortraitZoom>
+  </PawnKindDef>
+  <!--SR_Hercules_GL-->
+  <ThingDef ParentName="SR_Hercules_Thing_Base">
+    <defName>SR_Hercules_GL</defName>
+    <label>"Hercules" Infantry Combat Drone</label>
+    <description>humanoid mech combat mech designed and manufactured by the Star Ring Corp. Its name is derived from its complex composite optical sensors. The body of the mech is not heavily armored; only its mechanical arms and torso are covered with heavy protective armor. It is worth mentioning that the other parts of the mech are not as hard.\n\nThis type is equiped with grenade machine gun.</description>
+  </ThingDef>
+
+  <PawnKindDef ParentName="SR_HeavyMechanoidKind">
+    <defName>SR_Hercules_GL</defName>
+    <label>"Hercules" Obstacle Breaking drone</label>
+    <race>SR_Hercules_GL</race>
+    <combatPower>250</combatPower>
+    <maxPerGroup>2</maxPerGroup>
+    <allowInMechClusters>false</allowInMechClusters>
+    <lifeStages>
+      <li MayRequire="Ludeon.Rimworld.Biotech">
+        <bodyGraphicData>
+          <texPath>Mech/Argus/Argus</texPath>
+          <maskPath>Mech/Argus/Mask/Argus</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.5</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Mech/Argus/Argus</texPath>
+          <maskPath>Mech/Argus/Mask/Argus</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.5</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags>
+      <li>Starring_HAP</li>
+    </weaponTags>
+    <controlGroupPortraitZoom>1</controlGroupPortraitZoom>
+  </PawnKindDef>
+
+  <!--SR_Hercules_Marksman-->
+  <ThingDef ParentName="SR_Hercules_Thing_Base">
+    <defName>SR_Hercules_Marksman</defName>
+    <label>"Hercules" Precise Strike drone</label>
+    <description>humanoid mech combat mech designed and manufactured by the Star Ring Corp. Its name is derived from its complex composite optical sensors. The body of the mech is not heavily armored; only its mechanical arms and torso are covered with heavy protective armor. It is worth mentioning that the other parts of the mech are not as hard.\n\nThis type is equiped with anti material cannon.</description>
+    <statBases>
+      <ShootingAccuracyPawn>14</ShootingAccuracyPawn>
+    </statBases>
+  </ThingDef>
+
+  <PawnKindDef ParentName="SR_HeavyMechanoidKind">
+    <defName>SR_Hercules_Marksman</defName>
+    <label>"Hercules" Precise Strike drone</label>
+    <race>SR_Hercules_Marksman</race>
+    <combatPower>250</combatPower>
+    <maxPerGroup>7</maxPerGroup>
+    <allowInMechClusters>false</allowInMechClusters>
+    <lifeStages>
+      <li MayRequire="Ludeon.Rimworld.Biotech">
+        <bodyGraphicData>
+          <texPath>Mech/Argus/Argus</texPath>
+          <maskPath>Mech/Argus/Mask/Argus</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.5</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Mech/Argus/Argus</texPath>
+          <maskPath>Mech/Argus/Mask/Argus</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.5</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags>
+      <li>Starring_AMR</li>
+    </weaponTags>
+    <controlGroupPortraitZoom>1</controlGroupPortraitZoom>
+  </PawnKindDef>
+  <!--Seginus_guard-->
+  <ThingDef ParentName="HeavyMechanoid">
+    <defName>SR_Seginus_guard</defName>
+    <label>AM27G Seginus-G Assault Drone,Guard Model</label>
+    <description>Heavy humanoid mech designed and manufactured by Star Ring Corporation,stands only about the height of a person. This specialized variant for urban combat achieves near-complete porcelain-gold armor coverage while maintaining mobility, even featuring inert reactive armor layered atop its thick ceramic-metal plating. However, it remains vulnerable to direct hits from heavy firepower. The full-body armor configuration limits the installation of extensive targeting and surveillance equipment, making it particularly suited for close-quarters melee combat.\n\nNotably, this mechanical unit incorporates a miniaturized repulsion field shield generator within its core systems.</description>
+    <fillPercent>0.8</fillPercent>
+
+    <statBases>
+      <MoveSpeed>5</MoveSpeed>
+      <ArmorRating_Blunt>1.0</ArmorRating_Blunt>
+      <ArmorRating_Sharp>1.0</ArmorRating_Sharp>
+      <BandwidthCost>3</BandwidthCost>
+      <WorkSpeedGlobal>1.0</WorkSpeedGlobal>
+      <WastepacksPerRecharge>0</WastepacksPerRecharge>
+      <CaravanRidingSpeedFactor>1.6</CaravanRidingSpeedFactor>
+    </statBases>
+
+    <race>
+      <body>Seginus</body>
+      <baseBodySize>1</baseBodySize>
+      <baseHealthScale>2</baseHealthScale>
+      <intelligence>ToolUser</intelligence>
+      <thinkTreeMain>Mechanoid</thinkTreeMain>
+      <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+      <mechWeightClass>Heavy</mechWeightClass>
+
+      <lifeStageAges>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_Pikeman_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Pikeman_Death</soundDeath>
+          <soundCall>Pawn_Mech_Pikeman_Call</soundCall>
+        </li>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>100</minAge>
+          <soundWounded>Pawn_Mech_Pikeman_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Pikeman_Death</soundDeath>
+          <soundCall>Pawn_Mech_Pikeman_Call</soundCall>
+        </li>
+      </lifeStageAges>
+      <bulletStaggerDelayTicks>1</bulletStaggerDelayTicks>
+      <bulletStaggerSpeedFactor>0.1</bulletStaggerSpeedFactor>
+      <bulletStaggerIgnoreBodySize>true</bulletStaggerIgnoreBodySize>
+      <bulletStaggerEffecterDef>TunnelerSlowedDown</bulletStaggerEffecterDef>
+      <mechEnabledWorkTypes>
+        <li>Hauling</li>
+      </mechEnabledWorkTypes>
+      <mechWorkTypePriorities>
+        <Hauling>2</Hauling>
+      </mechWorkTypePriorities>
+      <detritusLeavings>
+        <li>
+          <def>SR_Wreckages</def>
+          <spawnChance>0.2</spawnChance>
+        </li>
+      </detritusLeavings>
+    </race>
+    <butcherProducts>
+      <SR_Wreckages>1</SR_Wreckages>
+      <Plasteel>30</Plasteel>
+    </butcherProducts>
+    <tools>
+      <li>
+        <label>left mech arm</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+      <li>
+        <label>right mech arm</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+    </tools>
+    <comps>
+      <li Class="CompProperties_ProjectileInterceptor">
+        <compClass>SRM.CompProjectileInterceptor_BreakManual</compClass>
+        <radius>0.9</radius>
+        <interceptGroundProjectiles>true</interceptGroundProjectiles>
+        <color>(0.4, 0.4, 0.4)</color>
+        <reactivateEffect>BulletShieldGenerator_Reactivate</reactivateEffect>
+        <activeSound>BulletShield_Ambience</activeSound>
+        <hitPoints>120</hitPoints>
+        <hitPointsRestoreInstantlyAfterCharge>true</hitPointsRestoreInstantlyAfterCharge>
+        <chargeDurationTicks>3600</chargeDurationTicks>        <!-- 60s -->
+        <rechargeHitPointsIntervalTicks>120</rechargeHitPointsIntervalTicks>
+        <minIdleAlpha>0.2</minIdleAlpha>
+        <drawWithNoSelection>True</drawWithNoSelection>
+        <disarmedByEmpForTicks>0</disarmedByEmpForTicks>
+        <gizmoTipKey>ProjectileInterceptorTip</gizmoTipKey>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <PawnKindDef ParentName="SR_HeavyMechanoidKind">
+    <defName>SR_Seginus_guard</defName>
+    <label>AM27G Seginus-G Assault Drone,Guard Model</label>
+    <labelPlural>AM27G Seginus-G Assault Drone,Guard Model</labelPlural>
+    <race>SR_Seginus_guard</race>
+    <combatPower>200</combatPower>
+    <maxPerGroup>15</maxPerGroup>
+    <allowInMechClusters>false</allowInMechClusters>
+    <lifeStages>
+      <li MayRequire="Ludeon.Rimworld.Biotech">
+        <bodyGraphicData>
+          <texPath>Mech/Seginus/Seginus</texPath>
+          <maskPath>Mech/Seginus/Mask/Seginus</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.5</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Mech/Seginus/Seginus</texPath>
+          <maskPath>Mech/Seginus/Mask/Seginus</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.5</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags>
+      <li>SR_Mech_Melee</li>
+    </weaponTags>
+    <controlGroupPortraitZoom>1</controlGroupPortraitZoom>
+  </PawnKindDef>
+  <!--Seginus_vanguard-->
+  <ThingDef ParentName="HeavyMechanoid">
+    <defName>SR_Seginus_Vanguard</defName>
+    <label>AM27V Seginus-G Assault Drone,Vanguard Model</label>
+    <description>Heavy humanoid mech designed and manufactured by Star Ring Corp ,stands approximately human height. This urban combat-specialized variant achieves near-complete porcelain-gold armor coverage without compromising mobility, even incorporating inert reactive armor beneath its thick ceramic-metal plating. However, it remains vulnerable to direct heavy ordnance strikes. The full-body armor configuration limits installation of advanced targeting systems, making it particularly suited for close-quarters combat.\n\nNotably, one of its mechanical arms has been replaced with a heavy porcelain-gold ballistic shield, while the unit is additionally equipped with an external shield apparatus.</description>
+    <fillPercent>0.8</fillPercent>
+
+    <statBases>
+      <MoveSpeed>3.2</MoveSpeed>
+      <ArmorRating_Blunt>1.1</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.9</ArmorRating_Sharp>
+      <BandwidthCost>3</BandwidthCost>
+      <WorkSpeedGlobal>1.0</WorkSpeedGlobal>
+      <WastepacksPerRecharge>0</WastepacksPerRecharge>
+      <CaravanRidingSpeedFactor>1.6</CaravanRidingSpeedFactor>
+    </statBases>
+
+    <race>
+      <body>Seginus_Vanguard</body>
+      <baseBodySize>1</baseBodySize>
+      <baseHealthScale>2</baseHealthScale>
+      <intelligence>ToolUser</intelligence>
+      <thinkTreeMain>Mechanoid</thinkTreeMain>
+      <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+      <mechWeightClass>Heavy</mechWeightClass>
+
+      <lifeStageAges>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_Pikeman_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Pikeman_Death</soundDeath>
+          <soundCall>Pawn_Mech_Pikeman_Call</soundCall>
+        </li>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>100</minAge>
+          <soundWounded>Pawn_Mech_Pikeman_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Pikeman_Death</soundDeath>
+          <soundCall>Pawn_Mech_Pikeman_Call</soundCall>
+        </li>
+      </lifeStageAges>
+      <bulletStaggerDelayTicks>120</bulletStaggerDelayTicks>
+      <bulletStaggerSpeedFactor>0.2</bulletStaggerSpeedFactor>
+      <bulletStaggerIgnoreBodySize>true</bulletStaggerIgnoreBodySize>
+      <bulletStaggerEffecterDef>TunnelerSlowedDown</bulletStaggerEffecterDef>
+      <mechEnabledWorkTypes>
+        <li>Hauling</li>
+      </mechEnabledWorkTypes>
+      <mechWorkTypePriorities>
+        <Hauling>2</Hauling>
+      </mechWorkTypePriorities>
+      <detritusLeavings>
+        <li>
+          <def>SR_Wreckages</def>
+          <spawnChance>0.2</spawnChance>
+        </li>
+      </detritusLeavings>
+    </race>
+    <butcherProducts>
+      <SR_Wreckages>1</SR_Wreckages>
+      <Plasteel>30</Plasteel>
+    </butcherProducts>
+    <tools>
+      <li>
+        <label>left mech arm</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+      <li>
+        <label>right mech arm</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+    </tools>
+    <comps>
+      <li Class="CompProperties_ProjectileInterceptor">
+        <compClass>SRM.CompProjectileInterceptor_BreakManual</compClass>
+        <radius>0.9</radius>
+        <interceptGroundProjectiles>true</interceptGroundProjectiles>
+        <color>(0.4, 0.4, 0.4)</color>
+        <reactivateEffect>BulletShieldGenerator_Reactivate</reactivateEffect>
+        <activeSound>BulletShield_Ambience</activeSound>
+        <hitPoints>100</hitPoints>
+        <hitPointsRestoreInstantlyAfterCharge>true</hitPointsRestoreInstantlyAfterCharge>
+        <chargeDurationTicks>3600</chargeDurationTicks>        <!-- 60s -->
+        <rechargeHitPointsIntervalTicks>120</rechargeHitPointsIntervalTicks>
+        <minIdleAlpha>0.2</minIdleAlpha>
+        <drawWithNoSelection>True</drawWithNoSelection>
+        <disarmedByEmpForTicks>0</disarmedByEmpForTicks>
+        <gizmoTipKey>ProjectileInterceptorTip</gizmoTipKey>
+      </li>
+    </comps>
+
+  </ThingDef>
+
+  <PawnKindDef ParentName="SR_HeavyMechanoidKind">
+    <defName>SR_Seginus_Vanguard</defName>
+    <label>AM27V Seginus-G Assault Drone,Vanguard Model</label>
+    <labelPlural>AM27V Seginus-G Assault Drone,Vanguard Model</labelPlural>
+    <race>SR_Seginus_Vanguard</race>
+    <combatPower>200</combatPower>
+    <maxPerGroup>15</maxPerGroup>
+    <allowInMechClusters>false</allowInMechClusters>
+    <lifeStages>
+      <li MayRequire="Ludeon.Rimworld.Biotech">
+        <bodyGraphicData>
+          <texPath>Mech/Seginus_Vanguard/Seginus_Vanguard</texPath>
+          <maskPath>Mech/Seginus_Vanguard/Mask/Seginus_Vanguard</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.5</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Mech/Seginus_Vanguard/Seginus_Vanguard</texPath>
+          <maskPath>Mech/Seginus_Vanguard/Mask/Seginus_Vanguard</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>2.5</drawSize>
+          <shadowData>
+            <volume>(0.4, 0.8, 0.4)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags>
+      <li>Starring_RFM</li>
+    </weaponTags>
+    <controlGroupPortraitZoom>1</controlGroupPortraitZoom>
+  </PawnKindDef>
+</Defs>

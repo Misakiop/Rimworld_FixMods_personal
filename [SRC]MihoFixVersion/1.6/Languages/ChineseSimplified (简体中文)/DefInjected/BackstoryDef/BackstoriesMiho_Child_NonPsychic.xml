@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: [PAWN_nameDef] lived with his parents in the rebuilt city of Plyusade -10b. Like other children, {PAWN_pronoun} spent his childhood under the care of his parents and the neon lights of the city. -->
+  <SR_Child_City.description>[PAWN_nameDef]和自己的父母生活在重建以后的普利萨德10b的美狐族都市中，和其他的孩子一样，{PAWN_pronoun}在父母的呵护与都市的霓虹灯下度过了童年。</SR_Child_City.description>
+  <!-- EN: miho urban children -->
+  <SR_Child_City.title>美狐族都市孩童</SR_Child_City.title>
+  <!-- EN: urban children -->
+  <SR_Child_City.titleShort>都市孩童</SR_Child_City.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] is extremely popular in the miho fleet and enjoys attending all kinds of parties and gatherings. Whenever the other little foxes weren't paying attention, {PAWN_pronoun} would quietly catch their ears and tails, give them a mischievous pull, and then pretend that nothing had happened. -->
+  <SR_Child_Courtesan.description>[PAWN_nameDef]在美狐族舰队中人缘极好，且喜爱参加各类派对和聚会。每当其他小狐狸不注意时，{PAWN_pronoun}便会悄悄捉住她们的耳朵和尾巴，调皮地扯一把，然后装作什么事也没发生。</SR_Child_Courtesan.description>
+  <!-- EN: courtesan of miho fleet -->
+  <SR_Child_Courtesan.title>美狐族舰队交际花</SR_Child_Courtesan.title>
+  <!-- EN: courtesan -->
+  <SR_Child_Courtesan.titleShort>舰队交际花</SR_Child_Courtesan.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] Grew up on a ship and loved running in the garden in the ship's atrium or listening to adults tell all kinds of stories. That insatiable curiosity makes {PAWN_objective} full of longing for all the things it has never seen. -->
+  <SR_Child_Curiosity.description>[PAWN_nameDef]从小生活在美狐族舰船上，喜爱在舰船中庭的花园里奔跑，或是听大人们讲述各式各样的故事。那颗永不满足的好奇心，让{PAWN_pronoun}对所有未曾见过的事物充满渴望。</SR_Child_Curiosity.description>
+  <!-- EN: curious children -->
+  <SR_Child_Curiosity.title>美狐族舰队好奇儿童</SR_Child_Curiosity.title>
+  <!-- EN: curious children -->
+  <SR_Child_Curiosity.titleShort>好奇儿童</SR_Child_Curiosity.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] witnessed the tragedy that occurred on Plyusade -10b in his childhood and was rescued by a Star Ring orbital Commando. After that, {PAWN_pronoun} began to dream of joining the fleet. For this purpose, {PAWN_pronoun} also learned a lot of mechanical and medical knowledge. -->
+  <SR_Child_Dreamer.description>[PAWN_nameDef]在幼年在目睹了发生在普利萨德10b上的惨剧，并在被一名星环公司轨道突击队员所救。在那之后，{PAWN_pronoun}就开始憧憬加入舰队，为此{PAWN_pronoun}还学习了大量机械和医疗知识。</SR_Child_Dreamer.description>
+  <!-- EN: miho longing child -->
+  <SR_Child_Dreamer.title>憧憬加入舰队的美狐</SR_Child_Dreamer.title>
+  <!-- EN: fleet child -->
+  <SR_Child_Dreamer.titleShort>舰队孩童</SR_Child_Dreamer.titleShort>
+  
+  <!-- EN: When child, [PAWN_nameDef] learned how to make simple mechanoids through the Internet and a large number of electronic magazines and periodicals, and even drew the blueprints of "spider foxes" and "mechanical snakes". However, these ingenious ideas eventually came to nothing because they wasted resources and were scolded by {PAWN_possessive} parents. -->
+  <SR_Child_Engineer.description>小时候，[PAWN_nameDef]通过网络和大量的电子杂志期刊学会了如何制造简单的机械体，甚至画出了“蜘蛛狐”和“机械蛇”的图纸。然而这些奇思妙想最后因为浪费资源被{PAWN_pronoun}的父母训斥而不了了之。</SR_Child_Engineer.description>
+  <!-- EN: child studied mechanoids -->
+  <SR_Child_Engineer.title>钻研机械体的孩子</SR_Child_Engineer.title>
+  <!-- EN: delving child -->
+  <SR_Child_Engineer.titleShort>钻研的孩童</SR_Child_Engineer.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] have always felt that flames are both powerful and beautiful since {PAWN_pronoun} was a child. It was precisely this obsession with flames that got {PAWN_pronoun} into trouble at school and even led to his expulsion. -->
+  <SR_Child_FireLover.description>[PAWN_nameDef]从小便觉得火焰既强大又美丽。正是这份迷恋火焰的心态，让{PAWN_pronoun}在学校里惹上麻烦，甚至因此被学校退学。</SR_Child_FireLover.description>
+  <!-- EN: miho fire lover -->
+  <SR_Child_FireLover.title>美狐族儿童恋火者</SR_Child_FireLover.title>
+  <!-- EN: fire lover -->
+  <SR_Child_FireLover.titleShort>儿童恋火者</SR_Child_FireLover.titleShort>
+  
+  <!-- EN: When [PAWN_nameDef] was a child, {PAWN_pronoun} often liked to help the adults in the fleet. Especially when {PAWN_pronoun} was praised, being able to have {PAWN_possessive} ears touched was the happiest thing for {PAWN_objective}. When he was a child, {PAWN_pronoun} often dreamed of living on a planet rumored to be called Ancient Earth, lying on the grass, basking in the sunlight while gently wagging his tail and faintly smelling the fragrance of strawberry tea in the distance. -->
+  <SR_Child_Helper.description>[PAWN_nameDef]小时候常喜欢帮助舰队的大人们，尤其是在获得夸奖时，能被摸摸耳朵，那是最让{PAWN_pronoun}最高兴的事。小时候，{PAWN_pronoun}常常幻想能生活在传闻中叫古地球的星球上，躺在草地上，一边沐浴着阳光一边轻晃尾巴，轻嗅着远处草莓果茶的香味。</SR_Child_Helper.description>
+  <!-- EN: little helper of miho fleet -->
+  <SR_Child_Helper.title>美狐族舰队小帮手</SR_Child_Helper.title>
+  <!-- EN: little helper -->
+  <SR_Child_Helper.titleShort>小帮手</SR_Child_Helper.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was born in the miho fleet and has been interested in various mechanoids on ships since childhood. Often observing mechanitors doing repairs beside them gradually cultivated a strong interest in mechanoids structures. For {PAWN_pronoun}, the mechanoids is the best friend. Precisely because of this, {PAWN_pronoun} doesn't have many friends. -->
+  <SR_Child_Mechanitor.description>[PAWN_nameDef]出生在美狐族舰队，小时候便对舰船上的各种机械体充满兴趣。常常在机械师旁边观察他们维修，逐渐培养了对机械结构的浓厚兴趣。对{PAWN_pronoun}来说，机械体就是最好的朋友。也正因如此，{PAWN_pronoun}的朋友并不多。</SR_Child_Mechanitor.description>
+  <!-- EN: miho little mechanitor -->
+  <SR_Child_Mechanitor.title>美狐族小小机械师</SR_Child_Mechanitor.title>
+  <!-- EN: little mechanitor -->
+  <SR_Child_Mechanitor.titleShort>小机械师</SR_Child_Mechanitor.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] grew up in a military family. The identities of his parents made {PAWN_pronoun} have boundless aspirations for being a soldier, but his parents were always reluctant to let {PAWN_objective} join the military, which greatly troubled {PAWN_objective}. -->
+  <SR_Child_MilitaryEnthusiast.description>[PAWN_nameDef]在一个军人家庭里长大，父母的身份让[PAWN_nameDef]对军人有着无限憧憬，但父母却始终不愿意让[PAWN_nameDef]加入军队，这让[PAWN_nameDef]十分烦恼。</SR_Child_MilitaryEnthusiast.description>
+  <!-- EN: little military enthusiast -->
+  <SR_Child_MilitaryEnthusiast.title>美狐族小小军迷</SR_Child_MilitaryEnthusiast.title>
+  <!-- EN: military enthusiast -->
+  <SR_Child_MilitaryEnthusiast.titleShort>小军迷</SR_Child_MilitaryEnthusiast.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] is an ordinary child who grew up on a ship. Although he doesn't have many friends, {PAWN_pronoun} occasionally likes to hold his tail, sit quietly by the porthole of the spaceship, and gaze at the twinkling starry sky outside. -->
+  <SR_Child_Normal.description>[PAWN_nameDef]是一位在美狐族舰船上成长的普通孩子。虽然朋友不多，{PAWN_pronoun}偶尔也喜欢抱着自己的尾巴，静静地坐在飞船的舷窗旁，凝视外面那闪烁的星空。</SR_Child_Normal.description>
+  <!-- EN: normal children -->
+  <SR_Child_Normal.title>美狐族舰队平凡儿童</SR_Child_Normal.title>
+  <!-- EN: normal children -->
+  <SR_Child_Normal.titleShort>平凡儿童</SR_Child_Normal.titleShort>
+  
+  <!-- EN: [PAWN_nameDef]'s parents were members of the Orbit Commando in the miho fleet, which gave {PAWN_pronoun} plenty of time to come into contact with and practice various firearms since childhood. Through continuous training, {PAWN_pronoun} won his first gold medal in the shooting competition on one of his birthdays. -->
+  <SR_Child_Shooter.description>[PAWN_nameDef]的父母是美狐族舰队中的轨道突击队成员，这使得{PAWN_pronoun}从小便有大把时间接触和练习各种枪械。通过不断的训练，{PAWN_pronoun}在自己的一次生日上，获得了人生中的第一枚射击比赛金牌。</SR_Child_Shooter.description>
+  <!-- EN: miho shooting champion -->
+  <SR_Child_Shooter.title>美狐族少年射击冠军</SR_Child_Shooter.title>
+  <!-- EN: shooting champion -->
+  <SR_Child_Shooter.titleShort>少年冠军</SR_Child_Shooter.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] enjoy listening to the adults in the fleet tell their own stories and also like spending time in the ship's archives reading fairy tales that are clearer and easier to understand than other books. Based on this, {PAWN_pronoun} created {PAWN_possessive} own fantasy world, where the Fox race defeated the evil faction among humans and extended a helping hand to humans when the Mechanical Race invaded, eventually enabling the two races to coexist peacefully. -->
+  <SR_Child_StoryTeller.description>[PAWN_nameDef]喜欢听舰队的大人们讲述自己的故事，也喜欢泡在舰船档案室阅读相比其他书籍明了易懂的童话故事。{PAWN_pronoun}基于此创造了一个自己的幻想世界，在那里美狐族打败了人类中的邪恶派，又在机械族入侵时向人类伸出援手，最终使得两个种族和平共处。</SR_Child_StoryTeller.description>
+  <!-- EN: miho "story king" -->
+  <SR_Child_StoryTeller.title>美狐族故事大王</SR_Child_StoryTeller.title>
+  <!-- EN: "story king" -->
+  <SR_Child_StoryTeller.titleShort>故事大王</SR_Child_StoryTeller.titleShort>
+  
+  <!-- EN: [PAWN_nameDef], who was naughty and mischievous since childhood, always liked to explore those dangerous places and thus often drew criticism. Once, {PAWN_pronoun} accidentally entered the emergency escape pod and was launched to the rimworld without anyone noticing. -->
+  <SR_Child_Troublemaker.description>从小调皮捣蛋的[PAWN_nameDef]，总喜欢去探索那些危险的地方，因此也常常招致批评。一次，{PAWN_pronoun}不小心进入了紧急逃生舱，在无人察觉的情况下，被发射到了边缘世界。</SR_Child_Troublemaker.description>
+  <!-- EN: miho trouble maker -->
+  <SR_Child_Troublemaker.title>美狐族舰队捣蛋鬼</SR_Child_Troublemaker.title>
+  <!-- EN: trouble maker -->
+  <SR_Child_Troublemaker.titleShort>顽童</SR_Child_Troublemaker.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was born in the industrial city of Plyusade -10b until one day, the empire launched a war and took away {PAWN_possessive} parents. Driven by a strong will to survive, {PAWN_pronoun} squeezed onto a refugee spaceship and eventually arrived at the edge world -->
+  <SR_Child_WarOrphan.description>[PAWN_nameDef]出生在普利萨德-10b的工业城市，直到某一天，帝国发动战争，夺走了{PAWN_pronoun}的父母。在强烈的求生欲驱使下，{PAWN_pronoun}挤上了一艘逃难飞船，最终来到了边缘世界。</SR_Child_WarOrphan.description>
+  <!-- EN: miho war orphan -->
+  <SR_Child_WarOrphan.title>美狐族战争孤儿</SR_Child_WarOrphan.title>
+  <!-- EN: war orphan -->
+  <SR_Child_WarOrphan.titleShort>战争孤儿</SR_Child_WarOrphan.titleShort>
+  
+</LanguageData>

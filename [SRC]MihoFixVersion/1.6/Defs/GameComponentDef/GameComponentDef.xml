@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <SRM.GameComponentDef>
+    <defName>GameComponent_StorytellerSR</defName>
+    <maxMemoryDays>7.0</maxMemoryDays>
+    <Prescaler>1000</Prescaler>
+    <raidThresholds>
+      <li>0.05</li>
+      <li>0.10</li>
+      <li>0.30</li>
+    </raidThresholds>
+  </SRM.GameComponentDef>
+
+</Defs>

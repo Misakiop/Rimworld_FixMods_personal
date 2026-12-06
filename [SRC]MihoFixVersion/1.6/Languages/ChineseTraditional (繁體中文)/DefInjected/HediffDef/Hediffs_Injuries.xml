@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: crack -->
+  <SR_TimeBurn.label>裂紋</SR_TimeBurn.label>
+  <!-- EN: A crack caused by fast aging. -->
+  <SR_TimeBurn.description>快速老化導致的裂紋。</SR_TimeBurn.description>
+  <!-- EN: Fallen off -->
+  <SR_TimeBurn.injuryProps.destroyedLabel>凋落</SR_TimeBurn.injuryProps.destroyedLabel>
+  <!-- EN: Fallen out -->
+  <SR_TimeBurn.injuryProps.destroyedOutLabel>凋落</SR_TimeBurn.injuryProps.destroyedOutLabel>
+  <!-- EN: a deteriorated crack -->
+  <SR_TimeBurn.labelNoun>老化裂紋</SR_TimeBurn.labelNoun>
+  <!-- EN: {0} in the {1} -->
+  <SR_TimeBurn.labelNounPretty>{1}中的{0}</SR_TimeBurn.labelNounPretty>
+  
+</LanguageData>

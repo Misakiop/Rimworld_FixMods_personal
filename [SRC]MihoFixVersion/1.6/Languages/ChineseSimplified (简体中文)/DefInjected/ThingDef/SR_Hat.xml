@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: diving helmet -->
+  <SR_Appareal_HeadDivingHelmet.label>潜航战斗辅助头盔</SR_Appareal_HeadDivingHelmet.label>
+  <!-- EN: It's Star Ring orbital commando helmet with an extended orbit is equipped with a built-in fire control computer that can provide potential optimal shooting solutions. When the pressure difference between the inside and outside is detected, the helmet will be locked to prevent accidental contact. The helmet is equipped with additional ear armor. The mask of the helmet is movable and the color of the light-blocking plate is adjustable. You can even adjust it to a colorful black.\n\nWhen wearing a complete set of underwater suits neatly, decompression injuries and hypoxia can be completely avoided -->
+  <SR_Appareal_HeadDivingHelmet.description>带有拓展轨道的星环公司轨道突击队头盔，内置火控计算机能够提供潜在的最优射击方案。当检测到内外压差时会锁止头盔防止误触。头盔上附带了额外的护耳装甲，头盔的面罩是可以移动而且遮光片的颜色可调，你甚至可以调成五彩斑斓的黑。\n\n当穿戴整齐一整套潜航服时，能够完全避免减压伤和缺氧</SR_Appareal_HeadDivingHelmet.description>
+  
+  <!-- EN: standard flak helmet -->
+  <SR_Appareal_HeadHelmet.label>标准防弹头盔</SR_Appareal_HeadHelmet.label>
+  <!-- EN: The standard bulletproof helmet made of several layers of composite materials is lightweight and reliable, capable of withstanding the direct exposure of small-caliber firearms. This kind of helmet is not common nowadays. -->
+  <SR_Appareal_HeadHelmet.description>数层复合材料加工而成的标准防弹头盔，轻便可靠，能够抵御小口径火器的直射。这种头盔现在已经不多见了。</SR_Appareal_HeadHelmet.description>
+  
+  <!-- EN: propulsion helmet -->
+  <SR_Appareal_HeadPoweredHelmet_Heavy.label>推进头盔</SR_Appareal_HeadPoweredHelmet_Heavy.label>
+  <!-- EN: Heavy-duty protective helmet, covered with a reinforced plasteel shell, can easily resist attacks from any direction. This helmet is equipped with the maximum automatic aiming system, head-up display function and multi-channel optical recognition while taking into account heat dissipation and protection. -->
+  <SR_Appareal_HeadPoweredHelmet_Heavy.description>重型防护头盔，覆盖强化玻璃钢外壳，很容易抵挡任何方向的攻击。这具头盔在兼顾散热和防护的情况下配有最大程度的自动瞄准系统、抬头显示功能和多通道光学识别。</SR_Appareal_HeadPoweredHelmet_Heavy.description>
+  
+  <!-- EN: MKIII protective helmet -->
+  <SR_Appareal_HeadPoweredHelmet_Standard.label>MKIII防护头盔</SR_Appareal_HeadPoweredHelmet_Standard.label>
+  <!-- EN: The standard bulletproof helmet that comes with the MKIII power system offers low-power target recognition with an exoskeleton and a head-up display. This one is a standard mass-produced model and is not suitable for women with overly large ears to wear. -->
+  <SR_Appareal_HeadPoweredHelmet_Standard.description>MKIII动力系统配套的制式防弹头盔，提供链接外骨骼的低功耗目标识别功能和抬头显示。这一个是标准量产款，不适合耳朵过大的美狐穿戴。</SR_Appareal_HeadPoweredHelmet_Standard.description>
+  
+  <!-- EN: Shooter helmet -->
+  <SR_Appareal_PoweredHelmet.label>射手头盔</SR_Appareal_PoweredHelmet.label>
+  <!-- EN: A helmet designed to prevent shooters from being burned when launching missiles with battlefield support armor, equipped with an auxiliary aiming device and a microphone. Due to the size limitation of the auxiliary sight, its defense effect against bullets is just passable. -->
+  <SR_Appareal_PoweredHelmet.description>一种为了防止射手在发射战场支援护甲的导弹时被灼伤的头盔，内置了辅助瞄准设备和拾音器。由于辅瞄器的体积限制，该头盔面对子弹时的防御效果差强人意。</SR_Appareal_PoweredHelmet.description>
+  
+  <!-- EN: riot helmet -->
+  <SR_Appareal_RiotHelmet.label>防暴头盔</SR_Appareal_RiotHelmet.label>
+  <!-- EN: A special helmet with a thick fiberglass bulletproof face in front, which can appropriately resist small caliber kinetic energy projectiles. An additional microphone is installed at the ear protection of the helmet to amplify suspicious sounds. -->
+  <SR_Appareal_RiotHelmet.description>一种特殊头盔，正面有厚玻璃纤维防弹面，可适当抵抗小口径动能弹丸。在头盔的耳部保护处安装了一个额外的收音装置，以放大可疑声音。</SR_Appareal_RiotHelmet.description>
+  
+</LanguageData>

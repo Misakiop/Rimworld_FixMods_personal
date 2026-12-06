@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: [SRC]Miho,Star Ring Corporation -->
+  <SR_Mod>[SRC]星環公司</SR_Mod>
+
+    <!-- EN: Star Ring Settings -->
+  <SR_Settings>星環設定</SR_Settings>
+    <!-- EN: Ammunition Settings -->
+  <AWL_Settings>彈藥設定</AWL_Settings>
+
+    <!-- EN: Reset to default -->
+  <Reset>重設為預設</Reset>
+
+    <!-- EN: trade point deployment -->
+  <SR_DropSpotSelectLabel>貿易點投放</SR_DropSpotSelectLabel>
+    <!-- EN: When enabled, it will randomly deploy supply boxes at various locations. When disabled, the boxes will be dropped at the optimal transportation depot and no supply boxes will be generated.  -->
+  <SR_DropSpotSelectDesc>開啟後將會啟用隨機地點投放物資箱，關閉後將會空投在最佳運輸艙投送點，且不生成物資箱。</SR_DropSpotSelectDesc>
+  
+  <!-- NEW -->
+  <SR_Setting_Folder_Main>主要設定</SR_Setting_Folder_Main>
+  <SR_Setting_Folder_Combat>戰鬥設定</SR_Setting_Folder_Combat>
+  <SR_Setting_Folder_Trade>商店設定</SR_Setting_Folder_Trade>
+  <SR_EnableMissingGoodsChanceLabel>送貨誤差事件機率：當前誤差機率：{0}</SR_EnableMissingGoodsChanceLabel>
+  <SR_EnableMissingGoodsChanceDesc>啟用送貨誤差事件，當您的貨物送達時，依照機率觸發此事件，將您的貨物轉運到大地圖上的物品儲藏點。當您的地圖上沒有有效的空投位置時，貨物送達將強制觸發此事件。</SR_EnableMissingGoodsChanceDesc>
+  <SR_GrandTotalIntermediateLabel>二級貨物限額</SR_GrandTotalIntermediateLabel>
+  <SR_GrandTotalIntermediateDesc>當貿易總額高於此值時，會在下次貨物刷新時出現二級貨物，無法高於三級貨物限額。</SR_GrandTotalIntermediateDesc>
+  <SR_GrandTotalAdvancedLabel>三級貨物限額</SR_GrandTotalAdvancedLabel>
+  <SR_GrandTotalAdvancedDesc>當貿易總額高於此值時，會在下次貨物刷新時出現三級貨物，無法低於二級貨物限額。</SR_GrandTotalAdvancedDesc>
+  <SR_StampPerCostLabel>印花轉換率</SR_StampPerCostLabel>
+  <SR_StampPerCostDesc>此處定義多少消費額能兌換一點印花，預設比例為1000:1。</SR_StampPerCostDesc>
+  <SR_TradePriceFactorLabel>市場價值倍率</SR_TradePriceFactorLabel>
+  <SR_TradePriceFactorDesc>此處定義星環公司提供的貨物的購買價格為物品的市場價值的多少倍，預設值為1.2。</SR_TradePriceFactorDesc>
+  <SR_RaidPointMultipilerLabel>襲擊點數乘數</SR_RaidPointMultipilerLabel>
+  <SR_RaidPointMultipilerDesc>「獵手」派系的襲擊點數均會乘以該數值。</SR_RaidPointMultipilerDesc>
+  <SR_EarliestRaidDaysLabel>最早襲擊時間（天）</SR_EarliestRaidDaysLabel>
+  <SR_EarliestRaidDaysDesc>「獵手」派系不會在該時間前進行襲擊。輸入0恢復預設值。</SR_EarliestRaidDaysDesc>
+  <SR_EnableJammerDustInterceptAirProjectilesLabel>攔截塵攔截高角投射物</SR_EnableJammerDustInterceptAirProjectilesLabel>
+  <SR_EnableJammerDustInterceptAirProjectilesDesc>啟用後，攔截塵將能夠攔截高角投射物。</SR_EnableJammerDustInterceptAirProjectilesDesc>
+  <SR_WarningDaysToClearLabel>印花清除警告天數</SR_WarningDaysToClearLabel>
+  <SR_WarningDaysToClearDesc>當數值大於0時，將在清空前{0}天發送信件提示。</SR_WarningDaysToClearDesc>
+
+  <SR_MaxMassPerDroppodLabel>單運輸艙最大運力</SR_MaxMassPerDroppodLabel>
+  <SR_MaxMassPerDroppodDesc>規定每個商店中每個運輸艙能裝的最大質量，預設150KG。</SR_MaxMassPerDroppodDesc>
+  <SR_CostPerDroppodLabel>單運輸艙開銷</SR_CostPerDroppodLabel>
+  <SR_CostPerDroppodDesc>規定在商店結算時，以質量計費模式下單個運輸艙的價格，預設150銀/個。</SR_CostPerDroppodDesc>
+  <SR_CostPerHundredUnitLabel>每百單位貨物計費標準</SR_CostPerHundredUnitLabel>
+  <SR_CostPerHundredUnitDesc>規定在商店結算時，以體積計費模式下每百單位超出免運費體積的貨物將收取的白銀，預設5銀/百件。</SR_CostPerHundredUnitDesc>
+  <SR_CostFreeCountLabel>免計費貨物單位</SR_CostFreeCountLabel>
+  <SR_CostFreeCountDesc>規定在商店結算時，以體積計費模式下收取額外體積費用前的最大貨物單位數，預設3000單位。</SR_CostFreeCountDesc>
+  <SR_BasicCountDoNotAddCostLabel>標準運輸時間體積</SR_BasicCountDoNotAddCostLabel>
+  <SR_BasicCountDoNotAddCostDesc>規定在商店結算時，不增加運輸時長的最大貨物單位數，預設3000單位。</SR_BasicCountDoNotAddCostDesc>
+  <SR_BasicArriveTimeLabel>基礎到貨時間</SR_BasicArriveTimeLabel>
+  <SR_BasicArriveTimeDesc>規定在商店結算時，基礎的到貨時間，預設1日（60000 ticks）。</SR_BasicArriveTimeDesc>
+  <SR_BasicFreightLabel>基礎運費</SR_BasicFreightLabel>
+  <SR_BasicFreightDesc>規定小量小體積購買時，所需的最低運費，預設200銀。</SR_BasicFreightDesc>
+  <SR_GoodsListSpecialGrandLevelLabel>最小解鎖特殊渠道開銷</SR_GoodsListSpecialGrandLevelLabel>
+  <SR_GoodsListSpecialGrandLevelDesc>規定最小的解鎖特殊渠道的消費，預設7000銀。</SR_GoodsListSpecialGrandLevelDesc>
+  <SR_JuniorGoodsPriceFactorLabel>一級貨物價格係數</SR_JuniorGoodsPriceFactorLabel>
+  <SR_JuniorGoodsPriceFactorDesc>規定一級貨物價格係數，預設1.2。</SR_JuniorGoodsPriceFactorDesc>
+  <SR_IntermediateGoodsPriceFactorLabel>二級貨物價格係數</SR_IntermediateGoodsPriceFactorLabel>
+  <SR_IntermediateGoodsPriceFactorDesc>規定二級貨物價格係數，預設1.5。</SR_IntermediateGoodsPriceFactorDesc>
+  <SR_AdvancedGoodsPriceFactorLabel>三級貨物價格係數</SR_AdvancedGoodsPriceFactorLabel>
+  <SR_AdvancedGoodsPriceFactorDesc>規定三級貨物價格係數，預設2.0。</SR_AdvancedGoodsPriceFactorDesc>
+  <SR_BasicCountDoNotAddTimeLabel>標準運輸時間體積</SR_BasicCountDoNotAddTimeLabel>
+  <SR_BasicCountDoNotAddTimeDesc>規定在商店結算時，不增加運輸時長的最大貨物單位數，預設3000單位。</SR_BasicCountDoNotAddTimeDesc>
+
+</LanguageData>

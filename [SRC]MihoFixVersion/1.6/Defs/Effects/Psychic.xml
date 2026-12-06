@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <EffecterDef>
+    <defName>SR_TerrorRoar</defName>
+    <children>
+      <li>
+        <subEffecterClass>SubEffecter_SprayerTriggered</subEffecterClass>
+        <moteDef>SR_Mote_WarTrumpetDistortion</moteDef>
+        <spawnLocType>OnSource</spawnLocType>
+      </li>
+      <li>
+        <subEffecterClass>SubEffecter_SprayerTriggeredDelayed</subEffecterClass>
+        <moteDef>SR_Mote_TerrorRoarFlash</moteDef>
+        <spawnLocType>OnSource</spawnLocType>
+        <initialDelayTicks>10</initialDelayTicks>
+        <destroyMoteOnCleanup>false</destroyMoteOnCleanup>
+      </li>
+      <li>
+        <subEffecterClass>SubEffecter_SprayerTriggeredDelayed</subEffecterClass>
+        <moteDef>SR_Mote_TerrorRoarDistortion</moteDef>
+        <spawnLocType>OnSource</spawnLocType>
+        <initialDelayTicks>10</initialDelayTicks>
+        <destroyMoteOnCleanup>false</destroyMoteOnCleanup>
+      </li>
+    </children>
+  </EffecterDef>
+
+  <ThingDef ParentName="MoteBase">
+    <defName>SR_Mote_WarTrumpetDistortion</defName>
+    <thingClass>MoteAttached</thingClass>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <mote>
+      <fadeInTime>0.1</fadeInTime>
+      <fadeOutTime>0.3</fadeOutTime>
+      <solidTime>0.6</solidTime>
+      <growthRate>30</growthRate>
+    </mote>
+    <graphicData>
+      <graphicClass>Graphic_MoteWithAgeSecs</graphicClass>
+      <shaderType>MotePsychicWarmupNeuroquake</shaderType>
+      <texPath>Things/Mote/MoteHellfireCannon_HeatWaveDistortion</texPath>
+      <shaderParameters>
+        <_distortionIntensity>0.5</_distortionIntensity>
+        <_brightnessMultiplier>1.25</_brightnessMultiplier>
+        <_distortionTint>(0, 0, 0.08, 0)</_distortionTint>
+        <_pulseSpeed>1</_pulseSpeed>
+      </shaderParameters>
+      <drawSize>2</drawSize>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="MoteBase">
+    <defName>SR_Mote_TerrorRoarDistortion</defName>
+    <thingClass>MoteAttached</thingClass>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <mote>
+      <fadeInTime>0.1</fadeInTime>
+      <fadeOutTime>0.3</fadeOutTime>
+      <solidTime>0.6</solidTime>
+      <growthRate>20</growthRate>
+    </mote>
+    <graphicData>
+      <graphicClass>Graphic_MoteWithAgeSecs</graphicClass>
+      <shaderType>MotePsychicWarmupNeuroquake</shaderType>
+      <texPath>Things/Mote/MoteHellfireCannon_HeatWaveDistortion</texPath>
+      <shaderParameters>
+        <_distortionIntensity>0.5</_distortionIntensity>
+        <_brightnessMultiplier>0.5</_brightnessMultiplier>
+        <_distortionTint>(0, 0, 0.08, 0)</_distortionTint>
+        <_pulseSpeed>1</_pulseSpeed>
+      </shaderParameters>
+      <drawSize>2</drawSize>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="MoteBase">
+    <defName>SR_Mote_TerrorRoarFlash</defName>
+    <thingClass>MoteAttached</thingClass>
+    <altitudeLayer>MoteOverheadLow</altitudeLayer>
+    <mote>
+      <fadeInTime>0.05</fadeInTime>
+      <fadeOutTime>0.3</fadeOutTime>
+      <solidTime>0.6</solidTime>
+      <growthRate>6</growthRate>
+    </mote>
+    <graphicData>
+      <texPath>Things/Mote/RadiationDistortion_A</texPath>
+      <graphicClass>Graphic_MoteWithAgeSecs</graphicClass>
+      <color>(0.3, 0.3, 0.3, 1)</color>
+      <shaderType>MoteMultiplyCircularGrayscale</shaderType>
+      <shaderParameters>
+        <_MultiplyTex>/Things/Mote/RadiationDistortion_B</_MultiplyTex>
+        <_texAScale>0.3</_texAScale>
+        <_texBScale>0.3</_texBScale>
+        <_texAScrollSpeed>0.8</_texAScrollSpeed>
+        <_texBScrollSpeed>-0.4</_texBScrollSpeed>
+        <_texAScaleDist>0.5</_texAScaleDist>
+        <_DistortionScale>0.6</_DistortionScale>
+        <_Intensity>8</_Intensity>
+      </shaderParameters>
+      <drawSize>(2.5, 2.5)</drawSize>
+    </graphicData>
+  </ThingDef>
+
+  <EffecterDef>
+    <defName>SR_VoidTerror_Target</defName>
+    <children>
+      <li>
+        <subEffecterClass>SubEffecter_CameraShakeSingle</subEffecterClass>
+        <initialDelayTicks>0</initialDelayTicks>
+        <positionOffset>(0, 0, 0)</positionOffset>
+        <cameraShake>.2</cameraShake>
+        <lifespanMaxTicks>1</lifespanMaxTicks>
+        <distanceAttenuationScale>1</distanceAttenuationScale>
+      </li>
+      <li>
+        <subEffecterClass>SubEffecter_SprayerTriggered</subEffecterClass>
+        <fleckDef>SR_PsychicRitual_Complete</fleckDef>
+        <spawnLocType>OnTarget</spawnLocType>
+        <burstCount>10</burstCount>
+        <positionRadius>1</positionRadius>
+        <positionRadiusMin>1</positionRadiusMin>
+        <scale>.1~.25</scale>
+        <rotation>50~120</rotation>
+        <rotationRate>-5~5</rotationRate>
+        <angle>0~0</angle>
+        <speed>1~8</speed>
+        <fleckUsesAngleForVelocity>True</fleckUsesAngleForVelocity>
+        <rotateTowardsTargetCenter>true</rotateTowardsTargetCenter>
+        <attachToSpawnThing>true</attachToSpawnThing>
+      </li>
+    </children>
+  </EffecterDef>
+
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>SR_PsychicRitual_Complete</defName>
+    <altitudeLayer>Projectile</altitudeLayer>
+    <fadeInTime>.1</fadeInTime>
+    <solidTime>1.5</solidTime>
+    <fadeOutTime>1</fadeOutTime>
+    <growthRate>-.15</growthRate>
+    <speedPerTime>-20</speedPerTime>
+    <graphicData>
+      <graphicClass>Graphic_FleckPulse</graphicClass>
+      <texPath>Things/Mote/HoraxianGeoCurved</texPath>
+      <shaderType>SR_HoraxianSnake</shaderType>
+      <renderInstanced>false</renderInstanced>
+      <shaderParameters>
+        <_brightnessMultiplier>0.0</_brightnessMultiplier>
+        <_RampTime>0</_RampTime>
+      </shaderParameters>
+      <drawSize>10.0</drawSize>
+    </graphicData>
+  </FleckDef>
+
+  <ShaderTypeDef>
+    <defName>SR_HoraxianSnake</defName>
+    <shaderPath>Map/HoraxianSnake</shaderPath>
+  </ShaderTypeDef>
+
+  <EffecterDef>
+    <defName>SR_MuzzleFlashW</defName>
+    <offsetTowardsTarget>1.4</offsetTowardsTarget>
+    <children>
+      <li>
+        <subEffecterClass>SubEffecter_SprayerTriggered</subEffecterClass>
+        <fleckDef>SR_MuzzleW</fleckDef>
+        <scale>2</scale>
+        <burstCount>1</burstCount>
+        <spawnLocType>OnSource</spawnLocType>
+        <absoluteAngle>false</absoluteAngle>
+        <positionRadius>0</positionRadius>
+        <positionRadiusMin>0</positionRadiusMin>
+        <angle>0~0</angle>
+        <speed>0</speed>
+        <rotation>0</rotation>
+        <fleckUsesAngleForVelocity>True</fleckUsesAngleForVelocity>
+      </li>
+    </children>
+  </EffecterDef>
+
+  <EffecterDef>
+    <defName>SR_MuzzleFlashB</defName>
+    <offsetTowardsTarget>1.4</offsetTowardsTarget>
+    <children>
+      <li>
+        <subEffecterClass>SubEffecter_SprayerTriggered</subEffecterClass>
+        <fleckDef>SR_MuzzleB</fleckDef>
+        <scale>2</scale>
+        <burstCount>1</burstCount>
+        <spawnLocType>OnSource</spawnLocType>
+        <absoluteAngle>false</absoluteAngle>
+        <positionRadius>0</positionRadius>
+        <positionRadiusMin>0</positionRadiusMin>
+        <angle>0~0</angle>
+        <speed>0</speed>
+        <rotation>0</rotation>
+        <fleckUsesAngleForVelocity>True</fleckUsesAngleForVelocity>
+      </li>
+    </children>
+  </EffecterDef>
+
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>SR_MuzzleW</defName>
+    <fadeInTime>0.1</fadeInTime>
+    <solidTime>0</solidTime>
+    <fadeOutTime>0.1</fadeOutTime>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <growthRate>0</growthRate>
+    <graphicData>
+      <texPath>Things/Fleck/GunFire/GunFireW</texPath>
+      <shaderType>TransparentPostLight</shaderType>
+      <drawSize>0.54</drawSize>
+      <renderQueue>3200</renderQueue>
+    </graphicData>
+  </FleckDef>
+
+  <FleckDef ParentName="FleckBase_Thrown">
+    <defName>SR_MuzzleB</defName>
+    <fadeInTime>0.1</fadeInTime>
+    <solidTime>0</solidTime>
+    <fadeOutTime>0.1</fadeOutTime>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <growthRate>0</growthRate>
+    <graphicData>
+      <texPath>Things/Fleck/GunFire/GunFireB</texPath>
+      <shaderType>TransparentPostLight</shaderType>
+      <drawSize>0.54</drawSize>
+      <renderQueue>3200</renderQueue>
+    </graphicData>
+  </FleckDef>
+</Defs>

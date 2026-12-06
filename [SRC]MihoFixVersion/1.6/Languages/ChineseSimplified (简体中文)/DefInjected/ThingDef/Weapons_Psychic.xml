@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: TODO -->
+  <Bullet_PsychicDmg.label>咚</Bullet_PsychicDmg.label>
+  
+  <!-- EN: TODO -->
+  <Bullet_PsychicStun.label>叮</Bullet_PsychicStun.label>
+  
+  <!-- EN: time bolt -->
+  <Bullet_TT2shoot.label>蚀时弹</Bullet_TT2shoot.label>
+  
+  <!-- EN: time bolt -->
+  <Bullet_TT2shoot_Collect.label>蚀时弹</Bullet_TT2shoot_Collect.label>
+  
+  <!-- EN: TODO -->
+  <SR_PsychicPistol.label>“白花”</SR_PsychicPistol.label>
+  <!-- EN: TODO -->
+  <SR_PsychicPistol.description>“黑渊/白花”是灵弦研究院研制的一把心灵手枪。它本质上是一款十分特殊的法杖，内部搭载着一个用于编制心灵脉冲的灵能回路，既可以消耗精神力放出非致命的麻痹脉冲，也可以引导心灵熵释放形成烧伤脉冲攻击敌人。术士水平越高，该手枪射出的灵能脉冲强度越大。\n其内部的回路链接方式会影响表面的反射率，这也是其名字来源\n\n“白花”：眩晕小范围的目标。\n“黑渊”：灼烧小范围的目标。虽然不会点燃目标，但心灵脉冲能穿透任何护甲。</SR_PsychicPistol.description>
+  <!-- EN: Using psychic abilities to assemble bullets -->
+  <SR_PsychicPistol.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>编制麻痹脉冲</SR_PsychicPistol.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>
+  <!-- EN: standard mode -->
+  <SR_PsychicPistol.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>“白花”</SR_PsychicPistol.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>
+  <!-- EN: Using soild time to assemble bullets -->
+  <SR_PsychicPistol.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>编制灼烧脉冲</SR_PsychicPistol.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>
+  <!-- EN: overclock mode -->
+  <SR_PsychicPistol.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>“黑渊”</SR_PsychicPistol.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>
+  <!-- EN: grip -->
+  <SR_PsychicPistol.tools.grip.label>握把</SR_PsychicPistol.tools.grip.label>
+  <!-- EN: barrel -->
+  <SR_PsychicPistol.tools.barrel.label>枪管</SR_PsychicPistol.tools.barrel.label>
+  
+  <!-- EN: "Sand of Time" time domain pistol -->
+  <SR_TT2Pistol.label>“时之沙”时域手枪</SR_TT2Pistol.label>
+  <!-- EN: "Sand of Time" is the result of the first collaboration between the Psycho-Kinetic String Research Institute and the Time Sequence Research Institute. It is equipped with the latest achievement of the Time Sequence Research Institute, "Time-Domain Core". This weapon can launch twisted psychic clumps as bullets. The twisted part hits the nearby space-time field and extracts the "time" of the target. During this process, the target ages rapidly. In emergency situations, this weapon can also directly use solid time as ammunition, quickly launching several time clumps with the same aging function. However, in this mode, the space-time field is too chaotic and can only allow the target's "time" to dissipate without being able to collect it.\n\nSince this weapon is still in the verification stage, only extremely high-level psychic sorcerer can use the time-domain core to assemble the clumps. -->
+  <SR_TT2Pistol.description>“时之沙”是灵弦研究院和时序研究院的首次合作的产物，搭载着时序研究院的最新成果“时域核心”。该武器能将经过扭曲的灵能团块作为子弹发射出去，扭曲击中位置附近的时空场并提取目标的“时间”，在此过程中将目标快速老化。在紧急时刻，该武器还能直接使用固态时间作为弹药，迅速发射数发具有相同老化功能的时间团块，但此模式下的时空场过于紊乱，只能放任目标“时间”消散而无法收集。\n\n由于该武器仍处于验证阶段，仅有极高水平的灵能术士能够利用时域核心编制团块。</SR_TT2Pistol.description>
+  <!-- EN: Using psychic abilities to assemble bullets -->
+  <SR_TT2Pistol.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>使用心灵能力编织子弹</SR_TT2Pistol.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>
+  <!-- EN: standard mode -->
+  <SR_TT2Pistol.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>常规模式</SR_TT2Pistol.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>
+  <!-- EN: Using soild time to assemble bullets -->
+  <SR_TT2Pistol.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>使用固态时间编织子弹</SR_TT2Pistol.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>
+  <!-- EN: overclock mode -->
+  <SR_TT2Pistol.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>超频模式</SR_TT2Pistol.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>
+  <!-- EN: grip -->
+  <SR_TT2Pistol.tools.grip.label>握把</SR_TT2Pistol.tools.grip.label>
+  <!-- EN: barrel -->
+  <SR_TT2Pistol.tools.barrel.label>枪管</SR_TT2Pistol.tools.barrel.label>
+  
+</LanguageData>

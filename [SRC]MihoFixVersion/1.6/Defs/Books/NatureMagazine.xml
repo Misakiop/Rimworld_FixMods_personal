@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="BookBase">
+    <thingClass>Book</thingClass>
+    <defName>SR_NatureMagazine</defName>
+    <label>nature magazine</label>
+    <description>A publication that explores the wonders of the natural world, featuring articles on wildlife, conservation efforts, and the latest scientific discoveries in ecology. It's a treasure trove of information for nature lovers and environmentalists.</description>
+    <graphicData>
+      <texPath>Things/Items/Book/NatureMagazine/NatureMagazine</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Items/Book/NatureMagazine/NatureMagazine</uiIconPath>
+    <statBases>
+      <MarketValue>500</MarketValue>
+    </statBases>
+    <tradeability>Sellable</tradeability>
+    <comps>
+      <li Class="CompProperties_Book">
+        <nameMaker>Namer_NatureMagazine</nameMaker>
+        <descriptionMaker>Description_NatureMagazine</descriptionMaker>
+        <ageYearsRange>1~10</ageYearsRange>
+        <openGraphic>
+          <texPath>Things/Items/Book/NatureMagazine/NatureMagazine_Open</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>0.7</drawSize>
+        </openGraphic>
+        <verticalGraphic>
+          <texPath>Things/Items/Book/NatureMagazine/NatureMagazine_Vertical</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <addTopAltitudeBias>true</addTopAltitudeBias>
+        </verticalGraphic>
+        <doers>
+          <li Class="BookOutcomeProperties_GainSkillExp">
+            <skills>
+              <Mining />
+              <Plants />
+              <Animals />
+            </skills>
+          </li>
+          <li Class="BookOutcomeProperties_JoyFactorModifier" />
+          <li Class="SRM.BookOutcomeProperties_Hediff">
+            <chancePerHourRange>0.05~0.2</chancePerHourRange>
+            <minDaysPassed>8</minDaysPassed>
+            <hediffs>
+              <Mining>SR_BookMiningBoost</Mining>
+              <Plants>SR_BookPlantsBoost</Plants>
+              <Animals>SR_BookAnimalsBoost</Animals>
+            </hediffs>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <thingSetMakerTags Inherit="False" />
+  </ThingDef>
+
+</Defs>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Accurate shelling -->
+  <SRSupport_Accurate.label>軌道精準打擊</SRSupport_Accurate.label>
+  <!-- EN: Call the battlecruisers in orbit for a total of ten rounds of high-explosive precision strikes on the target location, one per round.\n\nAfter a few seconds of locking, it will continue to hit the highest value of the locked targets, and switch to the next target after the target is destroyed. -->
+  <SRSupport_Accurate.description>呼叫軌道上的高速巡洋艦對目標位置進行每輪一發，一共十五輪次的高爆彈精確打擊。\n\n在數秒的鎖定后，將持續打擊價值最高的被鎖定目標，并在目標摧毀后切換至下一個目標。</SRSupport_Accurate.description>
+  
+  <!-- EN: AirBurst shelling -->
+  <SRSupport_AirBurst.label>軌道集束炮擊</SRSupport_AirBurst.label>
+  <!-- EN: Call the Battlecruiser in orbit to conduct cluster bomb strikes on the target position, three rounds per turn, for a total of five rounds.\n\nEach cluster bomb will split into fifteen sub-bombs upon detonation. -->
+  <SRSupport_AirBurst.description>呼叫軌道上的高速巡洋艦對目標位置進行每輪三發，一共五輪次的集束彈打擊。\n\n每枚集束炸彈在引爆后會分裂為十五枚子炸彈。</SRSupport_AirBurst.description>
+  
+  <!-- EN: Disposable anti armor missle launcher -->
+  <SRSupport_AT120_Launcher.label>反坦克飛彈發射器</SRSupport_AT120_Launcher.label>
+  <!-- EN: Call the Battlecruiser in low Earth orbit to drop a AT120 at the target location. -->
+  <SRSupport_AT120_Launcher.description>呼叫近地軌道上的貨船對目標位置投放AT-120反坦克飛彈發射器。</SRSupport_AT120_Launcher.description>
+  
+  <!-- EN: Orbit Beam -->
+  <SRSupport_Beam.label>軌道粒子光束</SRSupport_Beam.label>
+  <!-- EN: Order the Battlecruiser in orbit to conduct continuous linear particle beam sweeps on the target position.\n\nThe linear particle beam will efficiently destroy buildings within range and vaporize all carbon-based life forms. -->
+  <SRSupport_Beam.description>呼叫軌道上的高速巡洋艦對目標位置進行持續的線粒子束掃射。\n\n線粒子束將高效摧毀范圍內的建筑并氣化所有碳基生命。</SRSupport_Beam.description>
+  
+  <!-- EN: Orbit Blaster -->
+  <SRSupport_Blaster.label>軌道輻能波</SRSupport_Blaster.label>
+  <!-- EN: Call the Battlecruiser in orbit to initiate an electromagnetic pulse strike on the target map. This will force all electronic devices within a radius of 40 tiles into a malfunction state.\n\nThe powerful pulse wave may potentially damage certain buildings and ammunition. -->
+  <SRSupport_Blaster.description>呼叫軌道上的高速巡洋艦對目標地圖進行輻能波打擊。這將強制半徑40格范圍內的所有電器進入故障狀態。\n\n強大的脈沖波有可能會損壞某些建筑和彈藥</SRSupport_Blaster.description>
+  
+  <!-- EN: Engineering components package -->
+  <SRSupport_Components.label>工程零件包</SRSupport_Components.label>
+  <!-- EN: Call the Battlecruiser in low Earth orbit to deploy some components at the target location. -->
+  <SRSupport_Components.description>呼叫近地軌道上的貨船對目標位置投放工程零件包。\n\n內含20單位零部件、10單位軍用零部件、5單位高級零部件。</SRSupport_Components.description>
+  
+  <!-- EN: Orbit EMP -->
+  <SRSupport_EMP.label>軌道電磁沖擊波</SRSupport_EMP.label>
+  <!-- EN: Call the Battlecruiser in orbit to conduct an EMP wave strike on the target map. This will force all electronic devices and mechanical beings within a radius of 40 tiles into an EMP-disabled state.\n\nThe powerful pulse wave may potentially damage certain buildings and ammunition. -->
+  <SRSupport_EMP.description>呼叫軌道上的高速巡洋艦對目標地圖進行EMP波打擊。這將強制半徑40格范圍內的所有電器和機械族進入被EMP癱瘓狀態。\n\n強大的脈沖波有可能會損壞某些建筑和彈藥</SRSupport_EMP.description>
+  
+  <!-- EN: packaged survival meal -->
+  <SRSupport_Foods.label>生存食品包</SRSupport_Foods.label>
+  <!-- EN: Call the Battlecruiser in low Earth orbit to drop some packaged survival meals at the target location. -->
+  <SRSupport_Foods.description>呼叫近地軌道上的貨船對目標位置投放生存包裝食品包。\n\n內含20單位包裝生存食品。</SRSupport_Foods.description>
+  
+  <!-- EN: Low Orbit Jammer -->
+  <SRSupport_Jammer.label>近地軌道攔截塵煙霧彈</SRSupport_Jammer.label>
+  <!-- EN: Order the Battlecruiser in low Earth orbit to project intercepting nanomechanical smoke dust at the target location. -->
+  <SRSupport_Jammer.description>呼叫近地軌道上的高速巡洋艦對目標位置投射攔截奈米機械煙霧塵。</SRSupport_Jammer.description>
+  
+  <!-- EN: Low Orbit Myth -->
+  <SRSupport_Myth.label>近地軌道秘靈塵煙霧彈</SRSupport_Myth.label>
+  <!-- EN: Call the Battlecruiser in low Earth orbit to deploy anti-mechanical nanomechanical smoke dust at the target location. -->
+  <SRSupport_Myth.description>呼叫近地軌道上的高速巡洋艦對目標位置投射反機械奈米機械煙霧塵。</SRSupport_Myth.description>
+  
+  <!-- EN: Low Orbit Shield -->
+  <SRSupport_Shield.label>全角護盾發射器</SRSupport_Shield.label>
+  <!-- EN: Call the Battlecruiser in low Earth orbit to deploy shield at the target location. -->
+  <SRSupport_Shield.description>呼叫近地軌道上的高速巡洋艦對目標位置投射全角度護盾。</SRSupport_Shield.description>
+  
+  <!-- EN: Low Orbit Smoke -->
+  <SRSupport_Smoke.label>近地軌道煙霧彈</SRSupport_Smoke.label>
+  <!-- EN: Call the Battlecruiser in low Earth orbit to deploy blinding smoke dust at the target location. -->
+  <SRSupport_Smoke.description>呼叫近地軌道上的高速巡洋艦對目標位置投射致盲煙霧塵。</SRSupport_Smoke.description>
+  
+  <!-- EN: Orbit Thermobaric -->
+  <SRSupport_Thermobaric.label>軌道溫壓火力網</SRSupport_Thermobaric.label>
+  <!-- EN: Call the Battlecruiser in orbit to conduct thermobaric bomb strikes on the target position, with three rounds per turn, for a total of five rounds.\n\nThermobaric bombs are highly effective in killing organic life over a wide area and have a chance to ignite flammable materials within the range. -->
+  <SRSupport_Thermobaric.description>呼叫軌道上的高速巡洋艦對目標位置進行每輪三發，一共五輪次的溫壓彈打擊。\n\n溫壓彈能高效殺傷大范圍內的有機生命，并概率點燃范圍內的可燃物。</SRSupport_Thermobaric.description>
+  
+  <!-- EN: Disposable machine gun -->
+  <SRSupport_Volcano.label>可拋棄機槍</SRSupport_Volcano.label>
+  <!-- EN: Call the Battlecruiser in low Earth orbit to drop a Volcano at the target location. -->
+  <SRSupport_Volcano.description>呼叫近地軌道上的貨船對目標位置投放“火山”可拋棄機槍。</SRSupport_Volcano.description>
+  
+</LanguageData>

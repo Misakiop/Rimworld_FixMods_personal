@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: miho mega enterprise complex -->
+  <SR_Faction_SRC.label>新興美狐巨企政權</SR_Faction_SRC.label>
+  <!-- EN: A giant enterprise regime formed by a branch of the mihos that originated from Plyusade -10b. The content of the service covers nearly all industries. Part of the cutting-edge technology they possess originated from the broken empire, and this part was attributed to a war several centuries ago.\n\nThis group of fluffy foxes do not dislike humans and they maintain a neutral relationship with most factions. -->
+  <SR_Faction_SRC.description>由起源于普利薩德-10b的一支美狐分支所組建的巨企政權。服務的內容涵蓋了近乎所有的行業。他們掌握的尖端科技有一部分來源于破碎帝國，這一部分是拜數個世紀前的一場戰爭所賜。\n\n這群毛絨絨的狐貍并不討厭人類，他們與大部分派系保持中立關系。</SR_Faction_SRC.description>
+  <!-- EN: commander -->
+  <SR_Faction_SRC.leaderTitle>首席執政官</SR_Faction_SRC.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <SR_Faction_SRC.messageDefendersAttacking>從 {1} 來的 {0} 正在攻擊你的 {2}。</SR_Faction_SRC.messageDefendersAttacking>
+  <!-- EN: Miho -->
+  <SR_Faction_SRC.pawnSingular>美狐族</SR_Faction_SRC.pawnSingular>
+  <!-- EN: Mihos -->
+  <SR_Faction_SRC.pawnsPlural>美狐族</SR_Faction_SRC.pawnsPlural>
+  
+</LanguageData>

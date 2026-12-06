@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!-- ================== Projectiles ================== -->
+
+	<Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Bullet_120AT"]/projectile</xpath>
+        <value>
+			<trajectoryWorker>D_FuncAmmoLib.MissileTrajectoryWorker</trajectoryWorker>
+        </value>
+    </Operation>
+
+	<Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Bullet_120AT"]/comps</xpath>
+        <value>
+			<li Class="D_FuncAmmoLib.CompProperties_GuidanceCE">
+				<KeepTracking>true</KeepTracking>
+				<GuidancePara>
+					<lockAngle>180</lockAngle>
+					<rotPerSec>90</rotPerSec>
+					<pitchPerSec>90</pitchPerSec>
+				</GuidancePara>
+			</li>
+        </value>
+    </Operation>
+
+</Patch>

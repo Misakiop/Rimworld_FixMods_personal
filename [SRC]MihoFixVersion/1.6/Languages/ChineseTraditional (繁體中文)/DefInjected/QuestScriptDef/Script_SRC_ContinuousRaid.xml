@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>questDescription->你的殖民者[asker_nameDef]發現了地平線上飄出的裊裊炊煙，似乎有一幫人正在附近安營扎寨。\n\n一種不祥的預感涌上所有人的脊背，也許一股浪潮就要涌來了。\n\n[detail]\n\n這個基地防守森嚴，進攻它需要不少準備。</li>
+    <li>questDescription->有個匿名通訊者聯系了我們，其聲稱在我們基地的周圍有敵對派系正在安營扎寨。\n\n當他們完全準備好時就會發動持續的襲擊行動。\n\n[detail]\n\n這個基地防守森嚴，進攻它需要不少準備。</li>
+    <li>detail ->[asker_nameDef]覺得我們應該主動出擊。</li>
+    <li>detail ->我們也許可以主動出擊來結束這場鬧劇。</li>
+    <li>detail ->[asker_nameDef]覺得我們應該再保持觀望。</li>
+  -->
+  <SR_ContinuousRaid.questDescriptionRules.rulesStrings>
+    <li>questDescription->你的殖民者[asker_nameDef]發現了地平線上飄出的裊裊炊煙，似乎有一幫人正在附近安營扎寨。\n\n一種不祥的預感涌上所有人的脊背，也許一股浪潮就要涌來了。\n\n[detail]\n\n這個基地防守森嚴，進攻它需要不少準備。</li>
+    <li>questDescription->有個匿名通訊者聯系了我們，其聲稱在我們基地的周圍有敵對派系正在安營扎寨。\n\n當他們完全準備好時就會發動持續的襲擊行動。\n\n[detail]\n\n這個基地防守森嚴，進攻它需要不少準備。</li>
+    <li>detail ->[asker_nameDef]覺得我們應該主動出擊。</li>
+    <li>detail ->我們也許可以主動出擊來結束這場鬧劇。</li>
+    <li>detail ->[asker_nameDef]覺得我們應該再保持觀望。</li>
+  </SR_ContinuousRaid.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->不祥之兆</li>
+    <li>questName->可疑的氣息</li>
+  -->
+  <SR_ContinuousRaid.questNameRules.rulesStrings>
+    <li>questName->不祥之兆</li>
+    <li>questName->可疑的氣息</li>
+  </SR_ContinuousRaid.questNameRules.rulesStrings>
+  <!-- EN: 襲擊開始 -->
+  <SR_ContinuousRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>襲擊開始</SR_ContinuousRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+  <!-- EN: 在我們基地周圍扎寨的敵人已經準備完全，他們將在接下來數日內發動持續的進攻！ -->
+  <SR_ContinuousRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>在我們基地周圍扎寨的敵人已經準備完全，他們將在接下來數日內發動持續的進攻！</SR_ContinuousRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <!-- EN: 行動失敗 -->
+  <SR_ContinuousRaid.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>行動失敗</SR_ContinuousRaid.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+  <!-- EN: 我們的打擊行動失敗了，基地的敵人有所發覺并準備提前發動襲擊。\n\n但我們注意到他們在另一處地方設立了補給點，我們也許可以摧毀此處來擺平這場鬧劇。 -->
+  <SR_ContinuousRaid.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>我們的打擊行動失敗了，基地的敵人有所發覺并準備提前發動襲擊。\n\n但我們注意到他們在另一處地方設立了補給點，我們也許可以摧毀此處來擺平這場鬧劇。</SR_ContinuousRaid.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+  <!-- EN: 行動成功 -->
+  <SR_ContinuousRaid.root.nodes.siteAllEnemiesDefeated.node.nodes.Letter.label.slateRef>行動成功</SR_ContinuousRaid.root.nodes.siteAllEnemiesDefeated.node.nodes.Letter.label.slateRef>
+  <!-- EN: 我們的部隊摧毀了此處的集結點，在一段時間內這群家伙不會再來騷擾我們了。 -->
+  <SR_ContinuousRaid.root.nodes.siteAllEnemiesDefeated.node.nodes.Letter.text.slateRef>我們的部隊摧毀了此處的集結點，在一段時間內這群家伙不會再來騷擾我們了。</SR_ContinuousRaid.root.nodes.siteAllEnemiesDefeated.node.nodes.Letter.text.slateRef>
+  <!-- EN: 儲藏點撤離 -->
+  <SR_ContinuousRaid.root.nodes.siteReleased-0.node.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>儲藏點撤離</SR_ContinuousRaid.root.nodes.siteReleased-0.node.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+  <!-- EN: 儲藏點的敵人已經撤離，他們將在接下來數日內發動持續的進攻！ -->
+  <SR_ContinuousRaid.root.nodes.siteReleased-0.node.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>儲藏點的敵人已經撤離，他們將在接下來數日內發動持續的進攻！</SR_ContinuousRaid.root.nodes.siteReleased-0.node.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <!-- EN: 襲擊結束 -->
+  <SR_ContinuousRaid.root.nodes.AllSignals.node.nodes.Letter.label.slateRef>襲擊結束</SR_ContinuousRaid.root.nodes.AllSignals.node.nodes.Letter.label.slateRef>
+  <!-- EN: 敵人投入了所有站點的襲擊者，一段時間內他們不會再來騷擾我們了。 -->
+  <SR_ContinuousRaid.root.nodes.AllSignals.node.nodes.Letter.text.slateRef>敵人投入了所有站點的襲擊者，一段時間內他們不會再來騷擾我們了。</SR_ContinuousRaid.root.nodes.AllSignals.node.nodes.Letter.text.slateRef>
+  
+</LanguageData>

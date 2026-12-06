@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<LanguageData>
+    
+    <BookInspirationkMessage>在閱讀了{0}之后，獲得了一個靈感。</BookInspirationkMessage>
+
+    <BookInspiration>獲得靈感幾率</BookInspiration>
+    <BookHediff>獲得增益幾率</BookHediff>
+    <BookIncident>獲得事件幾率</BookIncident>
+    <BookTechprint>發現藍圖幾率</BookTechprint>
+
+    <SR_BookActivated>{reader}讀書的時候與書產生了共鳴：\n{effectA}\n{effectB}</SR_BookActivated>
+
+    <SR_BookInspirationMessage>獲得了靈感: {inspiration}</SR_BookInspirationMessage>
+    <SR_BookHediffMessage>獲得了增益: {hediff}</SR_BookHediffMessage>
+    <SR_BookIncidentMessage>獲得了事件: {incident}</SR_BookIncidentMessage>
+    <SR_TechprintMessage>發現藍圖: {research}</SR_TechprintMessage>
+
+    <SR_BookCooldown>冷卻中</SR_BookCooldown>
+    <SR_BookCooldownEnd>結束于 {Date}</SR_BookCooldownEnd>
+</LanguageData>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  CE inventory carry capacity for Imperium apparel CE patches.
+  Body armor / suits / coats: +120 CarryWeight, +100 CarryBulk.
+  Headwear (Overhead): +24 CarryWeight, +20 CarryBulk (~20% of body values).
+  Values stack across worn apparel layers.
+-->
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira Faction: Milira Imperium</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+
+        <!-- Body apparel -->
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[
+            defName="Kiiro_Kipfei_Attire" or
+            defName="Kiiro_RetroKnightArmor" or
+            defName="Milira_Artemis_Katia" or
+            defName="Milira_CelestialDress" or
+            defName="Milira_CombatantCoat" or
+            defName="Milira_CombatantSuit" or
+            defName="Milira_DarkWarriorAttire" or
+            defName="Milira_DellinAttire" or
+            defName="Milira_ElitePirateArmor" or
+            defName="Milira_HeavyPowerArmor" or
+            defName="Milira_ImperiumOrdinaryI" or
+            defName="Milira_ImperiumOrdinaryIII" or
+            defName="Milira_ImperiumOrdinaryIV" or
+            defName="Milira_ImperiumOrdinaryV" or
+            defName="Milira_MarinePowerArmor" or
+            defName="Milira_NavalUniform" or
+            defName="Milira_NavigatorUniform" or
+            defName="Milira_PirateArmor" or
+            defName="Milira_Priest_Uniform" or
+            defName="Milira_RetroHunterSuit" or
+            defName="Milira_RetroKnightArmor" or
+            defName="Milira_RetroNavalUniform" or
+            defName="Milira_SarielArmor" or
+            defName="Milira_ShadowCombatSuit" or
+            defName="Milira_SisterDress_Skuld" or
+            defName="Milira_ThermalJumpsuit"
+          ]/equippedStatOffsets</xpath>
+          <value>
+            <CarryWeight>120</CarryWeight>
+            <CarryBulk>100</CarryBulk>
+          </value>
+        </li>
+
+        <!-- Headwear: hats, helmets, headsets, masks, hair/ear decos -->
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[
+            defName="Kiiro_Kipfei_Hat" or
+            defName="Kiiro_RetroKnightHelmet" or
+            defName="Milira_CelestialDressHairDeco" or
+            defName="Milira_CombatantMask" or
+            defName="Milira_DarkWarriorFeatherDeco" or
+            defName="Milira_DellinBeret" or
+            defName="Milira_eartag" or
+            defName="Milira_ElitePirateDeco" or
+            defName="Milira_FeatherDeco" or
+            defName="Milira_ImperiumChefHat" or
+            defName="Milira_ImperiumOrdinaryHatI" or
+            defName="Milira_ImperiumOrdinaryHatIII" or
+            defName="Milira_MarinePowerHelmet" or
+            defName="Milira_PirateHeadSet" or
+            defName="Milira_PoseidonHeadset" or
+            defName="Milira_RetroHunterHelmet" or
+            defName="Milira_RetroKnightHelmet" or
+            defName="Milira_SafetyHelmet" or
+            defName="Milira_SarielDeco" or
+            defName="Milira_ShadowTacticalGoggles" or
+            defName="Milira_TacticalHeadset"
+          ]/equippedStatOffsets</xpath>
+          <value>
+            <CarryWeight>24</CarryWeight>
+            <CarryBulk>20</CarryBulk>
+          </value>
+        </li>
+
+      </operations>
+    </match>
+  </Operation>
+</Patch>

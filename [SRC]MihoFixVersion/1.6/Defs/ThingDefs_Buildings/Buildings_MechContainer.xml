@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>SR_MechContainer</defName>
+    <label>maintenance rack</label>
+    <description>A maintenance facility that integrates charging and repair devices, capable of accommodating meches of various sizes, it can be said to be a resting station for mechanoid. The maintenance rack usually comes with a set of small gantry crane facilities. Meches entering the maintenance rack will have their weapons removed for easier maintenance. Additionally, some heavy-duty upgrade kits can be relatively conveniently installed with the help of hoisting equipment..</description>
+    <thingClass>SRM.Building_MechContainer</thingClass>
+    <containedPawnsSelectable>true</containedPawnsSelectable>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Buildings/SRMaintenanceRack/RackBase</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3.75,3.75)</drawSize>
+      <shadowData>
+        <volume>(0.85, 0.3, 1.7)</volume>
+      </shadowData>
+    </graphicData>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <castEdgeShadows>false</castEdgeShadows>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <size>(3,3)</size>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <WorkToBuild>8000</WorkToBuild>
+      <Mass>30</Mass>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <costList>
+      <Steel>150</Steel>
+      <Plasteel>100</Plasteel>
+      <ComponentIndustrial>10</ComponentIndustrial>
+    </costList>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>42</pathCost>
+    <blockWind>true</blockWind>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <fillPercent>0.5</fillPercent>
+    <canOverlapZones>false</canOverlapZones>
+    <designationCategory>MihoBuilding</designationCategory>
+    <uiIconPath>Things/Buildings/SRMaintenanceRack/Rack_Icon</uiIconPath>
+    <uiOrder>2200</uiOrder>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-2)</interactionCellOffset>
+    <inspectorTabs>
+      <li>SRM.ITab_Upgrade</li> 
+    </inspectorTabs>
+    <researchPrerequisites>
+      <li>SR_UniversalUpgrade</li>
+    </researchPrerequisites>
+    <building>
+      <ai_chillDestination>false</ai_chillDestination>
+      <haulToContainerDuration>120</haulToContainerDuration>
+      <!-- <buildingTags>
+        <li>Biotech</li>
+      </buildingTags> -->
+    </building>
+    <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>1200</basePowerConsumption>
+        <idlePowerDraw>200</idlePowerDraw>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_AssignableToPawn">
+        <compClass>SRM.CompAssignableToPawn_MechContainer</compClass>
+      </li>
+      <li Class="SRM.CompProperties_DrawExtraBuilding">
+        <graphicDataList>
+          <li>
+            <texPath>Things/Buildings/SRMaintenanceRack/RackExtra</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>(3.75,3.75)</drawSize>
+            <drawOffset>(0,1.1,0)</drawOffset>
+          </li>
+          <li>
+            <texPath>Things/Buildings/SRMaintenanceRack/RackExtraFence</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>(3.75,3.75)</drawSize>
+            <drawOffset>(0,0.9,0)</drawOffset>
+          </li>
+        </graphicDataList>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="SRM.modExtensionsPawnDrawOffset">
+        <pawnDrawOffsetNorth>(0,1,0.5)</pawnDrawOffsetNorth>
+        <pawnDrawOffsetSouth>(0,1,-0.5)</pawnDrawOffsetSouth>
+        <pawnDrawOffsetWest>(0,1,0.5)</pawnDrawOffsetWest>
+        <pawnDrawOffsetEast>(0,1,0.5)</pawnDrawOffsetEast>
+      </li>
+    </modExtensions>
+  </ThingDef>
+</Defs>

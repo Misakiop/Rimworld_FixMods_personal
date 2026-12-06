@@ -1,0 +1,1472 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <LifeStageDef>
+    <defName>SR_MechanoidFullyFormed</defName>
+    <label>fully-formed</label>
+    <caravanRideable>true</caravanRideable>
+    <visible>false</visible>
+  </LifeStageDef>
+
+  <ThingDef ParentName="BaseMechanoid" Name="BaseSRMechanoid" Abstract="True">
+    <statBases>
+      <MechEnergyLossPerHP>0.1</MechEnergyLossPerHP>
+      <ControlTakingTime>5</ControlTakingTime>
+    </statBases>
+    <race>
+      <renderTree>SR_Mech_Heavy</renderTree>
+      <intelligence>ToolUser</intelligence>
+      <thinkTreeMain>Miho_Reload_Mechanoid</thinkTreeMain>
+      <detritusLeavings>
+        <li>
+          <def>SR_Wreckages</def>
+          <spawnChance>0.2</spawnChance>
+        </li>
+        <li>
+          <def>SR_Wreckages</def>
+          <spawnChance>0.2</spawnChance>
+        </li>
+      </detritusLeavings>
+    </race>
+    <comps>
+      <li Class="SRM.CompProperties_FixedWeaponRot">
+        <rotDegreePerSec>1</rotDegreePerSec>
+        <drawOffsetNorth>(0,0,0)</drawOffsetNorth>
+        <drawOffsetSouth>(0,0,-0.4)</drawOffsetSouth>
+        <drawOffsetEast>(0,0,0)</drawOffsetEast>
+        <drawOffsetWest>(0,0,0)</drawOffsetWest>
+      </li>
+      <!--
+      <li Class="SRM.CompProperties_CheckAmmoRack">
+        <minHitpointAddChanceToExplode>10</minHitpointAddChanceToExplode>
+        <maxHitpointAddChanceToExplode>50</maxHitpointAddChanceToExplode>
+        <maxChance>0.5</maxChance>
+        <minChance>0.0</minChance>
+        <maxHitpointDisableReload>30</maxHitpointDisableReload>
+        <killWhenSympatheticDetonation>false</killWhenSympatheticDetonation>
+        <damageAmountSympatheticDetonation>100</damageAmountSympatheticDetonation>
+        <radiusSympatheticDetonation>3</radiusSympatheticDetonation>
+        <damageKindSympatheticDetonation>Bomb</damageKindSympatheticDetonation>
+      </li>
+      -->
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseMechanoid" Name="BaseSRMechanoid_lyra" Abstract="True">
+    <statBases>
+      <MechEnergyLossPerHP>0.1</MechEnergyLossPerHP>
+      <ControlTakingTime>5</ControlTakingTime>
+    </statBases>
+    <race>
+      <renderTree>SR_Mech_Heavy</renderTree>
+      <intelligence>ToolUser</intelligence>
+      <thinkTreeMain>Miho_Reload_Mechanoid</thinkTreeMain>
+    </race>
+    <comps>
+      <li Class="SRM.CompProperties_FixedWeaponRot">
+        <rotDegreePerSec>1</rotDegreePerSec>
+        <drawOffsetNorth>(0,0,0)</drawOffsetNorth>
+        <drawOffsetSouth>(0,0,0.25)</drawOffsetSouth>
+        <drawOffsetEast>(0.2,0,0.3)</drawOffsetEast>
+        <drawOffsetWest>(-0.2,0,0.3)</drawOffsetWest>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <PawnKindDef Name="SR_HeavyMechanoidKind" ParentName="HeavyMechanoidKind" Abstract="True">
+    <defaultFactionType>SR_Faction_SRC</defaultFactionType>
+  </PawnKindDef>
+
+  <!--Ability_Smoke_Mech-->
+  <AbilityDef>
+    <defName>SR_MechSmoke</defName>
+    <label>Smoke</label>
+    <description>Release compressed smoke from concealed vents. Smoke reduces the accuracy of any shot fired through it, and prevents turrets from locking on entirely.</description>
+    <iconPath>Icons/Ability/Mech/Smoke</iconPath>
+    <cooldownTicksRange>1800</cooldownTicksRange>    <!-- 30s -->
+    <targetRequired>true</targetRequired>
+    <hostile>false</hostile>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <warmupTime>0</warmupTime>
+      <range>10.9</range>
+      <drawAimPie>false</drawAimPie>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>true</canTargetPawns>
+        <neverTargetHostileFaction>false</neverTargetHostileFaction>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <!--<li Class="CompProperties_AbilitySmokepop">
+        <smokeRadius>3.5</smokeRadius>
+        <clamorType>Ability</clamorType>
+        <clamorRadius>15</clamorRadius>
+      </li>-->
+      <li Class="SRM.CompProperties_AbilityLaunchSmoke">
+        <shootSoundDef>SR_MechSmoke</shootSoundDef>
+      </li>
+    </comps>
+  </AbilityDef>
+  <!--Turret_Charge-->
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>SR_ChargeBlasterTurret</defName>
+    <label>charge blaster turret</label>
+    <description>small-caliber charge turret, has claimed the lives of countless people who underestimated its power.</description>
+    <tradeability>None</tradeability>
+    <destroyOnDrop>true</destroyOnDrop>
+    <graphicData>
+      <texPath>Things/Item/Equipment/WeaponRanged/ChargeBlasterTurret</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>2.6</Mass>
+      <AccuracyTouch>0.5</AccuracyTouch>
+      <AccuracyShort>0.4</AccuracyShort>
+      <AccuracyMedium>0.45</AccuracyMedium>
+      <AccuracyLong>0.3</AccuracyLong>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>Bullet_ChargeBlasterHeavy</defaultProjectile>
+        <range>15</range>
+        <soundCast>Shot_ChargeBlaster</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <defaultCooldownTime>0.3</defaultCooldownTime>
+        <linkedBodyPartsGroup>BulbTurret</linkedBodyPartsGroup>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+        <ticksBetweenBurstShots>15</ticksBetweenBurstShots>
+        <burstShotCount>1</burstShotCount>
+      </li>
+    </verbs>
+  </ThingDef>
+  <!--Turret_MG-->
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>SR_MGTurret</defName>
+    <label>self-defense machine gun</label>
+    <description>a 14.5x114mm caliber machine gun, commonly found on various vehicles.</description>
+    <tradeability>None</tradeability>
+    <destroyOnDrop>true</destroyOnDrop>
+    <graphicData>
+      <texPath>Things/Vehicles/Canoe12/Canoe_Weaponstation</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>2.6</Mass>
+      <AccuracyTouch>0.5</AccuracyTouch>
+      <AccuracyShort>0.4</AccuracyShort>
+      <AccuracyMedium>0.45</AccuracyMedium>
+      <AccuracyLong>0.3</AccuracyLong>
+    </statBases>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>Bullet_SRMGTurret</defaultProjectile>
+        <range>20</range>
+        <soundCast>Miho_SevenSevenRifle</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <defaultCooldownTime>3</defaultCooldownTime>
+        <linkedBodyPartsGroup>BulbTurret</linkedBodyPartsGroup>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <burstShotCount>5</burstShotCount>
+      </li>
+    </verbs>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_SRMGTurret</defName>
+    <label>14.5x114mm AP-I Cannon Cartridge</label>
+    <graphicData>
+      <texPath>Things/Projectile/Needle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.3</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>12</damageAmountBase>
+      <armorPenetrationBase>0.3</armorPenetrationBase>
+      <stoppingPower>3</stoppingPower>
+      <speed>200</speed>
+      <extraDamages>
+        <li>
+          <def>Burn</def>
+          <amount>12</amount>
+        </li>
+      </extraDamages>
+    </projectile>
+    <comps>
+      <li Class="CompProperties_ProjectileEffecter">
+        <effecterDef>Miho_BigMuzzleFlash_Smoke</effecterDef>
+      </li>
+    </comps>
+  </ThingDef>
+  <!--Turret_GL-->
+  <ThingDef ParentName="BaseWeaponTurret">
+    <defName>SR_GLTurret</defName>
+    <label>Grenade launcher</label>
+    <description>An automatic grenade machine gun is capable of automatically firing small-caliber fragmentation grenades to strike enemies within the range</description>
+    <tradeability>None</tradeability>
+    <destroyOnDrop>true</destroyOnDrop>
+    <graphicData>
+      <texPath>Things/Vehicles/Canoe12/Canoe_Weaponstation</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <Mass>2.6</Mass>
+      <AccuracyTouch>0.5</AccuracyTouch>
+      <AccuracyShort>0.4</AccuracyShort>
+      <AccuracyMedium>0.45</AccuracyMedium>
+      <AccuracyLong>0.3</AccuracyLong>
+    </statBases>
+    <verbs>
+      <li>
+        <forcedMissRadius>2</forcedMissRadius>
+        <verbClass>Verb_Shoot</verbClass>
+        <defaultProjectile>Bullet_HAPBullet</defaultProjectile>
+        <range>26.9</range>
+        <soundCast>SR_HAPshoot</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <defaultCooldownTime>5</defaultCooldownTime>
+        <linkedBodyPartsGroup>BulbTurret</linkedBodyPartsGroup>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <burstShotCount>5</burstShotCount>
+      </li>
+    </verbs>
+  </ThingDef>
+  <!--Lyra B Luminance Type-->
+  <ThingDef ParentName="BaseSRMechanoid_lyra">
+    <defName>SR_Lyra_Luminance</defName>
+    <label>AM3L Lyra B-Type Assault Drone, Luminance Model</label>
+    <description>A super-heavy quadruped mechanoid manufactured by Star Ring Company. From the appearance, it is fully equipped with "Plate Armor II" light explosive reactive armor on the basis of light ceramium armor, which enables it to resist armor-piercing weapons and burning weapons to a certain extent, but makes the movement speed of this quadruped giant extremely slow. On the back of the body, there is a small-caliber charged rapid-fire cannon. This modified version is equipped with a "Phlegethon II"Hellfire Beam Cannon.</description>
+    <fillPercent>0.8</fillPercent>
+
+    <statBases>
+      <MoveSpeed>4</MoveSpeed>
+      <ArmorRating_Blunt>0.4</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.5</ArmorRating_Sharp>
+      <BandwidthCost>5</BandwidthCost>
+      <WorkSpeedGlobal>1.0</WorkSpeedGlobal>
+      <WastepacksPerRecharge>0</WastepacksPerRecharge>
+      <CaravanRidingSpeedFactor>1.6</CaravanRidingSpeedFactor>
+    </statBases>
+
+    <race>
+      <body>Lyra_Heavy</body>
+      <baseBodySize>2</baseBodySize>
+      <baseHealthScale>2</baseHealthScale>
+      <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+      <mechWeightClass>UltraHeavy</mechWeightClass>
+
+      <lifeStageAges>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_Centipede_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Centipede_Death</soundDeath>
+          <soundCall>Pawn_Mech_Centipede_Call</soundCall>
+        </li>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>100</minAge>
+          <soundWounded>Pawn_Mech_Centipede_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Centipede_Death</soundDeath>
+          <soundCall>Pawn_Mech_Centipede_Call</soundCall>
+        </li>
+      </lifeStageAges>
+      <bulletStaggerDelayTicks>120</bulletStaggerDelayTicks>
+      <bulletStaggerSpeedFactor>0.2</bulletStaggerSpeedFactor>
+      <bulletStaggerIgnoreBodySize>true</bulletStaggerIgnoreBodySize>
+      <bulletStaggerEffecterDef>TunnelerSlowedDown</bulletStaggerEffecterDef>
+      <mechEnabledWorkTypes>
+        <li>Hauling</li>
+      </mechEnabledWorkTypes>
+      <mechWorkTypePriorities>
+        <Hauling>2</Hauling>
+      </mechWorkTypePriorities>
+    </race>
+    <butcherProducts>
+      <SR_Wreckages>2</SR_Wreckages>
+      <Plasteel>55</Plasteel>
+    </butcherProducts>
+    <tools>
+      <li>
+        <label>left-front mech leg</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>FrontLeftLeg</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+      <li>
+        <label>right-front mech leg</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>FrontRightLeg</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+    </tools>
+    <comps>
+      <li Class="CompProperties_TurretGun">
+        <turretDef>SR_ChargeBlasterTurret</turretDef>
+        <angleOffset>-0</angleOffset>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <PawnKindDef ParentName="SR_HeavyMechanoidKind">
+    <defName>SR_Lyra_Luminance</defName>
+    <label>AM3L Lyra B-Type Assault Drone, Luminance Model</label>
+    <labelPlural>AM3L Lyra B-Type Assault Drone, Luminance Model</labelPlural>
+    <race>SR_Lyra_Luminance</race>
+    <combatPower>300</combatPower>
+    <maxPerGroup>3</maxPerGroup>
+    <allowInMechClusters>false</allowInMechClusters>
+    <lifeStages>
+      <li MayRequire="Ludeon.Rimworld.Biotech">
+        <bodyGraphicData>
+          <texPath>Mech/Lyra/Lyra</texPath>
+          <maskPath>Mech/Lyra/Mask/Lyra</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3</drawSize>
+          <shadowData>
+            <volume>(0.6, 0.8, 0.6)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Mech/Lyra/Lyra</texPath>
+          <maskPath>Mech/Lyra/Mask/Lyra</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3</drawSize>
+          <shadowData>
+            <volume>(0.6, 0.8, 0.6)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags>
+      <li>Phlegethon</li>
+    </weaponTags>
+    <!--<abilities>
+      <li>SR_BeamFocus</li>
+    </abilities>-->
+    <controlGroupPortraitZoom>1</controlGroupPortraitZoom>
+  </PawnKindDef>
+  <!--Lyra B Polarday Type-->
+  <ThingDef ParentName="BaseSRMechanoid_lyra">
+    <defName>SR_Lyra_Polarday</defName>
+    <label>AM3P Lyra B-Type Assault Drone, Polarday Model</label>
+    <description>A super-heavy quadruped mechanoid manufactured by Star Ring Company. Judging from its appearance, it is only loaded with light ceramium armor. Moreover, for equipment protection, it is not equipped with explosive reactive armor, which makes its survivability not outstanding compared to other variants. Correspondingly, its maneuverability has achieved a considerable breakthrough. This machine provides complex interfaces to cooperate with the sophisticated and precise optical viewing components of the weapon, enabling it to detect and lock onto enemies at a distance. This modified version is equipped with an "Urban" Triple-Rail Heavy Railgun and adopts a cold fusion reactor scheme to enhance the support for energy supply.</description>
+    <fillPercent>0.8</fillPercent>
+
+    <statBases>
+      <MoveSpeed>4</MoveSpeed>
+      <ArmorRating_Blunt>0.4</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.5</ArmorRating_Sharp>
+      <BandwidthCost>5</BandwidthCost>
+      <WorkSpeedGlobal>1.0</WorkSpeedGlobal>
+      <WastepacksPerRecharge>0</WastepacksPerRecharge>
+      <CaravanRidingSpeedFactor>1.6</CaravanRidingSpeedFactor>
+    </statBases>
+
+    <race>
+      <body>Lyra</body>
+      <baseBodySize>2</baseBodySize>
+      <baseHealthScale>2</baseHealthScale>
+
+
+      <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+      <mechWeightClass>UltraHeavy</mechWeightClass>
+
+      <lifeStageAges>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_Centipede_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Centipede_Death</soundDeath>
+          <soundCall>Pawn_Mech_Centipede_Call</soundCall>
+        </li>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>100</minAge>
+          <soundWounded>Pawn_Mech_Centipede_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Centipede_Death</soundDeath>
+          <soundCall>Pawn_Mech_Centipede_Call</soundCall>
+        </li>
+      </lifeStageAges>
+      <bulletStaggerDelayTicks>120</bulletStaggerDelayTicks>
+      <bulletStaggerSpeedFactor>0.2</bulletStaggerSpeedFactor>
+      <bulletStaggerIgnoreBodySize>true</bulletStaggerIgnoreBodySize>
+      <bulletStaggerEffecterDef>TunnelerSlowedDown</bulletStaggerEffecterDef>
+      <mechEnabledWorkTypes>
+        <li>Hauling</li>
+      </mechEnabledWorkTypes>
+      <mechWorkTypePriorities>
+        <Hauling>2</Hauling>
+      </mechWorkTypePriorities>
+    </race>
+    <butcherProducts>
+      <SR_Wreckages>2</SR_Wreckages>
+      <Plasteel>55</Plasteel>
+    </butcherProducts>
+    <tools>
+      <li>
+        <label>left-front mech leg</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>FrontLeftLeg</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+      <li>
+        <label>right-front mech leg</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>FrontRightLeg</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <PawnKindDef ParentName="SR_HeavyMechanoidKind">
+    <defName>SR_Lyra_Polarday</defName>
+    <label>AM3P Lyra B-Type Assault Drone, Polarday Model</label>
+    <labelPlural>AM3P Lyra B-Type Assault Drone, Polarday Model</labelPlural>
+    <race>SR_Lyra_Polarday</race>
+    <combatPower>700</combatPower>
+    <!--破墙有最小数量，不够就会生成失败-->
+    <!--<maxPerGroup>1</maxPerGroup> -->
+    <allowInMechClusters>false</allowInMechClusters>
+    <isGoodBreacher>true</isGoodBreacher>
+    <lifeStages>
+      <li MayRequire="Ludeon.Rimworld.Biotech">
+        <bodyGraphicData>
+          <texPath>Mech/Lyra/Lyra</texPath>
+          <maskPath>Mech/Lyra/Mask/Lyra</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3</drawSize>
+          <shadowData>
+            <volume>(0.6, 0.8, 0.6)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Mech/Lyra/Lyra</texPath>
+          <maskPath>Mech/Lyra/Mask/Lyra</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3</drawSize>
+          <shadowData>
+            <volume>(0.6, 0.8, 0.6)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags>
+      <li>Starring_Urban</li>
+    </weaponTags>
+    <controlGroupPortraitZoom>1</controlGroupPortraitZoom>
+  </PawnKindDef>
+  <!--Lyra B StarFire Type-->
+  <ThingDef ParentName="BaseSRMechanoid_lyra">
+    <defName>SR_Lyra_StarFire</defName>
+    <label>AM3S Lyra B-Type Assault Drone, StarFire Model</label>
+    <description>A super-heavy quadruped mechanoid manufactured by Star Ring Company. From the appearance, it is fully equipped with "Plate Armor II" light explosive reactive armor on the basis of light ceramium armor, which enables it to resist armor-piercing weapons and burning weapons to a certain extent, but makes the movement speed of this quadruped giant extremely slow. On the back of the body, there is a small-caliber charged rapid-fire cannon. This modified version is equipped with an "Utranova" Eight-Barrel Cluster Rocket Launcher.</description>
+    <fillPercent>0.8</fillPercent>
+
+    <statBases>
+      <MoveSpeed>3.5</MoveSpeed>
+      <ArmorRating_Blunt>0.3</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.5</ArmorRating_Sharp>
+      <BandwidthCost>5</BandwidthCost>
+      <WorkSpeedGlobal>1.0</WorkSpeedGlobal>
+      <WastepacksPerRecharge>0</WastepacksPerRecharge>
+      <CaravanRidingSpeedFactor>1.6</CaravanRidingSpeedFactor>
+    </statBases>
+    <race>
+      <body>Lyra_Heavy</body>
+      <baseBodySize>2</baseBodySize>
+      <baseHealthScale>2</baseHealthScale>
+
+
+      <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+      <mechWeightClass>UltraHeavy</mechWeightClass>
+
+      <lifeStageAges>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_Centipede_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Centipede_Death</soundDeath>
+          <soundCall>Pawn_Mech_Centipede_Call</soundCall>
+        </li>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>100</minAge>
+          <soundWounded>Pawn_Mech_Centipede_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Centipede_Death</soundDeath>
+          <soundCall>Pawn_Mech_Centipede_Call</soundCall>
+        </li>
+      </lifeStageAges>
+      <bulletStaggerDelayTicks>120</bulletStaggerDelayTicks>
+      <bulletStaggerSpeedFactor>0.2</bulletStaggerSpeedFactor>
+      <bulletStaggerIgnoreBodySize>true</bulletStaggerIgnoreBodySize>
+      <bulletStaggerEffecterDef>TunnelerSlowedDown</bulletStaggerEffecterDef>
+      <mechEnabledWorkTypes>
+        <li>Hauling</li>
+      </mechEnabledWorkTypes>
+      <mechWorkTypePriorities>
+        <Hauling>2</Hauling>
+      </mechWorkTypePriorities>
+    </race>
+    <butcherProducts>
+      <SR_Wreckages>2</SR_Wreckages>
+      <Plasteel>55</Plasteel>
+    </butcherProducts>
+    <tools>
+      <li>
+        <label>left-front mech leg</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>FrontLeftLeg</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+      <li>
+        <label>right-front mech leg</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>FrontRightLeg</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+    </tools>
+    <comps>
+      <li Class="CompProperties_TurretGun">
+        <turretDef>SR_ChargeBlasterTurret</turretDef>
+        <angleOffset>-0</angleOffset>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <PawnKindDef ParentName="SR_HeavyMechanoidKind">
+    <defName>SR_Lyra_StarFire</defName>
+    <label>AM3S Lyra B-Type Assault Drone, StarFire Model</label>
+    <labelPlural>AM3S Lyra B-Type Assault Drone, StarFire Model</labelPlural>
+    <race>SR_Lyra_StarFire</race>
+    <combatPower>300</combatPower>
+    <maxPerGroup>2</maxPerGroup>
+    <allowInMechClusters>false</allowInMechClusters>
+    <lifeStages>
+      <li MayRequire="Ludeon.Rimworld.Biotech">
+        <bodyGraphicData>
+          <texPath>Mech/Lyra/Lyra</texPath>
+          <maskPath>Mech/Lyra/Mask/Lyra</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3</drawSize>
+          <shadowData>
+            <volume>(0.6, 0.8, 0.6)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Mech/Lyra/Lyra</texPath>
+          <maskPath>Mech/Lyra/Mask/Lyra</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3</drawSize>
+          <shadowData>
+            <volume>(0.6, 0.8, 0.6)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags>
+      <li>Starring_Ultranova</li>
+    </weaponTags>
+    <controlGroupPortraitZoom>1</controlGroupPortraitZoom>
+  </PawnKindDef>
+  <!--Sirius_MB-->
+  <ThingDef ParentName="BaseSRMechanoid">
+    <defName>SR_Sirius_MB</defName>
+    <label>AM9T Sirius-A Main Battle Drone</label>
+    <description>A super-heavy quadruped mechanoid designed and manufactured by Star Ring. As a multi-functional strike platform, it is highly suitable for covering infantry operations, providing fire support or dismantling enemy cover. This mechanoid is equipped with an advanced integrated turret to accommodate the terrifying 57mm automatic gun and small-caliber charged rapid-fire machine gun of the native environment, and is additionally equipped with a rocket nest to eliminate a large number of enemies. It is worth mentioning that this mechanoid is also equipped with a miniaturized low-angle shield generator for the repulsive force field beneath the thick ceramium armor.\n\nAs the main ground combat mechanoid of Star Ring, Sirius has a considerable number of modified and derivative branch models. It is said that Star Ring is focusing on developing the fourth-generation Sirius variant, but it is estimated that it will only integrate some new technologies on the basis of the original platform. Despite this, most of what can be seen in the RimWorld now are second-generation variants, possibly because a large number of the same type of mechanoid produced in the earlier friction with the Broken Empire have piled up in the warehouse, taking up a lot of space. For some reason, quite a few miho soldiers like to sit on the turret of this drone, even though they will be thrown down at the first moment during combat.</description>
+    <fillPercent>0.8</fillPercent>
+
+    <statBases>
+      <MoveSpeed>4</MoveSpeed>
+      <ArmorRating_Blunt>0.6</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.8</ArmorRating_Sharp>
+      <BandwidthCost>8</BandwidthCost>
+      <WorkSpeedGlobal>1.0</WorkSpeedGlobal>
+      <WastepacksPerRecharge>0</WastepacksPerRecharge>
+      <CaravanRidingSpeedFactor>1.6</CaravanRidingSpeedFactor>
+    </statBases>
+
+    <race>
+      <body>Sirius</body>
+      <baseBodySize>3</baseBodySize>
+      <baseHealthScale>3</baseHealthScale>
+      <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+      <mechWeightClass>UltraHeavy</mechWeightClass>
+
+      <lifeStageAges>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_Tunneler_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Tunneler_Death</soundDeath>
+          <soundCall>Pawn_Mech_Tunneler_Call</soundCall>
+        </li>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>100</minAge>
+          <soundWounded>Pawn_Mech_Tunneler_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Tunneler_Death</soundDeath>
+          <soundCall>Pawn_Mech_Tunneler_Call</soundCall>
+        </li>
+      </lifeStageAges>
+      <bulletStaggerDelayTicks>120</bulletStaggerDelayTicks>
+      <bulletStaggerSpeedFactor>0.2</bulletStaggerSpeedFactor>
+      <bulletStaggerIgnoreBodySize>true</bulletStaggerIgnoreBodySize>
+      <bulletStaggerEffecterDef>TunnelerSlowedDown</bulletStaggerEffecterDef>
+      <mechEnabledWorkTypes>
+        <li>Hauling</li>
+      </mechEnabledWorkTypes>
+      <mechWorkTypePriorities>
+        <Hauling>2</Hauling>
+      </mechWorkTypePriorities>
+    </race>
+    <butcherProducts>
+      <SR_Wreckages>2</SR_Wreckages>
+      <Plasteel>55</Plasteel>
+      <SR_Ceramium>20</SR_Ceramium>
+    </butcherProducts>
+    <tools>
+      <li>
+        <label>left-front mech leg</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>FrontLeftLeg</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+      <li>
+        <label>right-front mech leg</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>FrontRightLeg</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+    </tools>
+    <comps>
+      <li Class="CompProperties_TurretGun">
+        <turretDef>SR_ChargeBlasterTurret</turretDef>
+        <angleOffset>-0</angleOffset>
+      </li>
+      <li Class="CompProperties_ProjectileInterceptor">
+        <compClass>SRM.CompProjectileInterceptor_BreakManual</compClass>
+        <radius>4</radius>
+        <interceptGroundProjectiles>true</interceptGroundProjectiles>
+        <interceptAirProjectiles>false</interceptAirProjectiles>
+        <color>(0.4, 0.4, 0.4)</color>
+        <reactivateEffect>BulletShieldGenerator_Reactivate</reactivateEffect>
+        <activeSound>BulletShield_Ambience</activeSound>
+        <hitPoints>600</hitPoints>
+        <hitPointsRestoreInstantlyAfterCharge>true</hitPointsRestoreInstantlyAfterCharge>
+        <chargeDurationTicks>3600</chargeDurationTicks>        <!-- 60s -->
+        <rechargeHitPointsIntervalTicks>120</rechargeHitPointsIntervalTicks>
+        <minIdleAlpha>0.2</minIdleAlpha>
+        <drawWithNoSelection>True</drawWithNoSelection>
+        <disarmedByEmpForTicks>0</disarmedByEmpForTicks>
+        <gizmoTipKey>ProjectileInterceptorTip</gizmoTipKey>
+      </li>
+
+    </comps>
+  </ThingDef>
+
+  <PawnKindDef ParentName="SR_HeavyMechanoidKind">
+    <defName>SR_Sirius_MB</defName>
+    <label>AM9T Sirius-A Main Battle Drone</label>
+    <labelPlural>AM9T Sirius-A Main Battle Drone</labelPlural>
+    <race>SR_Sirius_MB</race>
+    <combatPower>800</combatPower>
+    <maxPerGroup>2</maxPerGroup>
+    <allowInMechClusters>false</allowInMechClusters>
+    <lifeStages>
+      <li MayRequire="Ludeon.Rimworld.Biotech">
+        <bodyGraphicData>
+          <texPath>Mech/Sirius/Sirius</texPath>
+          <maskPath>Mech/Sirius/Mask/Sirius</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3</drawSize>
+          <shadowData>
+            <volume>(0.6, 0.8, 0.6)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Mech/Sirius/Sirius</texPath>
+          <maskPath>Mech/Sirius/Mask/Sirius</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3</drawSize>
+          <shadowData>
+            <volume>(0.6, 0.8, 0.6)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags>
+      <li>Starring_Sirius_MB</li>
+    </weaponTags>
+    <controlGroupPortraitZoom>1</controlGroupPortraitZoom>
+    <abilities>
+      <li>SR_MechSmoke</li>
+    </abilities>
+  </PawnKindDef>
+  <!--Sirius_FB-->
+  <ThingDef ParentName="BaseSRMechanoid">
+    <defName>SR_Sirius_FB</defName>
+    <label>AM9F Sirius-A Field Battle Drone</label>
+    <description>A super-heavy quadruped mechanoid designed and manufactured by Transwarp. Compared with other variants of the same level, it is equipped with a more lightweight weapon station system and has castrated the charged cannon to enhance maneuverability. The 25mm rotating barrel machine gun it is equipped with is not only used to strike air targets, but more often it is used to clear forests and light targets. Although the 25mm caliber is somewhat weak when dealing with some heavily equipped units, the multi-unit loitering missiles it is equipped with make up for this very well. It is worth mentioning that this mechanoid is also equipped with a miniaturized low-angle shield generator for the repulsive force field beneath the thick ceramium armor.</description>
+    <fillPercent>0.8</fillPercent>
+    <statBases>
+      <MoveSpeed>3.8</MoveSpeed>
+      <ArmorRating_Blunt>0.6</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.8</ArmorRating_Sharp>
+      <BandwidthCost>8</BandwidthCost>
+      <WorkSpeedGlobal>1.0</WorkSpeedGlobal>
+      <WastepacksPerRecharge>0</WastepacksPerRecharge>
+      <CaravanRidingSpeedFactor>1.6</CaravanRidingSpeedFactor>
+    </statBases>
+    <race>
+      <body>Sirius</body>
+      <baseBodySize>3</baseBodySize>
+      <baseHealthScale>3</baseHealthScale>
+      <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+      <mechWeightClass>UltraHeavy</mechWeightClass>
+      <lifeStageAges>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_Tunneler_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Tunneler_Death</soundDeath>
+          <soundCall>Pawn_Mech_Tunneler_Call</soundCall>
+        </li>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>100</minAge>
+          <soundWounded>Pawn_Mech_Tunneler_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Tunneler_Death</soundDeath>
+          <soundCall>Pawn_Mech_Tunneler_Call</soundCall>
+        </li>
+      </lifeStageAges>
+      <bulletStaggerDelayTicks>120</bulletStaggerDelayTicks>
+      <bulletStaggerSpeedFactor>0.2</bulletStaggerSpeedFactor>
+      <bulletStaggerIgnoreBodySize>true</bulletStaggerIgnoreBodySize>
+      <bulletStaggerEffecterDef>TunnelerSlowedDown</bulletStaggerEffecterDef>
+      <mechEnabledWorkTypes>
+        <li>Hauling</li>
+      </mechEnabledWorkTypes>
+      <mechWorkTypePriorities>
+        <Hauling>2</Hauling>
+      </mechWorkTypePriorities>
+    </race>
+    <butcherProducts>
+      <SR_Wreckages>2</SR_Wreckages>
+      <Plasteel>55</Plasteel>
+      <SR_Ceramium>20</SR_Ceramium>
+    </butcherProducts>
+    <tools>
+      <li>
+        <label>left-front mech leg</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>FrontLeftLeg</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+      <li>
+        <label>right-front mech leg</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>FrontRightLeg</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+    </tools>
+    <comps>
+      <li Class="CompProperties_ProjectileInterceptor">
+        <compClass>SRM.CompProjectileInterceptor_BreakManual</compClass>
+
+        <radius>4</radius>
+        <interceptGroundProjectiles>true</interceptGroundProjectiles>
+        <interceptAirProjectiles>false</interceptAirProjectiles>
+        <color>(0.4, 0.4, 0.4)</color>
+        <reactivateEffect>BulletShieldGenerator_Reactivate</reactivateEffect>
+        <activeSound>BulletShield_Ambience</activeSound>
+        <hitPoints>600</hitPoints>
+        <hitPointsRestoreInstantlyAfterCharge>true</hitPointsRestoreInstantlyAfterCharge>
+        <chargeDurationTicks>3600</chargeDurationTicks>        <!-- 60s -->
+        <rechargeHitPointsIntervalTicks>120</rechargeHitPointsIntervalTicks>
+        <minIdleAlpha>0.2</minIdleAlpha>
+        <drawWithNoSelection>True</drawWithNoSelection>
+        <disarmedByEmpForTicks>0</disarmedByEmpForTicks>
+        <gizmoTipKey>ProjectileInterceptorTip</gizmoTipKey>
+      </li>
+
+    </comps>
+  </ThingDef>
+
+  <PawnKindDef ParentName="SR_HeavyMechanoidKind">
+    <defName>SR_Sirius_FB</defName>
+    <label>AM9F Sirius-A Field Battle Drone</label>
+    <labelPlural>AM9F Sirius-A Field Battle Drone</labelPlural>
+    <race>SR_Sirius_FB</race>
+    <combatPower>850</combatPower>
+    <maxPerGroup>1</maxPerGroup>
+    <allowInMechClusters>false</allowInMechClusters>
+    <lifeStages>
+      <li MayRequire="Ludeon.Rimworld.Biotech">
+        <bodyGraphicData>
+          <texPath>Mech/Sirius/Sirius</texPath>
+          <maskPath>Mech/Sirius/Mask/Sirius</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3</drawSize>
+          <shadowData>
+            <volume>(0.6, 0.8, 0.6)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Mech/Sirius/Sirius</texPath>
+          <maskPath>Mech/Sirius/Mask/Sirius</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3</drawSize>
+          <shadowData>
+            <volume>(0.6, 0.8, 0.6)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags>
+      <li>Starring_Sirius_FB</li>
+    </weaponTags>
+    <controlGroupPortraitZoom>1</controlGroupPortraitZoom>
+    <abilities>
+      <li>SR_MechSmoke</li>
+    </abilities>
+  </PawnKindDef>
+  <!--Sirius_TD-->
+  <ThingDef ParentName="BaseSRMechanoid">
+    <defName>SR_Sirius_TD</defName>
+    <label>AM9T21 Sirius-E Tank-Destroyer Drone</label>
+    <description>A super-heavy quadruped mechanoid designed and manufactured by Star Ring. It is equipped with electromagnetic-driven smooth-bore guns and charge-powered cannons. After optimizing the shield's cyclic energy supply system, the shield's energy and charging speed have been greatly enhanced. However, it is thus particularly sensitive to emp strikes. Meanwhile, the shells accelerated by electromagnetic tracks reduced the length of the propellant to a certain extent, and their initial velocity was greater than that of the version driven by gunpowder. Unfortunately, in multiple tests, the service life of 40% of the railguns did not meet the expectations of the experiments. This is also the reason why the airframe equipped with this weapon was not widely equipped in the end.</description>
+    <fillPercent>0.8</fillPercent>
+
+    <statBases>
+      <MoveSpeed>4.2</MoveSpeed>
+      <ArmorRating_Blunt>0.8</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.9</ArmorRating_Sharp>
+      <BandwidthCost>9</BandwidthCost>
+      <WorkSpeedGlobal>1.0</WorkSpeedGlobal>
+      <WastepacksPerRecharge>0</WastepacksPerRecharge>
+      <CaravanRidingSpeedFactor>1.6</CaravanRidingSpeedFactor>
+      <ShootingAccuracyPawn>10</ShootingAccuracyPawn>
+    </statBases>
+
+    <race>
+      <body>Sirius</body>
+      <baseBodySize>3</baseBodySize>
+      <baseHealthScale>3</baseHealthScale>
+      <mechFixedSkillLevel>20</mechFixedSkillLevel>
+      <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+      <mechWeightClass>UltraHeavy</mechWeightClass>
+      <lifeStageAges>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_Tunneler_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Tunneler_Death</soundDeath>
+          <soundCall>Pawn_Mech_Tunneler_Call</soundCall>
+        </li>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>100</minAge>
+          <soundWounded>Pawn_Mech_Tunneler_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Tunneler_Death</soundDeath>
+          <soundCall>Pawn_Mech_Tunneler_Call</soundCall>
+        </li>
+      </lifeStageAges>
+      <bulletStaggerDelayTicks>120</bulletStaggerDelayTicks>
+      <bulletStaggerSpeedFactor>0.2</bulletStaggerSpeedFactor>
+      <bulletStaggerIgnoreBodySize>true</bulletStaggerIgnoreBodySize>
+      <bulletStaggerEffecterDef>TunnelerSlowedDown</bulletStaggerEffecterDef>
+      <mechEnabledWorkTypes>
+        <li>Hauling</li>
+      </mechEnabledWorkTypes>
+      <mechWorkTypePriorities>
+        <Hauling>2</Hauling>
+      </mechWorkTypePriorities>
+    </race>
+    <butcherProducts>
+      <SR_Wreckages>2</SR_Wreckages>
+      <Plasteel>55</Plasteel>
+      <SR_Ceramium>20</SR_Ceramium>
+    </butcherProducts>
+    <tools>
+      <li>
+        <label>left-front mech leg</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>FrontLeftLeg</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+      <li>
+        <label>right-front mech leg</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>FrontRightLeg</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+    </tools>
+    <comps>
+      <li Class="CompProperties_TurretGun">
+        <turretDef>SR_ChargeBlasterTurret</turretDef>
+        <angleOffset>-0</angleOffset>
+      </li>
+      <li Class="CompProperties_ProjectileInterceptor">
+        <compClass>SRM.CompProjectileInterceptor_BreakManual</compClass>
+
+        <radius>3.5</radius>
+        <interceptGroundProjectiles>true</interceptGroundProjectiles>
+        <interceptAirProjectiles>false</interceptAirProjectiles>
+        <color>(0.4, 0.4, 0.4)</color>
+        <reactivateEffect>BulletShieldGenerator_Reactivate</reactivateEffect>
+        <activeSound>BulletShield_Ambience</activeSound>
+        <hitPoints>1200</hitPoints>
+        <hitPointsRestoreInstantlyAfterCharge>true</hitPointsRestoreInstantlyAfterCharge>
+        <chargeDurationTicks>1800</chargeDurationTicks>        <!-- 60s -->
+        <rechargeHitPointsIntervalTicks>500</rechargeHitPointsIntervalTicks>
+        <minIdleAlpha>0.2</minIdleAlpha>
+        <drawWithNoSelection>True</drawWithNoSelection>
+        <disarmedByEmpForTicks>1800</disarmedByEmpForTicks>
+        <gizmoTipKey>ProjectileInterceptorTip</gizmoTipKey>
+      </li>
+
+    </comps>
+  </ThingDef>
+
+  <PawnKindDef ParentName="SR_HeavyMechanoidKind">
+    <defName>SR_Sirius_TD</defName>
+    <label>AM9T21 Sirius-E Tank-Destroyer Drone</label>
+    <labelPlural>AM9T21 Sirius-E Tank-Destroyer Drone</labelPlural>
+    <race>SR_Sirius_TD</race>
+    <combatPower>1200</combatPower>
+    <maxPerGroup>1</maxPerGroup>
+    <allowInMechClusters>false</allowInMechClusters>
+    <lifeStages>
+      <li MayRequire="Ludeon.Rimworld.Biotech">
+        <bodyGraphicData>
+          <texPath>Mech/Sirius/Sirius</texPath>
+          <maskPath>Mech/Sirius/Mask/Sirius</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3</drawSize>
+          <shadowData>
+            <volume>(0.6, 0.8, 0.6)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Mech/Sirius/Sirius</texPath>
+          <maskPath>Mech/Sirius/Mask/Sirius</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3</drawSize>
+          <shadowData>
+            <volume>(0.6, 0.8, 0.6)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags>
+      <li>Starring_Sirius_TD</li>
+    </weaponTags>
+    <controlGroupPortraitZoom>1</controlGroupPortraitZoom>
+    <abilities>
+      <li>SR_MechSmoke</li>
+    </abilities>
+  </PawnKindDef>
+  <!--Sirius_SF-->
+  <ThingDef ParentName="BaseSRMechanoid">
+    <defName>SR_Sirius_SF</defName>
+    <label>AM9F2A Sirius-D Flame-Throwing Drone</label>
+    <description>The super-heavy quadruped mechanoid designed and manufactured by Transring, among which the δ class refers to the capacity-enhanced type without a shield. To some extent, this model of mechanoid can be regarded as a transport aircraft. Equipped with heavy flamethrower launchers, it can efficiently turn a colony into a sea of flames in a short time. In terms of classification, it is the upper-level model of the Lyra Fire type. Usually, during combat, it is also mixed with Lyra drones, setting up positions a few kilometers away from the target and then launching fierce firepower. To reduce the load, this model is not equipped with a shield. Nevertheless, it still moves very slowly.</description>
+    <fillPercent>0.8</fillPercent>
+
+    <statBases>
+      <MoveSpeed>3.5</MoveSpeed>
+      <ArmorRating_Blunt>0.4</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.6</ArmorRating_Sharp>
+      <BandwidthCost>7</BandwidthCost>
+      <WorkSpeedGlobal>1.0</WorkSpeedGlobal>
+      <WastepacksPerRecharge>0</WastepacksPerRecharge>
+      <CaravanRidingSpeedFactor>1.6</CaravanRidingSpeedFactor>
+    </statBases>
+
+    <race>
+      <body>Sirius</body>
+      <baseBodySize>3</baseBodySize>
+      <baseHealthScale>3</baseHealthScale>
+
+
+      <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+      <mechWeightClass>UltraHeavy</mechWeightClass>
+
+      <lifeStageAges>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_Tunneler_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Tunneler_Death</soundDeath>
+          <soundCall>Pawn_Mech_Tunneler_Call</soundCall>
+        </li>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>100</minAge>
+          <soundWounded>Pawn_Mech_Tunneler_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Tunneler_Death</soundDeath>
+          <soundCall>Pawn_Mech_Tunneler_Call</soundCall>
+        </li>
+      </lifeStageAges>
+      <bulletStaggerDelayTicks>120</bulletStaggerDelayTicks>
+      <bulletStaggerSpeedFactor>0.2</bulletStaggerSpeedFactor>
+      <bulletStaggerIgnoreBodySize>true</bulletStaggerIgnoreBodySize>
+      <bulletStaggerEffecterDef>TunnelerSlowedDown</bulletStaggerEffecterDef>
+      <mechEnabledWorkTypes>
+        <li>Hauling</li>
+      </mechEnabledWorkTypes>
+      <mechWorkTypePriorities>
+        <Hauling>2</Hauling>
+      </mechWorkTypePriorities>
+    </race>
+    <butcherProducts>
+      <SR_Wreckages>2</SR_Wreckages>
+      <Plasteel>55</Plasteel>
+      <SR_Ceramium>20</SR_Ceramium>
+    </butcherProducts>
+    <tools>
+      <li>
+        <label>left-front mech leg</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>FrontLeftLeg</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+      <li>
+        <label>right-front mech leg</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>FrontRightLeg</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+    </tools>
+    <comps>
+      <li Class="CompProperties_TurretGun">
+        <turretDef>SR_MGTurret</turretDef>
+        <angleOffset>-0</angleOffset>
+      </li>
+
+    </comps>
+  </ThingDef>
+
+  <PawnKindDef ParentName="SR_HeavyMechanoidKind">
+    <defName>SR_Sirius_SF</defName>
+    <label>AM9F2A Sirius-D Flame-Throwing Drone</label>
+    <labelPlural>AM9F2A Sirius-D Flame-Throwing Drone</labelPlural>
+    <race>SR_Sirius_SF</race>
+    <combatPower>1200</combatPower>
+    <maxPerGroup>2</maxPerGroup>
+
+    <allowInMechClusters>false</allowInMechClusters>
+    <lifeStages>
+      <li MayRequire="Ludeon.Rimworld.Biotech">
+        <bodyGraphicData>
+          <texPath>Mech/Sirius/Sirius</texPath>
+          <maskPath>Mech/Sirius/Mask/Sirius</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3</drawSize>
+          <shadowData>
+            <volume>(0.6, 0.8, 0.6)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Mech/Sirius/Sirius</texPath>
+          <maskPath>Mech/Sirius/Mask/Sirius</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3</drawSize>
+          <shadowData>
+            <volume>(0.6, 0.8, 0.6)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags>
+      <li>Starring_Incendiary</li>
+    </weaponTags>
+    <controlGroupPortraitZoom>1</controlGroupPortraitZoom>
+  </PawnKindDef>
+  <!--Sirius_AC-->
+  <ThingDef ParentName="BaseSRMechanoid">
+    <defName>SR_Sirius_AC</defName>
+    <label>AM9A Sirius-D Artillery-Carrying Drone</label>
+    <description>A super-heavy quadruped mechanoid designed and manufactured by Star Ring. Compared with other variants of the same level, its armor is thinner and it has no low-angle shield, which provides it with good maneuverability. The 120mm mortar it is equipped with provides a vertical attack strategy in the absence of air support, capable of attacking enemies hiding behind bunks and sometimes attacking enemies on another slope behind mountains. This kind of unmanned aircraft is only equipped with a machine gun that fires 14.5x114mm caliber ammunition, which can be regarded as a makeshift self-defense measure. For some reasons, the number of such drones equipped by Star Ring is very small.</description>
+    <fillPercent>0.8</fillPercent>
+
+    <statBases>
+      <MoveSpeed>4.2</MoveSpeed>
+      <ArmorRating_Blunt>0.7</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.55</ArmorRating_Sharp>
+      <BandwidthCost>6</BandwidthCost>
+      <WorkSpeedGlobal>1.0</WorkSpeedGlobal>
+      <WastepacksPerRecharge>0</WastepacksPerRecharge>
+      <CaravanRidingSpeedFactor>1.6</CaravanRidingSpeedFactor>
+    </statBases>
+
+    <race>
+      <body>Sirius</body>
+      <baseBodySize>3</baseBodySize>
+      <baseHealthScale>3</baseHealthScale>
+
+      <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+      <mechWeightClass>UltraHeavy</mechWeightClass>
+
+      <lifeStageAges>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_Tunneler_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Tunneler_Death</soundDeath>
+          <soundCall>Pawn_Mech_Tunneler_Call</soundCall>
+        </li>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>100</minAge>
+          <soundWounded>Pawn_Mech_Tunneler_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Tunneler_Death</soundDeath>
+          <soundCall>Pawn_Mech_Tunneler_Call</soundCall>
+        </li>
+      </lifeStageAges>
+      <bulletStaggerDelayTicks>120</bulletStaggerDelayTicks>
+      <bulletStaggerSpeedFactor>0.2</bulletStaggerSpeedFactor>
+      <bulletStaggerIgnoreBodySize>true</bulletStaggerIgnoreBodySize>
+      <bulletStaggerEffecterDef>TunnelerSlowedDown</bulletStaggerEffecterDef>
+      <mechEnabledWorkTypes>
+        <li>Hauling</li>
+      </mechEnabledWorkTypes>
+      <mechWorkTypePriorities>
+        <Hauling>2</Hauling>
+      </mechWorkTypePriorities>
+    </race>
+    <butcherProducts>
+      <SR_Wreckages>2</SR_Wreckages>
+      <Plasteel>55</Plasteel>
+      <SR_Ceramium>20</SR_Ceramium>
+    </butcherProducts>
+    <tools>
+      <li>
+        <label>left-front mech leg</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>FrontLeftLeg</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+      <li>
+        <label>right-front mech leg</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>FrontRightLeg</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+    </tools>
+    <comps>
+      <li Class="CompProperties_TurretGun">
+        <turretDef>SR_MGTurret</turretDef>
+        <angleOffset>-0</angleOffset>
+      </li>
+
+    </comps>
+  </ThingDef>
+
+  <PawnKindDef ParentName="SR_HeavyMechanoidKind">
+    <defName>SR_Sirius_AC</defName>
+    <label>AM9A Sirius-D Artillery-Carrying Drone</label>
+    <labelPlural>AM9A Sirius-D Artillery-Carrying Drone</labelPlural>
+    <race>SR_Sirius_AC</race>
+    <combatPower>1000</combatPower>
+    <maxPerGroup>3</maxPerGroup>
+    <allowInMechClusters>false</allowInMechClusters>
+    <lifeStages>
+      <li MayRequire="Ludeon.Rimworld.Biotech">
+        <bodyGraphicData>
+          <texPath>Mech/Sirius/Sirius</texPath>
+          <maskPath>Mech/Sirius/Mask/Sirius</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3</drawSize>
+          <shadowData>
+            <volume>(0.6, 0.8, 0.6)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Mech/Sirius/Sirius</texPath>
+          <maskPath>Mech/Sirius/Mask/Sirius</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3</drawSize>
+          <shadowData>
+            <volume>(0.6, 0.8, 0.6)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags>
+      <li>Starring_Mortar</li>
+    </weaponTags>
+    <controlGroupPortraitZoom>1</controlGroupPortraitZoom>
+  </PawnKindDef>
+
+  <!--Sirius_FS-->
+  <ThingDef ParentName="BaseSRMechanoid">
+    <defName>SR_Sirius_FS</defName>
+    <label>AM9Tk Sirius-A Fire Support Drone</label>
+    <description>A combat drone improved from the AM9T Sirius α class main battle drone. The original 57mm automatic gun weapon station system was removed and replaced by the "Organum"HC30WS Joint Automatic Weapon Station, automatic grenade launchers and four-barrel heavy anti-tank missile launchers. Its additional dual-cold fusion power reactor and more powerful power supply provide a large amount of load redundancy for installing heavy armor and more weapons. Its shield reactor is powered by an independent passage, disregarding the influence of EMP and charging rapidly.</description>
+    <fillPercent>0.8</fillPercent>
+
+    <statBases>
+      <MoveSpeed>4.1</MoveSpeed>
+      <ArmorRating_Blunt>0.4</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.55</ArmorRating_Sharp>
+      <BandwidthCost>8</BandwidthCost>
+      <WorkSpeedGlobal>1.0</WorkSpeedGlobal>
+      <WastepacksPerRecharge>0</WastepacksPerRecharge>
+      <CaravanRidingSpeedFactor>1.6</CaravanRidingSpeedFactor>
+    </statBases>
+
+    <race>
+      <body>Sirius</body>
+      <baseBodySize>3</baseBodySize>
+      <baseHealthScale>3</baseHealthScale>
+      <soundMeleeHitPawn>Pawn_Melee_Punch_HitPawn</soundMeleeHitPawn>
+      <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
+      <soundMeleeMiss>Pawn_Melee_Punch_Miss</soundMeleeMiss>
+      <mechWeightClass>UltraHeavy</mechWeightClass>
+
+      <lifeStageAges>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+          <soundWounded>Pawn_Mech_Tunneler_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Tunneler_Death</soundDeath>
+          <soundCall>Pawn_Mech_Tunneler_Call</soundCall>
+        </li>
+        <li>
+          <def>SR_MechanoidFullyFormed</def>
+          <minAge>100</minAge>
+          <soundWounded>Pawn_Mech_Tunneler_Wounded</soundWounded>
+          <soundDeath>Pawn_Mech_Tunneler_Death</soundDeath>
+          <soundCall>Pawn_Mech_Tunneler_Call</soundCall>
+        </li>
+      </lifeStageAges>
+      <bulletStaggerDelayTicks>120</bulletStaggerDelayTicks>
+      <bulletStaggerSpeedFactor>0.2</bulletStaggerSpeedFactor>
+      <bulletStaggerIgnoreBodySize>true</bulletStaggerIgnoreBodySize>
+      <bulletStaggerEffecterDef>TunnelerSlowedDown</bulletStaggerEffecterDef>
+      <mechEnabledWorkTypes>
+        <li>Hauling</li>
+      </mechEnabledWorkTypes>
+      <mechWorkTypePriorities>
+        <Hauling>2</Hauling>
+      </mechWorkTypePriorities>
+    </race>
+    <butcherProducts>
+      <SR_Wreckages>2</SR_Wreckages>
+      <Plasteel>55</Plasteel>
+      <SR_Ceramium>20</SR_Ceramium>
+    </butcherProducts>
+    <tools>
+      <li>
+        <label>left-front mech leg</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>FrontLeftLeg</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+      <li>
+        <label>right-front mech leg</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>8</power>
+        <cooldownTime>3</cooldownTime>
+        <linkedBodyPartsGroup>FrontRightLeg</linkedBodyPartsGroup>
+        <alwaysTreatAsWeapon>true</alwaysTreatAsWeapon>
+      </li>
+    </tools>
+    <comps>
+      <li Class="CompProperties_TurretGun">
+        <turretDef>SR_GLTurret</turretDef>
+        <angleOffset>-0</angleOffset>
+      </li>
+      <li Class="CompProperties_ProjectileInterceptor">
+        <compClass>SRM.CompProjectileInterceptor_BreakManual</compClass>
+
+        <radius>2</radius>
+        <interceptGroundProjectiles>true</interceptGroundProjectiles>
+        <interceptAirProjectiles>true</interceptAirProjectiles>
+        <color>(0.4, 0.4, 0.4)</color>
+        <reactivateEffect>BulletShieldGenerator_Reactivate</reactivateEffect>
+        <activeSound>BulletShield_Ambience</activeSound>
+        <hitPoints>1500</hitPoints>
+        <hitPointsRestoreInstantlyAfterCharge>true</hitPointsRestoreInstantlyAfterCharge>
+        <chargeDurationTicks>1200</chargeDurationTicks>        <!-- 60s -->
+        <rechargeHitPointsIntervalTicks>1200</rechargeHitPointsIntervalTicks>
+        <minIdleAlpha>0.2</minIdleAlpha>
+        <drawWithNoSelection>True</drawWithNoSelection>
+        <disarmedByEmpForTicks>300</disarmedByEmpForTicks>
+        <gizmoTipKey>ProjectileInterceptorTip</gizmoTipKey>
+      </li>
+
+    </comps>
+  </ThingDef>
+
+  <PawnKindDef ParentName="SR_HeavyMechanoidKind">
+    <defName>SR_Sirius_FS</defName>
+    <label>AM9Tk Sirius-A Fire Support Drone</label>
+    <labelPlural>AM9Tk Sirius-A Fire Support Drones</labelPlural>
+    <race>SR_Sirius_FS</race>
+    <combatPower>650</combatPower>
+    <maxPerGroup>1</maxPerGroup>
+    <allowInMechClusters>false</allowInMechClusters>
+    <lifeStages>
+      <li MayRequire="Ludeon.Rimworld.Biotech">
+        <bodyGraphicData>
+          <texPath>Mech/Sirius/Sirius</texPath>
+          <maskPath>Mech/Sirius/Mask/Sirius</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3</drawSize>
+          <shadowData>
+            <volume>(0.6, 0.8, 0.6)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Mech/Sirius/Sirius</texPath>
+          <maskPath>Mech/Sirius/Mask/Sirius</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3</drawSize>
+          <shadowData>
+            <volume>(0.6, 0.8, 0.6)</volume>
+          </shadowData>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponTags>
+      <li>Starring_Sirius_FS</li>
+    </weaponTags>
+    <controlGroupPortraitZoom>1</controlGroupPortraitZoom>
+    <abilities>
+      <li>SR_MechSmoke</li>
+    </abilities>
+  </PawnKindDef>
+</Defs>

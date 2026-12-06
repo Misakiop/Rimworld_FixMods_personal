@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: ceramium -->
+  <SR_Ceramium.label>瓷金</SR_Ceramium.label>
+  <!-- EN: A kind of high-strength metal-based ceramic reinforced composite material. It is obtained through the addition of various superior materials during the smelting process, which not only ensures its lightweight nature but also significantly enhances its strength and impact resistance. Due to these characteristics, it finds broad application across many fields, including but not limited to aerospace, military, automotive, and industrial equipment, where high strength-to-weight ratios and durability are critical. -->
+  <SR_Ceramium.description>一种高强度金属基陶瓷增强复合材料。在熔炼流程中加入了多种优良材料而得，在保证轻质的同时大幅度提升了强度与抗冲击性。在许多领域有广阔应用场景。</SR_Ceramium.description>
+  
+  <!-- EN: military components -->
+  <SR_Component.label>军用零部件</SR_Component.label>
+  <!-- EN: A newly assembled set of military grade parts. Resistant to water, fire, dust, static electricity, radiation, vibration, and interference, this component with strong environmental adaptability balances performance and stability, and is widely used by Star Ring Corp in its drone products. -->
+  <SR_Component.description>一套只能在特殊环境条件下配装的高性能零件套装。抗水、抗火、抗尘、抗静电、抗辐射、抗震动、抗干扰，这种零部件单独无法完成任何事情，但对于某些东西的制造起到至关重要的作用。</SR_Component.description>
+  
+  <!-- EN: reinforced eglin alloy -->
+  <SR_Eglin.label>强化型埃格林合金</SR_Eglin.label>
+  <!-- EN: The high-performance ceramium-based alloy developed by developed by the Star Ring Corp is renowned for its exceptional resistance to high temperatures, wear, and corrosion, as well as its extremely high hardness and strength. A report by Star Ring Corp indicates that under specific temperature and pressure conditions, a refined mixture of refined plasteel and ceramium in the right proportions will undergo physical and chemical reactions to integrate with each other when an electric current is applied, but subsequently, the electrical conductivity will decrease exponentially.\n\nThis material is capable of effectively resisting various types of radiation and insulating magnetic fields. Star Ring Corp extensively uses it to manufacture reactor shells and cold fusion battery casings. -->
+  <SR_Eglin.description>由星环公司研制的高性能瓷金基合金，以其极为出色的耐高温、耐磨损、耐腐蚀性能以及极高的硬度和强度闻名。星环公司的一份报告指出，在特定温压环境下，合适配比的精炼玻璃钢和瓷金在电流作用下会发生物理和化学反应以相互融合，但是随后导电性会指数级下降。 \n\n这种材料能够有效抵挡各种辐射并绝缘磁场，星环公司也大量用它来制作反应堆和冷聚变电池外壳。</SR_Eglin.description>
+  
+  <!-- EN: fiber21 -->
+  <SR_Fiber.label>纤维-21</SR_Fiber.label>
+  <!-- EN: The multi-layered advanced fiber material is made of silk, hyperweave, and devilstrand cloth composite woven with the fusion of nano-machines, which feels hard to the touch. The superior properties of this material, such as fire resistance, puncture resistance, anti-static, and tear resistance, make it unparalleled in many fields. However, even Star Ring Corp is troubled by the low yield of this material. -->
+  <SR_Fiber.description>融合了秘灵纳米机械，由丝绸、超织物和蘑菇布复合编制的多层高级纤维材料，摸起来硬乎乎的。由于复合热压了大量的纳米机械，这种布料甚至能提升其使用者的心灵能力。抗火、抗穿刺、抗静电、抗撕裂，这种材料的优越性质使其在许多领域拥有无可比拟的地位。</SR_Fiber.description>
+  
+  <!-- EN: preprogrammed nanodust -->
+  <SR_RefinedNanoDust.label>预编程纳米尘</SR_RefinedNanoDust.label>
+  <!-- EN: Purified and separated, then pre-programmed by an electric field, this nano-dust can differentiate into various functional nano-machines with just one more electric field stimulation. This raw material for nano-machines is extensively used in environmental modification and nano-manufacturing industries in the city world of Miho City, especially in the headquarters of Star Ring Corporation - Plyusade 10b.\n\nDespite being an industrial material, inhaling or injecting these nano-machines into the body does not result in particularly severe consequences. This has led to some foolish behaviors among the young miho teenagers, and even sparked a trend of nano-machine inhalation at one point in time. -->
+  <SR_RefinedNanoDust.description>经过纯化分离，并由电场预先编程的纳米粉尘，只需再在电场中激励一次就能分化为不同功用的纳米机械。这种纳米机械原料在美狐都市世界，特别是星环公司总部-普利萨德10b，被大量使用于环境改造和纳米制造行业。\n\n尽管是工业原料，但是吸入或者把这些纳米微械注射进身体内的行为并不会造成特别严重的后果。这也就导致了一些愚蠢的美狐族青年的愚蠢行为，甚至在某个年代掀起过一股纳米机械吸入热潮。</SR_RefinedNanoDust.description>
+  
+  <!-- EN: soild time -->
+  <SR_SoildTime.label>固态时间</SR_SoildTime.label>
+  <!-- EN: Time extracted from the time-domain core is constrained by the psychic string to prevent it from escaping.\n\n"Please handle with care. Time escape will cause time turbulence." -->
+  <SR_SoildTime.description>由时域核心抽取出来的时间，通过灵能弦约束防止其逃逸。可以拿来操纵部分物体的时间流逝。\n\n“请轻拿轻放，时间逃逸将会产生时间湍流”</SR_SoildTime.description>
+  <!-- EN: Use {0_label} -->
+  <SR_SoildTime.comps.CompUsable.useLabel>使用{0_label}</SR_SoildTime.comps.CompUsable.useLabel>
+  
+</LanguageData>

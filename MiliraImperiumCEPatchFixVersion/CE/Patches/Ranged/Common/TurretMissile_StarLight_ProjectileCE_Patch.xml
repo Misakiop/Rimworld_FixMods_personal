@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+
+  Star light missile launcher — gun-only patch.
+
+  Projectile: Defs/Ranged/Turrets/Projectiles.xml (keeps Projectile_Missile_StarLight for Verb_DualBarrelShoot).
+
+  Cannot use ProjectileCE_Explosive: Verb_DualBarrelShoot.TryCastShot casts to Projectile_Missile_StarLight.
+
+-->
+
+<Patch>
+
+  <Operation Class="PatchOperationFindMod">
+
+    <mods>
+
+      <li>Milira Faction: Milira Imperium</li>
+
+    </mods>
+
+    <match Class="PatchOperationSequence">
+
+      <operations>
+
+
+
+        <!-- CE forcedMiss: only ProjectileCE_Explosive. StarLight keeps vanilla thingClass — remove forcedMiss. -->
+
+        <li Class="PatchOperationConditional">
+
+          <xpath>Defs/ThingDef[defName="MiliraTurretGun_MissileLauncher"]/verbs/li/forcedMissRadius</xpath>
+
+          <match Class="PatchOperationRemove">
+
+            <xpath>Defs/ThingDef[defName="MiliraTurretGun_MissileLauncher"]/verbs/li/forcedMissRadius</xpath>
+
+          </match>
+
+        </li>
+
+
+
+      </operations>
+
+    </match>
+
+  </Operation>
+
+</Patch>

@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Vermilion drone -->
+  <SR_SpecialPawn_Drone.label>制作朱鹮无人机</SR_SpecialPawn_Drone.label>
+  <!-- EN: build a Vermilion Tactical Support Drone -->
+  <SR_SpecialPawn_Drone.description>制作一台朱鹮无人机</SR_SpecialPawn_Drone.description>
+  <!-- EN: smithing -->
+  <SR_SpecialPawn_Drone.jobString>正在制作。</SR_SpecialPawn_Drone.jobString>
+  
+  <!-- EN: Akasagi's evening dress -->
+  <SR_SpecialPawn_Suit.label>缝制赤鸮的礼服</SR_SpecialPawn_Suit.label>
+  <!-- EN: Make a Akasagi's evening dress -->
+  <SR_SpecialPawn_Suit.description>缝制一件赤鸮的礼服</SR_SpecialPawn_Suit.description>
+  <!-- EN: smithing -->
+  <SR_SpecialPawn_Suit.jobString>正在缝制。</SR_SpecialPawn_Suit.jobString>
+  
+  <!-- EN: Shigure katana -->
+  <SR_SpecialPawn_Tachi.label>打造时雨太刀</SR_SpecialPawn_Tachi.label>
+  <!-- EN: build a Shigure High-Frequency Oscillation Katana -->
+  <SR_SpecialPawn_Tachi.description>打造一把时雨高频振荡太刀</SR_SpecialPawn_Tachi.description>
+  <!-- EN: smithing -->
+  <SR_SpecialPawn_Tachi.jobString>正在打造。</SR_SpecialPawn_Tachi.jobString>
+  
+</LanguageData>

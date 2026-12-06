@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <IncidentDef>
+    <defName>SR_JammerGasFallout</defName>
+    <label>jammer dust fallout</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>IncidentWorker_MakeGameCondition</workerClass>
+    <gameCondition>SR_GameCondition_JammerGasFallout</gameCondition>
+    <letterLabel>jammer dust fallout</letterLabel>
+    <letterDef>NegativeEvent</letterDef>
+    <baseChance>0.12</baseChance>
+    <earliestDay>60</earliestDay>
+    <minRefireDays>90</minRefireDays>
+    <disabledWhen>
+      <extremeWeatherIncidentsDisabled>true</extremeWeatherIncidentsDisabled>
+    </disabledWhen>
+    <durationDays>2.5~10.5</durationDays>
+    <tale>ToxicFallout</tale>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>SR_HeatGasFallout</defName>
+    <label>heat dust fallout</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>IncidentWorker_MakeGameCondition</workerClass>
+    <gameCondition>SR_GameCondition_HeatGasFallout</gameCondition>
+    <letterLabel>heat dust fallout</letterLabel>
+    <letterDef>NegativeEvent</letterDef>
+    <baseChance>0</baseChance>
+    <earliestDay>60</earliestDay>
+    <minRefireDays>90</minRefireDays>
+    <disabledWhen>
+      <extremeWeatherIncidentsDisabled>true</extremeWeatherIncidentsDisabled>
+    </disabledWhen>
+    <durationDays>0.125~0.35</durationDays>
+    <tale>ToxicFallout</tale>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>SR_EMPGasFallout</defName>
+    <label>myth dust fallout</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>IncidentWorker_MakeGameCondition</workerClass>
+    <gameCondition>SR_GameCondition_EMPGasFallout</gameCondition>
+    <letterLabel>myth dust fallout</letterLabel>
+    <letterDef>NegativeEvent</letterDef>
+    <baseChance>0.12</baseChance>
+    <earliestDay>60</earliestDay>
+    <minRefireDays>90</minRefireDays>
+    <disabledWhen>
+      <extremeWeatherIncidentsDisabled>true</extremeWeatherIncidentsDisabled>
+    </disabledWhen>
+    <durationDays>2.5~10.5</durationDays>
+    <tale>ToxicFallout</tale>
+  </IncidentDef>
+
+  <IncidentDef>
+    <defName>SR_StudentJoin</defName>
+    <label>student join</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>IncidentWorker_GiveQuest</workerClass>
+    <questScriptDef>SR_StudentJoins</questScriptDef>
+    <baseChance>0.4</baseChance>
+    <!-- 这玩意是给黑衣人读的 -->
+    <!-- <pawnKind>Villager</pawnKind> -->
+    <populationEffect>IncreaseEasy</populationEffect>
+  </IncidentDef>
+  <!-- <SRM.IncidentDefSR>
+    <defName>SR_MultiInc_Imminent_Raid</defName>
+    <label>Incident?</label>
+    <category>Misc</category>
+    <targetTags>
+      <li>Map_PlayerHome</li>
+    </targetTags>
+    <workerClass>SRM.IncidentWorker_MakeMultiIncident</workerClass>
+    <letterLabel>Raid?</letterLabel>
+    <letterText>You've intercepted a signal from a nearby camp.\n\nThe signal indicates that a large group of enemies is planning to attack your colony.\n\nPerhaps you could form an alliance with some faction to defend against this imminent raid.</letterText>
+    <letterDef>NegativeEvent</letterDef>
+    <baseChance>0.0</baseChance>
+    <minRefireDays>60</minRefireDays>
+    <incidents>
+      <RaidEnemy>5.0</RaidEnemy>
+      <RaidFriendly>5.1</RaidFriendly>
+      <RaidEnemy>6.5</RaidEnemy>
+      <RaidFriendly>6.6</RaidFriendly>
+      <RaidEnemy>7.0</RaidEnemy>
+      <SR_DefendTogether>8.0</SR_DefendTogether>
+    </incidents>
+    <forced>false</forced>
+    <retryDurationTicks>600000</retryDurationTicks>
+  </SRM.IncidentDefSR> -->
+</Defs>

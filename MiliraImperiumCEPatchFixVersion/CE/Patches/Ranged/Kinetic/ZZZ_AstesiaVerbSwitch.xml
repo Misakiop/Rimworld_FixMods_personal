@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!--
+    Astesia dual-mode verb switch (re-added after Kinetic removes Ancot verb switch).
+    Ammo/projectiles: Ranged/Kinetic/*.xml
+  -->
+  <Operation Class="PatchOperationSequence">
+    <operations>
+
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Milira_AstesiaAutoCannon"]/comps</xpath>
+        <value>
+          <li Class="AncotLibrary.CompProperties_RangeWeaponVerbSwitch">
+            <gizmoOrder>-98</gizmoOrder>
+            <gizmoLabel1>Disruption mode</gizmoLabel1>
+            <gizmoLabel2>Armor piercing mode</gizmoLabel2>
+            <gizmoDesc1>Switch to armor piercing mode.</gizmoDesc1>
+            <gizmoDesc2>Switch to disruption mode.</gizmoDesc2>
+            <aiInitialSwitchChance>0.5</aiInitialSwitchChance>
+            <verbProps Class="CombatExtended.VerbPropertiesCE">
+              <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+              <isPrimary>true</isPrimary>
+              <hasStandardCommand>true</hasStandardCommand>
+              <defaultProjectile>MiliraBullet_AstesiaAutoCannon</defaultProjectile>
+              <warmupTime>1.2</warmupTime>
+              <range>52</range>
+              <burstShotCount>3</burstShotCount>
+              <ticksBetweenBurstShots>45</ticksBetweenBurstShots>
+              <soundCast>Milira_Shot_Maus</soundCast>
+              <soundCastTail>GunTail_Heavy</soundCastTail>
+              <muzzleFlashScale>9</muzzleFlashScale>
+            </verbProps>
+          </li>
+        </value>
+      </li>
+
+    </operations>
+  </Operation>
+</Patch>

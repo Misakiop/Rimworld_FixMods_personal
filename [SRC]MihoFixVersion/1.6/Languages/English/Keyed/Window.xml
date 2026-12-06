@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+    <SR_Junior>Junior</SR_Junior>
+    <SR_Intermediate>Intermediate</SR_Intermediate>
+    <SR_Advanced>Advanced</SR_Advanced>
+
+    <SR_OpenDialog>Contact Star Ring</SR_OpenDialog>
+    <SR_GoodsListLabel>Goods of this period</SR_GoodsListLabel>
+    <SR_ShoppingCartLabel>My cart</SR_ShoppingCartLabel>
+    <SR_Purchase>Buy now!</SR_Purchase>
+    <SR_CartNull>Purchase?</SR_CartNull>
+    <SR_NextLevel>The trade quota required for the next freight class: ${0}</SR_NextLevel>
+    <SR_MaxLevel>The maximum trade quota has been reached</SR_MaxLevel>
+
+    <SR_GoodListNormal>usual channel</SR_GoodListNormal>
+    <SR_GoodListSpecial>spaecial channel</SR_GoodListSpecial>
+
+    <SR_LogisticsLabel>Goods in transportation</SR_LogisticsLabel>
+
+    <SR_ReachMaxPurchaseLimit>The purchase amount of {0} has reached the limit</SR_ReachMaxPurchaseLimit>
+    <SR_GoodsLeftCount>{0} left</SR_GoodsLeftCount>
+    <SR_ArriveTime>arrive in {0} day(s)</SR_ArriveTime>
+    <SR_TotalCost>Total cost: ${0}</SR_TotalCost>
+    <SR_BasicGoodsValue>Value of basic goods: ${0}</SR_BasicGoodsValue>
+    <SR_Freight>Transportation cost: ${0}. Among them: The basic transportation cost is ${1}</SR_Freight>
+    <SR_FreightAddition>, additional freight cost ${0} .\n\nThis is because your cargo is overweight or over the limit. Each drop pod has a fixed mass capacity of {1} KG, and in our service each pod (or partial pod) costs ${2}. Additionally, for items that are light but bulky, we charge an extra {4} for every 100 units (rounded up) once the quantity exceeds {3} units.\n\nThe pod-based and volume-based freight calculations are independent; however, you will be charged whichever yields the higher extra fee.\n\nCurrently, in your shopping cart:\nTotal cargo mass is {5} KG, total units {6}.</SR_FreightAddition>
+    <SR_NegotiatorOffset>An additional discount of {1}% is offered for the race of your contact {0}</SR_NegotiatorOffset>
+    <SR_SilverAroundBeacon>Colony silver: {0}</SR_SilverAroundBeacon>
+    <SR_GrandTotal>The current total trade volume with Star Ring: {0} silver</SR_GrandTotal>
+    <SR_GrandTotalTip>Based on the total trade volume of the current year (including only the value of basic goods and the expense of using the services provided by Star Ring, excluding other charges such as freight), the goods list provided by Star Ring will show goods of different grades. When the total amount exceeds one quota, higher-grade goods will appear in the next list update.</SR_GrandTotalTip>
+    <SR_LevelTip>Star Ring Company generally classifies goods from low to high into three categories: Junior, intermediate and advanced. Among them, when the total trade volume of the current year exceeds {0}, the goods list provided by Star Ring will include intermediate goods. When the total trade volume of the current year exceeds {1}, the goods list provided by Star Ring will include advanced goods</SR_LevelTip>
+    <SR_AreYouSureTip>Are you sure?</SR_AreYouSureTip>
+    <SR_ClearCart>Clear all</SR_ClearCart>
+    <SR_StampCountExpected>Return stamp(s): {0}</SR_StampCountExpected>
+    <SR_StampCountNow>Available stamp(s): {0}</SR_StampCountNow>
+
+    <SR_Refresh>You can spend a stamp to refresh the store items immediately. Manually refreshed items do not affect the automatic refresh of each item. You have {0} stamp(s) currently.</SR_Refresh>
+
+    <SR_StampDesc>The stamp is a kind of certificate given quantitatively based on the single trade amount in transactions with Star Ring. Stamp is only an access measure for users to order services from Star Ring.</SR_StampDesc>
+    <SR_StampTransDesc>The stamp conversion rate is 1 point per ${0} commodity value trade volume (excluding basic freight and bulk cargo freight). It is impossible to smooth out the trade differences between multiple trades to obtain additional stamps. The stamp will be cleared every 120 days (i.e., two years in the RimWorld) after the initial contact is established. Please redeem it in time. Please note that the stamps obtained from each trade will be issued after the goods of that trade arrive at the destination.</SR_StampTransDesc>
+    <SR_CurrentStamp>Currently, the number of stamps you have recorded in the system is: {0}</SR_CurrentStamp>
+
+    <SR_OrderNum>Order {0}</SR_OrderNum>
+    <SR_OrderPlacedTime>Order placement time:</SR_OrderPlacedTime>
+    <SR_OrderArrivedTime>{0}</SR_OrderArrivedTime>
+    <SR_GoodsOrderLabel>Goods list:</SR_GoodsOrderLabel>
+
+    <SR_RecycleShipName>Star Ring Recovery Ship</SR_RecycleShipName>
+
+    <SR_CallRecycleShipLabel>recycle ship</SR_CallRecycleShipLabel>
+    <SR_CallRecycleShipDesc>Call the recycling ship and you can choose to consume $1,000 or 1 stamp. The recycling ship will recycle items that the colony doesn't need at a low price.</SR_CallRecycleShipDesc>
+
+    <SR_StampCost>Stamp cost: {0}</SR_StampCost>
+    <SR_UseStampLabel>use stamp</SR_UseStampLabel>
+    <SR_SilverCost>Silver cost: {0}</SR_SilverCost>
+    <SR_UseSilverLabel>use silver</SR_UseSilverLabel>
+    <SR_ConfirmButton>Confirm</SR_ConfirmButton>
+    <SR_CurrentMap>(current map)</SR_CurrentMap>
+    <SR_TipTipTiplol>The final interpretation right belongs to Star Ring™</SR_TipTipTiplol>
+
+    <SR_HireFree>free</SR_HireFree>
+    <SR_WageFree>Long-term</SR_WageFree>
+    <SR_HireCostSilver>Silver: {0}</SR_HireCostSilver>
+    <SR_HireCostStamp>Stamp(s): {0}</SR_HireCostStamp>
+    <SR_WeaponLabel>Weapons:</SR_WeaponLabel>
+    <SR_ApparelLabel>Apparel:</SR_ApparelLabel>
+    <SR_InventoryLabel>Items:</SR_InventoryLabel>
+    <SR_CostLabel>total cost:</SR_CostLabel>
+    <SR_Null>null</SR_Null>
+    <SR_CanNotHireDesc>You cannot hire this unit before the trade volume exceeds {0}!</SR_CanNotHireDesc>
+    <SR_WagesLabelHour>Hourly wage: {0}</SR_WagesLabelHour>
+    <SR_WagesLabelDay>Daily wage: {0}</SR_WagesLabelDay>
+    <SR_HireTimeText_Hour>Hour(s)</SR_HireTimeText_Hour>
+    <SR_HireTimeText_Day>Day(s)</SR_HireTimeText_Day>
+    <SR_HireCountText>Amount</SR_HireCountText>
+    <SR_HireLimit>Employees count limit</SR_HireLimit>
+
+    <SR_CashRegisterLabel>total cost:</SR_CashRegisterLabel>
+    <SR_HireConfirmButton>Confirm</SR_HireConfirmButton>
+    <SR_MercenaryArriveTime>Arrive in {0} hour(s)</SR_MercenaryArriveTime>
+    <SR_UrgentTrans>Arrive in {0} </SR_UrgentTrans>
+    <SR_UrgentTransDesc>If you urgently need personnel, you can choose express delivery. When choosing express service, the hiring cost of the mercenary will double (the salary will remain unchanged), but the delivery time will be halved.\n\nWhen express delivery is enabled, the arrival time will turn yellow for distinction.</SR_UrgentTransDesc>
+    <SR_AdditionalBillDesc>You have an additional bill worth ${0} that needs to be paid. This is because you did not take good care of the staff of Star Ring during your previous employment cycle.\n\nStar Ring is only responsible for the delivery of the mercenaries. If the hired mercenaries make mistakes during the process, the sole owner needs to make compensation.</SR_AdditionalBillDesc>
+    <SR_AdditionalBillDetail>For the injuries suffered by the mercenaries during the mission, each unbandaged wound will be calculated as an additional bill amount by multiplying the damage points by 10, and each bandaged wound will be calculated by multiplying the damage points by 5. If several members are accidentally disabled during the mission, each non-core part will contribute 300 points of credit, and each core part will contribute 700 points of credit. Each mercenary who falls during the mission (up to the departure deadline) will contribute a fixed additional bill credit of 150 points. \n\nMercenaries who die during the mission will contribute an additional 2,000 points, and those who go missing during the mission will contribute an additional 2,000 points. \n\nMercenaries who die or go missing will not be counted for injury points. \n\nIf several mercenaries are illegally imprisoned or enslaved, their points will increase by 4,000, and the cost of their next employment will double.</SR_AdditionalBillDetail>
+    <SR_MercenaryArrived>The team of mercenaries you employed has arrived</SR_MercenaryArrived>
+
+    <SR_MercenaryOrderLabel>Active mercenary:</SR_MercenaryOrderLabel>
+    <SR_MercenaryArrivingLabel>Mercenary in transit:</SR_MercenaryArrivingLabel>
+    <SR_MercenaryLeaveLabel>Leaving: {0}</SR_MercenaryLeaveLabel>
+    <SR_MercenaryNoLeaveLabel>Long-term hired mercenaries can be manually dismissed.</SR_MercenaryNoLeaveLabel>
+    <SR_IsLeaving>Leaving</SR_IsLeaving>
+    <SR_ConfirmLeavingButton>Confirm</SR_ConfirmLeavingButton>
+    <SR_MercenaryLeaveButton>Dismiss</SR_MercenaryLeaveButton>
+    <SR_MercenaryLeaveCancelButton>Cancel</SR_MercenaryLeaveCancelButton>
+    <SR_MercenaryExtend>Extend</SR_MercenaryExtend>
+    <SR_MercenaryExtendNotEnoughSilver>No Funds</SR_MercenaryExtendNotEnoughSilver>
+
+    <SR_NoUpgrade>No info</SR_NoUpgrade>
+    <SR_Unfit>Incompatible plugins:</SR_Unfit>
+    <SR_Installed>(Installed)</SR_Installed>
+    <SR_Uninstallable>Uninstallable</SR_Uninstallable>
+    <SR_Installing>(Installing)</SR_Installing>
+    <SR_Uninstalling>(Uninstalling)</SR_Uninstalling>
+
+    <SR_Resign_FloatMenuOption>Resign from Star Ring</SR_Resign_FloatMenuOption>
+    <SR_Resign_Text>Hello, this is the HR department of Star Ring. My employee number is H{RamdonNumber}. May I ask what I can do for you?</SR_Resign_Text>
+    <SR_Resign_No>…… Sorry, I made a mistake in the call.</SR_Resign_No>
+    <SR_Resign_Yes>I want to resign. My employee number is M{SpecificNumber}.</SR_Resign_Yes>
+    <SR_Resign_Disabled>No reason to give up such good job</SR_Resign_Disabled>
+    <SR_Resign_Canceled>Wish you a wonderful day.</SR_Resign_Canceled>
+    <SR_Resign_Accepted>Received. We will notify the colony that it need pay the penalty as scheduled. Wish you a wonderful future.</SR_Resign_Accepted>
+
+    <!-- NEW -->
+    <SR_CodeEmpty>waiting for input</SR_CodeEmpty>
+    <SR_PromoCodeEffect>promo code {0} provides effect: {1}, saving you ${2} </SR_PromoCodeEffect>
+    <SR_ArriveTimeTip>Estimated arrival time: {0} days, arrival time formula: base transport time + transport pod count item + cargo count item + weight penalty item.\n\nBase transport time is {1} ticks, transport pod count item is {2}X4000 ticks, cargo count item is {3}X1200 ticks, weight penalty item is {4}X800 ticks, total is {5} ticks.</SR_ArriveTimeTip>
+    <SR_DataPanel>Open/Collapse Trade Data Panel</SR_DataPanel>
+    <SR_PromoCode>Open/Collapse Promo Code Input Box</SR_PromoCode>
+    <SR_CodePlaceholder>Waiting for promo code input</SR_CodePlaceholder>
+    <SR_NoPromoCode>No available promo codes</SR_NoPromoCode>
+    <SR_NoPromoCodeSelected>Available promo codes</SR_NoPromoCodeSelected>
+    <SR_PromoCodeLabel>Use promo code:</SR_PromoCodeLabel>
+    <SR_PromoCodeExpireWithin>Expires in {0}</SR_PromoCodeExpireWithin>
+</LanguageData>

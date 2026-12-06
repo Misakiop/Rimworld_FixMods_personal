@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <!-- ==================== AmmoSet ========================== -->
+
+	<CombatExtended.AmmoSetDef>
+		<defName>AmmoSet_20x102mmSRC</defName>
+		<label>20x102mm SRC</label>
+		<ammoTypes>
+			<Ammo_20x102mmNATO_AP>Bullet_20x102mmSRC_AP</Ammo_20x102mmNATO_AP>
+			<Ammo_20x102mmNATO_Incendiary>Bullet_20x102mmSRC_Incendiary</Ammo_20x102mmNATO_Incendiary>
+			<Ammo_20x102mmNATO_HE>Bullet_20x102mmSRC_HE</Ammo_20x102mmNATO_HE>
+			<Ammo_20x102mmNATO_Sabot>Bullet_20x102mmSRC_Sabot</Ammo_20x102mmNATO_Sabot>
+		</ammoTypes>
+		<similarTo>AmmoSet_Autocannon</similarTo>
+	</CombatExtended.AmmoSetDef>
+
+    <!-- ================== Projectiles ================== -->
+
+    <ThingDef Name="Base20x102mmSRCBullet" ParentName="BaseBulletCE" Abstract="true">
+        <graphicData>
+            <texPath>Things/Projectile/Bullet_Big</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageDef>Bullet</damageDef>
+            <speed>200</speed>
+            <dropsCasings>true</dropsCasings>
+            <casingMoteDefname>Fleck_RifleAmmoCasings_HighCal</casingMoteDefname>
+            <casingFilthDefname>Filth_RifleAmmoCasings_HighCal</casingFilthDefname>
+        </projectile>
+        <thingClass>SRMCE.BulletCE_TurretTracking</thingClass>
+        <modExtensions>
+            <li Class="SRM.Bullet_TurretTrackingDef">
+                <severity>0.5</severity>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="Base20x102mmSRCBullet">
+        <defName>Bullet_20x102mmSRC_AP</defName>
+        <label>20x102mm SRC bullet (AP)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>44</damageAmountBase>
+            <armorPenetrationSharp>30</armorPenetrationSharp>
+            <armorPenetrationBlunt>1029.080</armorPenetrationBlunt>
+        </projectile>
+    </ThingDef>
+
+    <ThingDef ParentName="Base20x102mmSRCBullet">
+        <defName>Bullet_20x102mmSRC_Incendiary</defName>
+        <label>20x102mm SRC bullet (AP-I)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>44</damageAmountBase>
+            <armorPenetrationSharp>30</armorPenetrationSharp>
+            <armorPenetrationBlunt>1029.080</armorPenetrationBlunt>
+            <secondaryDamage>
+                <li>
+                    <def>Flame_Secondary</def>
+                    <amount>22</amount>
+                </li>
+            </secondaryDamage>
+        </projectile>
+    </ThingDef>
+
+    <ThingDef ParentName="Base20x102mmSRCBullet">
+        <defName>Bullet_20x102mmSRC_HE</defName>
+        <label>20x102mm SRC bullet (AP-HE)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>70</damageAmountBase>
+            <armorPenetrationSharp>15</armorPenetrationSharp>
+            <armorPenetrationBlunt>1029.080</armorPenetrationBlunt>
+            <secondaryDamage>
+                <li>
+                    <def>Bomb_Secondary</def>
+                    <amount>31</amount>
+                </li>
+            </secondaryDamage>
+        </projectile>
+    </ThingDef>
+
+    <ThingDef ParentName="Base20x102mmSRCBullet">
+        <defName>Bullet_20x102mmSRC_Sabot</defName>
+        <label>20x102mm SRC bullet (Sabot)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>37</damageAmountBase>
+            <armorPenetrationSharp>53</armorPenetrationSharp>
+            <armorPenetrationBlunt>1320.02</armorPenetrationBlunt>
+            <speed>247</speed>
+        </projectile>
+    </ThingDef>
+
+</Defs>

@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AlienRace.AlienBackstoryDef Name="SR_BaseBackstory_Urban" Abstract="True">
+    <disallowedTraitsChance>
+      <li>
+        <defName Degree="-1">Beauty</defName>
+      </li>
+      <li>
+        <defName Degree="-2">Beauty</defName>
+      </li>
+    </disallowedTraitsChance>
+    <forcedHediffs>
+      <li MayRequire="mihotattoo.outremer">Miho_TattooPrepare</li>
+    </forcedHediffs>
+    <bodyTypeMale>Thin</bodyTypeMale>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <slot>Adulthood</slot>
+    <spawnCategories>
+      <li>SR_Urban</li>
+    </spawnCategories>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_MechAssembler-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Urban">
+    <defName>SR_MechAssembler</defName>
+    <title>miho mech assembler</title>
+    <titleShort>factory technician</titleShort>
+    <description>[PAWN_nameDef] has been working at a mechanoid assembly plant in an miho industrial city. Until one day, {PAWN_pronoun} dozed off and mistakenly stuck the wrench into the machine. The chain reaction led to the failure of the entire production line. {PAWN_pronoun} was thus dismissed.</description>
+    
+    <skillGains>
+      <Construction>3</Construction>
+      <Crafting>5</Crafting>
+      <Social>1</Social>
+      <Intellectual>-1</Intellectual>
+    </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Survivor-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Urban">
+    <defName>SR_Survivor</defName>
+    <title>miho war survivor</title>
+    <titleShort>survivor</titleShort>
+    <description>[PAWN_nameDef] once participated in the Twenty-One-Day-War of Plyusade -10b and was fortunate enough to survive, but this caused {PAWN_objective} to suffer from severe PTSD. These experiences remind {PAWN_objective} of those terrifying things from time to time and also make {PAWN_objective} reluctant to communicate with others all day long.</description>
+    
+    <forcedTraits>
+      <Neurotic>2</Neurotic>
+      <Tough />
+    </forcedTraits>
+    <skillGains>
+      <Shooting>5</Shooting>
+      <Melee>5</Melee>
+      <Cooking>3</Cooking>
+      <Social>-8</Social>
+      <Medicine>5</Medicine>
+    </skillGains>
+    <spawnCategories>
+      <li>SR_Postwar</li>
+    </spawnCategories>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Backpacker-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Urban">
+    <defName>SR_Backpacker</defName>
+    <title>miho survival enthusiasts</title>
+    <titleShort>backpacker</titleShort>
+    <description>[PAWN_nameDef] liked camping and adventuring everywhere when growing up. Such thoughts drove {PAWN_objective} to travel to countless planets and meet countless faces. However, what {PAWN_pronoun} likes best is still to walk around in the drizzling rain wearing a rain season jacket.</description>
+    
+    <skillGains>
+      <Shooting>1</Shooting>
+      <Melee>1</Melee>
+      <Cooking>3</Cooking>
+      <Social>1</Social>
+      <Construction>2</Construction>
+      <Medicine>2</Medicine>
+    </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Spy-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Urban">
+    <defName>SR_Spy</defName>
+    <title>miho spy</title>
+    <titleShort>spy</titleShort>
+    <description>After going through numerous training tests, [PAWN_nameDef] became a senior intelligence spy. But a very simple mistake caused {PAWN_objective} to be beaten up and thrown to the rimworld.</description>
+    
+    <skillGains>
+      <Shooting>1</Shooting>
+      <Melee>1</Melee>
+      <Social>6</Social>
+      <Construction>3</Construction>
+    </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Botanist-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Urban">
+    <defName>SR_Botanist</defName>
+    <title>miho botanist</title>
+    <titleShort>botanist</titleShort>
+    <description>[PAWN_nameDef] is a botanist on the ship, but has always been troubled by the yield of sunflowers. In order to find plants with better traits, {PAWN_pronoun} boarded the shuttle to the rimworld.</description>
+    
+    <skillGains>
+      <Social>2</Social>
+      <Plants>8</Plants>
+    </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_TailCaregiver-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Urban">
+    <defName>SR_TailCaregiver</defName>
+    <title>miho tail caregiver</title>
+    <titleShort>tail caregiver</titleShort>
+    <description>The fluffy big tails of the American fox tribe often shed hair, so many foxes worry about their tails. This is also the reason why [PAWN_nameDef] works. {PAWN_pronoun} also likes to privately collect some tail hairs of old customers and make them into artworks to give to their original owners.</description>
+    
+    <skillGains>
+      <Social>4</Social>
+      <Medicine>2</Medicine>
+      <Crafting>3</Crafting>
+    </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Fireman-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Urban">
+    <defName>SR_Fireman</defName>
+    <title>miho reactor operator</title>
+    <titleShort>reactor operator</titleShort>
+    <description>[PAWN_nameDef] is a reactor operator, responsible for the daily fuel management of the cold fusion reactor and the start-up and shutdown of the reactor. According to {PAWN_objective}, this job is not only safe but also easy.</description>
+    
+    <skillGains>
+      <Construction>2</Construction>
+      <Crafting>2</Crafting>
+      <Intellectual>2</Intellectual>
+	  </skillGains>
+    
+  </AlienRace.AlienBackstoryDef>
+
+
+  <!--SR_Hero-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Urban">
+    <defName>SR_Hero</defName>
+    <title>miho war hero</title>
+    <titleShort>war hero</titleShort>
+    <description>[PAWN_nameDef] once participated in the Twenty-One-Day-War of Plyusade -10b. The company where {PAWN_pronoun} was located successfully repelled the last force of the empire, which was also the sign of the end of this war. After the war ended, {PAWN_pronoun} returned to the city where he used to live, although there were no familiar people there anymore.</description>
+    
+    <forcedTraits>
+      <Tough />
+    </forcedTraits>
+    <passions>
+      <Shooting>2</Shooting>
+      <Melee>2</Melee>
+    </passions>
+    <skillGains>
+      <Shooting>10</Shooting>
+      <Melee>8</Melee>
+      <Cooking>3</Cooking>
+      <Social>-8</Social>
+      <Medicine>5</Medicine>
+    </skillGains>
+    <spawnCategories>
+      <li>SR_Postwar</li>
+    </spawnCategories>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Author-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Urban">
+    <defName>SR_Author</defName>
+    <title> miho children's book author</title>
+    <titleShort>children's book author</titleShort>
+    <description>[PAWN_nameDef] is a highly praised children's book author. With the emergence of more and more similar works, {PAWN_pronoun} found that the popularity of its own works began to decline. This is also why later {PAWN_pronoun} chose to go to the peripheral world for inspiration.</description>
+    
+    <skillGains>
+      <Artistic>6</Artistic>
+      <Social>2</Social>
+      <Intellectual>2</Intellectual>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Model-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Urban">
+    <defName>SR_Model</defName>
+    <title>miho fashion model</title>
+    <titleShort>fashion model</titleShort>
+    <description>Because of good figure, [PAWN_nameDef] chose to become a fashion model when she grew up. But soon, the unwritten rules of the workplace forced {PAWN_objective} to give up this job and choose to travel around.</description>
+    
+    <skillGains>
+      <Artistic>4</Artistic>
+      <Social>8</Social>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_PoliceOfficer-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Urban">
+    <defName>SR_PoliceOfficer</defName>
+    <title>miho police officer</title>
+    <titleShort>police officer</titleShort>
+    <description>After rigorous training, [PAWN_nameDef] finally fulfilled his dream and became a police officer. {PAWN_pronoun} fighting against corruption every day, catching thieves and the like in the city. One day, {PAWN_possessive} pocket was stuffed with banknotes sufficient for conviction by someone unknown, and {PAWN_pronoun} was thus exiled to the peripheral world.</description>
+    
+    <skillGains>
+      <Shooting>4</Shooting>
+      <Melee>4</Melee>
+      <Social>-2</Social>
+      <Intellectual>-2</Intellectual>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Cop-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Urban">
+    <defName>SR_Cop</defName>
+    <title>miho cop</title>
+    <titleShort>cop</titleShort>
+    <description>[PAWN_nameDef] became a policeman after graduating from school. {PAWN_pronoun} is well aware of the ways to make money. In the area {PAWN_pronoun} is in charge of, {PAWN_pronoun} often accepts bribes and gives criminals a way out, which also helps {PAWN_objective} make enemies everywhere. Ultimately, {PAWN_pronoun} was knocked unconscious and thrown into the rimworld.</description>
+    
+    <skillGains>
+      <Shooting>4</Shooting>
+      <Social>2</Social>
+      <Intellectual>2</Intellectual>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Lawyer-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Urban">
+    <defName>SR_Lawyer</defName>
+    <title>miho urban lawyer</title>
+    <titleShort>lawyer</titleShort>
+    <description>[PAWN_nameDef] is a lawyer in an urban world of miho, owning a small law firm of his own, specializing in providing legal consultation and defense services for citizens. With rigorous legal knowledge and proficient debating skills, {PAWN_pronoun} made a lot of money. One day, {PAWN_pronoun} was knocked unconscious by a competitor or a former defendant in an alley and stuffed into a transport warehouse bound for the rimworld. </description>
+    
+    <skillGains>
+      <Melee>-4</Melee>
+      <Social>6</Social>
+      <Intellectual>4</Intellectual>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Jobless-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Urban">
+    <defName>SR_Jobless</defName>
+    <title>miho unemployed</title>
+    <titleShort>unemployed</titleShort>
+    <description>[PAWN_nameDef], who has been unemployed for a long time, is facing the pressure of not being able to find a new job and often falls into negative emotions due to low self-esteem and anxiety. Once, after participating in an expansion program, {PAWN_pronoun} decided to start anew in the rimworld and gave up his failed past in the city.</description>
+    
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Cleaner-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Urban">
+    <defName>SR_Cleaner</defName>
+    <title>miho urban cleaner</title>
+    <titleShort>cleaner</titleShort>
+    <description>[PAWN_nameDef] is an urban cleaner, responsible for maintaining the tidiness of the urban environment. Although this is a job that is not valued, {PAWN_pronoun} can always find a sense of achievement in this simple job. In order to maintain the beauty of the city, {PAWN_pronoun} always strives to do its best, whether it is cleaning the streets or taking care of the plants in the city park.</description>
+    
+    <forcedTraits>
+      <Industriousness>1</Industriousness>
+    </forcedTraits>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Designer-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Urban">
+    <defName>SR_Designer</defName>
+    <title>miho mechanical designer</title>
+    <titleShort>designer</titleShort>
+    <description>As a mechanical designer, [PAWN_nameDef] once passionately designed innovative machinery for every production project in the Fox tribe city. However, as the workload increases and customers' demands become more and more utilitarian, design is forced to sacrifice quality and aesthetics to meet the market's demand for low prices. Although the designed works can be put into production quickly, {PAWN_pronoun} has gradually lost its passion for creation.</description>
+    
+    <forcedTraits>
+      <TorturedArtist />
+    </forcedTraits>
+    <passions>
+      <Crafting>0</Crafting>
+      <Artistic>0</Artistic>
+    </passions>
+    <skillGains>
+      <Crafting>12</Crafting>
+      <Artistic>12</Artistic>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_NewsEditor-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Urban">
+    <defName>SR_NewsEditor</defName>
+    <title>miho news editor</title>
+    <titleShort>news editor</titleShort>
+    <description>Working in the news media of the urban world, [PAWN_nameDef] is responsible for screening and editing the daily news content. However, {PAWN_pronoun} gradually discovered that the editing of news content was no longer for truthfully conveying events, but for catering to the demands of advertisers and political forces. Whether it is the reports on poverty-stricken areas or the investigations into corporate scandals, they are all influenced by various pressures. Every time one has to correct the reported facts or hide some unfavorable information, it will deal a heavy blow to {PAWN_possessive} conscience, but {PAWN_pronoun} can no longer easily shake off the high salary and reputation brought by this job.</description>
+    
+    <skillGains>
+      <Artistic>4</Artistic>
+      <Social>4</Social>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Babu-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Urban">
+    <defName>SR_Babu</defName>
+    <title>miho staff</title>
+    <titleShort>staff</titleShort>
+    <description>[PAWN_nameDef] is a senior executive of a certain company in the urban world of the miho. Logically, he should be sitting in the office, drinking tea and reading newspapers. This was the case at least until {PAWN_pronoun} laughed at the boss's ears and tail.</description>
+    
+    <forcedTraits>
+      <Abrasive />
+    </forcedTraits>
+    <skillGains>
+      <Social>-4</Social>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Teller-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Urban">
+    <defName>SR_Teller</defName>
+    <title>miho bank teller</title>
+    <titleShort>bank teller</titleShort>
+    <description>When he grew up, [PAWN_nameDef] entered the central bank as a bank teller through his own talent. {PAWN_possessive} daily job is to wear a work uniform that just barely covers her bottom, sit cross-legged on an uncomfortable office chair, and work for twelve hours under the surveillance of three surveillance cameras through bulletproof glass. In a few years, {PAWN_pronoun} resigned.</description>
+    
+    <skillGains>
+      <Social>2</Social>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Writer-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Urban">
+    <defName>SR_Writer</defName>
+    <title>miho writer</title>
+    <titleShort>writer</titleShort>
+    <description>After graduating from university, [PAWN_nameDef] experienced a wave of unemployment. By chance, the depressed {PAWN_pronoun} at home discovered his talent for writing. After accumulating a certain number of fans, {PAWN_pronoun} chose to sign a contract with an online platform, but was then brutally extorted and went bankrupt completely.</description>
+    
+    <skillGains>
+      <Artistic>4</Artistic>
+      <Social>-2</Social>
+      <Intellectual>2</Intellectual>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Surgeon-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Urban">
+    <defName>SR_Surgeon</defName>
+    <title>miho surgeon</title>
+    <titleShort>surgeon</titleShort>
+    <description>After graduating from the medical university, [PAWN_nameDef] chose to pursue further studies and eventually became a surgeon in a large hospital. But an accident made {PAWN_objective} change his temperament greatly and thus become aggressive. This also led to {PAWN_objective} being dismissed by the hospital. After that, [PAWN_nameDef] opened a small clinic and has maintained a zero rate of medical disturbances to this day.</description>
+    
+    <passions>
+      <Medicine>1</Medicine>
+    </passions>
+    <skillGains>
+      <Medicine>10</Medicine>
+      <Social>-6</Social>
+	  </skillGains>
+    <spawnCategories>
+      <li>SR_Corp_Armed</li>
+    </spawnCategories>
+  </AlienRace.AlienBackstoryDef>
+
+
+</Defs>

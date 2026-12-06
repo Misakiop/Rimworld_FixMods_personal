@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: elno honey cookies -->
+  <SR_ElnoHoneyCookies.label>艾尔诺蜜糖饼</SR_ElnoHoneyCookies.label>
+  <!-- EN: A classic dessert for the cold country miho tribe. A small, round, flaky pastry filled with toffee filled with sunflower sugar and cream. Low water content, easy to preserve. Because it is too sweet, it is usually served as afternoon tea with helianto tea. -->
+  <SR_ElnoHoneyCookies.description>寒冷地带美狐族的经典甜品。小而圆的薄脆夹心蜜饼，中间夹的是向日葵糖和奶油熬成的太妃糖夹心。含水少,极易保存。因为太甜了，所以一般就着煦日茶一起当作下午茶。</SR_ElnoHoneyCookies.description>
+  
+  <!-- EN: marble mousse cake -->
+  <SR_MarbleMousseCake.label>大理石慕斯蛋糕</SR_MarbleMousseCake.label>
+  <!-- EN: Mousse cakes with marble lines, layers of soft cakes with different flavours on each layer. On top is a thin layer of cream sprinkled with sunflower frosting and crushed dried berries.\n\n\nDon't forget the Fleet meal coupon every Thursday. -->
+  <SR_MarbleMousseCake.description>拥有大理石纹路的慕斯蛋糕，层层叠叠的软质蛋糕每层都有不同的味道。最上层有一层薄奶油，上面洒满了向日葵糖霜和干莓果碎。\n\n\n-别忘了每周四舰队的餐点优惠券。</SR_MarbleMousseCake.description>
+  
+  <!-- EN: miho daifuku -->
+  <SR_MihoDaifuku.label>美狐大福</SR_MihoDaifuku.label>
+  <!-- EN: White in appearance, the dessert made of glutinous rice is filled with jam. It may taste a little sweet, but it will not stick to your teeth. Although it sounds very ordinary, it has always been a hot star dessert in short supply, both on the spaceship and on the ground.\n\n\nDoes not contain any meat ingredients, I am serious. -->
+  <SR_MihoDaifuku.description>外表雪白，由糯米制成的甜点，里面填充了满满的果酱，吃起来可能有点甜，但是绝不粘牙。尽管听起来很普通，但是无论在飞船上还是地面从来都是炙手可热、供不应求的明星甜品。\n\n\n-不含任何肉类成分，我是认真的.</SR_MihoDaifuku.description>
+  
+  <!-- EN: sunflower candy -->
+  <SR_PositiveFlowerCandy.label>向日葵糖</SR_PositiveFlowerCandy.label>
+  <!-- EN: A powder made from the finely ground petals of the sunflower, which has refreshing properties. Oh, and it will make the user feel better and replenish their Yang energy. -->
+  <SR_PositiveFlowerCandy.description>一种秘灵向日葵花瓣精研后制成的粉末，拥有提神醒脑的功能。对了，还会让使用者心情变好并补充秘灵能量.</SR_PositiveFlowerCandy.description>
+  
+  <!-- EN: sunshine cake -->
+  <SR_SunshineCake.label>日光蛋糕</SR_SunshineCake.label>
+  <!-- EN: Helium-encapsulated packaged desserts, which do not have to worry about shelf life, are usually distributed to warfighters. It looks and tastes just fine, but it's great for a fox that's been fighting for a long time. The cake is mixed with sunflower sugar, which can replenish the mystical energy to a certain extent.\n\n\nChoose between the bullet and this. -->
+  <SR_SunshineCake.description>氦封装的包装甜品，不用担心保质期问题，通常分配给作战人员。无论是看起来还是吃起来都一般般，但是对鏖战已久的狐狸来说是再好不过了的。蛋糕里面混入了向日葵糖，能够一定程度补充秘灵能量。\n\n\n-在子弹和这个之间选一个。</SR_SunshineCake.description>
+  
+</LanguageData>

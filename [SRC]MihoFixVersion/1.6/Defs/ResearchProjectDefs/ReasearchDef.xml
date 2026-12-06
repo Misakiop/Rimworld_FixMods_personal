@@ -1,0 +1,829 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <!--dynamic mass balance动质量平衡-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_DynamicMassBalance</defName>
+        <label>dynamic mass balance</label>
+        <description>Study the dynamic mass balance and apply it to weapons and equipment.</description>        <!--研究动态质量平衡，并将其应用到武器装备上-->
+        <baseCost>1500</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <prerequisites>
+            <li>SR_FieldSuppressionTheory</li>
+        </prerequisites>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>1</researchViewX>
+        <researchViewY>0</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    <!---overheat fusion高热嵌合-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_OverheatFusion</defName>
+        <label>overheat fusion</label>
+        <description>Research on how to isolate fusion substances to enable their safe activation.</description>        <!--研究如何隔离融合物质使其能够安全激发-->
+        <baseCost>1500</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <prerequisites>
+            <li>SR_FieldSuppressionTheory</li>
+        </prerequisites>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>1</researchViewX>
+        <researchViewY>2</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    <!--field suppression theory场抑制论-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_FieldSuppressionTheory</defName>
+        <label>field suppression theory</label>
+        <description>Research on how to use field effects to manipulate matter</description>        <!--研究如何使用场效应来操纵物质-->
+        <baseCost>500</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <prerequisites>
+            <li>MicroelectronicsBasics</li>
+        </prerequisites>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>0</researchViewX>
+        <researchViewY>1</researchViewY>
+        <discoveredLetterTitle>About: Getting military components</discoveredLetterTitle>
+        <discoveredLetterText>You now have the technology to create universal rapid prototyping Station - but it also requires some military components to get started. You can collect military components several ways:\n\n  -SR's trade system sells military components. Build a comms console to buy some.\n  -Some quests are rewarded with military components.\n -Use the SR's support system to get a package of components.</discoveredLetterText>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+        <!--heavy equipment重型装备-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_HeavyEquipment</defName>
+        <label>heavy equipment</label>
+        <description>The research involves heavy equipment that requires additional wearable devices to operate. These heavy individual weapons can effectively provide support on the battlefield.</description>
+        <baseCost>1500</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <requiredResearchFacilities>
+            <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+        <prerequisites>
+            <li>SR_FieldSuppressionTheory</li>
+        </prerequisites>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>1</researchViewX>
+        <researchViewY>1</researchViewY>
+        <discoveredLetterTitle>TODO</discoveredLetterTitle>
+        <discoveredLetterText>TODO</discoveredLetterText>
+        <generalRules>
+        </generalRules>
+    </ResearchProjectDef>
+    <!--cold fusion cycle冷聚变循环-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_ColdFusionCycle</defName>
+        <label>cold fusion cycle</label>
+        <description>Research on the Fundamental Principles of the Cold Fusion Cycle.</description>        <!--研究基础的冷聚变循环原理-->
+        <baseCost>2000</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <requiredResearchFacilities>
+            <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+        <prerequisites>
+            <li>ChargedShot</li>
+            <li>SR_OverheatFusion</li>
+        </prerequisites>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>2</researchViewX>
+        <researchViewY>2</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    <!--advanced constraint device先进约束器-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_AdvancedConstraintDevice</defName>
+        <label>advanced constraint device</label>
+        <description>Delve deeper into more efficient and economical particle confinement devices.</description>        <!--深入研究更加高效和经济的粒子约束装置-->
+        <baseCost>2000</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <requiredResearchFacilities>
+            <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+        <prerequisites>
+            <li>SR_ColdFusionCycle</li>
+        </prerequisites>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>3</researchViewX>
+        <researchViewY>0</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    <!--precision core etching精密核心蚀刻-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_PrecisionCoreEtching</defName>
+        <label>precision core etching</label>
+        <description>Delve deeper into the etching production process of the shield core device.</description>        <!--深入研究护盾核心装置的蚀刻生产工艺-->
+        <baseCost>1500</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <prerequisites>
+            <li>SR_ColdFusionCycle</li>
+        </prerequisites>
+        <techprintCount>2</techprintCount>
+        <techprintCommonality>1</techprintCommonality>
+        <heldByFactionCategoryTags>
+            <li>SR_Faction</li>
+        </heldByFactionCategoryTags>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>3</researchViewX>
+        <researchViewY>4</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    <!--Electric fusion balance电融合平衡-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_ElectricFusionBalance</defName>
+        <label>electric fusion balance</label>
+        <description>Delve deeper into how to efficiently use ammunition and equipment containing charge-coated or charge-exciting substances.</description>        <!--深入研究如何高效使用包含电荷涂层或电荷激发物的弹药和设备-->
+        <baseCost>2000</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <requiredResearchFacilities>
+            <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+        <prerequisites>
+            <li>SR_DynamicMassBalance</li>
+        </prerequisites>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>2</researchViewX>
+        <researchViewY>0</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    <!--high-speed energy release device高速释能装置-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_HighSpeedEnergyReleaseDevice</defName>
+        <label>high-speed energy release device</label>
+        <description>Optimize and transform the existing rail weapons based on advanced theories.</description>
+        <baseCost>1000</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <requiredResearchFacilities>
+            <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+        <prerequisites>
+            <li>SR_ElectricFusionBalance</li>
+            <li>SR_ColdFusionCycle</li>
+        </prerequisites>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>2</researchViewX>
+        <researchViewY>1</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    <!--automatic analysis自动分析-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_AutomaticAnalysis</defName>
+        <label>automatic analysis</label>
+        <description>Research the automatic analysis system and unlock intelligent weapons that can automatically aim, lock and track enemies.</description>
+        <baseCost>1500</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <requiredResearchFacilities>
+            <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+        <prerequisites>
+            <li>SR_HighSpeedEnergyReleaseDevice</li>
+        </prerequisites>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>3</researchViewX>
+        <researchViewY>1</researchViewY>
+        <generalRules>
+            <rulesStrings>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    <!--repulsion field effect theory斥力场效应论-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_RepulsionFieldEffectTheory</defName>
+        <label>repulsion field effect theory</label>
+        <description>This is an extended exploration of the field suppression theory, whose aim is to use the field suppression theory to relatively "safely" repel objects. The core of the shield is a successful application of its theory. Nowadays, the shield system installed on the drones of Star Ring is the greatest achievement it has made after overcoming this theory. According to this theory, we can mass-produce shield generators, enabling all soldiers who descend to our ground combat bases to use shield products, making them tens of thousands of times stronger than those of our imperial enemies. "---- Star Ring diplomat, at a press conference in Jugust in 5493.</description>
+        <baseCost>2500</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <prerequisites>
+            <li>SR_FieldSuppressionTheory</li>
+        </prerequisites>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>4</researchViewX>
+        <researchViewY>1</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    <!--Advanced Infantry Coordinated Tactics先进步兵协同战术-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_AdvancedInfantryCoordinatedTactics</defName>
+        <label>advanced infantry coordinated tactics</label>
+        <description>The 21st day of Hell on Plyusade -10b undoubtedly promoted the development of Star Ring's drone combat theory. With the support of the new theory and the new technology received by the company, the new generation of drone program has come into the public eye.</description>
+        <baseCost>2000</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <prerequisites>
+            <li>MultiAnalyzer</li>
+        </prerequisites>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>4</researchViewX>
+        <researchViewY>2</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    <!--Human-Machine Symbiotic Technology人机协同战术-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_HumanMachineSymbioticTechnology</defName>
+        <label>human-machine symbiotic technology</label>
+        <description>This type of unmanned aerial vehicle was modified after the war by drawing on experience and often works in coordination with orbital commando teams.</description>
+        <baseCost>2500</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <requiredResearchFacilities>
+            <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+        <prerequisites>
+            <li>SR_AdvancedInfantryCoordinatedTactics</li>
+        </prerequisites>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>5</researchViewX>
+        <researchViewY>2</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    <!--Advanced Combat Drone高等战斗无人机-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_AdvancedCombatDrones</defName>
+        <label>advanced combat drones</label>
+        <description>The Sirius, which ran through the entire "Twenty-One War", was undoubtedly one of the greatest supports for the mihos forces in their battles against the imperial scouts. After the war, the upgrade and transformation of the Sirius was almost immediately put on the agenda and gradually evolved into the combat mechanoid that we see today, which is the most produced and has the most modifications by Star Ring.</description>
+        <baseCost>2500</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <requiredResearchFacilities>
+            <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+        <prerequisites>
+            <li>SR_HumanMachineSymbioticTechnology</li>
+            <li>SR_RepulsionFieldEffectTheory</li>
+        </prerequisites>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>6</researchViewX>
+        <researchViewY>2</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    <!--Urban Combat Drones城市战无人机-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_UrbanCombatDrones</defName>
+        <label>urban combat drones</label>
+        <description>This type of drones was modified after the war by drawing on experience. Their humanoid bodies enable them to move nimbly in urban areas and execute combat orders excellently.</description>
+        <baseCost>2500</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <requiredResearchFacilities>
+            <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+        <prerequisites>
+            <li>SR_AdvancedInfantryCoordinatedTactics</li>
+            <li>SR_RepulsionFieldEffectTheory</li>
+        </prerequisites>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>5</researchViewX>
+        <researchViewY>1</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+
+    <!--Psycho-kinetic String Theory灵能弦论-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_PsychoKineticStringTheory</defName>
+        <label>psycho-kinetic string theory</label>
+        <description>The research of Star Ring Company indicates that the connection of psychic energy is continuous and linear. Each invisible psychic energy beam unit is arranged in a string shape, forming the interface of psychic energy capabilities that can perform work externally on a macroscopic scale. This process strictly adheres to the law of conservation of energy.</description>
+        <baseCost>2500</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <prerequisites>
+            <li>MultiAnalyzer</li>
+        </prerequisites>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>0</researchViewX>
+        <researchViewY>4</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    <!--project C.A.P-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_ProjectCAP</defName>
+        <label>project C.A.P</label>
+        <description>Before the war, the Turing Design Bureau of Star Ring simultaneously initiated research in several different directions, aiming to enhance the control of mechanoid by the mechanics of the mihos through efficient bandwidth processing.\n\nIn the later publicly available archives, it was code-named the C.A.P Project.</description>
+        <baseCost>2500</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <prerequisites>
+            <li>SR_PsychoKineticStringTheory</li>
+        </prerequisites>
+        <techprintCount>2</techprintCount>
+        <techprintCommonality>1</techprintCommonality>
+        <heldByFactionCategoryTags>
+            <li>SR_Faction</li>
+        </heldByFactionCategoryTags>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>2</researchViewX>
+        <researchViewY>4</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    <!--simple clothes简单衣物-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_SRCSimpleClothes</defName>
+        <label>simple clothes</label>
+        <description>Research and unlock relatively simple Star Ring Company clothing.</description>
+        <baseCost>500</baseCost>
+        <techLevel>Industrial</techLevel>
+        <researchViewX>0</researchViewX>
+        <researchViewY>3</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+        <prerequisites>
+            <li>Miho_ApparelBasic</li>
+        </prerequisites>
+    </ResearchProjectDef>
+    <!--Star Ring clothes 星环公司衣物-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_SRCClothes</defName>
+        <label>Star Ring clothes</label>
+        <description>Research the relevant uniforms of Star Ring and unlock the creation of clothing with the characteristics of Star Ring.</description>
+        <baseCost>500</baseCost>
+        <techLevel>Industrial</techLevel>
+        <researchViewX>1</researchViewX>
+        <researchViewY>3</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+        <prerequisites>
+            <li>SR_SRCSimpleClothes</li>
+        </prerequisites>
+    </ResearchProjectDef>
+    <!--Star Ring combat clothes星环战斗服装-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_SRCCombatClothes</defName>
+        <label>Star Ring combat clothes</label>
+        <description>Research the combat costumes of Star Ring Company and unlock the production of combat costumes with different functional enhancements.</description>
+        <baseCost>500</baseCost>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>2</researchViewX>
+        <researchViewY>3</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+        <prerequisites>
+            <li>SR_SRCClothes</li>
+        </prerequisites>
+    </ResearchProjectDef>
+
+    <!--Star Ring advanced combat clothes星环高等战斗服装-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_SRCCombatClothesAdvanced</defName>
+        <label>Star Ring advanced combat clothes</label>
+        <description>TODO</description>
+        <baseCost>500</baseCost>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>3</researchViewX>
+        <researchViewY>3</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+        <prerequisites>
+            <li>SR_SRCCombatClothes</li>
+        </prerequisites>
+    </ResearchProjectDef>
+    <!--Alloy Casting合金铸造-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_AlloyCasting</defName>
+        <label>alloy casting</label>
+        <description>Unlock the manufacturing methods of reinforced Eglin alloy and its subordinate materials, which are strong and not easily damaged, making them the ideal choice for military products. \n\n "It's just that it's quite tiring and boring to make. I almost fell asleep." ---- [Star Ring Employee Teasing Record] 229 p. 29</description>
+        <baseCost>2000</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <requiredResearchFacilities>
+            <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+        <prerequisites>
+            <li>Miho_BasicFactory</li>
+        </prerequisites>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>0</researchViewX>
+        <researchViewY>5</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    <!-- Explosives Casting 炸药熔铸-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_ExplosivesCasting</defName>
+        <label>explosives casting</label>
+        <description>Unlock the production formula of C6-1 Advanced explosive. Remember to keep them properly</description>
+        <baseCost>800</baseCost>
+        <prerequisites>
+            <li>MedicineProduction</li>
+        </prerequisites>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>1</researchViewX>
+        <researchViewY>5</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    <!--Nanotechnology Process Optimization纳米工艺优化-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_NanotechnologyProcessOptimization</defName>
+        <label>nanotechnology process optimization</label>
+        <description>Unlock the production method of Fiber -21. This kind of material is rare and hard to come by. It's troublesome and laborious to manufacture them. \n\n "Now you can export it back to Star Ring to get your money back!" A blueprint middleman told his customers that the middleman has now been arrested.</description>
+        <baseCost>1500</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <prerequisites>
+            <li>Miho_MechHack</li>
+        </prerequisites>
+        <techprintCount>2</techprintCount>
+        <techprintCommonality>1</techprintCommonality>
+        <heldByFactionCategoryTags>
+            <li>SR_Faction</li>
+        </heldByFactionCategoryTags>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>0</researchViewX>
+        <researchViewY>6</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    <!--Ceramic Process Optimization陶瓷工艺优化-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_CeramicProcessOptimization</defName>
+        <label>ceramic process optimization</label>
+        <description>Unlock the production method of Ceramium. This material is extremely hard and has a wide range of uses.</description>
+        <baseCost>1000</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <prerequisites>
+            <li>Miho_BasicFactory</li>
+        </prerequisites>
+        <techprintCount>1</techprintCount>
+        <techprintCommonality>1</techprintCommonality>
+        <heldByFactionCategoryTags>
+            <li>SR_Faction</li>
+        </heldByFactionCategoryTags>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>1</researchViewX>
+        <researchViewY>6</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    <!--Programmable Nanomachine可编程纳米机械-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_ProgrammableNanomachine</defName>
+        <label>programmable nanomachine</label>
+        <description>Unlock the production method of the GL-XXI launcher. This weapon is often used for battlefield assistance. \n\n "Myth dust! Little fox!" An employee held it and said to an prosthetic miho.</description>
+        <baseCost>2500</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <prerequisites>
+            <li>Miho_MechHack</li>
+        </prerequisites>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>2</researchViewX>
+        <researchViewY>6</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    <!--Circular Energy Supply Optimization循环供能优化-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_CircularEnergySupplyOptimization</defName>
+        <label>circular energy supply optimization</label>
+        <description>Unlock a series of optimized components that can significantly improve energy utilization efficiency.</description>
+        <baseCost>800</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <prerequisites>
+            <li>SR_ColdFusionCycle</li>
+        </prerequisites>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>2</researchViewX>
+        <researchViewY>5</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    <!--High-performance Combustion Agent高性能燃烧剂-->
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_HighPerformanceCombustionAgent</defName>
+        <label>high-performance combustion agent</label>
+        <description>Unlock a series of high-performance combustion agent derivatives. Make the fire burn more vigorously and for a longer time. \n\nRemember, don't let the arsonist get them.</description>
+        <baseCost>1500</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <prerequisites>
+            <li>MedicineProduction</li>
+        </prerequisites>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>3</researchViewX>
+        <researchViewY>5</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    <!--Pulse Frequency Spike脉频跃升-->
+    <![CDATA[ 
+    <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_PulseFrequencySpike</defName>
+        <label>pulse frequency spike</label>
+        <description>Exploring the realization methods of high-speed variable-frequency electromagnetic pulses, on the battlefield, electromagnetic pulses are always a powerful weapon against mechanoid.</description>
+        <baseCost>3500</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <prerequisites>
+            <li>MicroelectronicsBasics</li>
+        </prerequisites>
+        <techprintCount>1</techprintCount>
+        <techprintCommonality>1</techprintCommonality>
+        <heldByFactionCategoryTags>
+            <li>SR_Faction</li>
+        </heldByFactionCategoryTags>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>3</researchViewX>
+        <researchViewY>6</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+    ]]>
+    <!--Universal Upgrade通用升级-->
+        <ResearchProjectDef>
+        <tab>SR_ResearchTab</tab>
+        <defName>SR_UniversalUpgrade</defName>
+        <label>universal upgrade</label>
+        <description>Unlock a series of upgrades for the drones under Star Ring, which can significantly enhance the combat capabilities of the drones.</description>
+        <baseCost>800</baseCost>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <prerequisites>
+            <li>SR_AdvancedInfantryCoordinatedTactics</li>
+        </prerequisites>
+        <techLevel>Spacer</techLevel>
+        <researchViewX>3</researchViewX>
+        <researchViewY>2</researchViewY>
+        <generalRules>
+            <rulesStrings>
+                <li>subject->TODO</li>
+
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+                <li>subject_story->TODO</li>
+
+                <li>subject_gerund->TODO</li>
+            </rulesStrings>
+        </generalRules>
+    </ResearchProjectDef>
+</Defs>

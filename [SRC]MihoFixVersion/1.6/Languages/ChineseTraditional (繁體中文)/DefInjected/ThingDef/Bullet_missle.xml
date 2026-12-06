@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: missle -->
+  <SR_Missle_DMG.label>飛彈</SR_Missle_DMG.label>
+  
+  <!-- EN: missle(EA) -->
+  <SR_Missle_EA.label>電弧飛彈</SR_Missle_EA.label>
+  
+  <!-- EN: missle(PD) -->
+  <SR_Missle_PD.label>燃解飛彈</SR_Missle_PD.label>
+  
+</LanguageData>

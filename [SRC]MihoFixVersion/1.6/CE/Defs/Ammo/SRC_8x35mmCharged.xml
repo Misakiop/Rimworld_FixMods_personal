@@ -1,0 +1,353 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<!-- ==================== AmmoSet ========================== -->
+
+	<CombatExtended.AmmoSetDef>
+		<defName>AmmoSet_8x35mmCharged_SRC</defName>
+		<label>8x35mm Charged SRC</label>
+		<ammoTypes>
+			<Ammo_8x35mmCharged_SRC>Bullet_8x35mmCharged_SRC</Ammo_8x35mmCharged_SRC>
+			<Ammo_8x35mmCharged_SRC_AP>Bullet_8x35mmCharged_SRC_AP</Ammo_8x35mmCharged_SRC_AP>
+			<Ammo_8x35mmCharged_SRC_Ion>Bullet_8x35mmCharged_SRC_Ion</Ammo_8x35mmCharged_SRC_Ion>
+			<Ammo_8x35mmCharged_SRC_HECC>Bullet_8x35mmCharged_SRC_HECC</Ammo_8x35mmCharged_SRC_HECC>
+		</ammoTypes>
+		<similarTo>AmmoSet_ChargedRifle</similarTo>
+	</CombatExtended.AmmoSetDef>
+
+	<!-- ==================== Ammo ========================== -->
+
+	<ThingDef Class="CombatExtended.AmmoDef" Name="8x35mmChargedSRCBase" ParentName="SpacerSmallAmmoBase" Abstract="True">
+		<description>Charged shot ammo used by advanced assault rifle designs.</description>
+		<statBases>
+			<Mass>0.018</Mass>
+			<Bulk>0.02</Bulk>
+		</statBases>
+		<tradeTags>
+			<li>CE_AutoEnableTrade</li>
+			<li>CE_AutoEnableCrafting_FabricationBench</li>
+			<li>CE_AutoEnableCrafting_SR_WorkBench</li>
+		</tradeTags>
+		<thingCategories>
+			<li>Ammo8x35mmCharged</li>
+		</thingCategories>
+		<stackLimit>5000</stackLimit>
+	</ThingDef>
+	
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="8x35mmChargedSRCBase">
+		<defName>Ammo_8x35mmCharged_SRC</defName>
+		<label>8x35mm Charged SRC</label>
+		<graphicData>
+			<texPath>Things/Items/Ammo/8x50mmChargeCA/Regular</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>0.97</MarketValue>
+		</statBases>
+		<ammoClass>Charged</ammoClass>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="8x35mmChargedSRCBase">
+		<defName>Ammo_8x35mmCharged_SRC_AP</defName>
+		<label>8x35mm Charged SRC (Conc.)</label>
+		<graphicData>
+			<texPath>Things/Items/Ammo/8x50mmChargeCA/Conc</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>0.97</MarketValue>
+		</statBases>
+		<ammoClass>ChargedAP</ammoClass>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="8x35mmChargedSRCBase">
+		<defName>Ammo_8x35mmCharged_SRC_Ion</defName>
+		<label>8x35mm Charged SRC (Ion)</label>
+		<graphicData>
+			<texPath>Things/Items/Ammo/8x50mmChargeCA/Ion</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>0.97</MarketValue>
+		</statBases>
+		<ammoClass>Ionized</ammoClass>
+		<generateAllowChance>0.5</generateAllowChance>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="8x35mmChargedSRCBase">
+		<defName>Ammo_8x35mmCharged_SRC_HECC</defName>
+		<label>8x35mm Charged SRC (HECC)</label>
+		<graphicData>
+			<texPath>Things/Items/Ammo/8x50mmChargeCA/HECC</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>0.97</MarketValue>
+		</statBases>
+		<ammoClass>HECC</ammoClass>
+		<generateAllowChance>0.5</generateAllowChance>
+	</ThingDef>
+
+	<!-- ================== Projectiles ================== -->
+
+	<ThingDef Name="Base8x35mmChargedBulletSRC" ParentName="BaseBulletCE" Abstract="true">
+		<graphicData>
+			<texPath>Things/Projectile/Charged/ChargeShot</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1.1,1.1)</drawSize>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>OverheatedChargeShot</damageDef>
+			<speed>150</speed>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base8x35mmChargedBulletSRC">
+		<defName>Bullet_8x35mmCharged_SRC</defName>
+		<label>8x35mm Charged SRC bullet</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>23</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>Bomb_Secondary</def>
+					<amount>7</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>19.2</armorPenetrationSharp>
+			<armorPenetrationBlunt>67.2</armorPenetrationBlunt>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base8x35mmChargedBulletSRC">
+		<defName>Bullet_8x35mmCharged_SRC_AP</defName>
+		<label>8x35mm Charged SRC bullet (Conc.)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>18</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>Bomb_Secondary</def>
+					<amount>2</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>37.3</armorPenetrationSharp>
+			<armorPenetrationBlunt>67.2</armorPenetrationBlunt>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base8x35mmChargedBulletSRC">
+		<defName>Bullet_8x35mmCharged_SRC_Ion</defName>
+		<label>8x35mm Charged SRC bullet (Ion)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>18</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>EMP</def>
+					<amount>10</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>28</armorPenetrationSharp>
+			<armorPenetrationBlunt>67.2</armorPenetrationBlunt>
+			<empShieldBreakChance>0.33</empShieldBreakChance>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base8x35mmChargedBulletSRC">
+		<defName>Bullet_8x35mmCharged_SRC_HECC</defName>
+		<label>8x35mm Charged SRC bullet (HECC)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>23</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>Bomb_Secondary</def>
+					<amount>7</amount>
+				</li>
+				<li>
+					<def>EMP</def>
+					<amount>7</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>28</armorPenetrationSharp>
+			<armorPenetrationBlunt>67.2</armorPenetrationBlunt>
+			<empShieldBreakChance>0.33</empShieldBreakChance>
+		</projectile>
+	</ThingDef>
+
+	<!-- ==================== Recipes ========================== -->
+
+	<RecipeDef ParentName="ChargeAmmoRecipeBase">
+		<defName>MakeAmmo_8x35mmCharged_SRC</defName>
+		<label>make 8x35mm Charged SRC cartridge x500</label>
+		<description>Craft 500 8x35mm Charged SRC cartridges.</description>
+		<jobString>Making 8x35mm Charged SRC cartridges.</jobString>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Plasteel</li>
+					</thingDefs>
+				</filter>
+				<count>18</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>10</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Plasteel</li>
+				<li>Steel</li>
+				<li>SR_RefinedNanoDust</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_8x35mmCharged_SRC>500</Ammo_8x35mmCharged_SRC>
+		</products>
+		<workAmount>13600</workAmount>
+	</RecipeDef>
+
+	<RecipeDef ParentName="ChargeAmmoRecipeBase">
+		<defName>MakeAmmo_8x35mmCharged_SRC_AP</defName>
+		<label>make 8x35mm Charged SRC (Conc.) cartridge x500</label>
+		<description>Craft 500 8x35mm Charged SRC (Conc.) cartridges.</description>
+		<jobString>Making 8x35mm Charged SRC (Conc.) cartridges.</jobString>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Plasteel</li>
+					</thingDefs>
+				</filter>
+				<count>18</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>10</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Plasteel</li>
+				<li>Steel</li>
+				<li>SR_RefinedNanoDust</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_8x35mmCharged_SRC_AP>500</Ammo_8x35mmCharged_SRC_AP>
+		</products>
+		<workAmount>13600</workAmount>
+	</RecipeDef>
+
+	<RecipeDef ParentName="ChargeAmmoRecipeBase">
+		<defName>MakeAmmo_8x35mmCharged_SRC_Ion</defName>
+		<label>make 8x35mm Charged SRC (Ion) cartridge x500</label>
+		<description>Craft 500 8x35mm Charged SRC (Ion) cartridges.</description>
+		<jobString>Making 8x35mm Charged SRC (Ion) cartridges.</jobString>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Plasteel</li>
+					</thingDefs>
+				</filter>
+				<count>18</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>10</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Plasteel</li>
+				<li>Steel</li>
+				<li>SR_RefinedNanoDust</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_8x35mmCharged_SRC_Ion>500</Ammo_8x35mmCharged_SRC_Ion>
+		</products>
+		<workAmount>13600</workAmount>
+	</RecipeDef>
+
+	<RecipeDef ParentName="ChargeAmmoRecipeBase">
+		<defName>MakeAmmo_8x35mmCharged_SRC_HECC</defName>
+		<label>make 8x35mm Charged SRC (HECC) cartridge x500</label>
+		<description>Craft 500 8x35mm Charged SRC (HECC) cartridges.</description>
+		<jobString>Making 8x35mm Charged SRC (HECC) cartridges.</jobString>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Plasteel</li>
+					</thingDefs>
+				</filter>
+				<count>20</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>12</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Plasteel</li>
+				<li>Steel</li>
+				<li>SR_RefinedNanoDust</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_8x35mmCharged_SRC_HECC>500</Ammo_8x35mmCharged_SRC_HECC>
+		</products>
+		<workAmount>13600</workAmount>
+	</RecipeDef>
+
+</Defs>

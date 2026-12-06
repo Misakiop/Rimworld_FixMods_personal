@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>SR_GravitationalLen</defName>
+    <label>gravitational lens</label>
+    <description>A processed chunk of neutron-star matter sealed inside a containment unit that shields its warped, powerful gravity. It is commonly used to manipulate and alter spatial structures, though some people even use it to focus sunlight and ignite things.</description>
+    <graphicData>
+      <texPath>Things/Items/Resources/GravitationalLen</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <resourceReadoutPriority>Middle</resourceReadoutPriority>
+    <soundInteract>Metal_Drop</soundInteract>
+    <soundDrop>Metal_Drop</soundDrop>
+    <stackLimit>1</stackLimit>
+    <useHitPoints>true</useHitPoints>
+    <statBases>
+      <MarketValue>4000</MarketValue>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>2</Mass>
+      <Flammability>0.2</Flammability>
+    </statBases>
+    <thingCategories>
+      <li>ItemsMisc</li>
+    </thingCategories>
+    <drawGUIOverlay>false</drawGUIOverlay>
+    <tradeability>Sellable</tradeability>
+    <techLevel>Ultra</techLevel>
+    <!-- <tradeTags>
+      <li>ExoticMisc</li>
+    </tradeTags> -->
+  </ThingDef>
+</Defs>

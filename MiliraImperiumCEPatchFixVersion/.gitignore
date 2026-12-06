@@ -1,0 +1,14 @@
+# Build artifacts
+Source/**/bin/
+Source/**/obj/
+*.user
+*.suo
+.vs/
+
+# Local reference DLLs (not redistributable)
+Source/external/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+*.swp

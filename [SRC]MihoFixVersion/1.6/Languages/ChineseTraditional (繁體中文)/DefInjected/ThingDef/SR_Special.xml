@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: CAP Integrated System V2 -->
+  <CAPV2_Helmet_OFF.label>CAP集成系統V2</CAPV2_Helmet_OFF.label>
+  <!-- EN: The CAP Integrated System V2 is a mech-controlled pair of glasses that features two antennas, which significantly enhance the control range. Inside the glasses, an advanced computing unit and optimization algorithms amplify existing bandwidth and slightly increase the number of control groups. This combat assistance eyewear greatly reduces the cycle of the OODA loop and decentralizes control decision-making to the grassroots soldiers, enabling faster mechanical response in combat. Typically, only elite Meihu field mechanics are equipped with this eyewear, as the eye spacing is smaller and not suitable for other races. The glowing strips on the casing are not the work of an RGB enthusiast; they are an ethereal vision assistance device that directly projects the captured images into the wearer's brain through ethereal sensing. -->
+  <CAPV2_Helmet_OFF.description>一種機控眼鏡，上面的兩支天線極大幅度提升了帶寬。同時，眼鏡內部的先進計算單元與優化算法能夠放大現有的帶寬并少量增加控制組數量。這種戰斗輔助眼鏡極大減少了OODA環的循環周期，并把控制決策權下放到基層士兵，實現了更快速的機械體響應作戰。一般來說，只有精英美狐戰地機械師才會裝備這種眼鏡，而且這種眼鏡的眼間距更小，并不適合其他種族。至于外殼上的發光部分，這可不是RGB愛好者的杰作，這是一種靈能視野輔助裝置，通過感應靈能將攝取的畫面直接投射到裝備者腦中。</CAPV2_Helmet_OFF.description>
+  
+  <!-- EN: miho Scarf -->
+  <SR_Apparel_SpecialScarf.label>美狐族圍巾</SR_Apparel_SpecialScarf.label>
+  <!-- EN: A soft and gentle hand-knitted scarf (though it might have been machine-made), warm and comfortable. -->
+  <SR_Apparel_SpecialScarf.description>又軟又柔的手織圍巾（雖然很有可能是機器做的），保暖又舒適。</SR_Apparel_SpecialScarf.description>
+  
+</LanguageData>

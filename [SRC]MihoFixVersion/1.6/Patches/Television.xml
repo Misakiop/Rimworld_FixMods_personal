@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[building/joyKind="Television"]/comps</xpath>
+    <value>
+      <li Class="SRMisson.WorldObjects.CompProperties_TheaterSootheFromLinkedWorldObject">
+        <channelId>Theater_Alpha</channelId>
+        <sootheThought>SR_TVStationSoothe</sootheThought>
+        <applyIntervalTicks>600</applyIntervalTicks>
+        <maxDistance>12</maxDistance>
+      </li>
+    </value>
+  </Operation>
+
+</Patch>

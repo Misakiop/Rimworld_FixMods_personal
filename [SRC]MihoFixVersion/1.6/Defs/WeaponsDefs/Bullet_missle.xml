@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <ThingDef Abstract="True" Name="SR_MissleBase" ParentName="BaseBullet">
+    <graphicData>
+      <texPath>Things/Projectile/Charge_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <thingClass>AzWeaponLib.SpecialProjectile.Projectile_Homing</thingClass>
+    <projectile>
+      <damageDef>SR_MissleExplosion</damageDef>
+    </projectile>
+    <comps>
+      <li Class="SRM.CompProperties_RocketTail">
+        <tailType>light</tailType>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="SR_MissleBase">
+    <defName>SR_Missle_DMG</defName>
+    <label>missle</label>
+    <graphicData>
+      <texPath>Things/Projectile/minimissle_HE</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <thingClass>AzWeaponLib.SpecialProjectile.Projectile_Homing_Explosive</thingClass>
+    <projectile>
+      <damageDef>SR_MissleExplosion</damageDef>
+      <damageAmountBase>180</damageAmountBase>
+      <armorPenetrationBase>2</armorPenetrationBase>
+      <stoppingPower>5</stoppingPower>
+    </projectile>
+    <modExtensions>
+      <li Class="AzWeaponLib.SpecialProjectile.HomingProjectileDef">
+        <speedRangeOverride>24~36</speedRangeOverride>
+        <hitChance>1</hitChance>
+        <homingSpeed>0.07</homingSpeed>
+        <initRotateAngle>15</initRotateAngle>
+        <homingRotateErrorRange>15</homingRotateErrorRange>
+        <recalculateRotateErrorTick>20</recalculateRotateErrorTick>
+        <speedChangePerTick>0.4</speedChangePerTick>
+        <proximityFuseRange>1.9</proximityFuseRange><!--近炸距离，大于0为近炸投射物-->
+        <destroyTicksAfterLosingTrack>0~2</destroyTicksAfterLosingTrack>
+      </li>
+      <li Class="AzWeaponLib.SpecialProjectile.ModExtension_Cone">
+        <repeatExplosionCount>1</repeatExplosionCount>
+        <coneAngle>15</coneAngle>
+        <coneRange>4</coneRange>
+        <fragment>SR_Bullet_Fragment_Small</fragment>
+        <fragmentCount>20</fragmentCount>
+        <fragmentRange>2.9~8.9</fragmentRange>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="SR_MissleBase">
+    <defName>SR_Missle_EA</defName>
+    <label>missle(EA)</label>
+    <graphicData>
+      <texPath>Things/Projectile/minimissle_Spark</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>20</damageAmountBase>
+      <armorPenetrationBase>0.3</armorPenetrationBase>
+      <stoppingPower>2</stoppingPower>
+    </projectile>
+    <modExtensions>
+      <li Class="AzWeaponLib.SpecialProjectile.HomingProjectileDef">
+        <speedRangeOverride>24~36</speedRangeOverride>
+        <hitChance>1</hitChance>
+        <homingSpeed>0.07</homingSpeed>
+        <initRotateAngle>15</initRotateAngle>
+        <homingRotateErrorRange>15</homingRotateErrorRange>
+        <recalculateRotateErrorTick>20</recalculateRotateErrorTick>
+        <speedChangePerTick>0.4</speedChangePerTick>
+        <proximityFuseRange>1.9</proximityFuseRange><!--近炸距离，大于0为近炸投射物-->
+        <destroyTicksAfterLosingTrack>0~2</destroyTicksAfterLosingTrack>
+        <extraProjectile>SR_ElectricArc</extraProjectile>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="SR_MissleBase">
+    <defName>SR_Missle_PD</defName>
+    <label>missle(PD)</label>
+    <graphicData>
+      <texPath>Things/Projectile/minimissle_INC</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>OverheatedChargeShot</damageDef>
+      <damageAmountBase>60</damageAmountBase>
+      <armorPenetrationBase>0.3</armorPenetrationBase>
+      <stoppingPower>2</stoppingPower>
+    </projectile>
+    <modExtensions>
+      <li Class="AzWeaponLib.SpecialProjectile.HomingProjectileDef">
+        <speedRangeOverride>24~36</speedRangeOverride>
+        <hitChance>1</hitChance>
+        <homingSpeed>0.07</homingSpeed>
+        <initRotateAngle>15</initRotateAngle>
+        <homingRotateErrorRange>15</homingRotateErrorRange>
+        <recalculateRotateErrorTick>20</recalculateRotateErrorTick>
+        <speedChangePerTick>0.4</speedChangePerTick>
+        <proximityFuseRange>1.9</proximityFuseRange><!--近炸距离，大于0为近炸投射物-->
+        <destroyTicksAfterLosingTrack>0~2</destroyTicksAfterLosingTrack>
+        <extraProjectile>Bullet_GLG_Burn</extraProjectile>
+      </li>
+    </modExtensions>
+  </ThingDef>
+</Defs>

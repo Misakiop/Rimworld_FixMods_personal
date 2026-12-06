@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+
+	<ThingDef ParentName="BaseFragment">
+		<defName>SRC_Fragment_Large</defName>
+		<label>large SRC fragments</label>
+		<graphicData>
+			<texPath>Things/Projectile/Fragments/Fragment_Large</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>OverheatedChargeShot</damageDef>
+			<damageAmountBase>34</damageAmountBase>
+			<speed>60</speed>
+			<armorPenetrationSharp>4.5</armorPenetrationSharp>
+			<armorPenetrationBlunt>122.5</armorPenetrationBlunt>
+			<gravityFactor>5</gravityFactor>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseFragment">
+		<defName>SRC_Fragment_Small</defName>
+		<label>small SRC fragments</label>
+		<graphicData>
+			<texPath>Things/Projectile/Fragments/Fragment_Small</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>OverheatedChargeShot</damageDef>
+			<damageAmountBase>12</damageAmountBase>
+			<speed>40</speed>
+			<armorPenetrationSharp>2</armorPenetrationSharp>
+			<armorPenetrationBlunt>14.4</armorPenetrationBlunt>
+			<gravityFactor>5</gravityFactor>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseFragment">
+		<defName>SRC_Fragment_Bomblet</defName>
+		<label>SRC bomblet</label>
+		<thingClass>CombatExtended.ProjectileCE_Explosive</thingClass>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Big</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>OverheatedChargeShot</damageDef>
+			<damageAmountBase>50</damageAmountBase>
+			<speed>40</speed>
+			<armorPenetrationSharp>70</armorPenetrationSharp>
+			<armorPenetrationBlunt>6.387</armorPenetrationBlunt>
+			<gravityFactor>5</gravityFactor>
+		</projectile>
+		<comps>
+			<li Class="CombatExtended.CompProperties_ExplosiveCE">
+				<damageAmountBase>25</damageAmountBase>
+				<explosiveDamageType>SR_EXP_Heat</explosiveDamageType>
+				<explosiveRadius>1.5</explosiveRadius>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseFragment">
+		<defName>SRC_Fragment_XL</defName>
+		<label>XL SRC fragments</label>
+		<graphicData>
+			<texPath>Things/Projectile/Fragments/Fragment_Large</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>OverheatedChargeShot</damageDef>
+			<damageAmountBase>40</damageAmountBase>
+			<speed>60</speed>
+			<armorPenetrationSharp>12</armorPenetrationSharp>
+			<armorPenetrationBlunt>220</armorPenetrationBlunt>
+			<gravityFactor>5</gravityFactor>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseFragment">
+		<defName>SRC_Fragment_XXL</defName>
+		<label>XXL SRC fragments</label>
+		<graphicData>
+			<texPath>Things/Projectile/Fragments/Fragment_Large</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>OverheatedChargeShot</damageDef>
+			<damageAmountBase>75</damageAmountBase>
+			<speed>60</speed>
+			<armorPenetrationSharp>60</armorPenetrationSharp>
+			<armorPenetrationBlunt>2800</armorPenetrationBlunt>
+			<gravityFactor>5</gravityFactor>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseFragment">
+		<defName>SRC_Fragment_XXXL</defName>
+		<label>XXXL SRC fragments</label>
+		<graphicData>
+			<texPath>Things/Projectile/Fragments/Fragment_Large</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>OverheatedChargeShot</damageDef>
+			<damageAmountBase>300</damageAmountBase>
+			<speed>60</speed>
+			<armorPenetrationSharp>225</armorPenetrationSharp>
+			<armorPenetrationBlunt>22500</armorPenetrationBlunt>
+			<gravityFactor>5</gravityFactor>
+		</projectile>
+	</ThingDef>
+
+</Defs>

@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <SRM.HediffDef_Interceptor>
+        <defName>SR_Hediff_DroneLaser</defName>
+        <label>drone interceptor unit</label>
+        <description>interceptor unit.</description>
+        <hediffClass>SRM.Hediff_Interceptor</hediffClass>
+        <scenarioCanAdd>true</scenarioCanAdd>
+        <defaultLabelColor>(1, 1, 1)</defaultLabelColor>
+        <isBad>false</isBad>
+        <priceImpact>true</priceImpact>
+        <!-- 本质是BuildingProperties，炮塔的xml可以直接使用 -->
+        <turret>
+            <combatPower>45</combatPower>
+            <ai_combatDangerous>true</ai_combatDangerous>
+            <turretGunDef>Gun_BeamInterceptor</turretGunDef>
+            <turretBurstCooldownTime>2</turretBurstCooldownTime>            <!-- 炮台内置后摇 -->
+            <turretBurstWarmupTime>0.7</turretBurstWarmupTime>            <!-- 炮台内置前摇 -->
+        </turret>
+        <comps>
+            <li Class="HediffCompProperties_RemoveIfApparelDropped" />
+        </comps>
+    </SRM.HediffDef_Interceptor>
+
+    <ThingDef ParentName="ApparelNoQualityBase">
+        <defName>SR_Specialapparel_Drone</defName>
+        <label>Vermilion Tactical Support Drone</label>
+        <description>The Crested Ibis Drone System was born from Shion's deep worry for her younger sister, Chigu.As Stellar Ring's youngest tactical commander, Chigu had this reckless habit of charging straight into enemy lines with aggressive tactics – a fighting style that never stopped giving her big sister anxiety.\n\nUsing her engineering genius, Shion initially developed the "Crested Ibis-Zero" prototype under crude conditions. That early drone was barebones in functionality, but at least it could provide Chigu some basic battlefield protection.\n\nAfter securing full corporate backing from Stellar Ring though? Shion overhauled the entire system. The new design got a complete makeover too. The upgraded version doesn't just have way tougher armor durability – it now packs integrated combat analytics that scan battlefield data in real-time, monitor the user's vitals, and calculate optimal tactical solutions through algorithm magic.\n\nHere's the kicker though: The drone links directly to Shion's psionic neural network. No matter how far apart they are on the battlefield, she can always sense Chigu's physical condition and surroundings. On the surface it's just another piece of cold military hardware... but really? It's a big sister's silent vigil made manifest in machinery.</description>
+        <thingClass>Apparel</thingClass>
+        <graphicData>
+            <texPath>SpecialPawn/Things/Apparels/Drone/Drone_Vermilion_Tactical_south</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <tickerType>Normal</tickerType>
+        <techLevel>Spacer</techLevel>
+        <thingCategories>
+            <li>SR_Special</li>
+        </thingCategories>
+        <smeltable>false</smeltable>
+        <statBases>
+            <MarketValue>1000</MarketValue>
+            <Mass>3</Mass>
+            <WorkToMake>14000</WorkToMake>
+            <Flammability>0.4</Flammability>
+            <EnergyShieldRechargeRate>0.13</EnergyShieldRechargeRate>
+            <EnergyShieldEnergyMax>1.1</EnergyShieldEnergyMax>
+            <EquipDelay>2</EquipDelay>
+        </statBases>
+        <equippedStatOffsets>
+            <MechBandwidth>15</MechBandwidth>
+            <MechControlGroups>1</MechControlGroups>
+        </equippedStatOffsets>
+        <apparel>
+            <countsAsClothingForNudity>false</countsAsClothingForNudity>
+            <careIfWornByCorpse>false</careIfWornByCorpse>
+            <careIfDamaged>false</careIfDamaged>
+            <bodyPartGroups>
+                <li>Waist</li>
+            </bodyPartGroups>
+            <layers>
+                <li>Belt</li>
+            </layers>
+            <developmentalStageFilter>Adult</developmentalStageFilter>
+            <renderNodeProperties>
+                <li>
+                    <workerClass>SRM.PawnRenderNodeWorker_Apparel_Body_Float</workerClass>
+                    <nodeClass>SRM.PawnRenderNode_Apparel</nodeClass>
+                    <texPath>SpecialPawn/Things/Apparels/Drone/Drone_Vermilion_Tactical</texPath>
+                    <parentTagDef>ApparelBody</parentTagDef>
+                    <drawSize>1</drawSize>
+                    <drawData>
+                        <scale>0.4</scale>
+                        <dataSouth>
+                            <offset>(-0.5,-1,0.3)</offset>
+                        </dataSouth>
+                        <dataNorth>
+                            <offset>(0.5,+1,0.3)</offset>
+                        </dataNorth>
+                        <dataEast>
+                            <offset>(-0.5,1,0.3)</offset>
+                        </dataEast>
+                        <dataWest>
+                            <offset>(0.5,-1,0.3)</offset>
+                        </dataWest>
+                    </drawData>
+                    <shaderTypeDef>CutoutComplex</shaderTypeDef>
+                </li>
+            </renderNodeProperties>
+            <tags Inherit="false"/>
+        </apparel>
+        <comps>
+            <li Class="CompProperties_Shield">
+                <blocksRangedWeapons>false</blocksRangedWeapons>
+                <energyLossPerDamage>0.01</energyLossPerDamage>
+            </li>
+            <li Class="CompProperties_CauseHediff_Apparel">
+                <hediff>SR_Hediff_DroneLaser</hediff>
+            </li>
+            <li>
+                <compClass>CompQuality</compClass>
+            </li>
+            <!-- <li Class="NewDronePost_Draw.CompProperties_ExtraDraw">
+               <floatAmplitude>0.05</floatAmplitude>
+               <floatSpeed>0.005</floatSpeed>
+               <graphicData>
+                   <texPath>SpecialPawn/Things/Apparels/Drone/Drone_Vermilion_Tactical</texPath>
+                   <graphicClass>Graphic_Single</graphicClass>
+                   <shaderType>CutoutComplex</shaderType>
+                   <drawSize>(0.4,0.4)</drawSize>
+                   <drawOffset>(0,0,0.2)</drawOffset>
+                   <drawOffsetSouth>(-0.5,-1,0.3)</drawOffsetSouth>
+                   <drawOffsetNorth>(0.5,+1,0.3)</drawOffsetNorth>
+                   <drawOffsetEast>(-0.5,1,0.3)</drawOffsetEast>
+                   <drawOffsetWest>(0.5,-1,0.3)</drawOffsetWest>
+               </graphicData>
+               <altitudeLayer>Projectile</altitudeLayer>
+            </li>-->
+        </comps>
+        <allowedArchonexusCount>1</allowedArchonexusCount>
+        <tradeTags>
+            <li>Armor</li>
+        </tradeTags>
+
+    </ThingDef>
+
+    <ThingDef ParentName="ApparelNoQualityBase">
+        <defName>SR_Specialapparel_Onskin</defName>
+        <label>Akasagi Tactical Suit</label>
+        <description>A familiar-looking outfit; I've seen it somewhere before.</description>
+        <graphicData>
+            <texPath>SpecialPawn/Things/Apparels/Suit/Suit_Female_south</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <techLevel>Ultra</techLevel>
+        <thingCategories>
+            <li>SR_OnSkin</li>
+        </thingCategories>
+        <smeltable>false</smeltable>
+        <statBases>
+            <MarketValue>1500</MarketValue>
+            <MaxHitPoints>150</MaxHitPoints>
+            <WorkToMake>11000</WorkToMake>
+            <Mass>2.0</Mass>
+            <ArmorRating_Sharp>1.0</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.4</ArmorRating_Blunt>
+            <StuffEffectMultiplierArmor>0.1</StuffEffectMultiplierArmor>
+            <StuffEffectMultiplierInsulation_Cold>0.05</StuffEffectMultiplierInsulation_Cold>
+            <StuffEffectMultiplierInsulation_Heat>0.05</StuffEffectMultiplierInsulation_Heat>
+            <Insulation_Heat>12</Insulation_Heat>
+            <Insulation_Cold>17</Insulation_Cold>
+            <EquipDelay>2</EquipDelay>
+        </statBases>
+        <equippedStatOffsets>
+            <InjuryHealingFactor>0.75</InjuryHealingFactor>
+            <PawnBeauty>1</PawnBeauty>
+        </equippedStatOffsets>
+        <apparel>
+            <gender>Female</gender>
+            <bodyPartGroups>
+                <li>Torso</li>
+                <li>Shoulders</li>
+                <li>Arms</li>
+                <li>Legs</li>
+            </bodyPartGroups>
+            <wornGraphicPath>SpecialPawn/Things/Apparels/Suit/Suit</wornGraphicPath>
+            <useWornGraphicMask>true</useWornGraphicMask>
+            <layers>
+                <li>Miho_Under</li>
+                <li>OnSkin</li>
+            </layers>
+            <tags Inherit="false"/>
+        </apparel>
+        <colorGenerator Class="ColorGenerator_Options">
+            <options>
+                <li>
+                    <weight>10</weight>
+                    <only>(255,255,255)</only>
+                </li>
+                <li>
+                    <weight>15</weight>
+                    <only>(255,255,255)</only>
+                </li>
+                <li>
+                    <weight>20</weight>
+                    <only>(255,255,255)</only>
+                </li>
+            </options>
+        </colorGenerator>
+        <comps>
+            <li>
+                <compClass>CompQuality</compClass>
+            </li>
+        </comps>
+    </ThingDef>
+</Defs>

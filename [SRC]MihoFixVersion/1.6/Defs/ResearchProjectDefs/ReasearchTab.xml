@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<ResearchTabDef>
+		<defName>SR_ResearchTab</defName>
+		<label>Star Ring Corp</label>
+		<generalDescription>Star Ring is a new miho enterprise that originated from Plyusade -10b. It has made remarkable achievements in nanomechanical manufacturing, infrastructure, rail transit, medical supplies production, and the design and manufacture of military and civilian equipment.</generalDescription>
+		<generalTitle>The publicly available database of Star Ring</generalTitle>
+	</ResearchTabDef>
+</Defs>

@@ -1,0 +1,1516 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--D2A2-->
+  <ThingDef ParentName="SR_Unsmeltable">
+    <defName>SR_D2A2_Type</defName>
+    <label>D2A2 Assault Rifle</label>
+    <techLevel>Industrial</techLevel>
+    <tradeability>All</tradeability>
+    <description>A kind of Assault Rifle that widely distributed industrial-era rifle among the frontier world colonies, known for its decent performance across various distances.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Player_Industry/D2A2</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.3</drawSize>
+    </graphicData>
+    <soundInteract>Interact_ChargeRifle</soundInteract>
+    <statBases>
+      <WorkToMake>45000</WorkToMake>
+      <Mass>3.1</Mass>
+      <AccuracyTouch>0.65</AccuracyTouch>
+      <AccuracyShort>0.70</AccuracyShort>
+      <AccuracyMedium>0.70</AccuracyMedium>
+      <AccuracyLong>0.65</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+      <AWL_AmmoCapacity>30</AWL_AmmoCapacity>
+      <AWL_ReloadingTime>4</AWL_ReloadingTime>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>GasOperation</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>4</Crafting>
+      </skillRequirements>
+      <displayPriority>200</displayPriority>
+    </recipeMaker>
+    <costList>
+      <Steel>30</Steel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+      <SR_Ceramium>15</SR_Ceramium>
+    </costList>
+    <thingSetMakerTags>
+      <li>RewardStandardQualitySuper</li>
+    </thingSetMakerTags>
+    <weaponTags>
+      <li>SR_IndustryAssaultRifle</li>
+    </weaponTags>
+    <tradeTags>
+      <li>WeaponRanged</li>
+    </tradeTags>
+    <weaponClasses>
+      <li>RangedLight</li>
+    </weaponClasses>
+    <verbs>
+      <li Class="AzWeaponLib.AmmoSystem.VerbProperties_ShootWithAmmo">
+        <verbClass>AzWeaponLib.AmmoSystem.Verb_ShootWithAmmo</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_D2A2Round</defaultProjectile>
+        <warmupTime>1.1</warmupTime>
+        <range>29.9</range>
+        <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+        <burstShotCount>3</burstShotCount>
+        <soundCast>SR_D2A2shoot</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>Stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>Barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <comps>
+      <li Class="AzWeaponLib.AmmoSystem.CompProperties_Ammo">
+        <canLoadExtra>true</canLoadExtra>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_D2A2Round</defName>
+    <label>5.56x45mm NATO</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>11</damageAmountBase>
+      <armorPenetrationBase>0.13</armorPenetrationBase>
+      <speed>100</speed>
+    </projectile>
+  </ThingDef>
+
+  <!--D2A3R-->
+  <ThingDef ParentName="SR_Unsmeltable">
+    <defName>SR_D2A3R_Type</defName>
+    <label>D2A3/R Assault Rifle</label>
+    <techLevel>Spacer</techLevel>
+    <description>A widely distributed industrial-era assault rifle among the frontier world colonies, it has been upgraded with an intelligent fire control and sighting system, making it seem less outdated. This version features a barrel partially coated with standard rails, which enhances the firing rate and lethality to some extent.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Player_Industry/D2A3R</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.3</drawSize>
+    </graphicData>
+    <tradeability>Sellable</tradeability>
+    <soundInteract>Interact_ChargeRifle</soundInteract>
+    <statBases>
+      <WorkToMake>40000</WorkToMake>
+      <Mass>3.4</Mass>
+      <AccuracyTouch>0.7</AccuracyTouch>
+      <AccuracyShort>0.74</AccuracyShort>
+      <AccuracyMedium>0.65</AccuracyMedium>
+      <AccuracyLong>0.60</AccuracyLong>
+      <RangedWeapon_Cooldown>1.7</RangedWeapon_Cooldown>
+      <AWL_AmmoCapacity>30</AWL_AmmoCapacity>
+      <AWL_ReloadingTime>4</AWL_ReloadingTime>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>PrecisionRifling</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <displayPriority>200</displayPriority>
+    </recipeMaker>
+    <costList>
+      <SR_Ceramium>15</SR_Ceramium>
+      <SR_D2A2_Type>1</SR_D2A2_Type>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    <weaponTags>
+      <li>SR_IndustryAssaultRifle</li>
+    </weaponTags>
+    <tradeTags>
+      <li>WeaponRanged</li>
+    </tradeTags>
+    <weaponClasses>
+      <li>RangedLight</li>
+    </weaponClasses>
+    <verbs>
+      <li Class="AzWeaponLib.AmmoSystem.VerbProperties_ShootWithAmmo">
+        <verbClass>AzWeaponLib.AmmoSystem.Verb_ShootWithAmmo</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_D2A2Round</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>32</range>
+        <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
+        <burstShotCount>3</burstShotCount>
+        <soundCast>SR_D2A3Rshoot</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>10</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>Stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>Barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <comps>
+      <li Class="AzWeaponLib.AmmoSystem.CompProperties_Ammo">
+        <canLoadExtra>true</canLoadExtra>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_D2A3R</defName>
+    <label>5.56x45mm NATO</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>18</damageAmountBase>
+      <armorPenetrationBase>0.13</armorPenetrationBase>
+      <speed>200</speed>
+    </projectile>
+  </ThingDef>
+
+  <!--ASS12-->
+  <ThingDef ParentName="SR_Unsmeltable">
+    <defName>SR_ASH12ShootGun</defName>
+    <label>CSG-12</label>
+    <description>A mass-produced magazine-fed shotgun with a fairly reliable semi-automatic firing mode.</description>
+    <tradeability>All</tradeability>
+    <graphicData>
+      <texPath>Things/Weapons/Player_Industry/ASS12</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.6</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Shotgun</soundInteract>
+    <statBases>
+      <WorkToMake>45000</WorkToMake>
+      <Mass>4.1</Mass>
+      <AccuracyTouch>0.42</AccuracyTouch>
+      <AccuracyShort>0.35</AccuracyShort>
+      <AccuracyMedium>0.25</AccuracyMedium>
+      <AccuracyLong>0.15</AccuracyLong>
+      <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+      <AWL_AmmoCapacity>17</AWL_AmmoCapacity>
+      <AWL_ReloadingTime>2.6</AWL_ReloadingTime>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>GasOperation</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>10</Crafting>
+      </skillRequirements>
+      <displayPriority>200</displayPriority>
+    </recipeMaker>
+    <costList>
+      <Plasteel>15</Plasteel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    <thingSetMakerTags>
+      <li>RewardStandardQualitySuper</li>
+    </thingSetMakerTags>
+    <tradeTags>
+      <li>WeaponRanged</li>
+    </tradeTags>
+    <weaponClasses>
+      <li>RangedLight</li>
+    </weaponClasses>
+    <verbs>
+      <li Class="AzWeaponLib.AmmoSystem.VerbProperties_ShootWithAmmo">
+        <verbClass>AzWeaponLib.AmmoSystem.Verb_ShootWithAmmo</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_ASS12shoot</defaultProjectile>
+        <warmupTime>1.3</warmupTime>
+        <range>15.9</range>
+        <ticksBetweenBurstShots>15</ticksBetweenBurstShots>
+        <burstShotCount>3</burstShotCount>
+        <soundCast>SR_ASS12Shoot</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>12</muzzleFlashScale>
+        <bulletsPerShot>4</bulletsPerShot>
+        <shotgunRetargetRange>3.9</shotgunRetargetRange>
+        <shotgunRetargetChanceFromRange>
+          <points>
+            <li>(0, 1)</li>
+            <li>(3.9, 0.4)</li>
+          </points>
+        </shotgunRetargetChanceFromRange>
+      </li>
+    </verbs>
+    <weaponTags>
+      <li>IndustrialGunAdvanced</li>
+      <li>ShortShots</li>
+    </weaponTags>
+    <tools>
+      <li>
+        <label>Stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>Barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <comps>
+      <li Class="AzWeaponLib.AmmoSystem.CompProperties_Ammo">
+        <canLoadExtra>true</canLoadExtra>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_ASS12shoot</defName>
+    <label>12-gauge Buckshot</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>8</damageAmountBase>
+      <stoppingPower>3</stoppingPower>
+      <armorPenetrationBase>0.2</armorPenetrationBase>
+      <speed>56</speed>
+    </projectile>
+  </ThingDef>
+
+  <!--ASS12C-->
+  <ThingDef ParentName="SR_Unsmeltable">
+    <defName>SR_ASH12ChargeShootGun</defName>
+    <label>CSG-12C</label>
+    <techLevel>Spacer</techLevel>
+    <description>A charge shotgun based on the improved CSG-12, with numerous structural optimizations. This gun has been comprehensively upgraded from the receiver to the barrel, firing charge shotshells of the same caliber.\n“It’s not actually that useful, is it?”</description>
+    <tradeability>Sellable</tradeability>
+    <graphicData>
+      <texPath>Things/Weapons/Player_Industry/ASS12C</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.6</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Shotgun</soundInteract>
+    <statBases>
+      <WorkToMake>45000</WorkToMake>
+      <Mass>4.5</Mass>
+      <AccuracyTouch>0.47</AccuracyTouch>
+      <AccuracyShort>0.38</AccuracyShort>
+      <AccuracyMedium>0.28</AccuracyMedium>
+      <AccuracyLong>0.21</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+      <AWL_AmmoCapacity>17</AWL_AmmoCapacity>
+      <AWL_ReloadingTime>3.0</AWL_ReloadingTime>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>ChargedShot</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>SR_WorkBench</li>
+      </recipeUsers>
+      <displayPriority>200</displayPriority>
+    </recipeMaker>
+    <costList>
+      <SR_Ceramium>15</SR_Ceramium>
+      <SR_ASH12ShootGun>1</SR_ASH12ShootGun>
+      <ComponentSpacer>1</ComponentSpacer>
+      <SR_RefinedNanoDust>1</SR_RefinedNanoDust>
+    </costList>
+    <weaponTags>
+      <li>SR_SpacerShort</li>
+    </weaponTags>
+    <weaponClasses>
+      <li>RangedLight</li>
+    </weaponClasses>
+    <verbs>
+      <li Class="AzWeaponLib.AmmoSystem.VerbProperties_ShootWithAmmo">
+        <verbClass>AzWeaponLib.AmmoSystem.Verb_ShootWithAmmo</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_ASS12Cshoot</defaultProjectile>
+        <warmupTime>1.5</warmupTime>
+        <range>18.9</range>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <burstShotCount>3</burstShotCount>
+        <soundCast>Shot_ChargeRifle</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>12</muzzleFlashScale>
+        <bulletsPerShot>4</bulletsPerShot>
+        <shotgunRetargetRange>3.9</shotgunRetargetRange>
+        <shotgunRetargetChanceFromRange>
+          <points>
+            <li>(0, 1)</li>
+            <li>(3.9, 0.4)</li>
+          </points>
+        </shotgunRetargetChanceFromRange>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>Stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>Barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <comps>
+      <li Class="AzWeaponLib.AmmoSystem.CompProperties_Ammo">
+        <canLoadExtra>true</canLoadExtra>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_ASS12Cshoot</defName>
+    <label>12-gauge charge shotshell</label>
+    <graphicData>
+      <texPath>Things/Projectile/Charge_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>15</damageAmountBase>
+      <stoppingPower>4</stoppingPower>
+      <armorPenetrationBase>0.45</armorPenetrationBase>
+      <speed>70</speed>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_PDW2A</defName>
+    <label>Light Pulse Round</label>
+    <graphicData>
+      <texPath>Things/Projectile/ChargeLanceShot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>10</damageAmountBase>
+      <armorPenetrationBase>0.3</armorPenetrationBase>
+      <speed>120</speed>
+      <extraDamages>
+        <li>
+          <def>Burn</def>
+          <amount>10</amount>
+          <chance>0.3</chance>
+        </li>
+      </extraDamages>
+    </projectile>
+  </ThingDef>
+
+  <!--SIC2-->
+  <![CDATA[
+  <ThingDef ParentName="SR_Unmakable">
+    <defName>SR_SIC2_Launcher</defName>
+    <label>SIC-2</label>
+    <description>The standard incendiary projector. This device can project a lethal fire dragon of over a thousand degrees, driving enemies out from behind cover or roasting them on the spot. This thing is an antique from several centuries ago and is probably more suited for a military museum than actual combat. However, this is a modernized variant, and its performance and appearance are completely different from the original.\n- "Still not hot enough?"</description>
+    <relicChance>0</relicChance>
+    <graphicData>
+      <texPath>Things/Weapons/Player_Industry/SIC2</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.5</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <statBases>
+      <WorkToMake>48000</WorkToMake>
+      <Mass>5.3</Mass>
+      <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+    </statBases>
+    <thingSetMakerTags Inherit="False"/>
+    <modExtensions>
+      <li Class="AzWeaponLib.HeavyWeapon.HeavyWeaponDef">
+        <apparelGroupDef>testApparelGroupDef</apparelGroupDef>
+      </li>
+    </modExtensions>
+    <verbs>
+      <li>
+        <verbClass>Verb_ArcSprayIncinerator</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <warmupTime>1.5</warmupTime>
+        <range>25</range>
+        <minRange>5</minRange>
+        <beamFullWidthRange>50</beamFullWidthRange>
+        <burstShotCount>50</burstShotCount>
+        <showBurstShotStats>false</showBurstShotStats>
+        <requireLineOfSight>true</requireLineOfSight>
+        <beamWidth>3</beamWidth>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <beamDamageDef>OverheatedChargeShot</beamDamageDef>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>15</muzzleFlashScale>
+        <soundCastBeam>Flamethrower_Firing</soundCastBeam>
+        <beamGroundFleckDef>Fleck_IncineratorBeamBurn</beamGroundFleckDef>
+        <beamFleckChancePerTick>0</beamFleckChancePerTick>
+        <beamMaxDeviation>0.5</beamMaxDeviation>
+        <beamCurvature>0</beamCurvature>
+        <beamEndEffecterDef>IncineratorBeam_End</beamEndEffecterDef> 
+        <beamChanceToStartFire>1</beamChanceToStartFire>
+        <beamChanceToAttachFire>1</beamChanceToAttachFire>
+        <beamFireSizeRange>5~15</beamFireSizeRange>
+        <beamStartOffset>.5</beamStartOffset>
+        <beamHitsNeighborCells>true</beamHitsNeighborCells>
+        <beamCantHitWithinMinRange>true</beamCantHitWithinMinRange>
+        <beamHitsNeighborCellsRequiresLOS>true</beamHitsNeighborCellsRequiresLOS>
+        <beamSetsGroundOnFire>true</beamSetsGroundOnFire>
+        <ai_BeamIsIncendiary>true</ai_BeamIsIncendiary>
+        <beamLineFleckDef>Fleck_IncineratorBeamSmoke</beamLineFleckDef>
+        <highlightColor>(180, 60, 10)</highlightColor>
+        <secondaryHighlightColor>(220, 210, 20)</secondaryHighlightColor>
+        <beamLineFleckChanceCurve>
+          <points>
+            <li>(0, 0)</li>
+            <li>(0.65, 0.02)</li>
+            <li>(1, .5)</li>
+          </points>
+        </beamLineFleckChanceCurve>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <flammabilityAttachFireChanceCurve>
+          <points>
+            <li>(0.6, 0)</li>
+            <li>(0.7, 0.2)</li>
+            <li>(1.2, 0.8)</li>
+          </points>
+        </flammabilityAttachFireChanceCurve>
+        <rangedFireRulepack>Combat_RangedFlamethrower</rangedFireRulepack>
+      </li>
+    </verbs>
+    <weaponTags>
+      <li>SR_Flamethrower</li>
+    </weaponTags>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+   ]]>
+  <!--AT120-->
+  <ThingDef ParentName="SR_Unmakable">
+    <defName>SR_AT120_Launcher</defName>
+    <label>AT-120</label>
+    <description>The old but timeless anti-tank missile, known for its fire-and-forget feature. It comes with an advanced electro-optical sighting device that can be removed after the missile is launched. The missile is disposable, but the sight may not be, oh... or maybe. After you fire, hit the deck and watch your enemy blow their top.</description>
+    <tickerType>Normal</tickerType>
+    <techLevel>Spacer</techLevel>
+    <uiIconPath>Things/Weapons/Player_Heavy/AT120_item</uiIconPath>
+    <graphicData>
+      <texPath>Things/Weapons/Player_Heavy/AT120</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.8</drawSize>
+    </graphicData>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <statBases>
+      <MarketValue>1000</MarketValue>
+      <Mass>6.2</Mass>
+      <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+    </statBases>
+    <generateAllowChance>0.3</generateAllowChance>
+    <weaponTags>
+      <li>Gun</li>
+      <li>GunSingleUse</li>
+    </weaponTags>
+    <weaponClasses>
+      <li>RangedHeavy</li>
+    </weaponClasses>
+    <tradeTags>
+      <li>ExoticMisc</li>
+      <li>WeaponRanged</li>
+    </tradeTags>
+    <thingSetMakerTags>
+      <li>SingleUseWeapon</li>
+      <li>RewardStandardLowFreq</li>
+    </thingSetMakerTags>
+    <relicChance>0</relicChance>
+    <equippedStatOffsets>
+      <MoveSpeed>-0.5</MoveSpeed>
+    </equippedStatOffsets>
+    <verbs>
+      <li>
+        <verbClass>Verb_ShootOneUse</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>SR_Bullet_HEATLauncher</defaultProjectile>
+        <warmupTime>7</warmupTime>
+        <ai_AvoidFriendlyFireRadius>8</ai_AvoidFriendlyFireRadius>
+        <range>42.9</range>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>SR_AT120shoot</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <onlyManualCast>true</onlyManualCast>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <muzzleFlashScale>14</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>11.7</power>
+        <cooldownTime>2.6</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>SR_Bullet_HEATLauncher</defName>
+    <label>Anti-Tank Missile</label>
+    <graphicData>
+      <texPath>Things/Projectile/120mmHEAT_Rocket</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.3</drawSize>
+    </graphicData>
+    <thingClass>AzWeaponLib.SpecialProjectile.Projectile_Homing_Explosive</thingClass>
+    <projectile>
+      <damageDef>SR_MissleExplosion</damageDef>
+      <explosionRadius>2</explosionRadius>
+      <speed>40</speed>
+      <flyOverhead>true</flyOverhead>
+    </projectile>
+    <comps>
+      <li Class="SRM.CompProperties_RocketTail">
+        <tailType>light</tailType>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="AzWeaponLib.SpecialProjectile.HomingProjectileDef">
+        <proximityFuseRange>3.9</proximityFuseRange><!--近炸距离，大于0为近炸投射物-->
+        <destroyTicksAfterLosingTrack>0~2</destroyTicksAfterLosingTrack>
+      </li>
+      <li Class="AzWeaponLib.SpecialProjectile.ModExtension_Cone">
+        <coneAngle>15</coneAngle>
+        <coneRange>5</coneRange>
+        <fragment>SR_Bullet_Fragment_Big</fragment>        <!--破片Def，缺省则无破片，如只需要破片则将repeatExplosionCount设置为0-->
+        <fragmentCount>30</fragmentCount>        <!--破片数量-->
+        <fragmentRange>3.9~6.9</fragmentRange>        <!--破片距离,缺省则为0~coneRange,上下限别小于1-->
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!--MihoDefenceRifle-->
+  <ThingDef ParentName="SR_Unsmeltable">
+    <defName>SR_MihoDefenceRifle_LongBow</defName>
+    <label>Miho Defence Rifle "LongBow" kit</label>
+    <description>Normal rifle with advanced kit.Nothing interesting.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Player_Industry/MihoDefenceRifle_C</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <recipeMaker>
+      <researchPrerequisite>Miho_Weapon</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>Miho_TableMachining</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>4</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <thingSetMakerTags>
+      <li>RewardStandardQualitySuper</li>
+    </thingSetMakerTags>
+    <statBases>
+      <WorkToMake>30000</WorkToMake>
+      <Mass>4.2</Mass>
+      <AccuracyTouch>0.55</AccuracyTouch>
+      <AccuracyShort>0.65</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.55</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+      <AWL_AmmoCapacity>30</AWL_AmmoCapacity>
+      <AWL_ReloadingTime>4</AWL_ReloadingTime>
+    </statBases>
+    <costList>
+      <Steel>15</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+      <Miho_Weapon_RifleDefence>1</Miho_Weapon_RifleDefence>
+    </costList>
+    <verbs>
+      <li Class="AzWeaponLib.AmmoSystem.VerbProperties_ShootWithAmmo">
+        <verbClass>AzWeaponLib.AmmoSystem.Verb_ShootWithAmmo</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Miho_Weapon_RifleDefence_Proj</defaultProjectile>
+        <warmupTime>0.91</warmupTime>
+        <range>30</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>SR_D2A2shoot</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <weaponTags>
+      <li>MihoMilitia</li>
+      <li>MihoShoot</li>
+    </weaponTags>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <comps>
+      <li Class="AzWeaponLib.AmmoSystem.CompProperties_Ammo">
+        <canLoadExtra>true</canLoadExtra>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!--ASH22-3-->
+  <ThingDef ParentName="SR_Unsmeltable">
+    <defName>SR_ASHtoto</defName>
+    <label>CSG22</label>
+    <description>The automatic shotgun designed by the Star Ring Corporation in the early last century is unlike conventional shotguns in caliber, as this weapon's caliber is closer to that of a small caliber autocannon. It fires magnetically encapsulated explosive shells, which, upon leaving the barrel, release their payload as the magnetic containment casing fails. Each projectile explodes upon contact with the target, inflicting severe damage to unarmored or lightly armored targets. This makes the shotgun particularly effective in close-quarters combat or against groups of enemies, where its explosive payload can be devastating.</description>
+    <techLevel>Spacer</techLevel>
+    <tradeability>Sellable</tradeability>
+    <graphicData>
+      <texPath>Things/Weapons/Player_Industry/ASH22</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <soundInteract>Interact_ChargeRifle</soundInteract>
+    <statBases>
+      <WorkToMake>45000</WorkToMake>
+      <Mass>7.2</Mass>
+      <AccuracyTouch>0.3</AccuracyTouch>
+      <AccuracyShort>0.42</AccuracyShort>
+      <AccuracyMedium>0.28</AccuracyMedium>
+      <AccuracyLong>0.14</AccuracyLong>
+      <RangedWeapon_Cooldown>1.4</RangedWeapon_Cooldown>
+      <AWL_AmmoCapacity>6</AWL_AmmoCapacity>
+      <AWL_ReloadingTime>4.6</AWL_ReloadingTime>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>SR_OverheatFusion</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <displayPriority>200</displayPriority>
+    </recipeMaker>
+    <costList>
+      <SR_Ceramium>45</SR_Ceramium>
+      <Plasteel>30</Plasteel>
+      <SR_Component>6</SR_Component>
+      <SR_RefinedNanoDust>1</SR_RefinedNanoDust>
+    </costList>
+    <thingSetMakerTags>
+      <li>RewardStandardQualitySuper</li>
+    </thingSetMakerTags>
+    <weaponTags>
+      <li>SR_SpacerShort</li>
+    </weaponTags>
+    <tradeTags>
+      <li>WeaponRanged</li>
+    </tradeTags>
+    <weaponClasses>
+      <li>RangedLight</li>
+    </weaponClasses>
+    <verbs>
+      <li Class="AzWeaponLib.AmmoSystem.VerbProperties_ShootWithAmmo">
+        <forcedMissRadius>1</forcedMissRadius>
+        <verbClass>AzWeaponLib.AmmoSystem.Verb_ShootWithAmmo</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_ASHburst</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>16.9</range>
+        <minRange>4</minRange>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>Miho_Shotgun</soundCast>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>12</muzzleFlashScale>
+        <bulletsPerShot>6</bulletsPerShot>
+        <shotgunRetargetRange>6.9</shotgunRetargetRange>
+        <shotgunRetargetChanceFromRange>
+          <points>
+            <li>(0, 1)</li>
+            <li>(6.9, 0.4)</li>
+          </points>
+        </shotgunRetargetChanceFromRange>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>Stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>Barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <comps>
+      <li Class="AzWeaponLib.AmmoSystem.CompProperties_Ammo">
+        <canLoadExtra>true</canLoadExtra>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_ASHburst</defName>
+    <label>burst round</label>
+    <graphicData>
+      <texPath>Things/Projectile/Bullet_Small</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <thingClass>Projectile_Explosive</thingClass>
+    <projectile>
+      <screenShakeFactor>0</screenShakeFactor>
+      <damageDef>Bomb</damageDef>
+      <damageAmountBase>15</damageAmountBase>
+      <armorPenetrationBase>0</armorPenetrationBase>
+      <explosionChanceToStartFire>0.7</explosionChanceToStartFire>
+      <stoppingPower>5</stoppingPower>
+      <explosionRadius>1.3</explosionRadius>
+      <speed>120</speed>
+    </projectile>
+  </ThingDef>
+
+  <!--GLXXI-->
+  <ThingDef ParentName="SR_Unsmeltable">
+    <defName>SR_GLXXI</defName>
+    <label>GLXXI</label>
+    <description>The old-style single-barrel grenade launcher is capable of loading and firing a variety of grenades and is favored by soldiers for its quick reloading capability. For certain special situations, the Star Ring Corporation has specially designed a small-caliber grenade similar to a smoke grenade, which encases targeted mystic dust. Upon reaching the target area, the grenade undergoes a small-scale explosion, releasing the mystic dust within its warhead to form a sustained small cloud of dust.\n\nThis type of mystic dust micro-mechanism is target-programmed to attack nearby precision electronic equipment. Unlike EMP attacks, all mechanoid exposed to the dust cloud will be continuously paralyzed until the cloud dissipates.Except respiratory-related implants, other bionic bodies are unaffected. This provides soldiers with a brief window of opportunity for evacuation or assault.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Player_Industry/GLXXI</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.7</drawSize>
+    </graphicData>
+    <destroyOnDrop>false</destroyOnDrop>
+    <relicChance>0</relicChance>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <statBases>
+      <Mass>5.3</Mass>
+      <AccuracyTouch>0.7</AccuracyTouch>
+      <AccuracyShort>0.82</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.6</AccuracyLong>
+      <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+      <AWL_AmmoCapacity>1</AWL_AmmoCapacity>
+      <AWL_ReloadingTime>2</AWL_ReloadingTime>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>SR_ProgrammableNanomachine</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>FabricationBench</li>
+      </recipeUsers>
+      <displayPriority>200</displayPriority>
+    </recipeMaker>
+    <costList>
+      <ComponentIndustrial>3</ComponentIndustrial>
+      <SR_Component>1</SR_Component>
+      <SR_Ceramium>30</SR_Ceramium>
+      <SR_RefinedNanoDust>1</SR_RefinedNanoDust>
+    </costList>
+    <weaponTags Inherit="false">
+      <li>Starring_GLXXI</li>
+      <li>SR_GrenadeLauncher</li>
+    </weaponTags>
+    <verbs>
+      <li Class="AzWeaponLib.AmmoSystem.VerbProperties_ShootWithAmmo">
+        <forcedMissRadius>1</forcedMissRadius>
+        <verbClass>AzWeaponLib.AmmoSystem.Verb_ShootWithAmmo</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_HAPBullet</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>30.9</range>
+        <minRange>6</minRange>
+        <soundCast>SR_HAPshoot</soundCast>
+        <ticksBetweenBurstShots>20</ticksBetweenBurstShots>
+        <burstShotCount>1</burstShotCount>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>14</muzzleFlashScale>
+        <ai_ProjectileLaunchingIgnoresMeleeThreats>true</ai_ProjectileLaunchingIgnoresMeleeThreats>
+        <ai_IsBuildingDestroyer>true</ai_IsBuildingDestroyer>
+        <ai_AvoidFriendlyFireRadius>6</ai_AvoidFriendlyFireRadius>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <canGoWild>false</canGoWild>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2.6</cooldownTime>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable" />
+      <li Class="CompProperties_EquippableAbilityReloadable">
+        <abilityDef>SR_MythDustGrenade</abilityDef>
+        <maxCharges>5</maxCharges>
+        <soundReload>Standard_Reload</soundReload>
+        <chargeNoun>charges</chargeNoun>
+        <ammoDef>SR_RefinedNanoDust</ammoDef>
+        <ammoCountPerCharge>1</ammoCountPerCharge>
+        <baseReloadTicks>120</baseReloadTicks>
+      </li>
+      <li Class="CompProperties_Styleable"/>
+      <li Class="CompProperties_Biocodable"/>
+      <li>
+        <compClass>CompQuality</compClass>
+      </li>
+      <li Class="CompProperties_Art">
+        <nameMaker>NamerArtWeaponGun</nameMaker>
+        <descriptionMaker>ArtDescription_WeaponGun</descriptionMaker>
+        <minQualityForArtistic>Excellent</minQualityForArtistic>
+      </li>
+      <li Class="AzWeaponLib.AmmoSystem.CompProperties_Ammo">
+        <canLoadExtra>false</canLoadExtra>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <AbilityDef>
+    <defName>SR_MythDustGrenade</defName>
+    <label>Myth Dust Grenade.</label>
+    <description>Launch a Myth Dust Grenade.</description>
+    <iconPath>Icons/Ability/Weapons/MythDust</iconPath>
+    <displayOrder>1</displayOrder>
+    <aiCanUse>true</aiCanUse>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <range>35</range>
+      <minRange>10</minRange>
+      <warmupTime>1.1</warmupTime>
+      <soundCast>RocketswarmLauncher_Fire</soundCast>
+      <ai_RangedAlawaysShootGroundBelowTarget>true</ai_RangedAlawaysShootGroundBelowTarget>
+      <ai_AvoidFriendlyFireRadius>6</ai_AvoidFriendlyFireRadius>
+      <burstShotCount>4</burstShotCount>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetPawns>true</canTargetPawns>
+        <canTargetBuildings>true</canTargetBuildings>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityLaunchProjectile">
+        <projectileDef>Bullet_GLG_Myth</projectileDef>
+      </li>
+    </comps>
+  </AbilityDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_GLG_Myth</defName>
+    <label>incendiary bolt</label>
+    <graphicData>
+      <texPath>Things/Projectile/LauncherShot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <color>(254,189,58)</color>
+    </graphicData>
+    <thingClass>Projectile_Explosive</thingClass>
+    <projectile>
+      <speed>40</speed>
+      <damageDef>Smoke</damageDef>
+      <!-- Use default damage from explosion def -->
+      <explosionRadius>6.9</explosionRadius>
+      <preExplosionSpawnThingDef>SR_EMPGas</preExplosionSpawnThingDef>
+      <preExplosionSpawnChance>1</preExplosionSpawnChance>
+      <ai_IsIncendiary>true</ai_IsIncendiary>
+      <arcHeightFactor>0.2</arcHeightFactor>
+      <shadowSize>0.6</shadowSize>
+    </projectile>
+  </ThingDef>
+
+  <!--MihoRifleOld_New-->
+  <ThingDef ParentName="SR_Unsmeltable">
+    <defName>SR_MihoRifleOld</defName>
+    <label>Miho Rifle Remote Strike Kit</label>
+    <description>The old-style rifle, retrofitted with a more comfortable buttstock kit, features a long rail on top for the attachment of a scope. This upgrade allows the rifle to be used more effectively in a variety of situations, as the scope can enhance the shooter's accuracy and range. The comfortable buttstock kit may include features such as a softer, more ergonomic padding, adjustable length of pull, and better recoil absorption, which together improve the user's experience and reduce fatigue during prolonged use. The long rail ensures that the scope can be positioned optimally for the shooter's preference and allows for the quick attachment and removal of different types of optics.</description>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <graphicData>
+      <texPath>Things/Weapons/Player_Industry/Old_Rifle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.1</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <recipeMaker>
+      <researchPrerequisite>Miho_Weapon</researchPrerequisite>
+      <recipeUsers Inherit="False">
+        <li>Miho_TableMachining</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>4</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+    <thingSetMakerTags>
+      <li>RewardStandardQualitySuper</li>
+    </thingSetMakerTags>
+    <statBases>
+      <WorkToMake>32000</WorkToMake>
+      <Mass>4.5</Mass>
+      <AccuracyTouch>0.66</AccuracyTouch>
+      <AccuracyShort>0.69</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>0.3</RangedWeapon_Cooldown>
+      <AWL_AmmoCapacity>7</AWL_AmmoCapacity>
+      <AWL_ReloadingTime>1</AWL_ReloadingTime>
+    </statBases>
+    <costList>
+      <Steel>15</Steel>
+      <ComponentIndustrial>2</ComponentIndustrial>
+      <Miho_Weapon_RifleOld>1</Miho_Weapon_RifleOld>
+    </costList>
+    <verbs>
+      <li Class="AzWeaponLib.AmmoSystem.VerbProperties_ShootWithAmmo">
+        <verbClass>AzWeaponLib.AmmoSystem.Verb_ShootWithAmmo</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Miho_Weapon_RiflePrecision_Proj</defaultProjectile>
+        <warmupTime>2.6</warmupTime>
+        <range>45</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>14</ticksBetweenBurstShots>
+        <soundCast>Miho_SevenSevenRifleBolt</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <equippedStatOffsets />
+    <weaponTags>
+      <li>MihoMilitia</li>
+    </weaponTags>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <comps>
+      <li Class="AzWeaponLib.AmmoSystem.CompProperties_Ammo">
+        <singleShotLoading>true</singleShotLoading>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!--Volcano-->
+  <ThingDef ParentName="SR_Unmakable">
+    <defName>SR_Volcano</defName>
+    <label>Volcano</label>
+    <description>This early experimental multi-barrel kinetic energy weapon developed by the Star Ring Corporation does not have a magazine. The rounds are stored in the barrels in a linked configuration and cannot be reloaded in the field. Once all the ammunition is expended, the shooter can choose to discard the weapon on the spot or return it to the factory for reloading. The most distinctive feature of this weapon is its multiple parallel barrels, pre-loaded with a large number of caseless flechette rounds.\n\nFired by electronic pulse priming of the propellant, this weapon can unleash a terrifying density of fire. Experimental tests have verified that the reliability of this new type of caseless ammunition exceeds 90%. To prevent excessive recoil from affecting accuracy, the weapon is designed to limit its rate of fire. This design ensures that while the weapon can deliver a devastating volume of fire, it remains controllable and effective in combat.</description>
+    <techLevel>Spacer</techLevel>
+    <tradeability>Sellable</tradeability>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <graphicData>
+      <texPath>Things/Weapons/Player_Industry/Volcano</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>Interact_ChargeRifle</soundInteract>
+    <statBases>
+      <WorkToMake>60000</WorkToMake>
+      <MarketValue>1200</MarketValue>
+      <Mass>10.6</Mass>
+      <AccuracyTouch>0.5</AccuracyTouch>
+      <AccuracyShort>0.55</AccuracyShort>
+      <AccuracyMedium>0.32</AccuracyMedium>
+      <AccuracyLong>0.31</AccuracyLong>
+      <AWL_AmmoCapacity>300</AWL_AmmoCapacity>
+      <AWL_ReloadingTime>-1</AWL_ReloadingTime>
+    </statBases>
+    <thingCategories Inherit="False">
+      <li>SR_Weapons</li>
+    </thingCategories>
+    <recipeMaker IsNull= "true"/>
+    <thingSetMakerTags>
+      <li>RewardStandardQualitySuper</li>
+    </thingSetMakerTags>
+    <weaponTags>
+      <li>SR_SpacerLong</li>
+    </weaponTags>
+    <tradeTags>
+      <li>WeaponRanged</li>
+    </tradeTags>
+    <weaponClasses>
+      <li>RangedLight</li>
+    </weaponClasses>
+    <verbs>
+      <li Class="AzWeaponLib.AmmoSystem.VerbProperties_ShootWithAmmo">
+        <verbClass>AzWeaponLib.AmmoSystem.Verb_ShootWithAmmoConstantly</verbClass>
+        <retargetRange>3.9</retargetRange>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_Volcanoshoot</defaultProjectile>
+        <warmupTime>1.6</warmupTime>
+        <range>31.9</range>
+        <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+        <burstShotCount>12</burstShotCount>
+        <soundCast>SR_A5Shoot</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>Stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>Barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="AzWeaponLib.AmmoSystem.CompProperties_Ammo">
+        <exhaustable>true</exhaustable>
+        <exhaustedDef>SR_Volcano_Empty</exhaustedDef>
+      </li>
+      <li Class="CompProperties_Forbiddable" />
+      <li>
+        <compClass>CompEquippable</compClass>
+      </li>
+      <li Class="CompProperties_Styleable" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="SR_Unmakable">
+    <defName>SR_Volcano_Empty</defName>
+    <label>Volcano(Empty)</label>
+    <description>Volcano,but now is EMPTY!</description>
+    <techLevel>Spacer</techLevel>
+    <tradeability>None</tradeability>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <graphicData>
+      <texPath>Things/Weapons/Player_Industry/Volcano</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>Interact_ChargeRifle</soundInteract>
+    <statBases>
+      <Mass>8.4</Mass>
+      <MarketValue>3000</MarketValue>
+    </statBases>
+    <thingCategories Inherit="False">
+      <li>SR_Weapons</li>
+    </thingCategories>
+    <tools>
+      <li>
+        <label>Stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>Barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable" />
+      <li>
+        <compClass>CompEquippable</compClass>
+      </li>
+      <li Class="CompProperties_Styleable" />
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_Volcanoshoot</defName>
+    <label>Bullet</label>
+    <graphicData>
+      <texPath>Things/Projectile/ChargeLanceShot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <speed>110</speed>
+      <damageAmountBase>15</damageAmountBase>
+      <armorPenetrationBase>0.95</armorPenetrationBase>
+    </projectile>
+    <thingClass>AzWeaponLib.SpecialProjectile.PiercingProjectile</thingClass>
+    <modExtensions>
+      <li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+        <rangeOverride IsNull="true" />       <!-- 强制子弹射程 -->
+        <penetratingPower>255</penetratingPower><!-- 可以对多少thing造成伤害 -->
+        <reachMaxRangeAlways>true</reachMaxRangeAlways><!-- 始终到达射程极限 -->
+        <minDistanceToAffectAlly>3.9</minDistanceToAffectAlly><!-- 友军无伤范围 -->
+        <minDistanceToAffectAny>1.1</minDistanceToAffectAny><!-- 最短作用范围 -->
+        <penetratingPowerCostByShield>255</penetratingPowerCostByShield><!-- 碰到护盾的能量削减 -->
+        <alwaysHitStandingEnemy>true</alwaysHitStandingEnemy><!-- 无视敌方体型修正 -->
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!--PE3050-->
+  <ThingDef ParentName="SR_Unsmeltable">
+    <defName>SR_PE3050_Pistol</defName>
+    <label>P-E3050</label>
+    <description>The mass-produced kinetic energy pistol is known for its accuracy and rapid fire rate. The needle-shaped projectiles it fires are capable of penetrating most common armors (within urban areas), making it a popular sidearm for issuance to civilian personnel of the Star Ring Corporation. Its effectiveness in close-range encounters and its ability to puncture through light protective gear make it a reliable choice for personal defense in urban environments.</description>
+    <techLevel>Spacer</techLevel>
+    <tradeability>Sellable</tradeability>
+    <graphicData>
+      <texPath>Things/Weapons/Player_Rail/PE3050</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.6</drawSize>
+    </graphicData>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <soundInteract>Interact_ChargeRifle</soundInteract>
+    <statBases>
+      <WorkToMake>45000</WorkToMake>
+      <Mass>3.6</Mass>
+      <AccuracyTouch>0.6</AccuracyTouch>
+      <AccuracyShort>0.45</AccuracyShort>
+      <AccuracyMedium>0.3</AccuracyMedium>
+      <AccuracyLong>0.1</AccuracyLong>
+      <RangedWeapon_Cooldown>0</RangedWeapon_Cooldown>
+      <AWL_AmmoCapacity>13</AWL_AmmoCapacity>
+      <AWL_ReloadingTime>1.2</AWL_ReloadingTime>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>SR_OverheatFusion</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>10</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>FabricationBench</li>
+      </recipeUsers>
+      <displayPriority>200</displayPriority>
+    </recipeMaker>
+    <costList>
+      <SR_Ceramium>40</SR_Ceramium>
+      <Plasteel>15</Plasteel>
+      <ComponentIndustrial>3</ComponentIndustrial>
+    </costList>
+    <thingSetMakerTags>
+      <li>RewardStandardQualitySuper</li>
+    </thingSetMakerTags>
+    <weaponTags>
+      <li>SR_Pistol</li>
+      <li>SR_Pistol3050</li>
+    </weaponTags>
+    <tradeTags>
+      <li>WeaponRanged</li>
+    </tradeTags>
+    <weaponClasses>
+      <li>RangedLight</li>
+    </weaponClasses>
+    <verbs>
+      <li Class="AzWeaponLib.AmmoSystem.VerbProperties_ShootWithAmmo">
+        <verbClass>AzWeaponLib.AmmoSystem.Verb_ShootWithAmmo</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_PE3050shoot</defaultProjectile>
+        <warmupTime>0.4</warmupTime>
+        <range>21.9</range>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Shot_NeedleGun</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>Barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <comps>
+      <li Class="AzWeaponLib.AmmoSystem.CompProperties_Ammo">
+        <canLoadExtra>true</canLoadExtra>
+        <canMoveWhenReload>true</canMoveWhenReload>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_PE3050shoot</defName>
+    <label>4.80x28mm Talon</label>
+    <graphicData>
+      <texPath>Things/Projectile/ChargeLanceShot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.5</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>11</damageAmountBase>
+      <armorPenetrationBase>0.3</armorPenetrationBase>
+      <speed>120</speed>
+    </projectile>
+  </ThingDef>
+  <!--GLXXI-->
+  <ThingDef ParentName="SR_Unsmeltable">
+    <defName>SR_GLMX</defName>
+    <label>GLMX</label>
+    <description>The relatively new model of the magazine pump-action grenade launcher comes with an automatic laser ranging fire control system from the factory to automatically generate the trajectory of the virtual projectiles, providing shooting references for shooters. It has no disadvantages except being a little more expensive.\n\nFor certain special circumstances, Star Ring has specially designed a small-caliber grenade, similar to a smoke bomb, with an internal package targeting nano dust. When it reaches the target location, the warhead will undergo a small-scale explosion, releasing the nano dust in the warhead and forming a continuous small dust mist cloud. This type of nano dust micro-weapon is targeted and programmed to create a burning field, capable of continuously burning and igniting all creatures within the dust mist cloud. This is highly effective against enemies retreating behind cover.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Player_Industry/SSW40</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <destroyOnDrop>false</destroyOnDrop>
+    <relicChance>0</relicChance>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <statBases>
+      <Mass>5.3</Mass>
+      <AccuracyTouch>0.7</AccuracyTouch>
+      <AccuracyShort>0.82</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.6</AccuracyLong>
+      <RangedWeapon_Cooldown>0.5</RangedWeapon_Cooldown>
+      <AWL_AmmoCapacity>4</AWL_AmmoCapacity>
+      <AWL_BackAmmoCapacity>20</AWL_BackAmmoCapacity>
+      <AWL_ReloadingTime>6</AWL_ReloadingTime>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>SR_ProgrammableNanomachine</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>SR_WorkBench</li>
+      </recipeUsers>
+      <displayPriority>200</displayPriority>
+    </recipeMaker>
+    <costList>
+      <ComponentIndustrial>3</ComponentIndustrial>
+      <SR_Component>2</SR_Component>
+      <SR_Ceramium>30</SR_Ceramium>
+      <SR_RefinedNanoDust>1</SR_RefinedNanoDust>
+    </costList>
+    <weaponTags Inherit="false">
+      <li>Starring_GLMX</li>
+      <li>SR_GrenadeLauncher</li>
+    </weaponTags>
+    <verbs>
+      <li Class="AzWeaponLib.AmmoSystem.VerbProperties_ShootWithAmmo">
+        <forcedMissRadius>1</forcedMissRadius>
+        <verbClass>AzWeaponLib.AmmoSystem.Verb_ShootWithAmmo</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_HAPBullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>34.9</range>
+        <minRange>6</minRange>
+        <soundCast>SR_HAPshoot</soundCast>
+        <ticksBetweenBurstShots>20</ticksBetweenBurstShots>
+        <burstShotCount>1</burstShotCount>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>12</muzzleFlashScale>
+        <ai_ProjectileLaunchingIgnoresMeleeThreats>true</ai_ProjectileLaunchingIgnoresMeleeThreats>
+        <ai_IsBuildingDestroyer>true</ai_IsBuildingDestroyer>
+        <ai_AvoidFriendlyFireRadius>6</ai_AvoidFriendlyFireRadius>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <canGoWild>false</canGoWild>
+      </li>
+      <li Class="AzWeaponLib.AmmoSystem.VerbProperties_ShootWithAmmo">
+        <ammoCostPerShot>4</ammoCostPerShot>
+        <forcedMissRadius>1</forcedMissRadius>
+        <verbClass>AzWeaponLib.AmmoSystem.Verb_ShootWithAmmo</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_GLG_Burn</defaultProjectile>
+        <warmupTime>1.0</warmupTime>
+        <range>31.9</range>
+        <minRange>7</minRange>
+        <soundCast>RocketswarmLauncher_Fire</soundCast>
+        <ticksBetweenBurstShots>20</ticksBetweenBurstShots>
+        <burstShotCount>1</burstShotCount>
+        <soundCastTail>GunTail_Heavy</soundCastTail>
+        <muzzleFlashScale>12</muzzleFlashScale>
+        <ai_ProjectileLaunchingIgnoresMeleeThreats>true</ai_ProjectileLaunchingIgnoresMeleeThreats>
+        <ai_IsBuildingDestroyer>false</ai_IsBuildingDestroyer>
+        <ai_AvoidFriendlyFireRadius>6</ai_AvoidFriendlyFireRadius>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+        </targetParams>
+        <canGoWild>false</canGoWild>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2.6</cooldownTime>
+      </li>
+    </tools>
+    <comps>
+      <li Class="AzWeaponLib.AmmoSystem.CompProperties_Ammo">
+        <canLoadExtra>false</canLoadExtra>
+        <ammunitionDef>ComponentIndustrial</ammunitionDef>
+        <ammoCountPerAmmunitionBox>1</ammoCountPerAmmunitionBox>
+      </li>
+      <li Class="AzWeaponLib.MultiVerb.CompProperties_MultiVerb">
+        <compClass>AzWeaponLib.MultiVerb.CompMultiVerbByHediff</compClass>
+        <verbInfos>
+          <li>
+            <iconPath>Icons/Ability/Weapons/Grenade</iconPath>
+            <defaultLabel>high explosive</defaultLabel>
+            <defaultDesc>Fire with high-blast fragmentation grenades</defaultDesc>
+          </li>
+          <li>
+            <iconPath>Icons/Ability/Weapons/HeatDust</iconPath>
+            <defaultLabel>heat dust</defaultLabel>
+            <defaultDesc>Fire with heat dust grenades</defaultDesc>
+          </li>
+        </verbInfos>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_GLG_Burn</defName>
+    <label>incendiary bolt</label>
+    <graphicData>
+      <texPath>Things/Projectile/LauncherShot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <color>(254,189,58)</color>
+    </graphicData>
+    <thingClass>AzWeaponLib.Gas.Projectile_Gas</thingClass>
+    <modExtensions>
+      <li Class="AzWeaponLib.Gas.GasExplosionDef">
+        <radius>6.9</radius>
+        <density>0.33</density>
+        <gasDef>SR_HeatGas</gasDef>
+      </li>
+    </modExtensions>
+    <!-- <thingClass>Projectile_Explosive</thingClass> -->
+    <projectile>
+      <speed>40</speed>
+      <damageDef>Smoke</damageDef>
+      <explosionRadius>6.9</explosionRadius>
+      <!-- <preExplosionSpawnThingDef>SR_HeatGas</preExplosionSpawnThingDef> -->
+      <preExplosionSpawnChance>1</preExplosionSpawnChance>
+      <ai_IsIncendiary>true</ai_IsIncendiary>
+      <arcHeightFactor>0.2</arcHeightFactor>
+      <shadowSize>0.6</shadowSize>
+    </projectile>
+  </ThingDef>
+</Defs>

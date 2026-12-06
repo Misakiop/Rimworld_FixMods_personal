@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Vermilion Tactical Support Drone -->
+  <SR_Specialapparel_Drone.label>朱鹮无人机</SR_Specialapparel_Drone.label>
+  <!-- EN: The Crested Ibis Drone System was born from Shion's deep worry for her younger sister, Chigu.As Stellar Ring's youngest tactical commander, Chigu had this reckless habit of charging straight into enemy lines with aggressive tactics – a fighting style that never stopped giving her big sister anxiety.\n\nUsing her engineering genius, Shion initially developed the "Crested Ibis-Zero" prototype under crude conditions. That early drone was barebones in functionality, but at least it could provide Chigu some basic battlefield protection.\n\nAfter securing full corporate backing from Stellar Ring though? Shion overhauled the entire system. The new design got a complete makeover too. The upgraded version doesn't just have way tougher armor durability – it now packs integrated combat analytics that scan battlefield data in real-time, monitor the user's vitals, and calculate optimal tactical solutions through algorithm magic.\n\nHere's the kicker though: The drone links directly to Shion's psionic neural network. No matter how far apart they are on the battlefield, she can always sense Chigu's physical condition and surroundings. On the surface it's just another piece of cold military hardware... but really? It's a big sister's silent vigil made manifest in machinery. -->
+  <SR_Specialapparel_Drone.description>可自主悬浮的护盾生成器，内置了一个高功率激光拦截器。有时候可以当做传话筒用。</SR_Specialapparel_Drone.description>
+  
+  <!-- EN: Akasagi Tactical Suit -->
+  <SR_Specialapparel_Onskin.label>赤鸮的礼服</SR_Specialapparel_Onskin.label>
+  <!-- EN: A familiar-looking outfit; I've seen it somewhere before. -->
+  <SR_Specialapparel_Onskin.description>一套眼熟的衣服，之前在哪里见过。</SR_Specialapparel_Onskin.description>
+  
+</LanguageData>

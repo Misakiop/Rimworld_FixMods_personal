@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Turret / flyover — CE projectile stats only (ZZZ_Milira_Ammo_FinalFix style).
+  · PatchOperationAdd on orbital / FOX missiles still using Imperium defs.
+  · Colony turret bolts: Defs/Ranged/Turrets/Projectiles.xml (full CE overrides).
+  · Carry weapons: Defs/Ranged/* + category Weapons.xml
+-->
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira Faction: Milira Imperium</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+
+        <!-- MiliraBullet_Turret_MiniGun / Typhoon / Disruptor:
+             full CE overrides in Defs/Ranged/Turrets/Projectiles.xml -->
+        <!-- SunLight laser II: vanilla Verb_ShootWithOffset; CE projectile replace below -->
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="MiliraTurretGun_SunLightGatheringTowerII"]/verbs/li/hasStandardCommand</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="MiliraTurretGun_SunLightGatheringTowerII"]/verbs/li</xpath>
+            <value><hasStandardCommand>true</hasStandardCommand></value>
+          </nomatch>
+        </li>
+
+        <!-- MI_Missile_StarLight: TurretMissile_StarLight_ProjectileCE_Patch.xml -->
+        <!-- MiliraBullet_PlasmaCannon: full Miho def in Defs/Ranged/Plasma/Projectiles.xml -->
+
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MiliraBullet_PointDefense"]</xpath>
+          <value>
+            <projectile Class="CombatExtended.ProjectilePropertiesCE">
+              <speed>425</speed>
+              <stoppingPower>0.5</stoppingPower>
+              <damageDef>Milira_PlasmaBullet</damageDef>
+              <damageAmountBase>15</damageAmountBase>
+            </projectile>
+          </value>
+        </li>
+
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MiliraBullet_Disruptor_Orbital"]</xpath>
+          <value>
+            <projectile Class="CombatExtended.ProjectilePropertiesCE">
+              <flyOverhead>false</flyOverhead>
+              <speed>9999</speed>
+              <explosionRadius>6.9</explosionRadius>
+              <stoppingPower>5</stoppingPower>
+              <damageDef>Milira_Disruptor</damageDef>
+              <damageAmountBase>3200</damageAmountBase>
+              <armorPenetrationBase>80</armorPenetrationBase>
+            </projectile>
+          </value>
+        </li>
+
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MI_Projectile_ArcTurret"]</xpath>
+          <value>
+            <projectile Class="CombatExtended.ProjectilePropertiesCE">
+              <flyOverhead>false</flyOverhead>
+              <speed>9999</speed>
+              <stoppingPower>2</stoppingPower>
+              <damageDef>MI_Damage_ArcTurret</damageDef>
+              <damageAmountBase>120</damageAmountBase>
+              <armorPenetrationSharp>35</armorPenetrationSharp>
+              <armorPenetrationBlunt>20</armorPenetrationBlunt>
+            </projectile>
+          </value>
+        </li>
+
+        <!-- MiliraBullet_SunLightGatheringTower: full Miho def in Defs/Ranged/Plasma/Projectiles.xml -->
+
+        <!-- SunLight laser II: dual projectile — vanilla beam (MI_Beam_Corrected) + CE overlay (pen/dmg stats).
+             Replace /projectile with two sibling nodes. Mod final-damage multiplier affects in-game dmg display. -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MiliraTurretGun_SunLightGatheringTowerII"]/description</xpath>
+          <value>
+            <description>SunLightGatheringTower.\n\n[Combat Extended]\nDamage: 25 (sharp)\nArmor penetration: 125 mm RHA</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MiliraBullet_SunLightGatheringTowerII"]/projectile</xpath>
+          <value>
+            <projectile>
+              <damageDef>Bullet</damageDef>
+              <beamMoteDef>Milira_Mote_LaserPulse</beamMoteDef>
+              <stoppingPower>5</stoppingPower>
+              <speed>425</speed>
+              <beamStartOffset>1</beamStartOffset>
+              <damageAmountBase>25</damageAmountBase>
+              <armorPenetrationBase>125</armorPenetrationBase>
+              <flyOverhead>true</flyOverhead>
+            </projectile>
+            <projectile Class="CombatExtended.ProjectilePropertiesCE">
+              <speed>425</speed>
+              <flyOverhead>true</flyOverhead>
+              <armorPenetrationSharp>125</armorPenetrationSharp>
+              <stoppingPower>5</stoppingPower>
+              <damageDef>Bullet</damageDef>
+              <damageAmountBase>25</damageAmountBase>
+            </projectile>
+          </value>
+        </li>
+
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MI_Missile_FoxII"]</xpath>
+          <value>
+            <projectile Class="CombatExtended.ProjectilePropertiesCE">
+              <speed>90</speed>
+              <flyOverhead>true</flyOverhead>
+              <explosionRadius>3.9</explosionRadius>
+              <stoppingPower>2</stoppingPower>
+              <damageDef>Milira_FOXII</damageDef>
+              <damageAmountBase>120</damageAmountBase>
+              <armorPenetrationBase>125</armorPenetrationBase>
+            </projectile>
+          </value>
+        </li>
+
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MI_Missile_FoxIII"]</xpath>
+          <value>
+            <projectile Class="CombatExtended.ProjectilePropertiesCE">
+              <speed>90</speed>
+              <flyOverhead>true</flyOverhead>
+              <explosionRadius>4.9</explosionRadius>
+              <stoppingPower>5</stoppingPower>
+              <damageDef>Milira_FOXIII</damageDef>
+              <damageAmountBase>225</damageAmountBase>
+              <armorPenetrationBase>300</armorPenetrationBase>
+            </projectile>
+          </value>
+        </li>
+
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MiliraBullet_Laser_Orbital"]</xpath>
+          <value>
+            <projectile Class="CombatExtended.ProjectilePropertiesCE">
+              <speed>425</speed>
+              <flyOverhead>true</flyOverhead>
+              <damageDef>Bullet</damageDef>
+              <damageAmountBase>210</damageAmountBase>
+              <armorPenetrationBase>180</armorPenetrationBase>
+              <stoppingPower>2</stoppingPower>
+              <secondaryDamage>
+                <li><def>BeamBypassShields</def><amount>390</amount></li>
+              </secondaryDamage>
+            </projectile>
+          </value>
+        </li>
+
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MiliraBullet_Laser_Orbital_Fighter"]</xpath>
+          <value>
+            <projectile Class="CombatExtended.ProjectilePropertiesCE">
+              <speed>425</speed>
+              <flyOverhead>true</flyOverhead>
+              <damageDef>Bullet</damageDef>
+              <damageAmountBase>56</damageAmountBase>
+              <armorPenetrationBase>65</armorPenetrationBase>
+              <stoppingPower>2</stoppingPower>
+              <secondaryDamage>
+                <li><def>BeamBypassShields</def><amount>104</amount></li>
+              </secondaryDamage>
+            </projectile>
+          </value>
+        </li>
+
+      </operations>
+    </match>
+  </Operation>
+</Patch>

@@ -1,0 +1,655 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <ThingCategoryDef>
+    <defName>SR_Middle</defName>
+    <label>Star Ring Middle</label>
+    <parent>Miho_Apparel</parent>
+  </ThingCategoryDef>
+
+  <!--SR_Apparel_MiddleDivingSuit-->
+  <ThingDef ParentName="ApparelMakeableBase">
+    <defName>SR_Apparel_MiddleDivingSuit</defName>
+    <label>diving suit</label>
+    <description>The Submersible Exoskeleton Combat Suit: A combat suit for the Star Ring Corporation's orbital strike team, equipped with a powered exoskeleton.\n\nWhen entering combat readiness, the repulsion layer emitter at the waist forms environmental blocking particles, creating a layer of protective shield. This shield can partially block projectiles and provide the wearer with temporary protection against decompression, as long as the shield remains intact. Based on the same principle, the Star Ring Corporation's orbital strike team sometimes uses it for submersion into deep waters. The suit is equipped with an exoskeleton and a space maneuvering device, making it highly suitable for movement in low-gravity environments. However, if entering an underwater environment, the maneuvering module must be unloaded in advance to prevent damage. The exoskeleton's arm guards have a system lock that can operate weapons with encrypted authentication features.\nWhen the shield is active, wearing just this suit can prevent decompression sickness and hypoxia.</description>
+    <graphicData>
+      <texPath>Apparel/MiddleDivingSuit/MiddleDivingSuit</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <tickerType>Normal</tickerType>
+    <costList>
+      <SR_Component>4</SR_Component>
+      <Miho_Ebony_SilkCloth>80</Miho_Ebony_SilkCloth>
+      <ComponentSpacer>3</ComponentSpacer>
+      <SR_Eglin>120</SR_Eglin>
+      <SR_Fiber>45</SR_Fiber>
+    </costList>
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>SR_SRCCombatClothesAdvanced</li>
+        <li>PoweredArmor</li>
+      </researchPrerequisites>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="false">
+        <li>SR_WorkBench</li>
+      </recipeUsers>
+    </recipeMaker>
+    <thingCategories>
+      <li>SR_Middle</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>800</MaxHitPoints>
+      <WorkToMake>65000</WorkToMake>
+      <Mass>15</Mass>
+      <Flammability>0.2</Flammability>
+      <ArmorRating_Sharp>1.2</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.6</ArmorRating_Heat>
+      <Insulation_Heat>30</Insulation_Heat>
+      <Insulation_Cold>270</Insulation_Cold>
+      <EquipDelay>11</EquipDelay>
+      <JumpRange>11.9</JumpRange>
+    </statBases>
+    <equippedStatOffsets>
+      <AimingDelayFactor>-0.05</AimingDelayFactor>
+      <CarryingCapacity>30</CarryingCapacity>
+      <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
+      <VacuumSpeedMultiplier MayRequire="kentington.saveourship2">4</VacuumSpeedMultiplier>
+      <DecompressionResistance MayRequire="kentington.saveourship2">0.75</DecompressionResistance>
+    </equippedStatOffsets>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Apparel/MiddleDivingSuit/MiddleDivingSuit</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+        <li>Shell</li>
+      </layers>
+      <tags>
+        <li>SR_ROA</li>
+        <li>SRMihoRoyal</li>
+        <li>SRCropElite</li>
+        <li>Royal</li>
+      </tags>
+      <defaultOutfitTags>
+        <li>Worker</li>
+      </defaultOutfitTags>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>10</weight>
+          <only>(255,255,255)</only>
+        </li>
+        <li>
+          <weight>15</weight>
+          <only>(255,255,255)</only>
+        </li>
+        <li>
+          <weight>20</weight>
+          <only>(255,255,255)</only>
+        </li>
+      </options>
+    </colorGenerator>
+    <comps>
+      <li Class="SRM.CompProperties_AbsorbAngle">
+        <protectAngle>90</protectAngle>
+        <checkRange>20</checkRange>
+        <autoRechargeTicks>300</autoRechargeTicks>
+        <maxShieldCapacity>180</maxShieldCapacity>
+      </li>
+      <li Class="CompProperties_ApparelReloadable">
+        <maxCharges>10</maxCharges>
+        <ammoDef>SR_RefinedNanoDust</ammoDef>
+        <ammoCountPerCharge>1</ammoCountPerCharge>
+        <baseReloadTicks>60</baseReloadTicks>
+        <soundReload>Standard_Reload</soundReload>
+        <hotKey>Misc4</hotKey>
+        <chargeNoun>jump</chargeNoun>
+        <displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+      </li>
+    </comps>
+    <verbs>
+      <li>
+        <verbClass>Verb_Jump</verbClass>
+        <label>jump</label>
+        <commandIcon>Apparel/MiddleDivingSuit/MiddleDivingSuit</commandIcon>
+        <violent>false</violent>
+        <hasStandardCommand>true</hasStandardCommand>
+        <onlyManualCast>True</onlyManualCast>
+        <forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+        <warmupTime>0.1</warmupTime>
+        <warmupEffecter>JumpWarmupEffect</warmupEffecter>
+        <flightEffecterDef>JumpFlightEffect</flightEffecterDef>
+        <requireLineOfSight>true</requireLineOfSight>
+        <targetParams>
+          <canTargetLocations>true</canTargetLocations>
+          <canTargetPawns>false</canTargetPawns>
+          <canTargetBuildings>false</canTargetBuildings>
+        </targetParams>
+      </li>
+    </verbs>
+    <thingSetMakerTags>
+      <li>SR_ApparelMilitary</li>
+    </thingSetMakerTags>
+  </ThingDef>
+
+  <!--SR_Apparel_Middle_CarrierArmored 标准III防弹背心-->
+  <ThingDef ParentName="ApparelMakeableBase">
+    <defName>SR_Apparel_Middle_CarrierArmored</defName>
+    <label>standard carrier</label>
+    <description>The old-fashioned carrying device equipped with several layers of ceramium bulletproof inserts is lightweight and reliable, and still has room for upgrading. This kind of bulletproof carrying gear is widely equipped by the police forces in the urban miho world.</description>
+    <graphicData>
+      <texPath>Apparel/MiddleCarrierArmored/MiddleCarrierArmored</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <costList>
+      <Cloth>40</Cloth>
+      <Steel>60</Steel>
+      <SR_Component>1</SR_Component>
+    </costList>
+    <tradeTags>
+      <li>Armor</li>
+    </tradeTags>
+    <recipeMaker>
+      <researchPrerequisite>SR_SRCCombatClothes</researchPrerequisite>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="false">
+        <li>SR_WorkBench</li>
+      </recipeUsers>
+    </recipeMaker>
+    <thingCategories>
+      <li>SR_Middle</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>400</MaxHitPoints>
+      <WorkToMake>8000</WorkToMake>
+      <Mass>4</Mass>
+      <Flammability>0.4</Flammability>
+      <ArmorRating_Sharp>1.06</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.40</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.48</ArmorRating_Heat>
+      <Insulation_Cold>6</Insulation_Cold>
+      <EquipDelay>5</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <CarryingCapacity>150</CarryingCapacity>
+      <AWL_ReloadingTimeFactor>-0.2</AWL_ReloadingTimeFactor>
+    </equippedStatOffsets>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Apparel/MiddleCarrierArmored/MiddleCarrierArmored</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+      </tags>
+      <defaultOutfitTags>
+        <li>Worker</li>
+      </defaultOutfitTags>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>10</weight>
+          <only>(255,255,255)</only>
+        </li>
+        <li>
+          <weight>15</weight>
+          <only>(255,255,255)</only>
+        </li>
+        <li>
+          <weight>20</weight>
+          <only>(255,255,255)</only>
+        </li>
+      </options>
+    </colorGenerator>
+    <thingSetMakerTags>
+      <li>SR_ApparelMilitary</li>
+    </thingSetMakerTags>
+  </ThingDef>
+  <!--SR_Apparel_MiddlePowerArmor_Standard MKIII动力系统-->
+  <ThingDef ParentName="ApparelBase">
+    <defName>SR_Apparel_MiddlePowerArmor_Standard</defName>
+    <label>MKIII power system</label>
+    <description>This is a classic work of Star Ring's early power armor series. The standard model of the power exoskeleton frame can support the entire protective module and provide relatively good protection for the personnel inside. This kind of cheap but high-performance exoskeleton is still being produced and supplied to Meihu personal safety contractors as the main equipment to this day.</description>
+    <graphicData>
+      <texPath>Apparel/MiddlePoweredArmor_Standard/MiddlePoweredArmor_Standard</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <costList>
+      <SR_Component>1</SR_Component>
+      <Miho_Ebony_SilkCloth>60</Miho_Ebony_SilkCloth>
+      <SR_Ceramium>80</SR_Ceramium>
+      <Plasteel>20</Plasteel>
+    </costList>
+    <tradeTags>
+      <li>Clothing</li>
+      <li>Armor</li>
+    </tradeTags>
+    <thingCategories>
+      <li>SR_Middle</li>
+    </thingCategories>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>SR_SRCCombatClothes</li>
+        <li>Fabrication</li>
+      </researchPrerequisites>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="false">
+        <li>SR_WorkBench</li>
+      </recipeUsers>
+    </recipeMaker>
+    <statBases>
+      <MaxHitPoints>400</MaxHitPoints>
+      <WorkToMake>30000</WorkToMake>
+      <Mass>12</Mass>
+      <Flammability>0.4</Flammability>
+      <ArmorRating_Sharp>0.98</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.40</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.50</ArmorRating_Heat>
+      <Insulation_Cold>40</Insulation_Cold>
+      <Insulation_Heat>16</Insulation_Heat>
+      <EquipDelay>11</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <AimingDelayFactor>-0.1</AimingDelayFactor>
+      <CarryingCapacity>150</CarryingCapacity>
+      <MoveSpeed>+0.25</MoveSpeed>
+    </equippedStatOffsets>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Apparel/MiddlePoweredArmor_Standard/MiddlePoweredArmor_Standard</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+        <li>Shell</li>
+      </layers>
+      <tags>
+        <li>SR_HunterElite</li>
+        <li>SR_CorpRecon</li>
+      </tags>
+      <defaultOutfitTags>
+        <li>Worker</li>
+      </defaultOutfitTags>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>10</weight>
+          <only>(255,255,255)</only>
+        </li>
+        <li>
+          <weight>15</weight>
+          <only>(255,255,255)</only>
+        </li>
+        <li>
+          <weight>20</weight>
+          <only>(255,255,255)</only>
+        </li>
+      </options>
+    </colorGenerator>
+    <thingSetMakerTags>
+      <li>SR_ApparelMilitary</li>
+    </thingSetMakerTags>
+  </ThingDef>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- 不可制造 -->
+  <!--SR_Apparel_MiddlePowerArmor_Police-->
+  <ThingDef ParentName="ApparelBase">
+    <defName>SR_Apparel_MiddlePowerArmor_Police</defName>
+    <label>Police Armor</label>
+    <description>A set of exoskeleton power armor with skirt armor used by miho riot police on the Plyusade 10b. The hard shoulder guard and soft cushion layer can provide the wearer with a relatively comfortable wearing experience and protective performance. The abbreviation of Star Ring Company is printed on the chest and back of the armor.</description>
+    <graphicData>
+      <texPath>Apparel/MiddlePoweredArmor_Police/pap</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <costList>
+      <SR_Component>1</SR_Component>
+      <Miho_Ebony_SilkCloth>20</Miho_Ebony_SilkCloth>
+      <ComponentIndustrial>2</ComponentIndustrial>
+      <Plasteel>20</Plasteel>
+      <Steel>20</Steel>
+    </costList>
+    <!-- <recipeMaker>
+      <researchPrerequisite>SR_SRCClothes</researchPrerequisite>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="false">
+        <li>SR_WorkBench</li>
+      </recipeUsers>
+    </recipeMaker> -->
+    <tradeTags>
+      <li>Clothing</li>
+      <li>Armor</li>
+    </tradeTags>
+    <thingCategories>
+      <li>SR_Middle</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>150</MaxHitPoints>
+      <WorkToMake>10000</WorkToMake>
+      <Mass>8</Mass>
+      <ArmorRating_Sharp>1.02</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.6</ArmorRating_Blunt>
+      <ArmorRating_Heat>1.3</ArmorRating_Heat>
+      <Insulation_Heat>30</Insulation_Heat>
+      <Insulation_Cold>10</Insulation_Cold>
+      <EquipDelay>7</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <AimingDelayFactor>-0.05</AimingDelayFactor>
+      <CarryingCapacity>150</CarryingCapacity>
+      <MoveSpeed>+0.5</MoveSpeed>
+    </equippedStatOffsets>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Apparel/MiddlePoweredArmor_Police/pap</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>SR_Police</li>
+      </tags>
+      <defaultOutfitTags>
+        <li>Worker</li>
+      </defaultOutfitTags>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>10</weight>
+          <only>(255,255,255)</only>
+        </li>
+        <li>
+          <weight>15</weight>
+          <only>(255,255,255)</only>
+        </li>
+        <li>
+          <weight>20</weight>
+          <only>(255,255,255)</only>
+        </li>
+      </options>
+    </colorGenerator>
+    <comps>
+    </comps>
+    <thingSetMakerTags>
+      <li>SR_ApparelMilitary</li>
+    </thingSetMakerTags>
+  </ThingDef>
+  <!--SR_Apparel_MiddlePowerArmor险境甲-->
+  <ThingDef ParentName="ApparelBase">
+    <defName>SR_Apparel_MiddlePowerArmor</defName>
+    <label>"Dangerous Situation" protective exoskeleton armor</label>
+    <description>The last generation of old-fashioned exoskeleton power armor before the war was equipped with a lightweight Eglin alloy armor plate and a cushioning lining made of fiber-21 to ensure the main body's resistance to light weapons. This kind of power armor was only designed to deal with local unrest and potential mechanical body threats. However, due to long-term stability, only tens of thousands of this exoskeleton power armor were eventually produced and all were distributed during the war. This kind of exoskeleton is lighter and more mobile, and can easily enter and exit porches and ordinary vehicles. The armor is equipped with various mounting points and clips, enabling the hanging of magazines, grenades, and a large rifle.</description>
+    <graphicData>
+      <texPath>Apparel/MiddlePoweredArmor/MiddlePoweredArmor</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <costList>
+      <SR_Component>2</SR_Component>
+      <Miho_Ebony_SilkCloth>50</Miho_Ebony_SilkCloth>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <SR_Ceramium>60</SR_Ceramium>
+    </costList>
+    <tradeTags>
+      <li>Clothing</li>
+      <li>Armor</li>
+    </tradeTags>
+    <!-- <recipeMaker>
+      <researchPrerequisite>SR_SRCCombatClothes</researchPrerequisite>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="false">
+        <li>SR_WorkBench</li>
+      </recipeUsers>
+    </recipeMaker> -->
+    <thingCategories>
+      <li>SR_Middle</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToMake>65000</WorkToMake>
+      <Mass>10</Mass>
+      <ArmorRating_Sharp>1.1</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.6</ArmorRating_Blunt>
+      <ArmorRating_Heat>1.3</ArmorRating_Heat>
+      <Insulation_Heat>30</Insulation_Heat>
+      <Insulation_Cold>10</Insulation_Cold>
+      <EquipDelay>11</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <AimingDelayFactor>-0.09</AimingDelayFactor>
+      <CarryingCapacity>150</CarryingCapacity>
+      <MoveSpeed>+0.5</MoveSpeed>
+    </equippedStatOffsets>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Apparel/MiddlePoweredArmor/MiddlePoweredArmor</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+      </layers>
+      <tags>
+        <li>SRCropElite</li>
+        <li>Royal</li>
+      </tags>
+      <defaultOutfitTags>
+        <li>Worker</li>
+      </defaultOutfitTags>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>10</weight>
+          <only>(255,255,255)</only>
+        </li>
+        <li>
+          <weight>15</weight>
+          <only>(255,255,255)</only>
+        </li>
+        <li>
+          <weight>20</weight>
+          <only>(255,255,255)</only>
+        </li>
+      </options>
+    </colorGenerator>
+    <comps>
+      <li Class="SRM.CompProperties_WeaponBelt">
+        <maxMassRanged>6</maxMassRanged>
+        <maxRangeRanged>999</maxRangeRanged>
+        <maxMassMelee>0</maxMassMelee>
+        <maxDpsMelee>0</maxDpsMelee>
+      </li>
+    </comps>
+    <thingSetMakerTags>
+      <li>SR_ApparelMilitary</li>
+    </thingSetMakerTags>
+  </ThingDef>
+  <!--SR_Apparel_MiddlePowerArmor_Heavy推进甲-->
+  <ThingDef ParentName="ApparelBase">
+    <defName>SR_Apparel_MiddlePowerArmor_Heavy</defName>
+    <label>propulsion power armor</label>
+    <description>The heavy-duty power system that matches the propulsion helmet takes into account both maximum maneuverability and protection. The built-in psychic link in the armor enables the wearer to wear this armor as comfortably and conveniently as wearing lightweight clothing. The armor is equipped with various mounting points and clips, enabling the hanging of magazines, grenades, and a large rifle.</description>
+    <graphicData>
+      <texPath>Apparel/MiddlePoweredArmor_Heavy/MiddlePoweredArmor_Heavy</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <costList>
+      <SR_Component>1</SR_Component>
+      <Miho_Ebony_SilkCloth>60</Miho_Ebony_SilkCloth>
+      <ComponentSpacer>1</ComponentSpacer>
+      <SR_Ceramium>80</SR_Ceramium>
+      <Plasteel>50</Plasteel>
+    </costList>
+    <!-- <recipeMaker>
+      <researchPrerequisite>SR_SRCCombatClothes</researchPrerequisite>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <skillRequirements>
+        <Crafting>7</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="false">
+        <li>SR_WorkBench</li>
+      </recipeUsers>
+    </recipeMaker> -->
+    <tradeTags>
+      <li>Clothing</li>
+      <li>Armor</li>
+    </tradeTags>
+    <thingCategories>
+      <li>SR_Middle</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>400</MaxHitPoints>
+      <WorkToMake>30000</WorkToMake>
+      <Mass>14</Mass>
+      <Flammability>0.4</Flammability>
+      <ArmorRating_Sharp>1.08</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.46</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.56</ArmorRating_Heat>
+      <Insulation_Cold>40</Insulation_Cold>
+      <Insulation_Heat>16</Insulation_Heat>
+      <EquipDelay>11</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <AimingDelayFactor>-0.09</AimingDelayFactor>
+      <CarryingCapacity>150</CarryingCapacity>
+      <MoveSpeed>+0.12</MoveSpeed>
+    </equippedStatOffsets>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Apparel/MiddlePoweredArmor_Heavy/MiddlePoweredArmor_Heavy</wornGraphicPath>
+      <layers>
+        <li>Middle</li>
+        <li>Shell</li>
+      </layers>
+      <tags>
+        <li>SR_HunterElite</li>
+        <li>SR_HunterEliteHeavy</li>
+        <li>SR_CorpInfantry</li>
+      </tags>
+      <defaultOutfitTags>
+        <li>Worker</li>
+      </defaultOutfitTags>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>10</weight>
+          <only>(255,255,255)</only>
+        </li>
+        <li>
+          <weight>15</weight>
+          <only>(255,255,255)</only>
+        </li>
+        <li>
+          <weight>20</weight>
+          <only>(255,255,255)</only>
+        </li>
+      </options>
+    </colorGenerator>
+    <comps>
+      <li Class="SRM.CompProperties_WeaponBelt">
+        <maxMassRanged>8</maxMassRanged>
+        <maxRangeRanged>999</maxRangeRanged>
+        <maxMassMelee>3</maxMassMelee>
+        <maxDpsMelee>100</maxDpsMelee>
+      </li>
+    </comps>
+    <thingSetMakerTags>
+      <li>SR_ApparelMilitary</li>
+    </thingSetMakerTags>
+  </ThingDef>
+
+
+</Defs>

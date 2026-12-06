@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Imperium deflector shield belts — CE balance.
+  Each belt is patched separately so EnergyShieldEnergyMax can differ by tier.
+-->
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira Faction: Milira Imperium</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+
+        <!-- Milira_Solarshieldbelt (vanilla: max 6.0, recharge 0.15) -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Solarshieldbelt"]/statBases/EnergyShieldEnergyMax</xpath>
+          <value>
+            <EnergyShieldEnergyMax>6</EnergyShieldEnergyMax>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Solarshieldbelt"]/statBases/EnergyShieldRechargeRate</xpath>
+          <value>
+            <EnergyShieldRechargeRate>0.3</EnergyShieldRechargeRate>
+          </value>
+        </li>
+
+        <!-- Milira_DarkMattershieldbelt (vanilla: max 6.0, recharge 0.15) -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_DarkMattershieldbelt"]/statBases/EnergyShieldEnergyMax</xpath>
+          <value>
+            <EnergyShieldEnergyMax>2.5</EnergyShieldEnergyMax>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_DarkMattershieldbelt"]/statBases/EnergyShieldRechargeRate</xpath>
+          <value>
+            <EnergyShieldRechargeRate>0.05</EnergyShieldRechargeRate>
+          </value>
+        </li>
+
+        <!-- Milira_Psionicshieldbelt (vanilla: max 6.0, recharge 0.15) -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Psionicshieldbelt"]/statBases/EnergyShieldEnergyMax</xpath>
+          <value>
+            <EnergyShieldEnergyMax>1.75</EnergyShieldEnergyMax>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Psionicshieldbelt"]/statBases/EnergyShieldRechargeRate</xpath>
+          <value>
+            <EnergyShieldRechargeRate>0.08</EnergyShieldRechargeRate>
+          </value>
+        </li>
+
+        <!-- Milira_Solarshieldbelt_II — NPC self-destruct (vanilla: max 6.0, recharge 0.2) -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Solarshieldbelt_II"]/statBases/EnergyShieldEnergyMax</xpath>
+          <value>
+            <EnergyShieldEnergyMax>6</EnergyShieldEnergyMax>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Solarshieldbelt_II"]/statBases/EnergyShieldRechargeRate</xpath>
+          <value>
+            <EnergyShieldRechargeRate>0.3</EnergyShieldRechargeRate>
+          </value>
+        </li>
+
+        <!-- Milira_DarkMattershieldbelt_II — NPC self-destruct (vanilla: max 6.0, recharge 0.15) -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_DarkMattershieldbelt_II"]/statBases/EnergyShieldEnergyMax</xpath>
+          <value>
+            <EnergyShieldEnergyMax>2.25</EnergyShieldEnergyMax>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_DarkMattershieldbelt_II"]/statBases/EnergyShieldRechargeRate</xpath>
+          <value>
+            <EnergyShieldRechargeRate>0.05</EnergyShieldRechargeRate>
+          </value>
+        </li>
+
+        <!-- Milira_Lydiashield. Ranged cost is min(damage, damageCap 1) * 0.05 = 0.05 per hit.
+             Full bar 4 is 80 hits. Recharge 0.01/s restores one hit every 5 seconds, including
+             while the shield is taking fire, so slower fire does not drain it.
+             After a break, 300 ticks (5 seconds) pass with no regen, then energyOnReset 0.2
+             (5 percent, 4 hits). Filling the remaining 3.8 takes 380 seconds. -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Lydiashield"]/statBases/EnergyShieldEnergyMax</xpath>
+          <value>
+            <EnergyShieldEnergyMax>4</EnergyShieldEnergyMax>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Lydiashield"]/statBases/EnergyShieldRechargeRate</xpath>
+          <value>
+            <EnergyShieldRechargeRate>0.01</EnergyShieldRechargeRate>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_Lydiashield"]/comps/li[@Class="MiliraImperium.CompProperties_DeflectorShield"]/startingTicksToReset</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/ThingDef[defName="Milira_Lydiashield"]/comps/li[@Class="MiliraImperium.CompProperties_DeflectorShield"]/startingTicksToReset</xpath>
+            <value>
+              <startingTicksToReset>300</startingTicksToReset>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_Lydiashield"]/comps/li[@Class="MiliraImperium.CompProperties_DeflectorShield"]</xpath>
+            <value>
+              <startingTicksToReset>300</startingTicksToReset>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_Lydiashield"]/comps/li[@Class="MiliraImperium.CompProperties_DeflectorShield"]/energyOnReset</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/ThingDef[defName="Milira_Lydiashield"]/comps/li[@Class="MiliraImperium.CompProperties_DeflectorShield"]/energyOnReset</xpath>
+            <value>
+              <energyOnReset>0.2</energyOnReset>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_Lydiashield"]/comps/li[@Class="MiliraImperium.CompProperties_DeflectorShield"]</xpath>
+            <value>
+              <energyOnReset>0.2</energyOnReset>
+            </value>
+          </nomatch>
+        </li>
+
+      </operations>
+    </match>
+  </Operation>
+</Patch>

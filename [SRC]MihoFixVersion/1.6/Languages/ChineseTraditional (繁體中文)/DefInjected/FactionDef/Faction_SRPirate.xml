@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: miho military entity -->
+  <SR_Faction_Pirate.label>美狐軍事組織</SR_Faction_Pirate.label>
+  <!-- EN: A military organisation comprised of the Mihos, adhering to the doctrine of "Miho Supremacy". These foxes represent a more formidable threat than the common pirate. They possess a large cache of old military equipments and combat drones from the Star Ring Corporation, which is somewhat overly advanced for many of the settlements in the Rimworld, fueling conspiracy theories that this group is supported by the Star Ring Corporation. Their financial means are not limited to targeted plundering; they are also heavily involved in trade.\n\nThey have no interest in persecuting weaker factions. -->
+  <SR_Faction_Pirate.description>由美狐族組成的軍事組織，堅持“美狐至上”的原則。這些狐貍的威脅比普通的海盜更可怕。他們擁有大量來自星環公司的舊型號軍事裝備和戰斗無人機，這對邊緣世界的許多定居點來說有些過于先進，甚至有陰謀論認為這個組織是由星環公司支持的。他們的經濟政策不僅限于有針對性的掠奪，還積極參與貿易，并且對迫害弱小的派系沒有興趣。\n\n此外，他們對同族普遍表現的友好。</SR_Faction_Pirate.description>
+  <!-- EN: commander -->
+  <SR_Faction_Pirate.leaderTitle>指揮官</SR_Faction_Pirate.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <SR_Faction_Pirate.messageDefendersAttacking>從 {1} 來的 {0} 正在攻擊你的 {2}。</SR_Faction_Pirate.messageDefendersAttacking>
+  <!-- EN: Miho -->
+  <SR_Faction_Pirate.pawnSingular>美狐族</SR_Faction_Pirate.pawnSingular>
+  <!-- EN: Mihos -->
+  <SR_Faction_Pirate.pawnsPlural>美狐族</SR_Faction_Pirate.pawnsPlural>
+  
+</LanguageData>

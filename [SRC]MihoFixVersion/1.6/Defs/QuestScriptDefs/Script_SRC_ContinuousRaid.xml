@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <QuestScriptDef>
+        <defName>SR_ContinuousRaid</defName>
+        <rootSelectionWeight>0.1</rootSelectionWeight>
+        <rootMinPoints>3000</rootMinPoints>
+        <isRootSpecial>true</isRootSpecial>
+        <autoAccept>true</autoAccept>
+        <successHistoryEvent MayRequire="Ludeon.RimWorld.Ideology">Raided_BanditCamp</successHistoryEvent>
+        <questNameRules>
+            <rulesStrings>
+                <li>questName->bad omen</li>
+                <li>questName->Suspicious breath</li>
+            </rulesStrings>
+        </questNameRules>
+        <questDescriptionRules>
+            <rulesStrings>
+                <li>questDescription->Your colonizer [askr_nameDef] noticed the wispy smoke rising from the horizon, indicating that a group of people were camping nearby. \n\nAn ominous premonition surged onto everyone's backs, perhaps a wave was about to come. \n\nThis base is heavily guarded, and attacking it requires a lot of preparation.</li>
+                <li>questDescription->An anonymous correspondent contacted us claiming that there are hostile factions camping around our base. \When they are fully prepared, they will launch sustained attacks. \n\nThis base is heavily guarded, and attacking it requires a lot of preparation.</li>
+                <li>detail ->[askr_nameDef] thinks we should take the initiative.</li>
+                <li>detail ->We may be able to take the initiative to end this farce.</li>
+                <li>detail ->[askr_nameDef] thinks we should keep watching.</li>
+            </rulesStrings>
+        </questDescriptionRules>
+        <root Class="QuestNode_Sequence">
+            <nodes>
+                <li Class="QuestNode_SubScript">
+                    <def>Util_RandomizePointsChallengeRating</def>
+                    <parms>
+                        <pointsFactorTwoStar>1.5</pointsFactorTwoStar>
+                        <pointsFactorThreeStar>2</pointsFactorThreeStar>
+                    </parms>
+                </li>
+                <li Class="QuestNode_GetMap" />
+
+                <li Class="QuestNode_Set">
+                    <name>siteDistRange</name>
+                    <value>4~5</value>
+                </li>
+                <li Class="QuestNode_GetPawn">
+                    <storeAs>asker</storeAs>
+                    <mustBeFreeColonist>true</mustBeFreeColonist>
+                </li>
+
+                <li Class="QuestNode_GetSiteTile">
+                    <storeAs>siteTile</storeAs>
+                    <preferCloserTiles>true</preferCloserTiles>
+                </li>
+
+                <li Class="SRM.QuestNode_SelectSiteFaction">
+                    <storeAs>sitePartDefs</storeAs>
+                    <storeFactionAs>siteFaction</storeFactionAs>
+                    <sitePartsTags>
+                        <li>
+                            <tag>SR_RallyPoint</tag>
+                        </li>
+                    </sitePartsTags>
+                    <mustBeHostileToFactionOf>$asker</mustBeHostileToFactionOf>
+                </li>
+
+                <li Class="QuestNode_GetDefaultSitePartsParams">
+                    <tile>$siteTile</tile>
+                    <faction>$siteFaction</faction>
+                    <sitePartDefs>$sitePartDefs</sitePartDefs>
+                    <storeSitePartsParamsAs>sitePartsParams</storeSitePartsParamsAs>
+                </li>
+
+                <li Class="QuestNode_GetSiteThreatPoints">
+                    <storeAs>sitePoints</storeAs>
+                    <sitePartsParams>$sitePartsParams</sitePartsParams>
+                </li>
+                <li Class="QuestNode_SubScript">
+                    <def>Util_GenerateSite</def>
+                </li>
+                <li Class="QuestNode_SpawnWorldObjects">
+                    <worldObjects>$site</worldObjects>
+                </li>
+
+                <li Class="QuestNode_WorldObjectTimeout">
+                    <worldObject>$site</worldObject>
+                    <isQuestTimeout>true</isQuestTimeout>
+                    <delayTicks>$(randInt(5,10)*60000)</delayTicks>
+                    <inSignalDisable>site.MapGenerated</inSignalDisable>
+                    <destroyOnCleanup>true</destroyOnCleanup>
+                    <node Class="QuestNode_Sequence">
+                        <nodes>
+                            <li Class="QuestNode_Letter">
+                                <label TKey="LetterLabelQuestExpired">Attack begins</label>
+                                <text TKey="LetterTextQuestExpired">The enemies besieging our base are fully prepared and will launch a sustained attack in the coming days!</text>
+                            </li>
+                            <li Class="QuestNode_Signal">
+                                <inSignal>site.Destroyed</inSignal>
+                                <outSignals>site.StartRaid</outSignals>
+                            </li>
+                        </nodes>
+                    </node>
+                </li>
+
+                <!-- If we enter and leave, the map is destroyed. Fail the quest. -->
+                <li Class="QuestNode_Signal">
+                    <inSignal>site.Destroyed</inSignal>
+                    <node Class="QuestNode_Sequence">
+                        <nodes>
+                            <li Class="QuestNode_Letter">
+                                <label TKey="LetterLabelQuestFailed">Action failed</label>
+                                <text TKey="LetterTextQuestFailed">Our strike operation has failed, and the enemy at the base has noticed and is preparing to launch an attack in advance. \But we noticed that they have set up a supply point in another place, and perhaps we can destroy this place to settle this farce.</text>
+                            </li>
+                            <li Class="QuestNode_Signal">
+                                <inSignal>site.Destroyed</inSignal>
+                                <outSignals>site.Released</outSignals>
+                            </li>
+                        </nodes>
+                    </node>
+                </li>
+
+                <li Class="QuestNode_Signal">
+                    <inSignal>site.AllEnemiesDefeated</inSignal>
+                    <node Class="QuestNode_Sequence">
+                        <nodes>
+                            <li Class="QuestNode_Letter">
+                                <label>Action successful</label>
+                                <text>Our troops have destroyed the assembly point here, and these guys will not harass us again for a period of time.</text>
+                            </li>
+                            <li Class="QuestNode_Notify_PlayerRaidedSomeone">
+                                <getRaidersFromMapParent>$site</getRaidersFromMapParent>
+                            </li>
+                            <li Class="QuestNode_End">
+                                <outcome>Success</outcome>
+                            </li>
+                        </nodes>
+                    </node>
+                </li>
+
+                <li Class="QuestNode_GetRandomInRangeInt">
+                    <storeAs>raidCount</storeAs>
+                    <range>3~10</range>
+                </li>
+
+                <li Class="QuestNode_Set">
+                    <name>firstRaidDelayTicks</name>
+                    <value>$(roundToTicksRough(randInt(60000, 120000)))</value>
+                </li>
+
+                <li Class="QuestNode_Set">
+                    <name>nextRaidDelayTicks</name>
+                    <value>$(roundToTicksRough(randInt(60000, 120000)))</value>
+                </li>
+
+                <li Class="QuestNode_GetFaction">
+                    <allowEnemy>true</allowEnemy>
+                    <mustBePermanentEnemy>true</mustBePermanentEnemy>
+                    <storeAs>enemyFaction</storeAs>
+                </li>
+
+                <li Class="QuestNode_Signal">
+                    <inSignal>site.Released</inSignal>
+                    <node Class="QuestNode_Sequence">
+                        <nodes>
+                            <li Class="QuestNode_GetMap" />
+
+                            <li Class="QuestNode_Set">
+                                <name>siteDistRange1</name>
+                                <value>4~5</value>
+                            </li>
+
+                            <li Class="QuestNode_GetSiteTile">
+                                <storeAs>siteTile1</storeAs>
+                                <preferCloserTiles>true</preferCloserTiles>
+                            </li>
+
+                            <li Class="QuestNode_GetDefaultSitePartsParams">
+                                <tile>$siteTile1</tile>
+                                <faction>$siteFaction</faction>
+                                <sitePartDefs>$sitePartDefs</sitePartDefs>
+                                <storeSitePartsParamsAs>sitePartsParams1</storeSitePartsParamsAs>
+                            </li>
+
+                            <li Class="QuestNode_GetSiteThreatPoints">
+                                <storeAs>sitePoints1</storeAs>
+                                <sitePartsParams>$sitePartsParams1</sitePartsParams>
+                            </li>
+
+                            <li Class="QuestNode_Set">
+                                <name>sitePoints1</name>
+                                <value>($sitePoints1*0.75)</value>
+                            </li>
+
+                            <li Class="QuestNode_SubScript">
+                                <def>S_RUtil_GenerateSubSite</def>
+                            </li>
+                            <li Class="QuestNode_SpawnWorldObjects">
+                                <worldObjects>$site1</worldObjects>
+                            </li>
+                            <li Class="QuestNode_WorldObjectTimeout">
+                                <worldObject>$site1</worldObject>
+                                <isQuestTimeout>true</isQuestTimeout>
+                                <delayTicks>$(randInt(2,3)*60000)</delayTicks>
+                                <inSignalDisable>site.MapGenerated</inSignalDisable>
+                                <destroyOnCleanup>true</destroyOnCleanup>
+                                <node Class="QuestNode_Sequence">
+                                    <nodes>
+                                        <li Class="QuestNode_Letter">
+                                            <label TKey="LetterLabelQuestExpired">the action of enemy</label>
+                                            <text TKey="LetterTextQuestExpired">The enemy at the storage point has withdrawn, and they will launch a sustained attack in the next few days!</text>
+                                        </li>
+                                    </nodes>
+                                </node>
+                            </li>
+                        </nodes>
+                    </node>
+                </li>
+
+                <li Class="QuestNode_Signal">
+                    <inSignal>site.Released</inSignal>
+                    <node Class="QuestNode_Sequence">
+                        <nodes>
+                            <li Class="QuestNode_Subscript">
+                                <def>Util_RaidDelayRepeatable</def>
+                                <parms>
+                                    <points>$($points*0.75)</points>
+                                </parms>
+                            </li>
+                        </nodes>
+                    </node>
+                </li>
+
+                <li Class="QuestNode_End">
+                    <inSignal>site.AllEnemiesDefeated</inSignal>
+                    <outcome>Success</outcome>
+                </li>
+
+                <li Class="QuestNode_End">
+                    <inSignal>site1.AllEnemiesDefeated</inSignal>
+                    <outcome>Success</outcome>
+                </li>
+
+                <li Class="QuestNode_AllSignals">
+                    <inSignals>
+                        <li>AllRaidsSent</li>
+                    </inSignals>
+                    <node Class="QuestNode_Sequence">
+                        <nodes>
+                            <li Class="QuestNode_Letter">
+                                <label>The attack is over</label>
+                                <text>The enemy has deployed attackers on all sites, and they will not harass us again for a period of time.</text>
+                            </li>
+                            <li Class="QuestNode_End" />
+                        </nodes>
+                    </node>
+                </li>
+            </nodes>
+        </root>
+    </QuestScriptDef>
+
+    <QuestScriptDef>
+        <defName>S_RUtil_GenerateSubSite</defName>
+        <root Class="QuestNode_GenerateSite">
+            <sitePartsParams>$sitePartsParams1</sitePartsParams>
+            <hiddenSitePartsPossible>$hiddenSitePartsPossible1</hiddenSitePartsPossible>
+            <storeAs>site1</storeAs>
+            <faction>$siteFaction</faction>
+            <tile>$siteTile1</tile>
+        </root>
+    </QuestScriptDef>
+
+    <SitePartDef>
+        <defName>SR_RallyPoint</defName>
+        <label>rally point</label>
+        <description>A rally point.</description>
+        <workerClass>SRM.SitePartWorker_RallyPoint</workerClass>
+        <siteTexture>World/WorldObjects/Sites/Outpost</siteTexture>
+        <expandingIconTexture>World/WorldObjects/Expanding/Sites/Outpost</expandingIconTexture>
+        <applyFactionColorToSiteTexture>true</applyFactionColorToSiteTexture>
+        <showFactionInInspectString>true</showFactionInInspectString>
+        <requiresFaction>true</requiresFaction>
+        <approachOrderString>Attack {0}</approachOrderString>
+        <approachingReportString>Attacking {0}</approachingReportString>
+        <arrivedLetter>There is an enemy outpost in this area.</arrivedLetter>
+        <arrivedLetterDef>NegativeEvent</arrivedLetterDef>
+        <wantsThreatPoints>true</wantsThreatPoints>
+        <minThreatPoints>350</minThreatPoints>
+        <selectionWeight>0</selectionWeight>
+        <minMapSize>(150,1,150)</minMapSize>
+        <tags>
+            <li>SR_RallyPoint</li>
+        </tags>
+        <excludesTags>
+            <li>Outpost</li>
+            <li>MineralScannerPreciousLumpThreat</li>
+            <li>ItemStashQuestThreat</li>
+            <li>DownedRefugeeQuestThreat</li>
+            <li>PrisonerRescueQuestThreat</li>
+            <li>QuestActiveThreatDefense</li>
+            <li>QuestActiveThreatDefenseNoHidden</li>
+            <li>MechCluster</li>
+            <li>MechClusterForceNoConditionCauser</li>
+            <li>SleepingMechanoids</li>
+            <li>Manhunters</li>
+        </excludesTags>
+    </SitePartDef>
+
+    <GenStepDef>
+        <defName>SR_RallyPoint</defName>
+        <linkWithSite>SR_RallyPoint</linkWithSite>
+        <order>450</order>
+        <genStep Class="SRM.GenStep_RallyPoint" />
+    </GenStepDef>
+
+    <GenStepDef>
+        <defName>SR_RallyPointPower</defName>
+        <linkWithSite>SR_RallyPoint</linkWithSite>
+        <order>451</order>
+        <genStep Class="GenStep_Power" />
+    </GenStepDef>
+</Defs>

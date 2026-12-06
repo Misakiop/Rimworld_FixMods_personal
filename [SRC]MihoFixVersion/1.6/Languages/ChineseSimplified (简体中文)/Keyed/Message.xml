@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+    <!-- 娑堟伅鏄剧ず -->
+    <!-- EN: A reactor has shut down -->
+  <SR_EmergencyStop>有一个反应堆停机了</SR_EmergencyStop>
+
+    <!-- EN: Must be placed next to the reactor -->
+  <SR_MustPlaceNearReactor>必须摆放在反应堆旁边</SR_MustPlaceNearReactor>
+    <!-- EN: Must face the reactor directly -->
+  <SR_WrongRotate>必须正对着反应堆</SR_WrongRotate>
+
+    <!-- EN: The armor installed on {0} is completely damaged -->
+  <SR_CosumArmorBroke>{0}安装的装甲完全损坏了</SR_CosumArmorBroke>
+    <!-- EN: The armor installed on {0} absorbed the damage -->
+  <SR_DamageAbsorbed>{0}安装的装甲吸收了伤害</SR_DamageAbsorbed>
+
+    <!-- EN: The ammunition rack of {0} malfunctioned, preventing it from being loaded. -->
+  <SR_AmmoRackDisabledTip>{0}的弹药架故障，导致其无法装填</SR_AmmoRackDisabledTip>
+    <!-- EN: The fault of the ammunition rack of {0} has been eliminated and it can now be loaded -->
+  <SR_AmmoRackEnabled>{0}的弹药架故障排除了，现在可以装填</SR_AmmoRackEnabled>
+
+
+    <!-- EN: Your order has been delivered -->
+  <SR_OrderArrived>您的订单已送达</SR_OrderArrived>
+    <!-- EN: There aren't enough silver -->
+  <SR_NotEnoughSilver>没有足够的白银</SR_NotEnoughSilver>
+    <!-- EN: There aren't enough resources -->
+  <SR_NotEnoughResource>没有足够的资源</SR_NotEnoughResource>
+    <!-- EN: The goods have been refreshed. -->
+  <SR_GoodsRefreshed>货物已刷新</SR_GoodsRefreshed>
+
+    <!-- EN: Orbital strike begins -->
+  <SR_OrbitStrikeStart>轨道打击开始</SR_OrbitStrikeStart>
+    <!-- EN: The orbital strike has ended -->
+  <SR_OrbitStrikeEnd>轨道打击已结束</SR_OrbitStrikeEnd>
+
+    <!-- EN: The orbital airdrop has arrived -->
+  <SR_OrbitAirDrop>轨道空投已到达</SR_OrbitAirDrop>
+    <!-- EN: The orbital shock wave has arrived -->
+  <SR_OrbitShockWaveStart>轨道冲击波已到达</SR_OrbitShockWaveStart>
+
+    <!-- EN: Your mercenary didn't find any pick-up personnel after arriving at the destination. Now they have returned. -->
+  <SR_MercenaryArriveFail>您的干员到达目的地后并没有发现接应人员，现在他们已经返回。</SR_MercenaryArriveFail>
+
+    <!-- EN: promo code already used -->
+  <SR_CodeAlreadyOwned>激活码已使用</SR_CodeAlreadyOwned>
+    <!-- EN: promo code expired -->
+  <SR_CodeExpired>激活码已过期</SR_CodeExpired>
+    <!-- EN: promo code activated! -->
+  <SR_CodeActivated>激活码激活！</SR_CodeActivated>
+    <!-- EN: unknown promo code -->
+  <SR_CodeNotFound>未知激活码</SR_CodeNotFound>
+    <!-- EN: promo code already used -->
+  <SR_StaticPromoCodeUsed>激活码已使用</SR_StaticPromoCodeUsed>
+    <!-- EN: unknown promo code -->
+  <SR_UnavailableStaticPromoCode>未知激活码</SR_UnavailableStaticPromoCode>
+    <!-- EN: {0}% off -->
+  <SR_PercentageDiscount>{0}%折扣</SR_PercentageDiscount>
+    <!-- EN: spend {0} save {1} -->
+  <SR_SpendAndSave>满{0}减{1}</SR_SpendAndSave>
+    <!-- EN: fixed discount of {0} silver -->
+  <SR_FixedAmount>无条件减免{0}银</SR_FixedAmount>
+    <!-- EN: free shipping -->
+  <SR_FreeShipping>免运费</SR_FreeShipping>
+
+
+    <!-- EN: Deep scan completed: located underground {0}. -->
+  <SR_DeepResourceFound>深层扫描完成：已定位地下{0}矿脉。</SR_DeepResourceFound>
+    <!-- EN: Deep scan failed: no suitable underground deposit could be marked near the target. -->
+  <SR_DeepResourceScanFailed>深层扫描失败：目标附近没有可标定的地下矿点。</SR_DeepResourceScanFailed>
+  <!-- UNUSED -->
+  <SR_NoValidTarget>无效目标点</SR_NoValidTarget>
+  <SR_CreateSupport>支援请求已创建：{0}</SR_CreateSupport>
+  <SR_StartPlanningSupport>开始规划支援请求：{0}</SR_StartPlanningSupport>
+  <SR_NoMapCanUse>无可用地图</SR_NoMapCanUse>
+
+</LanguageData>

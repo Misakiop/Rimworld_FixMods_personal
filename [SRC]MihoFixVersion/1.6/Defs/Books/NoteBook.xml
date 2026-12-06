@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="BookBase">
+    <thingClass>Book</thingClass>
+    <defName>SR_NoteBook</defName>
+    <label>note book</label>
+    <description>A filled notebook brimming with handwritten notes, sketches, and musings. It captures the thoughts, ideas, and inspirations of its owner, serving as a personal archive of knowledge and experiences.</description>
+    <graphicData>
+      <texPath>Things/Items/Book/NoteBook/NoteBook</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Items/Book/NoteBook/NoteBook</uiIconPath>
+    <statBases>
+      <MarketValue>500</MarketValue>
+    </statBases>
+    <tradeability>Sellable</tradeability>
+    <comps>
+      <li Class="CompProperties_Book">
+        <nameMaker>Namer_NoteBook</nameMaker>
+        <descriptionMaker>Description_NoteBook</descriptionMaker>
+        <ageYearsRange>1~10</ageYearsRange>
+        <openGraphic>
+          <texPath>Things/Items/Book/NoteBook/NoteBook_Open</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>0.7</drawSize>
+        </openGraphic>
+        <verticalGraphic>
+          <texPath>Things/Items/Book/NoteBook/NoteBook_Vertical</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <addTopAltitudeBias>true</addTopAltitudeBias>
+        </verticalGraphic>
+        <doers>
+          <li Class="BookOutcomeProperties_GainSkillExp" />
+          <li Class="BookOutcomeProperties_JoyFactorModifier" />
+          <li Class="SRM.BookOutcomeProperties_Incident">
+            <chancePerHourRange>1</chancePerHourRange>
+            <minDaysPassed>4</minDaysPassed>
+            <incidents>
+              <GiveQuest_Random>15</GiveQuest_Random>
+              <SR_AbruptMeteorologicalVariation>2</SR_AbruptMeteorologicalVariation>
+              <SR_JammerGasFallout>1</SR_JammerGasFallout>
+              <SR_HeatGasFallout>1</SR_HeatGasFallout>
+              <SR_EMPGasFallout>1</SR_EMPGasFallout>
+              <SR_PromoCodeInBook>4</SR_PromoCodeInBook>
+              <!-- <SR_MultiInc_Imminent_Raid>2</SR_MultiInc_Imminent_Raid> -->
+            </incidents>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <thingSetMakerTags Inherit="False" />
+  </ThingDef>
+
+</Defs>

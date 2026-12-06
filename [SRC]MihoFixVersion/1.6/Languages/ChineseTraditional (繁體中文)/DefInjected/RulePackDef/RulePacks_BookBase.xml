@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <SR_BookUtility.rulePack.rulesFiles>
+    <li>SR_Name->Names/SR_Name</li>
+    <li>SR_NameSpecific->Names/SR_NameSpecific</li>
+    <li>SR_NameSpecial->Names/SR_NameSpecial</li>
+    <li>SR_City->Names/SR_City</li>
+    <li>SR_FeatureArtical->Words/Adjectives/SR_FeatureArtical</li>
+    <li>SR_FeaturePicture->Words/Adjectives/SR_FeaturePicture</li>
+  </SR_BookUtility.rulePack.rulesFiles>
+  <SR_BookUtility.rulePack.rulesStrings>
+    <li>SR_Author->[SR_NameSpecific]</li>
+    <li>SR_Author(p=0.5)->[SR_NameSpecial]</li>
+    <li>SR_Author(p=3)->[SR_Name]</li>
+    <li>SR_AuthorKnowledge->[SR_NameSpecific]</li>
+    <li>SR_AuthorKnowledge(p=0.5)->[SR_NameSpecial]</li>
+    <li>SR_FeatureBook->[SR_FeatureArtical]</li>
+    <li>SR_FeatureBook->[SR_FeaturePicture]</li>
+  </SR_BookUtility.rulePack.rulesStrings>
+  
+</LanguageData>

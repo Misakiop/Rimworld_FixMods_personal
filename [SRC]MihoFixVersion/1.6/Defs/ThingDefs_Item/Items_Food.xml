@@ -1,0 +1,205 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <thingDef Abstract="true" Name="SR_Meal" ParentName="MealBase">
+    <thingSetMakerTags>
+      <li>SR_Meal</li>
+    </thingSetMakerTags>
+  </thingDef>
+
+  <ThingDef ParentName="SR_Meal">
+    <defName>SR_PositiveFlowerCandy</defName>
+    <label>sunflower candy</label>
+    <description>A powder made from the finely ground petals of the sunflower, which has refreshing properties. Oh, and it will make the user feel better and replenish their Yang energy.</description>
+    <descriptionHyperlinks>
+      <HediffDef>Miho_PositiveFlower_Tea_High</HediffDef>
+    </descriptionHyperlinks>
+    <graphicData>
+      <texPath>Things/Items/Foods/PositiveFlowerCandy</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>9</MarketValue>
+      <WorkToMake>450</WorkToMake>
+      <Nutrition>0.3</Nutrition>
+    </statBases>
+    <ingestible>
+      <preferability>MealFine</preferability>
+      <tasteThought>AteFineMeal</tasteThought>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+      <joy>0.20</joy><!-- 用于作为小零食主动吃 -->
+      <joyKind>Gluttonous</joyKind>
+      <!-- <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>Miho_PositiveFlower_Tea_High</hediffDef>
+          <severity>0.5</severity>
+          <toleranceChemical>Miho_PositiveFlower_Tea</toleranceChemical>
+        </li>
+      </outcomeDoers> -->
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Ingredients">
+        <splitTransferableFoodKind>true</splitTransferableFoodKind>
+      </li>
+    </comps>
+    <!-- <tradeTags>
+      <li>ExoticMisc</li>
+    </tradeTags> -->
+  </ThingDef>
+
+  <ThingDef ParentName="SR_Meal">
+    <defName>SR_MarbleMousseCake</defName>
+    <label>marble mousse cake</label>
+    <description>Mousse cakes with marble lines, layers of soft cakes with different flavours on each layer. On top is a thin layer of cream sprinkled with sunflower frosting and crushed dried berries.\n\n\nDon't forget the Fleet meal coupon every Thursday.</description>
+    <!-- <descriptionHyperlinks>
+      <HediffDef>SR_MarbleMousseCakeHigh</HediffDef>
+    </descriptionHyperlinks> -->
+    <graphicData>
+      <texPath>Things/Items/Foods/MarbleMousseCake</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>25</MarketValue>
+      <WorkToMake>450</WorkToMake>
+      <Nutrition>0.9</Nutrition>
+    </statBases>
+    <ingestible>
+      <preferability>MealFine</preferability>
+      <tasteThought>SR_AteMarbleMousseCake</tasteThought>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+      <joy>0.10</joy><!-- 用于作为小零食主动吃 -->
+      <joyKind>Gluttonous</joyKind>
+      <!-- <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>SR_MarbleMousseCakeHigh</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers> -->
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Ingredients">
+        <splitTransferableFoodKind>true</splitTransferableFoodKind>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="SR_Meal">
+    <defName>SR_SunshineCake</defName>
+    <label>sunshine cake</label>
+    <description>Helium-encapsulated packaged desserts, which do not have to worry about shelf life, are usually distributed to warfighters. It looks and tastes just fine, but it's great for a fox that's been fighting for a long time. The cake is mixed with sunflower sugar, which can replenish the mystical energy to a certain extent.\n\n\nChoose between the bullet and this.</description>
+    <!-- <descriptionHyperlinks>
+      <HediffDef>SR_SunshineCakeHigh</HediffDef>
+    </descriptionHyperlinks> -->
+    <graphicData>
+      <texPath>Things/Items/Foods/SunshineCake</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>20</MarketValue>
+      <WorkToMake>450</WorkToMake>
+      <Nutrition>0.9</Nutrition>
+    </statBases>
+    <ingestible>
+      <preferability>MealFine</preferability>
+      <tasteThought>SR_AteSunshineCake</tasteThought>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+      <joy>0.10</joy><!-- 用于作为小零食主动吃 -->
+      <joyKind>Gluttonous</joyKind>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_OffsetNeed">
+          <need>Chemical_Miho_PositiveFlower_Tea</need>
+          <offset>+1.0</offset>
+        </li>
+        <li Class="SRM.IngestionOutcomeDoer_AddHediffSeverity">
+          <hediffDef>Miho_Elegans_Hediff</hediffDef>
+          <severity>+1.0</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Ingredients">
+        <splitTransferableFoodKind>true</splitTransferableFoodKind>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="SR_Meal">
+    <defName>SR_MihoDaifuku</defName>
+    <label>miho daifuku</label>
+    <description>White in appearance, the dessert made of glutinous rice is filled with jam. It may taste a little sweet, but it will not stick to your teeth. Although it sounds very ordinary, it has always been a hot star dessert in short supply, both on the spaceship and on the ground.\n\n\nDoes not contain any meat ingredients, I am serious.</description>
+    <!-- <descriptionHyperlinks>
+      <HediffDef>SR_MihoDaifukuHigh</HediffDef>
+    </descriptionHyperlinks> -->
+    <graphicData>
+      <texPath>Things/Items/Foods/MihoDaifuku</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>25</MarketValue>
+      <WorkToMake>450</WorkToMake>
+      <Nutrition>0.9</Nutrition>
+    </statBases>
+    <ingestible>
+      <preferability>MealFine</preferability>
+      <tasteThought>SR_AteMihoDaifuku</tasteThought>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+      <joy>0.40</joy><!-- 用于作为小零食主动吃 -->
+      <joyKind>Gluttonous</joyKind>
+      <!-- <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>SR_MihoDaifukuHigh</hediffDef>
+          <severity>1.0</severity>
+        </li>
+      </outcomeDoers> -->
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Ingredients">
+        <splitTransferableFoodKind>true</splitTransferableFoodKind>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="SR_Meal">
+    <defName>SR_ElnoHoneyCookies</defName>
+    <label>elno honey cookies</label>
+    <description>A classic dessert for the cold country miho tribe. A small, round, flaky pastry filled with toffee filled with sunflower sugar and cream. Low water content, easy to preserve. Because it is too sweet, it is usually served as afternoon tea with helianto tea.</description>
+    <!-- <descriptionHyperlinks>
+      <HediffDef>SR_MihoDaifukuHigh</HediffDef>
+    </descriptionHyperlinks> -->
+    <graphicData>
+      <texPath>Things/Items/Foods/ElnoHoneyCookie</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>10</MarketValue>
+      <WorkToMake>450</WorkToMake>
+      <Nutrition>0.45</Nutrition>
+    </statBases>
+    <ingestible>
+      <preferability>MealFine</preferability>
+      <tasteThought>SR_AteElnoHoneyCookies</tasteThought>
+      <ingestEffect>EatVegetarian</ingestEffect>
+      <ingestSound>Meal_Eat</ingestSound>
+      <joy>0.10</joy><!-- 用于作为小零食主动吃 -->
+      <joyKind>Gluttonous</joyKind>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_OffsetNeed">
+          <need>Chemical_Miho_PositiveFlower_Tea</need>
+          <offset>+0.5</offset>
+        </li>
+        <li Class="SRM.IngestionOutcomeDoer_AddHediffSeverity">
+          <hediffDef>Miho_Elegans_Hediff</hediffDef>
+          <severity>+0.5</severity>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Ingredients">
+        <splitTransferableFoodKind>true</splitTransferableFoodKind>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>

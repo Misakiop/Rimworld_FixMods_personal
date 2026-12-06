@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <!-- ==================== AmmoSet ========================== -->
+
+    <CombatExtended.AmmoSetDef>
+        <defName>AmmoSet_556x45mmNATO_SRC</defName>
+        <label>5.56x45mm NATO SRC</label>
+        <ammoTypes>
+            <Ammo_556x45mmNATO_FMJ>Bullet_556x45mmNATO_FMJ_SRC</Ammo_556x45mmNATO_FMJ>
+            <Ammo_556x45mmNATO_AP>Bullet_556x45mmNATO_AP_SRC</Ammo_556x45mmNATO_AP>
+            <Ammo_556x45mmNATO_HP>Bullet_556x45mmNATO_HP_SRC</Ammo_556x45mmNATO_HP>
+            <Ammo_556x45mmNATO_Incendiary>Bullet_556x45mmNATO_Incendiary_SRC</Ammo_556x45mmNATO_Incendiary>
+            <Ammo_556x45mmNATO_HE>Bullet_556x45mmNATO_HE_SRC</Ammo_556x45mmNATO_HE>
+            <Ammo_556x45mmNATO_Sabot>Bullet_556x45mmNATO_Sabot_SRC</Ammo_556x45mmNATO_Sabot>
+        </ammoTypes>
+        <similarTo>AmmoSet_RifleIntermediate</similarTo>
+    </CombatExtended.AmmoSetDef>
+
+    <!-- ================== Projectiles ================== -->
+
+    <ThingDef ParentName="Base556x45mmNATOBullet">
+		<defName>Bullet_556x45mmNATO_FMJ_SRC</defName>
+		<label>5.56mm NATO bullet (FMJ)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>21</damageAmountBase>
+			<armorPenetrationSharp>6</armorPenetrationSharp>
+			<armorPenetrationBlunt>34.18</armorPenetrationBlunt>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base556x45mmNATOBullet">
+		<defName>Bullet_556x45mmNATO_AP_SRC</defName>
+		<label>5.56mm NATO bullet (AP)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>14</damageAmountBase>
+			<armorPenetrationSharp>12</armorPenetrationSharp>
+			<armorPenetrationBlunt>34.18</armorPenetrationBlunt>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base556x45mmNATOBullet">
+		<defName>Bullet_556x45mmNATO_HP_SRC</defName>
+		<label>5.56mm NATO bullet (HP)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>27</damageAmountBase>
+			<armorPenetrationSharp>3</armorPenetrationSharp>
+			<armorPenetrationBlunt>34.18</armorPenetrationBlunt>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base556x45mmNATOBullet">
+		<defName>Bullet_556x45mmNATO_Incendiary_SRC</defName>
+		<label>5.56mm NATO bullet (AP-I)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>14</damageAmountBase>
+			<armorPenetrationSharp>12</armorPenetrationSharp>
+			<armorPenetrationBlunt>34.18</armorPenetrationBlunt>
+			<secondaryDamage>
+				<li>
+					<def>Flame_Secondary</def>
+					<amount>4</amount>
+				</li>
+			</secondaryDamage>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base556x45mmNATOBullet">
+		<defName>Bullet_556x45mmNATO_HE_SRC</defName>
+		<label>5.56mm NATO bullet (AP-HE)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>21</damageAmountBase>
+			<armorPenetrationSharp>6</armorPenetrationSharp>
+			<armorPenetrationBlunt>34.18</armorPenetrationBlunt>
+			<secondaryDamage>
+				<li>
+					<def>Bomb_Secondary</def>
+					<amount>8</amount>
+				</li>
+			</secondaryDamage>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base556x45mmNATOBullet">
+		<defName>Bullet_556x45mmNATO_Sabot_SRC</defName>
+		<label>5.56mm NATO bullet (Sabot)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>11</damageAmountBase>
+			<armorPenetrationSharp>21</armorPenetrationSharp>
+			<armorPenetrationBlunt>44.18</armorPenetrationBlunt>
+			<speed>227</speed>
+		</projectile>
+	</ThingDef>
+
+</Defs>

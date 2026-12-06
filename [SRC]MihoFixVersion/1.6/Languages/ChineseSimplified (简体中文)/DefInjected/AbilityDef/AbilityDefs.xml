@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: electric arc -->
+  <SR_ElectricArc.label>闪电链</SR_ElectricArc.label>
+  <!-- EN: Activate the psychic connection of the handle of the staff, release all the charges stored on the tip of the staff, and launch a powerful lightning strike to attack enemies within a certain range.\n\nIt will have greater power in special weather conditions or when hitting mechanoid. -->
+  <SR_ElectricArc.description>启动杖柄的灵能链接，将储存在杖头上的电荷全数释放，发射一道强力的闪电攻击一个范围内的敌人。\n\n在特殊的天气下或击中机械体时将具有更强的威力。</SR_ElectricArc.description>
+  
+</LanguageData>

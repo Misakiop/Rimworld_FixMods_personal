@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira Faction: Milira Imperium</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MiliraTurretGun_Orbital_Laser_Fighter_Griffin"]/verbs/li</xpath>
+          <value><range>119</range></value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MiliraTurretGun_WyvernFighter"]/verbs/li</xpath>
+          <value><range>119</range></value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MiliraTurretGun_FOXIILauncher"]/verbs/li</xpath>
+          <value><range>119</range></value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MiliraTurretGun_Orbital_Laser_Fighter"]/verbs/li</xpath>
+          <value><range>119</range></value>
+        </li>
+
+      </operations>
+    </match>
+  </Operation>
+</Patch>

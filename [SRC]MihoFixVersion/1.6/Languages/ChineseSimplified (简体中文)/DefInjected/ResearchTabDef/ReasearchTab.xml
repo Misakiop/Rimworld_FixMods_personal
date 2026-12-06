@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Star Ring Corp -->
+  <SR_ResearchTab.label>星环公司科技</SR_ResearchTab.label>
+  <!-- EN: Star Ring is a new miho enterprise that originated from Plyusade -10b. It has made remarkable achievements in nanomechanical manufacturing, infrastructure, rail transit, medical supplies production, and the design and manufacture of military and civilian equipment. -->
+  <SR_ResearchTab.generalDescription>星环公司是一家起源于普利萨德10b的新兴美狐巨企政权，在纳米机械制造、基础建设、轨道交通、医疗物资生产、军/民用装备设计和制造中颇有建树。</SR_ResearchTab.generalDescription>
+  <!-- EN: The publicly available database of Star Ring -->
+  <SR_ResearchTab.generalTitle>星环公司已公开资料库</SR_ResearchTab.generalTitle>
+  
+</LanguageData>

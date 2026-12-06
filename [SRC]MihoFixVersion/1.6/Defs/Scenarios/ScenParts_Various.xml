@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ScenPartDef>
+    <defName>SR_FirstConnection</defName>
+    <label>first connection</label>
+    <category>Misc</category>
+    <scenPartClass>SRM.ScenPart_Rule_FirstConnected</scenPartClass>
+  </ScenPartDef>
+
+  <ScenPartDef>
+    <defName>SR_Goods</defName>
+    <label>extra goods</label>
+    <scenPartClass>SRM.ScenPart_SR_Goods</scenPartClass>
+    <category>StartingItem</category>
+    <selectionWeight>0</selectionWeight>
+    <summaryPriority>300</summaryPriority>
+  </ScenPartDef>
+
+  <ScenPartDef>
+    <defName>SR_Mercenary</defName>
+    <label>extra mercenaries</label>
+    <scenPartClass>SRM.ScenPart_SR_Mercenary</scenPartClass>
+    <category>StartingItem</category>
+    <selectionWeight>0</selectionWeight>
+    <summaryPriority>300</summaryPriority>
+  </ScenPartDef>
+
+  <ScenPartDef>
+    <defName>SR_DisableHARReroll</defName>
+    <label>Disable HAR randomize reroll</label>
+    <scenPartClass>SRM.ScenPart_Rule_DisableHARReroll</scenPartClass>
+    <category>StartingItem</category>
+    <selectionWeight>0</selectionWeight>
+    <summaryPriority>300</summaryPriority>
+  </ScenPartDef>
+
+  <ScenPartDef>
+    <defName>SR_SendLetter</defName>
+    <label>letter</label>
+    <category>Misc</category>
+    <scenPartClass>SRM.ScenPart_SR_Letter</scenPartClass>
+  </ScenPartDef>
+</Defs>

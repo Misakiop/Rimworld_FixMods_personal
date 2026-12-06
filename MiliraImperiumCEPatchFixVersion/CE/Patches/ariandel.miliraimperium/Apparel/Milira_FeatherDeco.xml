@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira Faction: Milira Imperium</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_FeatherDeco"]/statBases</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_FeatherDeco"]</xpath>
+            <value>
+              <statBases />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_FeatherDeco"]/statBases</xpath>
+          <value>
+            <statBases Inherit="False">
+              <MaxHitPoints>2000</MaxHitPoints>
+              <Flammability>0</Flammability>
+              <DeteriorationRate>1</DeteriorationRate>
+              <Beauty>1</Beauty>
+              <Mass>0.2</Mass>
+              <EquipDelay>0.5</EquipDelay>
+              <Bulk>1</Bulk>
+              <WornBulk>0.5</WornBulk>
+              <WorkToMake>24000</WorkToMake>
+              <ArmorRating_Sharp>23</ArmorRating_Sharp>
+              <ArmorRating_Blunt>80</ArmorRating_Blunt>
+              <ArmorRating_Heat>0.8</ArmorRating_Heat>
+              <StuffEffectMultiplierArmor>10</StuffEffectMultiplierArmor>
+              <Insulation_Cold>8</Insulation_Cold>
+              <Insulation_Heat>6</Insulation_Heat>
+            </statBases>
+          </value>
+        </li>
+        <li Class="PatchOperationAddModExtension">
+          <xpath>Defs/ThingDef[defName="Milira_FeatherDeco"]</xpath>
+          <value>
+            <li Class="CombatExtended.PartialArmorExt">
+              <stats />
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_FeatherDeco"]/equippedStatOffsets</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_FeatherDeco"]</xpath>
+            <value>
+              <equippedStatOffsets />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_FeatherDeco"]/equippedStatOffsets</xpath>
+          <value>
+            <equippedStatOffsets Inherit="False">
+              <MentalBreakThreshold>-0.5</MentalBreakThreshold>
+              <ToxicEnvironmentResistance>1</ToxicEnvironmentResistance>
+              <PsychicSensitivity>2</PsychicSensitivity>
+              <MeditationFocusGain>0.5</MeditationFocusGain>
+              <PsychicEntropyRecoveryRate>0.5</PsychicEntropyRecoveryRate>
+              <AL_ShroudPotential>0.2</AL_ShroudPotential>
+            </equippedStatOffsets>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_FeatherDeco"]/apparel</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_FeatherDeco"]</xpath>
+            <value>
+              <apparel />
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

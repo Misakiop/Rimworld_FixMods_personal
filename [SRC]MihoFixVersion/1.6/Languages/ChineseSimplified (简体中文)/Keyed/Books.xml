@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    
+    <!-- EN: After reading {0}, an inspiration was obtained. -->
+  <BookInspirationkMessage>在阅读了{0}之后，获得了一个灵感。</BookInspirationkMessage>
+
+    <!-- EN: The chance of getting inspiration -->
+  <BookInspiration>获得灵感几率</BookInspiration>
+    <!-- EN: The chance of getting hediff -->
+  <BookHediff>获得增益几率</BookHediff>
+    <!-- EN: The chance of getting incident -->
+  <BookIncident>获得事件几率</BookIncident>
+    <!-- EN: The chance of getting techprint applied -->
+  <BookTechprint>发现蓝图几率</BookTechprint>
+
+    <!-- EN: When reading, {reader} resonated with the book: \n{effectA}\n{effectB} -->
+  <SR_BookActivated>{reader}读书的时候与书产生了共鸣：\n{effectA}\n{effectB}</SR_BookActivated>
+
+    <!-- EN: Gain inspiration: {inspiration} -->
+  <SR_BookInspirationMessage>获得了灵感: {inspiration}</SR_BookInspirationMessage>
+    <!-- EN: Gain Hediff: {hediff} -->
+  <SR_BookHediffMessage>获得了增益: {hediff}</SR_BookHediffMessage>
+    <!-- EN: Gain incident: {incident} -->
+  <SR_BookIncidentMessage>获得了事件: {incident}</SR_BookIncidentMessage>
+    <!-- EN: Discover techprint: {research} -->
+  <SR_TechprintMessage>发现蓝图: {research}</SR_TechprintMessage>
+
+    <!-- EN: On cooldown -->
+  <SR_BookCooldown>冷却中</SR_BookCooldown>
+    <!-- EN: ends at {Date} -->
+  <SR_BookCooldownEnd>结束于 {Date}</SR_BookCooldownEnd>
+</LanguageData>

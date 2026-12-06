@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: SR_HeatedCharge -->
+  <OverheatedChargeShot.label>燃解伤</OverheatedChargeShot.label>
+  <!-- EN: {0} has burned to death. -->
+  <OverheatedChargeShot.deathMessage>{0}在炼狱中化为焦炭。</OverheatedChargeShot.deathMessage>
+  
+</LanguageData>

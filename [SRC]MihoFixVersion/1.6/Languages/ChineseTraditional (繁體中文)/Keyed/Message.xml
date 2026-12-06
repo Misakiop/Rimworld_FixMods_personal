@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- 消息显示 -->
+  <SR_EmergencyStop>有一座反應爐已停機</SR_EmergencyStop>
+
+  <SR_MustPlaceNearReactor>必須放置在反應爐旁</SR_MustPlaceNearReactor>
+  <SR_WrongRotate>必須正對反應爐</SR_WrongRotate>
+
+  <SR_CosumArmorBroke>{0} 安裝的裝甲已完全損壞</SR_CosumArmorBroke>
+  <SR_DamageAbsorbed>{0} 安裝的裝甲吸收了傷害</SR_DamageAbsorbed>
+
+  <SR_AmmoRackDisabledTip>{0} 的彈藥架發生故障，無法裝填</SR_AmmoRackDisabledTip>
+  <SR_AmmoRackEnabled>{0} 的彈藥架故障已排除，現在可正常裝填</SR_AmmoRackEnabled>
+
+  <SR_OrderArrived>您的訂單已送達</SR_OrderArrived>
+  <SR_NotEnoughSilver>白銀不足</SR_NotEnoughSilver>
+  <SR_NotEnoughResource>資源不足</SR_NotEnoughResource>
+  <SR_GoodsRefreshed>貨品已刷新</SR_GoodsRefreshed>
+
+  <SR_OrbitStrikeStart>軌道打擊開始</SR_OrbitStrikeStart>
+  <SR_OrbitStrikeEnd>軌道打擊已結束</SR_OrbitStrikeEnd>
+
+  <SR_OrbitAirDrop>軌道空投已抵達</SR_OrbitAirDrop>
+  <SR_OrbitShockWaveStart>軌道衝擊波已抵達</SR_OrbitShockWaveStart>
+
+  <SR_MercenaryArriveFail>您的幹員抵達目的地後未發現接應人員，現已返回。</SR_MercenaryArriveFail>
+
+  <!-- NEW -->
+  <SR_CodeAlreadyOwned>啟用碼已使用</SR_CodeAlreadyOwned>
+  <SR_CodeExpired>啟用碼已過期</SR_CodeExpired>
+  <SR_CodeActivated>啟用碼已啟用！</SR_CodeActivated>
+  <SR_CodeNotFound>未知啟用碼</SR_CodeNotFound>
+  <SR_StaticPromoCodeUsed>啟用碼已使用</SR_StaticPromoCodeUsed>
+  <SR_UnavailableStaticPromoCode>未知啟用碼</SR_UnavailableStaticPromoCode>
+  <SR_PercentageDiscount>{0}% 折扣</SR_PercentageDiscount>
+  <SR_SpendAndSave>滿 {0} 減 {1}</SR_SpendAndSave>
+  <SR_FixedAmount>無條件折抵 {0} 白銀</SR_FixedAmount>
+  <SR_FreeShipping>免運費</SR_FreeShipping>
+
+</LanguageData>

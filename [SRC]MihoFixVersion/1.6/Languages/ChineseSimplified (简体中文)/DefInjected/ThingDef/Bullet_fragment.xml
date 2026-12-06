@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: big fragment -->
+  <SR_Bullet_Fragment_Big.label>弹片</SR_Bullet_Fragment_Big.label>
+  
+  <!-- EN: middle fragment -->
+  <SR_Bullet_Fragment_Middle.label>弹片</SR_Bullet_Fragment_Middle.label>
+  
+  <!-- EN: small fragment -->
+  <SR_Bullet_Fragment_Small.label>弹片</SR_Bullet_Fragment_Small.label>
+  
+</LanguageData>

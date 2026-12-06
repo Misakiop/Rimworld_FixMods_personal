@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: mech wreckages -->
+  <SR_Wreckages.label>星环机械残块</SR_Wreckages.label>
+  <!-- EN: The remains of a destoryed star ring mech. While useless in its current form, it can be smelted to recover resources. -->
+  <SR_Wreckages.description>被摧毁的星环机械体的残留块堆，现在没什么用，但是可以回收获取一些有用的资源。</SR_Wreckages.description>
+  
+</LanguageData>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="BookBase">
+    <thingClass>Book</thingClass>
+    <defName>SR_Paper</defName>
+    <label>paper</label>
+    <description>An academic paper that presents original research, analysis, or commentary on a specific topic. It showcases the author's expertise, critical thinking, and ability to contribute to the field of study.</description>
+    <graphicData>
+      <texPath>Things/Items/Book/Paper/Paper</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Items/Book/Paper/Paper</uiIconPath>
+    <statBases>
+      <MarketValue>500</MarketValue>
+    </statBases>
+    <tradeability>Sellable</tradeability>
+    <comps>
+      <li Class="CompProperties_Book">
+        <nameMaker>Namer_Paper</nameMaker>
+        <descriptionMaker>Description_Paper</descriptionMaker>
+        <ageYearsRange>1~10</ageYearsRange>
+        <openGraphic>
+          <texPath>Things/Items/Book/Paper/Paper_Open</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>0.7</drawSize>
+        </openGraphic>
+        <verticalGraphic>
+          <texPath>Things/Items/Book/Paper/Paper_Vertical</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <addTopAltitudeBias>true</addTopAltitudeBias>
+        </verticalGraphic>
+        <doers>
+          <li Class="BookOutcomeProperties_GainResearch">
+            <include>
+              <SR_AdvancedConstraintDevice />
+            </include>
+            <tabs>
+             <SR_ResearchTab /> 
+            </tabs>
+          </li>
+          <li Class="BookOutcomeProperties_GainSkillExp">
+            <skills>
+              <Intellectual />
+            </skills>
+          </li>
+          <li Class="SRM.BookOutcomeProperties_Techprint">
+            <chancePerHourRange>-0.1~0.1</chancePerHourRange>
+            <tabs>
+              <li>SR_ResearchTab</li>
+              <li>Miho_ResearchTab</li>
+            </tabs>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <thingSetMakerTags Inherit="False" />
+  </ThingDef>
+  
+</Defs>

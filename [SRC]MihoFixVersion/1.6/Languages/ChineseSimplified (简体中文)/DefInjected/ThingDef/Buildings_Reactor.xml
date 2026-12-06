@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: auto control facility -->
+  <SR_AutoControlFacility.label>冷聚变反应堆主机</SR_AutoControlFacility.label>
+  <!-- EN: The industrial computer with built-in artificial intelligence is designed to better control the operation of the cold fusion reactor. After connecting to the reactor, it will directly take over the control authority of the reactor and provide improvements in aspects such as fuel consumption and energy output. -->
+  <SR_AutoControlFacility.description>内置人工智能的工业电脑，被设计用于更好的控制冷聚变反应堆的运行。连接反应堆后，会直接接管反应堆的权限，并提供燃料消耗和能量输出等方面的增益。</SR_AutoControlFacility.description>
+  
+  <!-- EN: power plant -->
+  <SR_Reactor_Large.label>反应堆</SR_Reactor_Large.label>
+  <!-- EN: The simple Isaac configuration cold fusion reactor is a lightweight version of the reactor for ships. Buried under the reinforced eglin alloy shell are highly reactive substances maintained by the force field, which require a reactor beam stabilizer to stabilize and increase the reactor reaction rate. At most one reactor beam stabilizer can be connected in each orientation of the reactor, and each stabilizer will provide an additional output power of 10,000 W for the reactor. The stabilizer cannot be shared with other reactors.\n\nBefore use, a heavy cold fusion Core is first filled to provide start-up energy. Subsequently, the reactor will continuously consume reactive substances to generate electricity. If no fuel is filled, the core needs to be refilled to start up after the reaction substances are exhausted.\n\nThe reactor has a safety performance index. More well-powered stabilizers can increase this point. A reactor or stabilizer with too low durability will reduce this point. When the reaction activity exceeds the safety performance index, the reactor will be damaged and melt down after complete damage. Of course, meltdown can also be avoided by forcibly releasing all the reactive fuel in the buffer compartment.\n\nUnlike other reactors, this type of reactor generates very little waste heat and radiation pollution. -->
+  <SR_Reactor_Large.description>简单的艾萨克构型冷聚变反应堆，是舰船用反应堆的轻型化版本。埋在强化埃格林合金壳下的是在力场维系下的高活性反应物质，需要束流稳定器来稳定并增幅反应堆反应速率。最多在反应堆每个方位面连接一台束流稳定器，每台稳定器将额外为反应堆提供10000w的输出功率。稳定器不可与其他反应堆共用。\n\n使用前，先填入一颗重型冷聚变单元核心提供启动能源，随后反应堆将持续消耗反应物质来发电。若不填充燃料，则在反应物质耗尽后需要重新填入核心来启动。\n\n反应堆拥有安全性能指数，更多供电充足的稳定器能提高这个点数，过低的反应堆或稳定器耐久将降低这个点数，当反应活性大于安全性能指数时，反应堆将会损坏，并在完全损坏后熔毁。当然，也可以通过强行释放缓存仓中所有的反应燃料来避免熔毁。\n\n与其他反应堆不同，这种反应堆产出的废热和辐射污染很少。</SR_Reactor_Large.description>
+  
+  <!-- EN: reactor beam stabilizer -->
+  <SR_Stabilizer.label>反应堆束流稳定器</SR_Stabilizer.label>
+  <!-- EN: The miniaturized cold fusion reactor circulating beam stabilizer is designed to enhance the safety of the reactor. It is regarded as part of the reactor after being powered on. The power of the stabilizer can be manually adjusted to change the suppression intensity or the activation field intensity. A decrease in durability will weaken the compensation intensity of the field. -->
+  <SR_Stabilizer.description>小型化的冷聚变反应堆环流维束器，旨在提高反应堆的安全性。在供电后视为反应堆的一部分。可以手动改动稳定器的功率来改变抑制强度或活化场强度。耐久降低会减弱场的补偿强度。</SR_Stabilizer.description>
+  
+</LanguageData>

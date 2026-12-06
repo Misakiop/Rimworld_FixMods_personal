@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: elegans overload -->
+  <SR_ElegansOverload.label>秘兰灵腺超载</SR_ElegansOverload.label>
+  <!-- EN: This miho has instructed the elegans to cool the equipment. -->
+  <SR_ElegansOverload.description>这个美狐在使用秘兰灵腺冷却装备。</SR_ElegansOverload.description>
+  <!-- EN: safe -->
+  <SR_ElegansOverload.stages.safe.label>安全</SR_ElegansOverload.stages.safe.label>
+  <!-- EN: overloaded -->
+  <SR_ElegansOverload.stages.overloaded.label>高压</SR_ElegansOverload.stages.overloaded.label>
+  <!-- EN: very overloaded -->
+  <SR_ElegansOverload.stages.very_overloaded.label>过载</SR_ElegansOverload.stages.very_overloaded.label>
+  <!-- EN: extreme -->
+  <SR_ElegansOverload.stages.extreme.label>超负荷</SR_ElegansOverload.stages.extreme.label>
+  <!-- EN: overwhelming -->
+  <SR_ElegansOverload.stages.overwhelming.label>崩坏</SR_ElegansOverload.stages.overwhelming.label>
+  
+  <!-- EN: missle launcher -->
+  <SR_MissleLauncher_DMG.label>导弹发射器</SR_MissleLauncher_DMG.label>
+  <!-- EN: A launching device equipped with conventional missiles. -->
+  <SR_MissleLauncher_DMG.description>装有常规导弹的发射装置。</SR_MissleLauncher_DMG.description>
+  
+  <!-- EN: missle launcher(EA) -->
+  <SR_MissleLauncher_EA.label>导弹发射器（电弧）</SR_MissleLauncher_EA.label>
+  <!-- EN: A launching device equipped with electric arc missiles. -->
+  <SR_MissleLauncher_EA.description>装有电弧导弹的发射装置。</SR_MissleLauncher_EA.description>
+  
+  <!-- EN: missle launcher(PD) -->
+  <SR_MissleLauncher_PD.label>导弹发射器（燃解）</SR_MissleLauncher_PD.label>
+  <!-- EN: A launching device equipped with pyrolytic decomposition missiles. -->
+  <SR_MissleLauncher_PD.description>装有燃解导弹的发射装置。</SR_MissleLauncher_PD.description>
+  
+  <!-- EN: targeted -->
+  <SR_TurretTargeted.label>被锁定</SR_TurretTargeted.label>
+  <!-- EN: This pawn was targeted. -->
+  <SR_TurretTargeted.description>这个单位被锁定了</SR_TurretTargeted.description>
+  <!-- EN: I -->
+  <SR_TurretTargeted.stages.I.label>I</SR_TurretTargeted.stages.I.label>
+  <!-- EN: II -->
+  <SR_TurretTargeted.stages.II.label>II</SR_TurretTargeted.stages.II.label>
+  <!-- EN: III -->
+  <SR_TurretTargeted.stages.III.label>III</SR_TurretTargeted.stages.III.label>
+  
+</LanguageData>

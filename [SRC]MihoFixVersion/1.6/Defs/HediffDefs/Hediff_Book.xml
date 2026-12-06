@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <HediffDef>
+    <defName>SR_BookMiningBoost</defName>
+    <label>mining boost</label>
+    <hediffClass>HediffWithComps</hediffClass>
+    <description>There are some mining methods I don't know about, and I want to try them.</description>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <showRemainingTime>True</showRemainingTime>
+        <disappearsAfterTicks>180000</disappearsAfterTicks>
+      </li>
+      <li Class="HediffCompProperties_DisappearsOnDeath"/>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <MiningSpeed>0.5</MiningSpeed>
+          <MiningYield>0.5</MiningYield>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>SR_BookPlantsBoost</defName>
+    <label>plants boost</label>
+    <hediffClass>HediffWithComps</hediffClass>
+    <description>There are some planting methods I don't know about, and I want to try them.</description>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <showRemainingTime>True</showRemainingTime>
+        <disappearsAfterTicks>180000</disappearsAfterTicks>
+      </li>
+      <li Class="HediffCompProperties_DisappearsOnDeath"/>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <PlantWorkSpeed>0.5</PlantWorkSpeed>
+          <PlantHarvestYield>0.5</PlantHarvestYield>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>SR_BookAnimalsBoost</defName>
+    <label>animals boost</label>
+    <hediffClass>HediffWithComps</hediffClass>
+    <description>Although mihos usually does not like animals, but the interaction between author and the animals in this book still makes me excited, he/her must be a blooming summoner!</description>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <showRemainingTime>True</showRemainingTime>
+        <disappearsAfterTicks>180000</disappearsAfterTicks>
+      </li>
+      <li Class="HediffCompProperties_DisappearsOnDeath"/>
+    </comps>
+    <stages>
+      <li>
+        <statOffsets>
+          <AnimalGatherSpeed>0.5</AnimalGatherSpeed>
+          <AnimalGatherYield>0.5</AnimalGatherYield>
+          <TameAnimalChance>0.3</TameAnimalChance>
+          <TrainAnimalChance>0.5</TrainAnimalChance>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
+  <HediffDef>
+    <defName>SR_LovinBoost</defName>
+    <label>lovin' boost</label>
+    <hediffClass>HediffWithComps</hediffClass>
+    <description>The book makes me restless inside, makes me want to do something.</description>
+    <isBad>false</isBad>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <showRemainingTime>True</showRemainingTime>
+        <disappearsAfterTicks>60000</disappearsAfterTicks>
+      </li>
+      <li Class="HediffCompProperties_DisappearsOnDeath"/>
+      <li Class="HediffCompProperties_GiveLovinMTBFactor">
+        <lovinMTBFactor>0.5</lovinMTBFactor>
+      </li>
+    </comps>
+  </HediffDef>
+</Defs>

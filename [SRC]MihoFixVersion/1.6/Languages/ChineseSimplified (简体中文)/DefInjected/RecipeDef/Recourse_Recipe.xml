@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: cast ceramium -->
+  <SR_Ceramium_recipe.label>合成瓷金</SR_Ceramium_recipe.label>
+  <!-- EN: Casting ceramium,it's not a easy task. -->
+  <SR_Ceramium_recipe.description>合成少量瓷金，这将耗费许多时间。</SR_Ceramium_recipe.description>
+  <!-- EN: casting ceramium -->
+  <SR_Ceramium_recipe.jobString>合成瓷金中。</SR_Ceramium_recipe.jobString>
+  
+  <!-- EN: cast ceramium(efficiently) -->
+  <SR_Ceramium_recipe_Advanced.label>合成大批量瓷金</SR_Ceramium_recipe_Advanced.label>
+  <!-- EN: Casting ceramium,it's not a easy task. -->
+  <SR_Ceramium_recipe_Advanced.description>合成大量瓷金，这将耗费许多时间。</SR_Ceramium_recipe_Advanced.description>
+  <!-- EN: casting ceramium -->
+  <SR_Ceramium_recipe_Advanced.jobString>合成瓷金中。</SR_Ceramium_recipe_Advanced.jobString>
+  
+  <!-- EN: cast ceramium(efficientless) -->
+  <SR_Ceramium_recipe_Less.label>合成少量瓷金</SR_Ceramium_recipe_Less.label>
+  <!-- EN: Casting ceramium,it's not a easy task. -->
+  <SR_Ceramium_recipe_Less.description>合成少量瓷金，这将耗费许多时间。</SR_Ceramium_recipe_Less.description>
+  <!-- EN: casting ceramium -->
+  <SR_Ceramium_recipe_Less.jobString>合成瓷金中。</SR_Ceramium_recipe_Less.jobString>
+  
+  <!-- EN: cast small amount of Eglin alloy -->
+  <SR_Eglin_recipe.label>合成埃格林合金</SR_Eglin_recipe.label>
+  <!-- EN: cast small amount of Eglin alloy -->
+  <SR_Eglin_recipe.description>合成少量埃格林合金。</SR_Eglin_recipe.description>
+  <!-- EN: casting Eglin alloy -->
+  <SR_Eglin_recipe.jobString>合成埃格林合金中。</SR_Eglin_recipe.jobString>
+  
+  <!-- EN: cast Eglin alloy efficiently -->
+  <SR_Eglin_recipe_Advanced.label>合成埃格林合金</SR_Eglin_recipe_Advanced.label>
+  <!-- EN: cast Eglin alloy efficiently -->
+  <SR_Eglin_recipe_Advanced.description>合成大量埃格林合金。</SR_Eglin_recipe_Advanced.description>
+  <!-- EN: casting Eglin alloy -->
+  <SR_Eglin_recipe_Advanced.jobString>合成埃格林合金中。</SR_Eglin_recipe_Advanced.jobString>
+  
+  <!-- EN: prepare Fiber21 -->
+  <SR_Fiber_recipe.label>制备纤维-21</SR_Fiber_recipe.label>
+  <!-- EN: hot pressing composite material fiber cloth -->
+  <SR_Fiber_recipe.description>热塑复合纤维。</SR_Fiber_recipe.description>
+  <!-- EN: hot pressing composite material fiber cloth -->
+  <SR_Fiber_recipe.jobString>热塑复合纤维中</SR_Fiber_recipe.jobString>
+  
+  <!-- EN: electrify a batch of nano powders -->
+  <SR_RefinedNanoDust_recipe.label>电激化纳米机械原料</SR_RefinedNanoDust_recipe.label>
+  <!-- EN: Electrify a batch of nano powders -->
+  <SR_RefinedNanoDust_recipe.description>电激化一批纳米机械原料。</SR_RefinedNanoDust_recipe.description>
+  <!-- EN: making preprogrammed nanodust -->
+  <SR_RefinedNanoDust_recipe.jobString>纯化纳米机械中。</SR_RefinedNanoDust_recipe.jobString>
+  
+  <!-- EN: electrify a large batch of nano powders -->
+  <SR_RefinedNanoDust_recipe_Advanced.label>电激化大批量纳米机械原料</SR_RefinedNanoDust_recipe_Advanced.label>
+  <!-- EN: Electrify a large batch of nano powders -->
+  <SR_RefinedNanoDust_recipe_Advanced.description>电激化一大批纳米机械原料。</SR_RefinedNanoDust_recipe_Advanced.description>
+  <!-- EN: making preprogrammed nanodust -->
+  <SR_RefinedNanoDust_recipe_Advanced.jobString>纯化纳米机械中。</SR_RefinedNanoDust_recipe_Advanced.jobString>
+  
+</LanguageData>

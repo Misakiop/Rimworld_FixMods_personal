@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Recycle "Volcano" -->
+  <SR_Volcano_Recycle_recipe.label>回收“火山”机枪</SR_Volcano_Recycle_recipe.label>
+  <!-- EN: Recycle the "Volcano" machine gun. -->
+  <SR_Volcano_Recycle_recipe.description>从打空的“火山”机枪中回收有价值的资源。</SR_Volcano_Recycle_recipe.description>
+  <!-- EN: Recycling the "Volcano" machine gun. -->
+  <SR_Volcano_Recycle_recipe.jobString>回收“火山”机枪中。</SR_Volcano_Recycle_recipe.jobString>
+  
+</LanguageData>

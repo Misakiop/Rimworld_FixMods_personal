@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+<Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThoughtDef[defName="SoakingWet"]</xpath>
+    <value>
+      <nullifyingHediffs>
+        <li>SR_WearingRainCoat</li>
+      </nullifyingHediffs>
+    </value>
+  </Operation>
+</Patch>

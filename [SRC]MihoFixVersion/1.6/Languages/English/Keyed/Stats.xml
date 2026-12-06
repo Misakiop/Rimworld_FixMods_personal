@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<LanguageData>
+
+    <!-- 灵能武器stat -->
+    <SR_PsychicLevel>psylink level</SR_PsychicLevel>
+    <SR_Stat_PsychicLevel_Desc>The minimum psylink level required to use this weapon.</SR_Stat_PsychicLevel_Desc>
+
+    <SR_EntropyGain>neural heat gain</SR_EntropyGain>
+    <SR_Stat_EntropyGain_Desc>How much neural heat will be added as a result of use this weapon.</SR_Stat_EntropyGain_Desc>
+
+    <SR_PsyfocusCost>psyfocus cost</SR_PsyfocusCost>
+    <SR_Stat_PsyfocusCost_Desc>How much psyfocus must be spent to use this weapon.</SR_Stat_PsyfocusCost_Desc>
+    
+</LanguageData>

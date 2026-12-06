@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <MapGeneratorDef>
+      <defName>SR_SignalTower</defName>
+    <genSteps>
+      <li>ElevationFertility</li>
+      <li>Caves</li>
+      <li>Terrain</li>
+      <li>CavesTerrain</li>
+      <li>Roads</li>
+      <li>RockChunks</li>
+      <li>ScatterRuinsSimple</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">ScatterRoadDebris</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">ScatterCaveDebris</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">AncientUtilityBuilding</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">MechanoidRemains</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">AncientTurret</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">AncientMechs</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">AncientLandingPad</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">AncientFences</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">AncientPipelineSection</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">AncientJunkClusters</li>
+      <li>FindPlayerStartSpot</li>
+      <li>ScenParts</li>
+      <li MayRequire="Ludeon.RimWorld.Biotech">Pollution</li>
+      <li MayRequire="Ludeon.RimWorld.Biotech">AncientPollutionJunk</li>
+      <li>SR_SignalTower</li>
+      <li>Plants</li>
+      <li>Snow</li>
+      <li>Animals</li>
+      <li>Fog</li>
+    </genSteps>
+  </MapGeneratorDef>
+
+    <GenStepDef>
+    <defName>SR_SignalTower</defName>
+    <order>400</order>
+    <genStep Class="GenStep_EscapeShip">
+      <count>1</count>
+      <nearMapCenter>true</nearMapCenter>
+    </genStep>
+  </GenStepDef>
+</Defs>

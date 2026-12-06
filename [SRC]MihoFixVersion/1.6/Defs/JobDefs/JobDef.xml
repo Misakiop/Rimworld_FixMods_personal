@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <JobDef>
+    <defName>SR_StopReactor</defName>
+    <driverClass>SRM.JobDriver_StopReactor</driverClass>
+    <reportString>flicking switch.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+
+  <JobDef>
+    <defName>SR_RemoveUpgrade</defName>
+    <driverClass>SRM.JobDriver_RemoveUpgrade</driverClass>
+    <reportString>Removing upgrade.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+
+  <JobDef>
+    <defName>SR_AttachUpgrade</defName>
+    <driverClass>SRM.JobDriver_AttachUpgrade</driverClass>
+    <reportString>Upgrading upgrade.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+
+  <JobDef>
+    <defName>SR_OpenSRDialog</defName>
+    <driverClass>SRM.JobDriver_OpenSRDialog</driverClass>
+    <reportString>Going to the CommsConsole.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+
+  <!--
+  <JobDef>
+    <defName>SR_ForceFacing</defName>
+    <driverClass>SRM.JobDriver_ForceTarget</driverClass>
+    <reportString>Facing someone</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+ -->
+ 
+  <JobDef>
+    <defName>SR_ReloadMechInterceptor</defName>
+    <driverClass>SRM.JobDriver_ReloadMechInterceptor</driverClass>
+    <reportString>Reloading.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+
+  <JobDef>
+    <defName>SR_EnterMechContainer</defName>
+    <driverClass>SRM.JobDriver_EnterMechContainer</driverClass>
+    <reportString>entering maintenance rack.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+
+  <JobDef>
+    <defName>SR_HaulMechToContainer</defName>
+    <driverClass>SRM.JobDriver_HaulMechToContainer</driverClass>
+    <reportString>hauling TargetA to maintenance rack.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+
+  <JobDef>
+    <defName>SR_ReloadInterceptorViaMechContainer</defName>
+    <driverClass>SRM.JobDriver_ReloadInterceptorViaMechContainer</driverClass>
+    <reportString>reloading.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+
+  <JobDef>
+    <defName>SR_ReloadWeaponViaMechContainer</defName>
+    <driverClass>SRM.JobDriver_ReloadWeaponViaMechContainer</driverClass>
+    <reportString>reloading.</reportString>
+    <allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+  </JobDef>
+
+</Defs>

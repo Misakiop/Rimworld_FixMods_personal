@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Imperium colony turrets — adapted from original Milira CE Patch Buildings_Security.xml.
+  Excludes: PointDefense, Arc, MissileLauncher, SunLight II laser (vanilla Verb_ShootWithOffset; CE projectile only).
+  Requires: Milira CE Patch (MiliraCE.Building_SpinTurretGunCE).
+  Projectiles: TurretProjectiles_Patch.xml + Defs/Ranged/Plasma/Projectiles.xml
+-->
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira Faction: Milira Imperium</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+
+        <!-- Strip vanilla / Ancot / Imperium custom verbs before MakeGunCECompatible -->
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[
+            defName="MiliraTurretGun_PlasmaCannon" or
+            defName="MiliraTurretGun_MiniGun" or
+            defName="MiliraTurretGun_Typhoon" or
+            defName="MiliraTurretGun_Disruptor" or
+            defName="MiliraTurretGun_SunLightGatheringTower"
+          ]/verbs</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/ThingDef[
+              defName="MiliraTurretGun_PlasmaCannon" or
+              defName="MiliraTurretGun_MiniGun" or
+              defName="MiliraTurretGun_Typhoon" or
+              defName="MiliraTurretGun_Disruptor" or
+              defName="MiliraTurretGun_SunLightGatheringTower"
+            ]/verbs</xpath>
+          </match>
+        </li>
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="MiliraTurretGun_MiniGun"]/comps/li[@Class="AncotLibrary.CompProperties_SustainedShoot"]</xpath>
+        </li>
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ThingDef[defName="MiliraTurretGun_Typhoon"]/comps/li[@Class="MiliraImperium.CompProperties_TargetingMote"]</xpath>
+        </li>
+        <!-- ==================== Plasma cannon ("Comet") ==================== -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MiliraImperiumTurret_PlasmaCannon"]/thingClass</xpath>
+          <value><thingClass>MiliraCE.Building_SpinTurretGunCE</thingClass></value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MiliraImperiumTurret_PlasmaCannon"]/statBases</xpath>
+          <value><Bulk>160</Bulk></value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MiliraImperiumTurret_PlasmaCannon"]/statBases</xpath>
+          <value><AimingAccuracy>0.50</AimingAccuracy></value>
+        </li>
+        <li Class="PatchOperationAddModExtension">
+          <xpath>Defs/ThingDef[defName="MiliraImperiumTurret_PlasmaCannon"]</xpath>
+          <value>
+            <li Class="CombatExtended.NonSnapTurretExtension">
+              <speed>0.58333</speed>
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MiliraImperiumTurret_PlasmaCannon"]/fillPercent</xpath>
+          <value><fillPercent>0.85</fillPercent></value>
+        </li>
+        <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+          <defName>MiliraTurretGun_PlasmaCannon</defName>
+          <statBases>
+            <Bulk>96</Bulk>
+            <SightsEfficiency>1.8</SightsEfficiency>
+            <ShotSpread>0.0469</ShotSpread>
+            <SwayFactor>1.33</SwayFactor>
+          </statBases>
+          <Properties>
+            <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <defaultProjectile>MiliraBullet_PlasmaCannon</defaultProjectile>
+            <warmupTime>0</warmupTime>
+            <recoilAmount>1</recoilAmount>
+            <minRange>4</minRange>
+            <range>96</range>
+            <burstShotCount>1</burstShotCount>
+            <requireLineOfSight>true</requireLineOfSight>
+            <circularError>0.5</circularError>
+            <soundCast>Milira_Shot_HeavyPlasma</soundCast>
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+            <soundAiming>Milira_HeavyPlasma_Aiming</soundAiming>
+            <muzzleFlashScale>9</muzzleFlashScale>
+            <targetParams>
+              <canTargetPawns>true</canTargetPawns>
+              <canTargetLocations>true</canTargetLocations>
+              <canTargetBuildings>true</canTargetBuildings>
+            </targetParams>
+            <ai_AvoidFriendlyFireRadius>6</ai_AvoidFriendlyFireRadius>
+            <ai_ProjectileLaunchingIgnoresMeleeThreats>true</ai_ProjectileLaunchingIgnoresMeleeThreats>
+          </Properties>
+          <FireModes>
+            <aiAimMode>AimedShot</aiAimMode>
+            <noSnapshot>true</noSnapshot>
+            <aiUseBurstMode>false</aiUseBurstMode>
+            <aimedBurstShotCount>1</aimedBurstShotCount>
+          </FireModes>
+        </li>
+
+        <!-- ==================== MiniGun ("Tornado") ==================== -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MiliraImperiumTurret_MiniGun"]/thingClass</xpath>
+          <value><thingClass>MiliraCE.Building_SpinTurretGunCE</thingClass></value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MiliraImperiumTurret_MiniGun"]/statBases</xpath>
+          <value><Bulk>15</Bulk></value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MiliraImperiumTurret_MiniGun"]/statBases</xpath>
+          <value><AimingAccuracy>0.50</AimingAccuracy></value>
+        </li>
+        <li Class="PatchOperationAddModExtension">
+          <xpath>Defs/ThingDef[defName="MiliraImperiumTurret_MiniGun"]</xpath>
+          <value>
+            <li Class="CombatExtended.NonSnapTurretExtension">
+              <speed>1</speed>
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MiliraImperiumTurret_MiniGun"]/fillPercent</xpath>
+          <value><fillPercent>0.85</fillPercent></value>
+        </li>
+        <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+          <defName>MiliraTurretGun_MiniGun</defName>
+          <statBases>
+            <Bulk>12</Bulk>
+            <SightsEfficiency>1</SightsEfficiency>
+            <ShotSpread>0.063</ShotSpread>
+            <SwayFactor>0.7</SwayFactor>
+          </statBases>
+          <Properties>
+            <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <defaultProjectile>MiliraBullet_Turret_MiniGun</defaultProjectile>
+            <warmupTime>0.9</warmupTime>
+            <recoilAmount>1</recoilAmount>
+            <minRange>3</minRange>
+            <range>40</range>
+            <burstShotCount>24</burstShotCount>
+            <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
+            <requireLineOfSight>true</requireLineOfSight>
+            <soundCast>Milira_Shot_PlasmaRifle</soundCast>
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+            <muzzleFlashScale>6</muzzleFlashScale>
+            <targetParams>
+              <canTargetPawns>true</canTargetPawns>
+              <canTargetLocations>false</canTargetLocations>
+              <canTargetBuildings>true</canTargetBuildings>
+            </targetParams>
+            <ai_AvoidFriendlyFireRadius>6</ai_AvoidFriendlyFireRadius>
+            <ai_ProjectileLaunchingIgnoresMeleeThreats>true</ai_ProjectileLaunchingIgnoresMeleeThreats>
+          </Properties>
+          <FireModes>
+            <aiAimMode>AimedShot</aiAimMode>
+            <noSnapshot>true</noSnapshot>
+            <noSingleShot>true</noSingleShot>
+          </FireModes>
+        </li>
+
+        <!-- ==================== Typhoon (gamma laser) ==================== -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MiliraImperiumTurret_Typhoon"]/thingClass</xpath>
+          <value><thingClass>MiliraCE.Building_SpinTurretGunCE</thingClass></value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MiliraImperiumTurret_Typhoon"]/statBases</xpath>
+          <value><Bulk>15</Bulk></value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MiliraImperiumTurret_Typhoon"]/statBases</xpath>
+          <value><AimingAccuracy>0.50</AimingAccuracy></value>
+        </li>
+        <li Class="PatchOperationAddModExtension">
+          <xpath>Defs/ThingDef[defName="MiliraImperiumTurret_Typhoon"]</xpath>
+          <value>
+            <li Class="CombatExtended.NonSnapTurretExtension">
+              <speed>1</speed>
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MiliraImperiumTurret_Typhoon"]/fillPercent</xpath>
+          <value><fillPercent>0.85</fillPercent></value>
+        </li>
+        <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+          <defName>MiliraTurretGun_Typhoon</defName>
+          <statBases>
+            <Bulk>12</Bulk>
+            <SightsEfficiency>1</SightsEfficiency>
+            <ShotSpread>0.063</ShotSpread>
+            <SwayFactor>0.7</SwayFactor>
+          </statBases>
+          <Properties>
+            <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <defaultProjectile>MiliraBullet_Turret_Typhoon</defaultProjectile>
+            <warmupTime>0.25</warmupTime>
+            <recoilAmount>1</recoilAmount>
+            <minRange>3</minRange>
+            <range>70</range>
+            <burstShotCount>1</burstShotCount>
+            <requireLineOfSight>true</requireLineOfSight>
+            <soundCast>Milira_Shot_GammaLaser</soundCast>
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+            <muzzleFlashScale>6</muzzleFlashScale>
+            <!-- CE warmup beam FX (Bishop / HeavyPlasma pattern); replaces vanilla beamMoteDef on TrackingBullet -->
+            <aimingTargetMote>MI_Mote_Locked</aimingTargetMote>
+            <aimingLineMote>MI_Mote_LaserPulse_Typhoon</aimingLineMote>
+            <targetParams>
+              <canTargetPawns>true</canTargetPawns>
+              <canTargetLocations>false</canTargetLocations>
+              <canTargetBuildings>true</canTargetBuildings>
+            </targetParams>
+            <ai_AvoidFriendlyFireRadius>6</ai_AvoidFriendlyFireRadius>
+            <ai_ProjectileLaunchingIgnoresMeleeThreats>true</ai_ProjectileLaunchingIgnoresMeleeThreats>
+          </Properties>
+          <FireModes>
+            <aiAimMode>AimedShot</aiAimMode>
+            <noSnapshot>true</noSnapshot>
+            <aiUseBurstMode>false</aiUseBurstMode>
+            <aimedBurstShotCount>1</aimedBurstShotCount>
+          </FireModes>
+        </li>
+
+        <!-- ==================== Disruptor ("Constellation") ==================== -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MiliraImperiumTurret_Disruptor"]/thingClass</xpath>
+          <value><thingClass>MiliraCE.Building_SpinTurretGunCE</thingClass></value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MiliraImperiumTurret_Disruptor"]/statBases</xpath>
+          <value><Bulk>160</Bulk></value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MiliraImperiumTurret_Disruptor"]/statBases</xpath>
+          <value><AimingAccuracy>0.50</AimingAccuracy></value>
+        </li>
+        <li Class="PatchOperationAddModExtension">
+          <xpath>Defs/ThingDef[defName="MiliraImperiumTurret_Disruptor"]</xpath>
+          <value>
+            <li Class="CombatExtended.NonSnapTurretExtension">
+              <speed>0.58333</speed>
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MiliraImperiumTurret_Disruptor"]/fillPercent</xpath>
+          <value><fillPercent>0.85</fillPercent></value>
+        </li>
+        <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+          <defName>MiliraTurretGun_Disruptor</defName>
+          <statBases>
+            <Bulk>96</Bulk>
+            <SightsEfficiency>1.5</SightsEfficiency>
+            <ShotSpread>0.04</ShotSpread>
+            <SwayFactor>1.1</SwayFactor>
+          </statBases>
+          <Properties>
+            <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <defaultProjectile>MiliraBullet_Disruptor</defaultProjectile>
+            <warmupTime>0.25</warmupTime>
+            <recoilAmount>1</recoilAmount>
+            <minRange>6</minRange>
+            <range>96</range>
+            <burstShotCount>1</burstShotCount>
+            <requireLineOfSight>false</requireLineOfSight>
+            <stopBurstWithoutLos>false</stopBurstWithoutLos>
+            <soundCast>Milira_Shot_Titan_Laser</soundCast>
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+            <soundAiming>Milira_HeavyPlasma_Aiming</soundAiming>
+            <muzzleFlashScale>9</muzzleFlashScale>
+            <aimingTargetMote>MI_Mote_Locked</aimingTargetMote>
+            <aimingLineMote>MI_Mote_LaserPulse_Disruptor</aimingLineMote>
+            <targetParams>
+              <canTargetPawns>true</canTargetPawns>
+              <canTargetLocations>true</canTargetLocations>
+              <canTargetBuildings>true</canTargetBuildings>
+            </targetParams>
+            <ai_AvoidFriendlyFireRadius>6</ai_AvoidFriendlyFireRadius>
+            <ai_ProjectileLaunchingIgnoresMeleeThreats>true</ai_ProjectileLaunchingIgnoresMeleeThreats>
+          </Properties>
+          <FireModes>
+            <aiAimMode>AimedShot</aiAimMode>
+            <noSnapshot>true</noSnapshot>
+            <aiUseBurstMode>false</aiUseBurstMode>
+            <aimedBurstShotCount>1</aimedBurstShotCount>
+          </FireModes>
+        </li>
+
+        <!-- MiliraImperiumTurret_MissileLauncher: vanilla Verb_DualBarrelShoot; CE on MI_Missile_StarLight only -->
+        <!-- SunLight II laser: vanilla Verb_ShootWithOffset; CE via TurretProjectiles_Patch.xml -->
+
+        <!-- SunLight plasma I: precision indirect mortar (zero scatter); charges for range brackets -->
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="Milira_SunLightDefenceTower"]/statBases</xpath>
+          <value><AimingAccuracy>1.0</AimingAccuracy></value>
+        </li>
+        <li Class="PatchOperationAddModExtension">
+          <xpath>Defs/ThingDef[defName="Milira_SunLightDefenceTower"]</xpath>
+          <value>
+            <li Class="CombatExtended.NonSnapTurretExtension">
+              <speed>0.58333</speed>
+            </li>
+          </value>
+        </li>
+        <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+          <defName>MiliraTurretGun_SunLightGatheringTower</defName>
+          <statBases>
+            <Bulk>48</Bulk>
+            <SightsEfficiency>25</SightsEfficiency>
+            <ShotSpread>0</ShotSpread>
+            <SwayFactor>0</SwayFactor>
+          </statBases>
+          <Properties>
+            <verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <defaultProjectile>MiliraBullet_SunLightGatheringTower</defaultProjectile>
+            <warmupTime>0</warmupTime>
+            <recoilAmount>0</recoilAmount>
+            <minRange>3</minRange>
+            <range>126</range>
+            <burstShotCount>1</burstShotCount>
+            <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+            <requireLineOfSight>false</requireLineOfSight>
+            <circularError>0</circularError>
+            <indirectFirePenalty>0</indirectFirePenalty>
+            <soundCast>Milira_Shot_HeavyPlasma</soundCast>
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+            <muzzleFlashScale>9</muzzleFlashScale>
+            <targetParams>
+              <canTargetPawns>true</canTargetPawns>
+              <canTargetLocations>true</canTargetLocations>
+              <canTargetBuildings>true</canTargetBuildings>
+            </targetParams>
+            <ai_AvoidFriendlyFireRadius>6</ai_AvoidFriendlyFireRadius>
+            <ai_ProjectileLaunchingIgnoresMeleeThreats>true</ai_ProjectileLaunchingIgnoresMeleeThreats>
+          </Properties>
+          <FireModes>
+            <aiAimMode>AimedShot</aiAimMode>
+            <noSnapshot>true</noSnapshot>
+            <noSingleShot>true</noSingleShot>
+            <aiUseBurstMode>true</aiUseBurstMode>
+            <aimedBurstShotCount>1</aimedBurstShotCount>
+          </FireModes>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="MiliraTurretGun_SunLightGatheringTower"]/comps</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="MiliraTurretGun_SunLightGatheringTower"]</xpath>
+            <value><comps /></value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="MiliraTurretGun_SunLightGatheringTower"]/comps</xpath>
+          <value>
+            <li Class="CombatExtended.CompProperties_Charges">
+              <chargeSpeeds>
+                <li>40</li>
+                <li>60</li>
+                <li>80</li>
+                <li>100</li>
+                <li>120</li>
+                <li>140</li>
+              </chargeSpeeds>
+            </li>
+          </value>
+        </li>
+
+        <!-- CE forcedMiss: only ProjectileCE_Explosive may use forcedMissRadius.
+             Miho plasma uses BulletCE + CompExplosiveCE — strip leftover vanilla forcedMiss. -->
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[
+            defName="MiliraTurretGun_PlasmaCannon" or
+            defName="MiliraTurretGun_SunLightGatheringTower"
+          ]/verbs/li/forcedMissRadius</xpath>
+          <match Class="PatchOperationRemove">
+            <xpath>Defs/ThingDef[
+              defName="MiliraTurretGun_PlasmaCannon" or
+              defName="MiliraTurretGun_SunLightGatheringTower"
+            ]/verbs/li/forcedMissRadius</xpath>
+          </match>
+        </li>
+
+      </operations>
+    </match>
+  </Operation>
+</Patch>

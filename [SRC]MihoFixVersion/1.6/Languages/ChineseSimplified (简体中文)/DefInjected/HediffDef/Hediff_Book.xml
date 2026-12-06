@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: animals boost -->
+  <SR_BookAnimalsBoost.label>驯兽狂热</SR_BookAnimalsBoost.label>
+  <!-- EN: Although mihos usually does not like animals, but the interaction between author and the animals in this book still makes me excited, he/her must be a blooming summoner! -->
+  <SR_BookAnimalsBoost.description>虽然美狐们通常不喜欢动物，但是这本书里的作者和动物的互动还是令我蠢蠢欲动，他/她一定是一位唤灵师！</SR_BookAnimalsBoost.description>
+  
+  <!-- EN: mining boost -->
+  <SR_BookMiningBoost.label>采矿狂热</SR_BookMiningBoost.label>
+  <!-- EN: There are some mining methods I don't know about, and I want to try them. -->
+  <SR_BookMiningBoost.description>书里记载着我所不知道的采矿方法，我想要去试试。</SR_BookMiningBoost.description>
+  
+  <!-- EN: plants boost -->
+  <SR_BookPlantsBoost.label>种植狂热</SR_BookPlantsBoost.label>
+  <!-- EN: There are some planting methods I don't know about, and I want to try them. -->
+  <SR_BookPlantsBoost.description>书里记载着我所不知道的种植方法，我想要去试试。</SR_BookPlantsBoost.description>
+  
+  <!-- EN: lovin' boost -->
+  <SR_LovinBoost.label>看了小黄书</SR_LovinBoost.label>
+  <!-- EN: The book makes me restless inside, makes me want to do something. -->
+  <SR_LovinBoost.description>这本书让我的内心躁动着，让我想要做些什么。</SR_LovinBoost.description>
+  
+</LanguageData>

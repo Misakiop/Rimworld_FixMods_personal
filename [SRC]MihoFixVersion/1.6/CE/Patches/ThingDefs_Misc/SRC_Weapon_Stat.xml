@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef/statBases/AWL_AmmoCapacity</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef/statBases/AWL_AmmoCapacity</xpath>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef/statBases/AWL_BackAmmoCapacity</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef/statBases/AWL_BackAmmoCapacity</xpath>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef/statBases/AWL_ReloadingTime</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef/statBases/AWL_ReloadingTime</xpath>
+    </match>
+  </Operation>
+
+</Patch>

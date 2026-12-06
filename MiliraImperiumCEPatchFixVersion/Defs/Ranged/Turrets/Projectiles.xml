@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Imperium turret projectiles — full CE ThingDef overrides (same defName as Imperium).
+  Mirrors MiliraBullet_PlasmaCannon in Defs/Ranged/Plasma/Projectiles.xml.
+  Replaces patch-Add duplicate <projectile> nodes that broke BulletCE rendering.
+  MiliraBullet_Disruptor: Miho plasma (parent MiliraImperiumPlasmaExplosiveCEBase in Plasma/Projectiles.xml).
+  MI_Missile_StarLight: vanilla thingClass only (Verb_DualBarrelShoot); not CE ProjectileCE_Explosive.
+-->
+<Defs>
+
+  <!-- Tornado minigun -->
+  <ThingDef ParentName="BaseBulletCE">
+    <defName>MiliraBullet_Turret_MiniGun</defName>
+    <label>ionic beam</label>
+    <graphicData>
+      <texPath>Milira/ProjectileNew/Bullet_Plasma</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>MoteGlow</shaderType>
+      <drawSize>1.0</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <speed>120</speed>
+      <armorPenetrationSharp>46</armorPenetrationSharp>
+      <armorPenetrationBlunt>68</armorPenetrationBlunt>
+      <stoppingPower>0.5</stoppingPower>
+      <damageDef>Milira_PlasmaBullet</damageDef>
+      <damageAmountBase>35</damageAmountBase>
+    </projectile>
+  </ThingDef>
+
+  <!-- Typhoon gamma laser — CE LaserBeamCE (BaseLaserProjectiles.xml); warmup FX on gun verb -->
+  <ThingDef Class="CombatExtended.Lasers.LaserBeamDefCE" ParentName="BaseLaserBulletTextured">
+    <defName>MiliraBullet_Turret_Typhoon</defName>
+    <label>gamma laser</label>
+    <graphicData>
+      <color>(64,64,255)</color>
+    </graphicData>
+    <beamWidth>5.4</beamWidth>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>26</damageAmountBase>
+      <armorPenetrationSharp>325</armorPenetrationSharp>
+      <armorPenetrationBlunt>32.5</armorPenetrationBlunt>
+      <stoppingPower>2</stoppingPower>
+      <secondaryDamage>
+        <li>
+          <def>BeamBypassShields</def>
+          <amount>49</amount>
+        </li>
+      </secondaryDamage>
+    </projectile>
+    <modExtensions>
+      <li Class="AncotLibrary.Projectile_Custom_Extension">
+        <impactEffecter>Milira_PlasmaChargeFire_Backward_Big</impactEffecter>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- Constellation disruptor — Miho plasma (BulletCE + splash + shards); Milira_Disruptor damageDef -->
+  <ThingDef ParentName="MiliraImperiumPlasmaExplosiveCEBase">
+    <defName>MiliraBullet_Disruptor</defName>
+    <label>CE: phase disruptor cluster</label>
+    <description>CE disruptor bolt. Low direct hit; Milira_Disruptor splash + plasma shards.</description>
+    <graphicData>
+      <texPath>Things/Projectile/Laser_CE</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>TransparentPostLight</shaderType>
+      <drawSize>1.6</drawSize>
+    </graphicData>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <flyOverhead>false</flyOverhead>
+      <speed>425</speed>
+      <damageDef>Milira_Disruptor</damageDef>
+      <damageAmountBase>14</damageAmountBase>
+      <armorPenetrationSharp>0</armorPenetrationSharp>
+      <armorPenetrationBlunt>80</armorPenetrationBlunt>
+      <stoppingPower>5</stoppingPower>
+    </projectile>
+    <comps>
+      <li Class="CombatExtended.CompProperties_ExplosiveCE">
+        <damageAmountBase>58</damageAmountBase>
+        <explosiveDamageType>Milira_Disruptor</explosiveDamageType>
+        <explosiveRadius>4.9</explosiveRadius>
+        <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+      </li>
+      <li Class="CombatExtended.CompProperties_Fragments">
+        <fragSpeedFactor>0.95</fragSpeedFactor>
+        <fragShadowChance>0</fragShadowChance>
+        <fragAngleRange>-90~90</fragAngleRange>
+        <fragXZAngleRange>0~360</fragXZAngleRange>
+        <fragments>
+          <Fragment_MiliraPlasmaShard_Big>40</Fragment_MiliraPlasmaShard_Big>
+        </fragments>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="AncotLibrary.Projectile_Custom_Extension">
+        <impactEffecter>Milira_PlasmaChargeFire_Backward_Big</impactEffecter>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <!-- SunLight laser II: vanilla MI_Beam_Corrected — CE damage via TurretProjectiles_Patch.xml -->
+
+  <!-- Star light missile — MUST keep Projectile_Missile_StarLight (Verb_DualBarrelShoot casts to it).
+       CE ProjectileCE_Explosive breaks TryCastShot. CE damage via MI_NeutronBlast + DamageDefs_CE.xml. -->
+  <ThingDef ParentName="BaseBullet">
+    <defName>MI_Missile_StarLight</defName>
+    <label>Star light missle</label>
+    <graphicData>
+      <texPath>MiliraImperium/Item/null</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.8, 1.8)</drawSize>
+    </graphicData>
+    <thingClass>MiliraImperium.Projectile_Missile_StarLight</thingClass>
+    <projectile>
+      <damageDef>MI_NeutronBlast</damageDef>
+      <speed>75</speed>
+      <explosionRadius>1.5</explosionRadius>
+      <screenShakeFactor>1</screenShakeFactor>
+      <damageAmountBase>60</damageAmountBase>
+      <flyOverhead>true</flyOverhead>
+      <stoppingPower>3</stoppingPower>
+      <armorPenetrationBase>160</armorPenetrationBase>
+      <soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+      <soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+      <soundAmbient>MortarRound_Ambient</soundAmbient>
+      <shadowSize>0</shadowSize>
+    </projectile>
+    <comps>
+      <li Class="MiliraImperium.CompProperties_AnimatedDraw_Projectile_Inregular">
+        <texturePath>MiliraImperium/Projectile/Missile_StarLight</texturePath>
+        <totalFrames>12</totalFrames>
+        <ticksPerFrame>1</ticksPerFrame>
+        <DrawSize>(0.5, 1.4)</DrawSize>
+      </li>
+    </comps>
+  </ThingDef>
+
+</Defs>

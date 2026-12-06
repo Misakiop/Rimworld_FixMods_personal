@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <RulePackDef>
+        <defName>NamerFaction_SR_Pirate</defName>
+        <rulePack>
+            <rulesStrings>
+                <li>r_name->"The Hunter"</li>
+            </rulesStrings>
+        </rulePack>
+    </RulePackDef>
+
+    <RulePackDef>
+        <defName>NamerFaction_SR_SRC</defName>
+        <rulePack>
+            <rulesStrings>
+                <li>r_name->Star Ring Corp</li>
+            </rulesStrings>
+        </rulePack>
+    </RulePackDef>
+</Defs>

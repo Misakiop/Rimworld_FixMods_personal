@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: miho citizen -->
+  <SR_Hunter_Colonist.label>美狐城镇居民</SR_Hunter_Colonist.label>
+  
+  <!-- EN: miho leader -->
+  <SR_Hunter_Leader.label>美狐领袖</SR_Hunter_Leader.label>
+  
+  <!-- EN: miho police -->
+  <SR_Hunter_Police.label>美狐警察</SR_Hunter_Police.label>
+  
+  <!-- EN: miho trader -->
+  <SR_Hunter_Trade.label>美狐商人</SR_Hunter_Trade.label>
+  
+</LanguageData>

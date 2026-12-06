@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: The maximum mass of range weapons -->
+  <SR_MaxMassRangedLabel>远程武器极限质量</SR_MaxMassRangedLabel>
+    <!-- EN: The maximum mass of range weapons that can be accommodated. -->
+  <SR_MaxMassRangedText>可以容纳的远程武器的最大质量。</SR_MaxMassRangedText>
+    <!-- EN: The maximum range of range weapons -->
+  <SR_MaxRangeRangedLabel>远程武器极限射程</SR_MaxRangeRangedLabel>
+    <!-- EN: The maximum mass of range weapons that can be accommodated. -->
+  <SR_MaxRangeRangedText>可以容纳的远程武器的最大射程。</SR_MaxRangeRangedText>
+
+    <!-- EN: The maximum mass of melee weapons -->
+  <SR_MaxMassMeleeLabel>近战武器极限质量</SR_MaxMassMeleeLabel>
+    <!-- EN: The maximum mass of melee weapons that can be accommodated. -->
+  <SR_MaxMassMeleeText>可以容纳的近战武器的最大质量。</SR_MaxMassMeleeText>
+    <!-- EN: The maximum dps of melee weapons -->
+  <SR_MaxDpsMeleeLabel>近战武器极限输出</SR_MaxDpsMeleeLabel>
+    <!-- EN: The maximum dps of melee weapons that can be accommodated.(No stuff multipiler) -->
+  <SR_MaxDpsMeleeText>可以容纳的近战武器的最大DPS（不考虑材料修正）。</SR_MaxDpsMeleeText>
+    
+    <!-- EN: Take {0} out of the belt -->
+  <SR_TakeWeaponFromBelt>将{0}从腰带拿出</SR_TakeWeaponFromBelt>
+    <!-- EN: Unable to take out the weapon: {0} -->
+  <SR_CannotTakeOutWeapon>无法拿出武器：{0}</SR_CannotTakeOutWeapon>
+    <!-- EN: Put {0} into the belt -->
+  <SR_PutWeaponInBelt>将{0}放入腰带</SR_PutWeaponInBelt>
+    <!-- EN: No weapon -->
+  <SR_NoWeapon>没有武器</SR_NoWeapon>
+    <!-- EN: {0} biocoded -->
+  <SR_WeaponWasBiocoded>{0}已经被生物编码</SR_WeaponWasBiocoded>
+    <!-- EN: {0} is already bonded -->
+  <SR_WeaponWasLinked>{0}已被绑定</SR_WeaponWasLinked>
+    <!-- EN: {0} is too heavy -->
+  <SR_WeaponTooHeavy>{0}太过沉重</SR_WeaponTooHeavy>
+    <!-- EN: The barrel of {0} is too long -->
+  <SR_WeaponTooLong>{0}的枪管太长</SR_WeaponTooLong>
+    <!-- EN: {0} is too sharp -->
+  <SR_WeaponTooSharp>{0}太过锋利</SR_WeaponTooSharp>
+</LanguageData>

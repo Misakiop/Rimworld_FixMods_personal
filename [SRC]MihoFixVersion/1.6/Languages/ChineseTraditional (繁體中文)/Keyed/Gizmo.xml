@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LanguageData>
+
+    <!-- Gizmo顯示 -->
+    <SR_SafetyPoint>安全系數</SR_SafetyPoint>
+    <SR_Reactivity>反應活性</SR_Reactivity>
+    <SR_PowerConsumption>工作功率</SR_PowerConsumption>
+
+    <SR_CompNuclearPowerPlant_Fuel_GizmoLabel>目標燃料量</SR_CompNuclearPowerPlant_Fuel_GizmoLabel>
+
+    <!-- Command顯示 -->
+    <SR_InitiateLabel>準備初始化</SR_InitiateLabel>
+    <SR_InitiateDesc>將核心搬入反應堆</SR_InitiateDesc>
+    <SR_CancelActivateLabel>取消裝填核心</SR_CancelActivateLabel>
+    <SR_CancelActivateDesc>停止對反應堆的裝填</SR_CancelActivateDesc>
+    <SR_TryActivateLabel>啟動反應堆</SR_TryActivateLabel>
+    <SR_TryActivateDesc>激活反應堆并發電</SR_TryActivateDesc>
+    <SR_CommandFailReasonNoFuel>沒有燃料</SR_CommandFailReasonNoFuel>
+    <SR_EmergencyStopLabel>緊急停止</SR_EmergencyStopLabel>
+    <SR_EmergencyStopDesc>強制釋放倉內燃料，相對安全地停止反應堆</SR_EmergencyStopDesc>
+    <SR_CancelEmergencyStopLabel>繼續反應</SR_CancelEmergencyStopLabel>
+    <SR_CancelEmergencyStopDesc>撤銷停止命令</SR_CancelEmergencyStopDesc>
+    <SR_AutoAdjustLabel>自動調節</SR_AutoAdjustLabel>
+    <SR_AutoAdjustDesc>自動調節穩定器功率</SR_AutoAdjustDesc>
+
+    <!--Extended-->
+    <SR_ConsumArmorLabel>裝甲完整度</SR_ConsumArmorLabel>
+    <SR_ConsumArmorTip>裝甲的剩余可用容量</SR_ConsumArmorTip>
+    <!--Individual shield-->
+    <SR_ShieldIsCharging>護盾循環器過載，護盾已被禁用。\n\n將在{0}秒后恢復供應</SR_ShieldIsCharging>
+
+    <ShutDownShieldLabel>關閉定向護盾</ShutDownShieldLabel>
+    <ShutDownShieldDesc>關閉定向護盾，護盾容量將在關閉后緩慢恢復</ShutDownShieldDesc>
+
+    <EnableShieldLabel>啟動定向護盾</EnableShieldLabel>
+    <EnableShieldDesc>啟動定向護盾并朝向最近的持槍敵人，完全阻隔正面{0}度襲來的所有射彈。待機時將緩慢消耗盾容。</EnableShieldDesc>
+
+    <SR_AngleShieldLabel>定角護盾</SR_AngleShieldLabel>
+    <SR_AngleShieldDesc>剩余定角護盾容量</SR_AngleShieldDesc>
+
+    <!--Interceptor-->
+    <SR_AmmoLabel>攔截彈裝填消耗</SR_AmmoLabel>
+    <SR_AmmoFilterDesc>能夠用來裝填攔截彈的材料</SR_AmmoFilterDesc>
+    <SR_TargetFindingActiveLabel>切換主動防御開關</SR_TargetFindingActiveLabel>
+    <SR_TargetFindingActiveDesc>開啟后將啟動主動防御搜索雷達，這種搜索通常會占用機械體的大量計算資源。這將極大幅度增大能量消耗并降低瞄準效率。</SR_TargetFindingActiveDesc>
+    <IntereceptAmmo>可用攔截彈</IntereceptAmmo>
+
+    <SR_CommandToggleOverclock>超頻索敵系統</SR_CommandToggleOverclock>
+    <SR_CommandToggleOverclockDesc>超頻該護甲的索敵系統，使其能按照最高速率發射投射物\n注意：該模式對使用者的身體有負面影響。</SR_CommandToggleOverclockDesc>
+
+    <!-- EN: {Xenotype} conversion -->
+    <SR_GenePurifierLabel>{Xenotype}轉化</SR_GenePurifierLabel>
+    <!-- EN: Set xenotype to {Xenotype} -->
+    <SR_GenePurifierDesc>植入原始{Xenotype}胚芽</SR_GenePurifierDesc>
+    <!-- EN: {PAWN_labelShort}'s conversion is complete. -->
+    <SR_GenePurified>{PAWN_labelShort}的轉化完成了</SR_GenePurified>
+    
+</LanguageData>

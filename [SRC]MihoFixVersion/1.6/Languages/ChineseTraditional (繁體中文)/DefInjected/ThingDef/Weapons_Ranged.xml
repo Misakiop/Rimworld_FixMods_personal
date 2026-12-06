@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: burst round -->
+  <Bullet_ASHburst.label>爆裂霰彈</Bullet_ASHburst.label>
+  
+  <!-- EN: 12-gauge charge shotshell -->
+  <Bullet_ASS12Cshoot.label>12號電荷霰彈</Bullet_ASS12Cshoot.label>
+  
+  <!-- EN: 12-gauge Buckshot -->
+  <Bullet_ASS12shoot.label>12號鹿彈</Bullet_ASS12shoot.label>
+  
+  <!-- EN: 5.56x45mm NATO -->
+  <Bullet_D2A2Round.label>5.56x45mm NOTA彈</Bullet_D2A2Round.label>
+  
+  <!-- EN: 5.56x45mm NATO -->
+  <Bullet_D2A3R.label>5.56x45mm NOTA北約彈</Bullet_D2A3R.label>
+  
+  <!-- EN: incendiary bolt -->
+  <Bullet_GLG_Burn.label>蝕燃塵榴彈</Bullet_GLG_Burn.label>
+  
+  <!-- EN: incendiary bolt -->
+  <Bullet_GLG_Myth.label>秘靈塵榴彈</Bullet_GLG_Myth.label>
+  
+  <!-- EN: Light Pulse Round -->
+  <Bullet_PDW2A.label>輕型脈沖彈</Bullet_PDW2A.label>
+  
+  <!-- EN: 4.80x28mm Talon -->
+  <Bullet_PE3050shoot.label>穿甲針形彈</Bullet_PE3050shoot.label>
+  
+  <!-- EN: Bullet -->
+  <Bullet_Volcanoshoot.label>無殼鏢形彈</Bullet_Volcanoshoot.label>
+  
+  <!-- EN: ASH12C -->
+  <SR_ASH12ChargeShootGun.label>CSG-12C電荷霰彈槍</SR_ASH12ChargeShootGun.label>
+  <!-- EN: A charge shotgun based on the improved ASH12, with numerous structural optimizations. This gun has been comprehensively upgraded from the receiver to the barrel, firing charge shotshells of the same caliber.\n“It’s not actually that useful, is it?” -->
+  <SR_ASH12ChargeShootGun.description>這是一款基于改進版 CSG-12的霰彈槍，經過了大量結構優化。從槍機到槍管，這款槍都進行了全面升級，發射的是同口徑的電荷霰彈。\n\n“這玩意兒其實沒多大用處，對吧？”</SR_ASH12ChargeShootGun.description>
+  <!-- EN: Stock -->
+  <SR_ASH12ChargeShootGun.tools.Stock.label>槍托</SR_ASH12ChargeShootGun.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_ASH12ChargeShootGun.tools.Barrel.label>槍管</SR_ASH12ChargeShootGun.tools.Barrel.label>
+  <!-- EN: ASH12C -->
+  <SR_ASH12ChargeShootGun.verbs.Verb_ShootWithAmmo.label>CSG-12C電荷霰彈槍</SR_ASH12ChargeShootGun.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: ASH12 -->
+  <SR_ASH12ShootGun.label>CSG-12霰彈槍</SR_ASH12ShootGun.label>
+  <!-- EN: A mass-produced magazine-fed shotgun with a fairly reliable semi-automatic firing mode. -->
+  <SR_ASH12ShootGun.description>曾經大量生產的霰彈槍，擁有可靠的半自動射擊模式，能夠快速開火壓制敵人。</SR_ASH12ShootGun.description>
+  <!-- EN: Stock -->
+  <SR_ASH12ShootGun.tools.Stock.label>槍托</SR_ASH12ShootGun.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_ASH12ShootGun.tools.Barrel.label>槍管</SR_ASH12ShootGun.tools.Barrel.label>
+  <!-- EN: ASH12 -->
+  <SR_ASH12ShootGun.verbs.Verb_ShootWithAmmo.label>CSG-12霰彈槍</SR_ASH12ShootGun.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: ASH22-3 -->
+  <SR_ASHtoto.label>CSG-22“六分儀”自動霰彈槍</SR_ASHtoto.label>
+  <!-- EN: The automatic shotgun designed by the Star Ring Corporation in the early last century is unlike conventional shotguns in caliber, as this weapon's caliber is closer to that of a small caliber autocannon. It fires magnetically encapsulated explosive shells, which, upon leaving the barrel, release their payload as the magnetic containment casing fails. Each projectile explodes upon contact with the target, inflicting severe damage to unarmored or lightly armored targets. This makes the shotgun particularly effective in close-quarters combat or against groups of enemies, where its explosive payload can be devastating. -->
+  <SR_ASHtoto.description>數個世紀前星環公司設計的自動霰彈槍。非同于常規口徑的霰彈槍，這把槍接近于小口徑機炮。發射磁封裝爆裂霰彈，彈藥脫離槍膛后磁約束彈托失效，釋放其中的彈丸。每顆彈丸都將在接觸目標后爆炸，對無甲或輕甲目標造成嚴重傷害。</SR_ASHtoto.description>
+  <!-- EN: Stock -->
+  <SR_ASHtoto.tools.Stock.label>槍托</SR_ASHtoto.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_ASHtoto.tools.Barrel.label>槍管</SR_ASHtoto.tools.Barrel.label>
+  <!-- EN: ASH22-3 -->
+  <SR_ASHtoto.verbs.Verb_ShootWithAmmo.label>“六分儀”ASH22-3自動霰彈槍</SR_ASHtoto.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: AT-120 -->
+  <SR_AT120_Launcher.label>AT-120“針矛”發射器</SR_AT120_Launcher.label>
+  <!-- EN: The old but timeless anti-tank missile, known for its fire-and-forget feature. It comes with an advanced electro-optical sighting device that can be removed after the missile is launched. The missile is disposable, but the sight may not be, oh... or maybe. After you fire, hit the deck and watch your enemy blow their top. -->
+  <SR_AT120_Launcher.description>老式但經久不衰的反坦克飛彈發射器，具有射后不理的特點，裝載“片麻巖”120mm反坦克飛彈，除了反坦克任務還能執行攻堅打擊任務。上面集成了先進的光電觀瞄設備，在飛彈打出之后可以將其取下。飛彈是一次性的，但瞄具不是。</SR_AT120_Launcher.description>
+  <!-- EN: barrel -->
+  <SR_AT120_Launcher.tools.barrel.label>槍管</SR_AT120_Launcher.tools.barrel.label>
+  <!-- EN: AT-120 -->
+  <SR_AT120_Launcher.verbs.Verb_ShootOneUse.label>AT-120</SR_AT120_Launcher.verbs.Verb_ShootOneUse.label>
+  
+  <!-- EN: Anti-Tank Missile -->
+  <SR_Bullet_HEATLauncher.label>“片麻巖”反坦克飛彈</SR_Bullet_HEATLauncher.label>
+  
+  <!-- EN: D2A2 Assault Rifle -->
+  <SR_D2A2_Type.label>D2A2“推進者”步槍</SR_D2A2_Type.label>
+  <!-- EN: A kind of Assault Rifle that widely distributed industrial-era rifle among the frontier world colonies, known for its decent performance across various distances. -->
+  <SR_D2A2_Type.description>大量配發給邊緣世界殖民地的工業時代突擊步槍。這把武器總體偏小，適合美狐士兵使用。</SR_D2A2_Type.description>
+  <!-- EN: Stock -->
+  <SR_D2A2_Type.tools.Stock.label>槍托</SR_D2A2_Type.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_D2A2_Type.tools.Barrel.label>槍管</SR_D2A2_Type.tools.Barrel.label>
+  <!-- EN: D2A2 Assault Rifle -->
+  <SR_D2A2_Type.verbs.Verb_ShootWithAmmo.label>D2A2</SR_D2A2_Type.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: D2A3/R Assault Rifle -->
+  <SR_D2A3R_Type.label>D2A3/R“撕裂者”步槍</SR_D2A3R_Type.label>
+  <!-- EN: A widely distributed industrial-era assault rifle among the frontier world colonies, it has been upgraded with an intelligent fire control and sighting system, making it seem less outdated. This version features a barrel partially coated with standard rails, which enhances the firing rate and lethality to some extent. -->
+  <SR_D2A3R_Type.description>大量配發給邊緣世界殖民地的工業時代突擊步槍。經過了智能火控和觀瞄系統的升級，似乎已經不那么老舊了。這把武器總體偏小，適合美狐士兵使用。這個版本的槍管被部分標準磁軌覆蓋，一定程度增強了射速和殺傷。</SR_D2A3R_Type.description>
+  <!-- EN: Stock -->
+  <SR_D2A3R_Type.tools.Stock.label>槍托</SR_D2A3R_Type.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_D2A3R_Type.tools.Barrel.label>槍管</SR_D2A3R_Type.tools.Barrel.label>
+  <!-- EN: D2A3/R Assault Rifle -->
+  <SR_D2A3R_Type.verbs.Verb_ShootWithAmmo.label>D2A3/R</SR_D2A3R_Type.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: GLMX -->
+  <SR_GLMX.label>GL-MX“火炬”發射器</SR_GLMX.label>
+  <!-- EN: The relatively new model of the magazine pump-action grenade launcher comes with an automatic laser ranging fire control system from the factory to automatically generate the trajectory of the virtual projectiles, providing shooting references for shooters. It has no disadvantages except being a little more expensive.\n\nFor certain special circumstances, Star Ring has specially designed a small-caliber grenade, similar to a smoke bomb, with an internal package targeting nano dust. When it reaches the target location, the warhead will undergo a small-scale explosion, releasing the nano dust in the warhead and forming a continuous small dust mist cloud. This type of nano dust micro-weapon is targeted and programmed to create a burning field, capable of continuously burning and igniting all creatures within the dust mist cloud. This is highly effective against enemies retreating behind cover. -->
+  <SR_GLMX.description>比較新款式的彈匣泵動式榴彈發射器，出廠附帶自動式激光測距火控來自動生成虛擬投射物彈道，為射手提供射擊參考。除了貴點沒有缺點。\n\n對于某些特殊情況，星環公司特別設計了一款小口徑榴彈，類似煙霧彈，內封裝靶向秘靈粉塵，在抵達目標地點附近彈頭將發生一次小規模爆炸，釋放戰斗部中的秘靈塵，形成一個持續的小型塵霧云。該型秘靈粉塵微械被靶向編程用于創造灼燒場，能夠持續灼燒并點燃塵霧云內所有生物，這對對付龜縮在掩體后的敵人十分有效。</SR_GLMX.description>
+  <!-- EN: Fire with high-blast fragmentation grenades -->
+  <SR_GLMX.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>發射一枚高爆破片榴彈，彈片會濺射大范圍的敵人。</SR_GLMX.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>
+  <!-- EN: high explosive -->
+  <SR_GLMX.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>破片榴彈射擊</SR_GLMX.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>
+  <!-- EN: Fire with heat dust grenades -->
+  <SR_GLMX.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>發射一枚蝕燃塵榴彈，創造一大片蝕燃塵云霧。</SR_GLMX.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>
+  <!-- EN: heat dust -->
+  <SR_GLMX.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>蝕燃塵榴彈射擊</SR_GLMX.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>
+  <!-- EN: barrel -->
+  <SR_GLMX.tools.barrel.label>槍管</SR_GLMX.tools.barrel.label>
+  
+  <!-- EN: GLXXI -->
+  <SR_GLXXI.label>GL-XXI“雷霆”發射器</SR_GLXXI.label>
+  <!-- EN: The old-style single-barrel grenade launcher is capable of loading and firing a variety of grenades and is favored by soldiers for its quick reloading capability. For certain special situations, the Star Ring Corporation has specially designed a small-caliber grenade similar to a smoke grenade, which encases targeted mystic dust. Upon reaching the target area, the grenade undergoes a small-scale explosion, releasing the mystic dust within its warhead to form a sustained small cloud of dust.\n\nThis type of mystic dust micro-mechanism is target-programmed to attack nearby precision electronic equipment. Unlike EMP attacks, all mechanoid exposed to the dust cloud will be continuously paralyzed until the cloud dissipates.Except respiratory-related implants, other bionic bodies are unaffected. This provides soldiers with a brief window of opportunity for evacuation or assault. -->
+  <SR_GLXXI.description>老式的單管榴彈發射器,能夠裝填發射多種榴彈。因為其裝填迅速而廣受士兵青睞。對于某些特殊情況，星環公司特別設計了一款小口徑榴彈，類似煙霧彈，內封裝靶向秘靈粉塵，在抵達目標地點附近彈頭將發生一次小規模爆炸，釋放戰斗部中的秘靈塵，形成一個持續的小型塵霧云。該型秘靈粉塵微械被靶向編程用于攻擊附近的精密電子設備，有異于EMP攻擊，所有暴露在塵霧云中的機械體都將被持續癱瘓直到塵霧云散開。除了與呼吸道相關的植入物，其他的仿生體不受影響。這能為士兵的撤離或進攻提供了一個短暫的窗口期。</SR_GLXXI.description>
+  <!-- EN: charges -->
+  <SR_GLXXI.comps.CompEquippableAbilityReloadable.chargeNoun>秘靈干擾榴彈</SR_GLXXI.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <SR_GLXXI.comps.CompEquippableAbilityReloadable.cooldownGerund>正在找彈藥</SR_GLXXI.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: barrel -->
+  <SR_GLXXI.tools.barrel.label>槍管</SR_GLXXI.tools.barrel.label>
+  <!-- EN: GLXXI -->
+  <SR_GLXXI.verbs.Verb_ShootWithAmmo.label>GL-XXI發射器</SR_GLXXI.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: Miho Defence Rifle "LongBow" kit -->
+  <SR_MihoDefenceRifle_LongBow.label>美狐自動步槍（長弓套件）</SR_MihoDefenceRifle_LongBow.label>
+  <!-- EN: Normal rifle with advanced kit.Nothing interesting. -->
+  <SR_MihoDefenceRifle_LongBow.description>經過火控改裝的老式自動步槍，上面的標準導軌得以容納一些更炫酷的小玩意。這把步槍偏小，適合美狐士兵使用。</SR_MihoDefenceRifle_LongBow.description>
+  <!-- EN: stock -->
+  <SR_MihoDefenceRifle_LongBow.tools.stock.label>槍托</SR_MihoDefenceRifle_LongBow.tools.stock.label>
+  <!-- EN: barrel -->
+  <SR_MihoDefenceRifle_LongBow.tools.barrel.label>槍管</SR_MihoDefenceRifle_LongBow.tools.barrel.label>
+  <!-- EN: Miho Defence Rifle "LongBow" kit -->
+  <SR_MihoDefenceRifle_LongBow.verbs.Verb_ShootWithAmmo.label>美狐自動步槍（長弓套件）</SR_MihoDefenceRifle_LongBow.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: Miho Rifle Remote Strike Kit -->
+  <SR_MihoRifleOld.label>美狐步槍（遙擊套件）</SR_MihoRifleOld.label>
+  <!-- EN: The old-style rifle, retrofitted with a more comfortable buttstock kit, features a long rail on top for the attachment of a scope. This upgrade allows the rifle to be used more effectively in a variety of situations, as the scope can enhance the shooter's accuracy and range. The comfortable buttstock kit may include features such as a softer, more ergonomic padding, adjustable length of pull, and better recoil absorption, which together improve the user's experience and reduce fatigue during prolonged use. The long rail ensures that the scope can be positioned optimally for the shooter's preference and allows for the quick attachment and removal of different types of optics. -->
+  <SR_MihoRifleOld.description>安裝了更舒適的槍托套件的老式步槍，上面有個可以安裝瞄準鏡的長導軌。</SR_MihoRifleOld.description>
+  <!-- EN: stock -->
+  <SR_MihoRifleOld.tools.stock.label>槍托</SR_MihoRifleOld.tools.stock.label>
+  <!-- EN: barrel -->
+  <SR_MihoRifleOld.tools.barrel.label>槍管</SR_MihoRifleOld.tools.barrel.label>
+  <!-- EN: Miho Rifle Remote Strike Kit -->
+  <SR_MihoRifleOld.verbs.Verb_ShootWithAmmo.label>美狐步槍（遙擊套件）</SR_MihoRifleOld.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: P-E3050 -->
+  <SR_PE3050_Pistol.label>P-E3050“匕首”</SR_PE3050_Pistol.label>
+  <!-- EN: The mass-produced kinetic energy pistol is known for its accuracy and rapid fire rate. The needle-shaped projectiles it fires are capable of penetrating most common armors (within urban areas), making it a popular sidearm for issuance to civilian personnel of the Star Ring Corporation. Its effectiveness in close-range encounters and its ability to puncture through light protective gear make it a reliable choice for personal defense in urban environments. -->
+  <SR_PE3050_Pistol.description>量產的動能手槍，打的又準又快，其發射的針形彈能夠打穿大部分常見的護甲（僅限都市地區），因此也常常被作為配槍發配給星環公司的文職人員。</SR_PE3050_Pistol.description>
+  <!-- EN: Barrel -->
+  <SR_PE3050_Pistol.tools.Barrel.label>槍管</SR_PE3050_Pistol.tools.Barrel.label>
+  <!-- EN: P-E3050 -->
+  <SR_PE3050_Pistol.verbs.Verb_ShootWithAmmo.label>P-E3050</SR_PE3050_Pistol.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: Volcano -->
+  <SR_Volcano.label>“火山”拋棄式機槍巢</SR_Volcano.label>
+  <!-- EN: This early experimental multi-barrel kinetic energy weapon developed by the Star Ring Corporation does not have a magazine. The rounds are stored in the barrels in a linked configuration and cannot be reloaded in the field. Once all the ammunition is expended, the shooter can choose to discard the weapon on the spot or return it to the factory for reloading. The most distinctive feature of this weapon is its multiple parallel barrels, pre-loaded with a large number of caseless flechette rounds.\n\nFired by electronic pulse priming of the propellant, this weapon can unleash a terrifying density of fire. Experimental tests have verified that the reliability of this new type of caseless ammunition exceeds 90%. To prevent excessive recoil from affecting accuracy, the weapon is designed to limit its rate of fire. This design ensures that while the weapon can deliver a devastating volume of fire, it remains controllable and effective in combat. -->
+  <SR_Volcano.description>數個個世紀前星環公司設計的實驗性多管動能武器，沒有彈匣，子彈串聯儲存在槍管內，并不可即時裝填，當打完所有子彈后射手可以選擇就地丟棄或者返廠裝填。這把武器最大的特點就是數根并聯的槍管，內預裝有大量無殼鏢形彈。通過電子脈沖激發發射藥，這把武器能以恐怖的火力密度傾瀉彈藥。實驗驗證這種新型無殼彈可靠性超過90%。為防止后坐力過大對射擊產生影響，這把槍限制了射速。</SR_Volcano.description>
+  <!-- EN: Stock -->
+  <SR_Volcano.tools.Stock.label>槍托</SR_Volcano.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_Volcano.tools.Barrel.label>槍管</SR_Volcano.tools.Barrel.label>
+  <!-- EN: Volcano -->
+  <SR_Volcano.verbs.Verb_ShootWithAmmoConstantly.label>“火山”拋棄式機槍巢</SR_Volcano.verbs.Verb_ShootWithAmmoConstantly.label>
+  
+  <!-- EN: Volcano(Empty) -->
+  <SR_Volcano_Empty.label>“火山”拋棄式機槍巢(空)</SR_Volcano_Empty.label>
+  <!-- EN: Volcano,but now is EMPTY! -->
+  <SR_Volcano_Empty.description>打空的火山機槍，現在就是一把燒火棍。</SR_Volcano_Empty.description>
+  <!-- EN: Stock -->
+  <SR_Volcano_Empty.tools.Stock.label>槍托</SR_Volcano_Empty.tools.Stock.label>
+  <!-- EN: Barrel -->
+  <SR_Volcano_Empty.tools.Barrel.label>槍管</SR_Volcano_Empty.tools.Barrel.label>
+  
+</LanguageData>

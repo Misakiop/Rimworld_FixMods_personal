@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<LanguageData>
+
+    <!-- 警报显示 -->
+    <SR_Alert_UnstablePowerPlant>Reactor overload</SR_Alert_UnstablePowerPlant>
+    <SR_Alert_UnstablePowerPlantDesc>One or more reactors in the colony are unstable and will eventually melt down if left untreated.</SR_Alert_UnstablePowerPlantDesc>
+
+    <SR_Alert_OrbitStrikeComingLabel>Orbit strike: {0}s</SR_Alert_OrbitStrikeComingLabel>
+    <SR_Alert_OrbitStrikeComingDesc>Orbital strikes are incoming. Please evacuate nearby personnel to prevent unexpected damage.</SR_Alert_OrbitStrikeComingDesc>
+</LanguageData>

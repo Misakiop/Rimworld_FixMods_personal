@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage2_A</defName>
+        <Text>The communication terminal suddenly lit up with a request-to-connect indicator. Parsing shows the signal source is from—hmm? At first, the system identified it as a standard frequency band of StarRing Technology, but after further verification, the data stream revealed the name PMC Company.\n\n </Text>
+        <choices>
+            <li>
+                <choiceText>PMC Company? Feels like I’ve seen that somewhere before? Let’s connect and see.</choiceText>
+                <choiceNode>SR_StoryNode_Stage2_AA</choiceNode>
+            </li>
+            <li>
+                <choiceText>What is this? PMC Company? Sales pitch? Forget it, hang up.</choiceText>
+                <endDead>true</endDead>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage2_AA</defName>
+        <Text>A vaguely familiar female voice came through the communicator, professional yet friendly in tone... but something feels off?\n\n“Hello, this is Akagō, regional agent in charge from PMC Company.”\n\n“Data shows the trade zone you’re in has recently seen significant growth in activity...”\n\n“Headquarters has instructed us to conduct satisfaction callbacks for key clients. Would it be convenient to take a few minutes of your time?”</Text>
+        <choices>
+            <li>
+                <choiceText>?! It’s you? No wonder the voice felt so familiar. But this isn’t your style at all—what’s going on? The sun rising in the west or something?</choiceText>
+                <choiceNode>SR_StoryNode_Stage2_AAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage2_AAA</defName>
+        <Text>“It’s you?!”\n\n“Sorry! This is obviously a system error!”\n“I’ll immediately re-check the callback list—”\n\n“Sorry for the disturbance! Goodbye——!”</Text>
+        <choices>
+            <li>
+                <choiceText>Hey hey hey, don’t hang up so fast! Weren’t you supposed to do a callback? Is it really okay to just skip me like that?</choiceText>
+                <choiceNode>SR_StoryNode_Stage2_AAAA</choiceNode>
+            </li>
+            <li>
+                <choiceText>So what if you hang up? Your attitude last time was terrible, I’m filing a complaint!</choiceText>
+                <endDead>true</endDead>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage2_AAAA</defName>
+        <Text>“It’s fine, I’ve got plenty of ways to deal with it. Worst case, I’ll lose a bit of performance bonus, so what?”\n\n“But you—why is this comm number yours, why?! Why?! I’m so mad!”\n\n“Last time you broke into a PMC-restricted encrypted channel, and that caused us tons of trouble afterward!”\n\n“If my sister hadn’t been right beside me, I would’ve flipped on you right there and then!”</Text>
+        <choices>
+            <li>
+                <choiceText>Uh... yeah, last time was really my mistake, I triggered it accidentally. I apologize, it’s my fault—but even so, your attitude didn’t need to be that bad, right?!</choiceText>
+                <choiceNode>SR_StoryNode_Stage2_AAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage2_AAAAA</defName>
+        <Text>“Hah! Easy for you to say. After that, we had to get Security involved to investigate the issue, and we had to work overtime too!”\n\n“Overtime! Overtime! Do you enjoy overtime?! Nobody likes it, right?!”</Text>
+        <choices>
+            <li>
+                <choiceText>Well... if there’s overtime pay, maybe, but if not then yeah, that’s rough... fine, my bad.\nAnyway, let’s drop that topic. Your sister isn’t here this time?</choiceText>
+                <choiceNode>SR_StoryNode_Stage2_AAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage2_AAAAAA</defName>
+        <Text>“She’s on a mission today. What’s that got to do with you?”\n\n“Forget it, since you’ve admitted fault... let’s get back on track. The callback questions...”\n\n“Hah... actually it’s pretty simple. Just a few questions, ask for feedback, see if there’s anything to improve...”</Text>
+        <choices>
+            <li>
+                <choiceText>Alright then, I’m all ears.</choiceText>
+                <choiceNode>SR_StoryNode_Stage2_AAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage2_AAAAAAA</defName>
+        <Text>“Inhale~ exhale———”\n\n“First question: what do you think of the logistics system?”</Text>
+        <choices>
+            <li>
+                <choiceText>You? Hey, I’m the esteemed customer here. Don’t they say the customer is always right? How can you ask like that?</choiceText>
+                <choiceNode>SR_StoryNode_Stage2_AAAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage2_AAAAAAAA</defName>
+        <Text>“You—! *cough cough*... What do you think of the logistics system, sir? Does it... need improvement?”</Text>
+        <choices>
+            <li>
+                <choiceText>That’s better. Hmm—logistics system? Well... it’s okay.</choiceText>
+                <choiceNode>SR_StoryNode_Stage2_AAAAAAAAA</choiceNode>
+            </li>
+            <li>
+                <choiceText>That’s better. Hmm—\nAs for logistics? I don’t think it’s good. Can’t you make instant delivery? Having to wait half a day is annoying.</choiceText>
+                <choiceNode>SR_StoryNode_Stage2_AAAAAAAAB</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage2_AAAAAAAAA</defName>
+        <Text>“Hmm... understood, I’ll note that down.”\n\n“Second, what do you... uh, what do you think of the product range? Is it comprehensive and does it meet your expectations?”</Text>
+        <choices>
+            <li>
+                <choiceText>I think the variety is pretty good. And your attitude now isn’t bad either, see? You’re not so bad after all.\nAnd drop the formalities, that was just me joking around—we know each other already, right?</choiceText>
+                <choiceNode>SR_StoryNode_Stage2_AAAAAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage2_AAAAAAAAB</defName>
+        <Text>“Um—! Uh... okay, I’ll just note it as ‘acceptable’...”\n\n“Then, second question: what do you... uh, what do you think of the product range? Is it comprehensive and does it meet your expectations?”</Text>
+        <choices>
+            <li>
+                <choiceText>Acceptable?! Hey, I clearly said it’s no good! I want instant delivery, and your record is wrong!</choiceText>
+                <choiceNode>SR_StoryNode_Stage2_AAAAAAAABA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage2_AAAAAAAABA</defName>
+        <Text>“Does it really matter? These callback reports just get glanced at before being tossed anyway. Good or bad, no one cares.”\n\n“Plenty of customers already complain about delivery speed. But no matter what, logistics still has to ship from HQ to the relay station, then to the colony. It can’t be instant.”</Text>
+        <choices>
+            <li>
+                <choiceText>So why can’t you regional managers also double as warehouse keepers?</choiceText>
+                <choiceNode>SR_StoryNode_Stage2_AAAAAAAABAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage2_AAAAAAAABAA</defName>
+        <Text>“Becoming a warehouse isn’t really feasible. Even though we’re technically a PMC subsidiary, our location is just a single space station.”\n\n“And if we expand, it’s at our own expense.”\n\n“PMC only partners with StarRing. We use StarRing’s delivery and strike services while paying them service fees.”\n\n“With so many clients in this area, we don’t have enough storage for supplies, only some basic living goods.”\n\n“Large items take up tons of space, and we can only keep a few. But every client order seems to be large items—it’s tough for us too.”</Text>
+        <choices>
+            <li>
+                <choiceText>Sounds like your situation is pretty tough. Fine. I think the product variety is good enough, quite decent. Any other questions?</choiceText>
+                <choiceNode>SR_StoryNode_Stage2_AAAAAAAABAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage2_AAAAAAAABAAA</defName>
+        <Text>“That’s about it for the major issues. The rest are small things.”\n\n“Like quality, after-sales service, and so on. Nothing critical. Later I’ll send you... uh, a file, just fill it out and send it back.”\n\n“Mm... alright then, please check your inbox. I’ll be waiting here—feel free to ask me anything.”</Text>
+        <choices>
+            <li>
+                <choiceText>See, your attitude now isn’t bad either. You’re not so bad after all.\nAnd drop the formalities, that was just me joking around—we know each other already, right?</choiceText>
+                <choiceNode>SR_StoryNode_Stage2_AAAAAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage2_AAAAAAAAAA</defName>
+        <Text>“You——! I knew it! Do you find it funny to mess with me?! Funny, huh?! I’m going to your colony to twist your head off——!”</Text>
+        <choices>
+            <li>
+                <choiceText>Forget that. Earlier you mentioned your sister was on a mission.\nAren’t you guys only supposed to handle client communications? Why would she go on a mission?</choiceText>
+                <choiceNode>SR_StoryNode_Stage2_AAAAAAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage2_AAAAAAAAAAA</defName>
+        <Text>“That... that’s none of your business!”\n\n“Right now all you need to do is fill out this form. Everything else doesn’t concern you!”</Text>
+        <choices>
+            <li>
+                <choiceText>Fine, I was just using this form as a way to kill time anyway. If you don’t want to talk, forget it.</choiceText>
+                <choiceNode>SR_StoryNode_Stage2_AAAAAAAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage2_AAAAAAAAAAAA</defName>
+        <Text>“Kill time...? Well, not impossible, actually...”\n\n*Beep beep beep*—a new communication alert sounded at the terminal.\n\n“Ah... Sis, you’re calling now? Nothing happened, right? ...Ah, good, that’s a relief.”\n\n“Ah... sorry, I’ll need to step away for a moment...”</Text>
+        <choices>
+            <li>
+                <choiceText>Sure, go ahead.</choiceText>
+                <choiceNode>SR_StoryNode_Stage2_AAAAAAAAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage2_AAAAAAAAAAAAA</defName>
+        <Text>The comm terminal fell into an eerie silence—too silent, unsettling. A sense of dread...\n\n“W-what?! New intel?!”\nAkasagi voice suddenly shot up in pitch, then quickly lowered as if realizing something.\n“Sorry...”\n\nFaint conversation drifted from the other end. From Akasagi broken replies, it was clear she was losing control. Her tone shifted between urgency, gloom, and occasional nervous giggles.\n\nThe atmosphere was strange. Too strange. Could something have happened?\n\n(After a burst of static, the comms reconnected)\n(Deep breath) “...If you’ve finished the form, send it over.”\n\nHer voice was calm again, yet taut like a drawn bowstring.\n\n“I have other work to handle.”</Text>
+        <choices>
+            <li>
+                <choiceText>What happened? Are you alright?</choiceText>
+                <choiceNode>SR_StoryNode_Stage2_AAAAAAAAAAAAAA</choiceNode>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+    
+    <SRM.StoryNodeDef>
+        <defName>SR_StoryNode_Stage2_AAAAAAAAAAAAAA</defName>
+        <Text>(The faint sound of papers rustling came through the comms)\n\n“Ah... no, nothing.”\nAkasagi tone suddenly shifted into a deliberately cheerful pitch, then snapped into her business voice.\n\n“Thank you so very much for your valuable feedback!”\n“If you have any trade needs, please remember to call the SRC-4-7-2-0 band~ A dedicated agent will handle it for you~ Wishing you a wonderful day~”\n\n“That’s all~”</Text>
+        <choices>
+            <li>
+                <choiceText>Hey—! You haven’t—\nAh, cut off already... I can’t shake this bad feeling.</choiceText>
+            </li>
+        </choices>
+    </SRM.StoryNodeDef>
+
+</Defs>

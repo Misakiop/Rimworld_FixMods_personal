@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 猎龙大弓 · 箭矢（诗寇蒂/复刻猎龙大弓） -->
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_Milira_DragonslayerGreatbow</defName>
+    <label>Dragonslayer arrow</label>
+    <ammoTypes>
+      <Ammo_Milira_DragonslayerArrow>MiliraBullet_DragonslayerGreatbow</Ammo_Milira_DragonslayerArrow>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="AmmoArrowBase">
+    <defName>Ammo_Milira_DragonslayerArrow</defName>
+    <label>dragonslayer arrow</label>
+    <description>Shroud-forged greatbow arrow used by Milira Imperium dragonslayer bows.</description>
+    <statBases>
+      <Mass>0.08</Mass>
+      <Bulk>0.06</Bulk>
+      <MarketValue>2.5</MarketValue>
+    </statBases>
+    <tradeTags>
+      <li>CE_AutoEnableTrade</li>
+      <li>CE_AutoEnableCrafting_Milira_UniversalBench</li>
+      <li>CE_AutoEnableCrafting_Milira_SunBlastFurnace</li>
+    </tradeTags>
+    <thingCategories>
+      <li>AmmoMiliraImperium</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Ammo/Neolithic/GreatArrow/Plasteel</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>PlasteelArrow</ammoClass>
+    <cookOffProjectile>MiliraBullet_DragonslayerGreatbow</cookOffProjectile>
+  </ThingDef>
+
+</Defs>

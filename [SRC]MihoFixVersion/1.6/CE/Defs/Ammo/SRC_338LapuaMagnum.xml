@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<!-- ==================== AmmoSet ========================== -->
+
+	<CombatExtended.AmmoSetDef>
+		<defName>AmmoSet_338Lapua_SRC</defName>
+		<label>.338 Lapua Magnum</label>
+		<ammoTypes>
+			<Ammo_338Lapua_FMJ>Bullet_338Lapua_FMJ_SRC</Ammo_338Lapua_FMJ>
+			<Ammo_338Lapua_AP>Bullet_338Lapua_AP_SRC</Ammo_338Lapua_AP>
+			<Ammo_338Lapua_Incendiary>Bullet_338Lapua_Incendiary_SRC</Ammo_338Lapua_Incendiary>
+			<Ammo_338Lapua_HE>Bullet_338Lapua_HE_SRC</Ammo_338Lapua_HE>
+			<Ammo_338Lapua_Sabot>Bullet_338Lapua_Sabot_SRC</Ammo_338Lapua_Sabot>
+		</ammoTypes>
+		<similarTo>AmmoSet_RifleMagnum</similarTo>
+	</CombatExtended.AmmoSetDef>
+
+	<!-- ================== Projectiles ================== -->
+
+	<ThingDef ParentName="Base338LapuaBullet">
+		<defName>Bullet_338Lapua_FMJ_SRC</defName>
+		<label>.338 Lapua Magnum bullet (FMJ)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>39</damageAmountBase>
+			<armorPenetrationSharp>17</armorPenetrationSharp>
+			<armorPenetrationBlunt>201</armorPenetrationBlunt>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base338LapuaBullet">
+		<defName>Bullet_338Lapua_AP_SRC</defName>
+		<label>.338 Lapua Magnum bullet (AP)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>24</damageAmountBase>
+			<armorPenetrationSharp>33</armorPenetrationSharp>
+			<armorPenetrationBlunt>201</armorPenetrationBlunt>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base338LapuaBullet">
+		<defName>Bullet_338Lapua_Incendiary_SRC</defName>
+		<label>.338 Lapua Magnum bullet (AP-I)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>24</damageAmountBase>
+			<armorPenetrationSharp>33</armorPenetrationSharp>
+			<armorPenetrationBlunt>201</armorPenetrationBlunt>
+			<secondaryDamage>
+				<li>
+					<def>Flame_Secondary</def>
+					<amount>12</amount>
+				</li>
+			</secondaryDamage>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base338LapuaBullet">
+		<defName>Bullet_338Lapua_HE_SRC</defName>
+		<label>.338 Lapua Magnum bullet (AP-HE)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>39</damageAmountBase>
+			<armorPenetrationSharp>17</armorPenetrationSharp>
+			<armorPenetrationBlunt>201</armorPenetrationBlunt>
+			<secondaryDamage>
+				<li>
+					<def>Bomb_Secondary</def>
+					<amount>17</amount>
+				</li>
+			</secondaryDamage>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base338LapuaBullet">
+		<defName>Bullet_338Lapua_Sabot_SRC</defName>
+		<label>.338 Lapua Magnum bullet (Sabot)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>21</damageAmountBase>
+			<armorPenetrationSharp>59</armorPenetrationSharp>
+			<armorPenetrationBlunt>261</armorPenetrationBlunt>
+			<speed>225</speed>
+		</projectile>
+	</ThingDef>
+
+</Defs>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: universal rapid prototyping station -->
+  <SR_WorkBench.label>通用快速成型站</SR_WorkBench.label>
+  <!-- EN: The heavy-duty precision processing equipment widely used in Star Ring and related industrial production is equipped with a digital interface to assist in modeling for the convenience of digital production. The standard configuration is equipped with a set of databases for automatic control of production. The factory comes with a complete tool library, disassembly and assembly tools, instructions for the processing station, a dictionary in miho language, a seven-day quick milling operation and a pack of band-aids. -->
+  <SR_WorkBench.description>廣泛應用于星環公司和相關美狐族工業生產的重型精密加工設備，附有數字化界面來輔助建模以方便于數字化生產。標準的配置配套有一套數據庫來自動控制生產。\n\n出廠附帶完整刀具庫，拆裝工具，加工站使用說明，美狐語字典，七天銑工速成和一包創口貼。</SR_WorkBench.description>
+  
+</LanguageData>

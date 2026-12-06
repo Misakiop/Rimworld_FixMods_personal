@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <DamageDef ParentName="StunBase">
+        <defName>SR_EMP_Unstoppable</defName>
+        <label>EMP</label>
+        <externalViolenceForMechanoids>true</externalViolenceForMechanoids>
+        <deathMessage>{0} has been EMPed to death.</deathMessage>
+        <harmsHealth>false</harmsHealth>
+        <workerClass>SRM.DamageWorker_Stun_Unstoppable</workerClass>
+        <impactSoundType>Electric</impactSoundType>
+        <defaultDamage>50</defaultDamage>
+        <isExplosive>true</isExplosive>
+        <explosionSnowMeltAmount>0</explosionSnowMeltAmount>
+        <explosionCellFleck>BlastEMP</explosionCellFleck>
+        <explosionColorEdge>(0.8, 0.8, 0.8, 0.8)</explosionColorEdge>
+        <explosionInteriorFleck>ElectricalSpark</explosionInteriorFleck>
+        <soundExplosion>Explosion_EMP</soundExplosion>
+        <combatLogRules>Damage_EMP</combatLogRules>
+        <causeStun>true</causeStun>
+        <stunResistStat MayRequireAnyOf="Ludeon.RimWorld.Biotech,Ludeon.RimWorld.Anomaly">EMPResistance</stunResistStat>
+        <stunAdaptationTicks>12000</stunAdaptationTicks>
+    </DamageDef>
+    <DamageDef ParentName="StunBase">
+        <defName>SR_MechBandShockwave</defName>
+        <label>mech-band shockwave</label>
+        <workerClass>SRM.DamageWorker_Stun_Unstoppable</workerClass>
+        <externalViolenceForMechanoids>true</externalViolenceForMechanoids>
+        <deathMessage>{0} has been shocked to death.</deathMessage>
+        <harmsHealth>false</harmsHealth>
+        <impactSoundType>MechBandShockwave</impactSoundType>
+        <defaultDamage>50</defaultDamage>
+        <isExplosive>true</isExplosive>
+        <explosionSnowMeltAmount>0</explosionSnowMeltAmount>
+        <explosionCenterEffecter>BlastMechBandShockwave</explosionCenterEffecter>
+        <explosionCellEffecter>MechBandElectricityArc</explosionCellEffecter>
+        <explosionCellEffecterChance>0.1</explosionCellEffecterChance>
+        <explosionCellEffecterMaxRadius>10</explosionCellEffecterMaxRadius>
+        <soundExplosion>Explosion_MechBandShockwave</soundExplosion>
+        <combatLogRules>Damage_MechBandShockwave</combatLogRules>
+        <causeStun>true</causeStun>
+        <constantStunDurationTicks>0</constantStunDurationTicks>
+    </DamageDef>
+
+    <DamageDef Name="SR_PassThroughBase">
+        <defName>SR_ThermobaricBomb</defName>
+        <label>thermobaric bomb</label>
+        <workerClass>SRM.DamageWorker_AddInjury_Thermobaric</workerClass>
+        <externalViolence>true</externalViolence>
+        <isExplosive>true</isExplosive>
+        <deathMessage>{0} has died in an explosion.</deathMessage>
+        <hediff>Shredded</hediff>
+        <hediffSolid>Crack</hediffSolid>
+        <harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+        <impactSoundType>Blunt</impactSoundType>
+        <armorCategory>Sharp</armorCategory>
+        <minDamageToFragment>15</minDamageToFragment>
+        <defaultDamage>50</defaultDamage>
+        <defaultStoppingPower>0.5</defaultStoppingPower>
+        <defaultArmorPenetration>0.10</defaultArmorPenetration>
+        <buildingDamageFactorImpassable>1</buildingDamageFactorImpassable>
+        <buildingDamageFactorPassable>1</buildingDamageFactorPassable>
+        <plantDamageFactor>4</plantDamageFactor>
+        <corpseDamageFactor>0.5</corpseDamageFactor>
+        <explosionAffectOutsidePartsOnly>false</explosionAffectOutsidePartsOnly>
+        <explosionHeatEnergyPerCell>5</explosionHeatEnergyPerCell>
+        <explosionCellFleck>BlastDry</explosionCellFleck>
+        <explosionColorCenter>(1, 0.5, 0.3)</explosionColorCenter>
+        <explosionColorEdge>(0.6, 0.5, 0.4)</explosionColorEdge>
+        <soundExplosion>Explosion_Bomb</soundExplosion>
+        <combatLogRules>Damage_Bomb</combatLogRules>
+    </DamageDef>
+
+</Defs>

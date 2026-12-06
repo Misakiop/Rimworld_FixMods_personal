@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ChunkSlagSteel">
+    <defName>SR_Wreckages</defName>
+    <label>mech wreckages</label>
+    <description>The remains of a destoryed star ring mech. While useless in its current form, it can be smelted to recover resources.</description>
+    <graphicData>
+      <texPath>Things/SR_Wreckages</texPath>
+      <graphicClass>Graphic_Random</graphicClass>
+      <drawSize>1.5</drawSize>
+    </graphicData>
+    <saveCompressible>false</saveCompressible>
+    <randomizeRotationOnSpawn>true</randomizeRotationOnSpawn>
+    <rotateInShelves>true</rotateInShelves>
+    <filthLeaving>Filth_MachineBits</filthLeaving>
+    <smeltProducts>
+      <Plasteel>35</Plasteel>
+      <SR_Ceramium>15</SR_Ceramium>
+    </smeltProducts>
+    <butcherProducts>
+      <SR_Component>1</SR_Component>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </butcherProducts>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>SR_ExtractMetalFromSlag</defName>
+    <label>smelt metal from mech wreckages</label>
+    <description>Use heat and strong electromagnets to extract useful metal from mech wreckages.</description>
+    <jobString>Smelting metal from mech wreckages.</jobString>
+    <workAmount>600</workAmount>
+    <workSpeedStat>SmeltingSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Smelt</soundWorking>
+    <recipeUsers>
+      <li>ElectricSmelter</li>
+      <li>Miho_ShaftFurnace</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SR_Wreckages</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <specialProducts>
+      <li>Smelted</li>
+    </specialProducts>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>SR_Wreckages</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>SR_ExtractCompFromSlag</defName>
+    <label>disassemble from mech wreckages</label>
+    <description>Disassemble mech wreckages to extract useful component.</description>
+    <jobString>disassembling mech wreckages.</jobString>
+    <workAmount>2400</workAmount>
+    <workSpeedStat>SmeltingSpeed</workSpeedStat>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Smelt</soundWorking>
+    <recipeUsers>
+      <li>TableMachining</li>
+      <li>SR_WorkBench</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>SR_Wreckages</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <specialProducts>
+      <li>Butchery</li>
+    </specialProducts>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>SR_Wreckages</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+</Defs>	

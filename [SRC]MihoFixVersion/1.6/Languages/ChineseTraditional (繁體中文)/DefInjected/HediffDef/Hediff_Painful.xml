@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: sever pain -->
+  <SR_Painful.label>神經疼痛</SR_Painful.label>
+  <!-- EN: AWEEEEEEEEEEEEEEEE!!!!!! -->
+  <SR_Painful.description>“嗷！嗷！疼！”</SR_Painful.description>
+  <!-- EN: Initial -->
+  <SR_Painful.stages.Initial.label>輕微</SR_Painful.stages.Initial.label>
+  <!-- EN: Slight -->
+  <SR_Painful.stages.Slight.label>中等</SR_Painful.stages.Slight.label>
+  <!-- EN: Painful -->
+  <SR_Painful.stages.Painful.label>嚴重</SR_Painful.stages.Painful.label>
+  
+</LanguageData>

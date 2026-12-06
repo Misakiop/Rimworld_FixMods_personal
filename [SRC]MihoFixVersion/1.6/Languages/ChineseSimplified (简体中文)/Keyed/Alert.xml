@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+    <!-- 警报显示 -->
+    <!-- EN: Reactor overload -->
+  <SR_Alert_UnstablePowerPlant>反应堆过载</SR_Alert_UnstablePowerPlant>
+    <!-- EN: One or more reactors in the colony are unstable and will eventually melt down if left untreated. -->
+  <SR_Alert_UnstablePowerPlantDesc>殖民地有一个或者多个反应堆不稳定，如果不加处理最终会熔毁。</SR_Alert_UnstablePowerPlantDesc>
+
+    <!-- EN: Orbit strike: {0}s -->
+  <SR_Alert_OrbitStrikeComingLabel>轨道打击到达于：{0} 秒</SR_Alert_OrbitStrikeComingLabel>
+    <!-- EN: Orbital strikes are incoming. Please evacuate nearby personnel to prevent unexpected damage. -->
+  <SR_Alert_OrbitStrikeComingDesc>轨道打击即将到达，请撤离附近人员以防意料之外的损害。</SR_Alert_OrbitStrikeComingDesc>
+</LanguageData>

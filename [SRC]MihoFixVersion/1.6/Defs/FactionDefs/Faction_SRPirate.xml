@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <FactionDef ParentName="FactionBase">
+    <defName>SR_Faction_Pirate</defName>
+    <label>miho military entity</label>
+    <description>A military organisation comprised of the Mihos, adhering to the doctrine of "Miho Supremacy". These foxes represent a more formidable threat than the common pirate. They possess a large cache of old military equipments and combat drones from the Star Ring Corporation, which is somewhat overly advanced for many of the settlements in the Rimworld, fueling conspiracy theories that this group is supported by the Star Ring Corporation. Their financial means are not limited to targeted plundering; they are also heavily involved in trade.\n\nThey have no interest in persecuting weaker factions.</description>
+    <colorSpectrum>
+      <li>(1, 1, 1)</li>
+    </colorSpectrum>
+    <melaninRange>0~0.31</melaninRange>
+    <pawnSingular>Miho</pawnSingular>
+    <pawnsPlural>Mihos</pawnsPlural>
+    <autoFlee>false</autoFlee>
+    <categoryTag>Mihoic</categoryTag>
+    <listOrderPriority>30</listOrderPriority>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <canSiege>false</canSiege>
+    <canStageAttacks>true</canStageAttacks>
+    <leaderTitle>commander</leaderTitle>
+    <settlementGenerationWeight>0.5</settlementGenerationWeight>
+
+    <factionNameMaker>NamerFaction_SR_Pirate</factionNameMaker>
+    <settlementNameMaker>NamerSettlement_Miho</settlementNameMaker>
+    <allowedCultures>
+      <li>MihoCultures</li>
+    </allowedCultures>
+
+    <requiredMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Miho_MihoicCodeofLaw</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Supremacist</li>
+    </requiredMemes>
+    <disallowedPrecepts>
+      <li MayRequire="Ludeon.RimWorld.Ideology">ApparelDesired_Strong_Subordinate</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">ApparelDesired_Soft_Subordinate</li>
+    </disallowedPrecepts>
+
+    <disallowedMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Nudism</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Blindsight</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">MaleSupremacy</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">AnimalPersonhood</li>
+    </disallowedMemes>
+
+    <techLevel>Industrial</techLevel>
+    <!--<minSettlementTemperatureChanceCurve> 
+      <points>
+        <li>(-40.1,  0.00001)</li>
+        <li>(-40,    1)</li>
+        <li>(-20,    0.00001)</li>
+      </points>
+    </minSettlementTemperatureChanceCurve> -->
+    <earliestRaidDays>75</earliestRaidDays>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>MihoUrban</li>
+          <li>SR_Urban</li>
+          <li>SR_Ship</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <!--<caravanTraderKinds>
+      <li>Caravan_SR_Drone</li>
+      <li>Caravan_SR_TechTrade</li>
+      <li>Caravan_SR_BookSeller</li>
+      <li>Caravan_SR_Combat</li>
+    </caravanTraderKinds>-->
+    <visitorTraderKinds>
+      <li>Visitor_Outlander_Standard</li>
+    </visitorTraderKinds>
+    <baseTraderKinds>
+      <li>Base_Miho</li>
+    </baseTraderKinds>
+    <caravanTraderKinds>
+      <li>Caravan_Miho_Drone</li>
+      <li>SR_ComponentTrader</li>
+      <li>Caravan_Outlander_CombatSupplier</li>
+      <li>Caravan_Outlander_Exotic</li>      
+    </caravanTraderKinds>
+    <allowedArrivalTemperatureRange>10~40</allowedArrivalTemperatureRange>
+    <raidLootMaker>MihoRaidLootMaker</raidLootMaker>
+    <maxPawnCostPerTotalPointsCurve>
+      <points>
+        <li>(500, 100)</li>
+        <li>(1000, 150)</li>
+        <li>(2000, 500)</li>
+        <li>(2001, 10000)</li>
+      </points>
+    </maxPawnCostPerTotalPointsCurve>
+    <fixedLeaderKinds>
+      <li>SR_Hunter_Leader</li>
+    </fixedLeaderKinds>
+    <pawnGroupMakers>
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>5</commonality>
+        <options>
+          <SR_Hunter_Infantry>150</SR_Hunter_Infantry>
+          <SR_Hunter_InfantryElite>100</SR_Hunter_InfantryElite>
+          <SR_Hunter_PsychicElite>100</SR_Hunter_PsychicElite>
+          <Miho_Soldier_MilitiaCaptain>30</Miho_Soldier_MilitiaCaptain>
+          <SR_Hunter_MachineGunner>25</SR_Hunter_MachineGunner>
+          <SR_Sirius_MB>45</SR_Sirius_MB>
+          <SR_Sirius_FB>45</SR_Sirius_FB>
+          <SR_Sirius_SF>45</SR_Sirius_SF>
+          <SR_Seginus_guard>300</SR_Seginus_guard>
+        </options>
+      </li>
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>10</commonality>
+        <options>
+          <SR_Hunter_Infantry>40</SR_Hunter_Infantry>
+          <SR_Seginus_guard>100</SR_Seginus_guard>
+          <Miho_Soldier_MilitiaCaptain>30</Miho_Soldier_MilitiaCaptain>
+          <SR_Hunter_InfantryElite>20</SR_Hunter_InfantryElite>
+          <SR_Hunter_PsychicElite>60</SR_Hunter_PsychicElite>
+          <SR_Hunter_MachineGunner>30</SR_Hunter_MachineGunner>
+          <SR_Sirius_MB>1</SR_Sirius_MB>
+          <SR_Sirius_SF>10</SR_Sirius_SF>
+          <SR_Sirius_AC>10</SR_Sirius_AC>
+          <SR_Sirius_SF>10</SR_Sirius_SF>
+        </options>
+      </li>
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>15</commonality>
+        <options>
+          <SR_Hunter_Infantry>300</SR_Hunter_Infantry>
+          <SR_Seginus_guard>600</SR_Seginus_guard>
+          <Miho_Soldier_MilitiaCaptain>30</Miho_Soldier_MilitiaCaptain>
+          <SR_Hunter_InfantryElite>200</SR_Hunter_InfantryElite>
+          <SR_Hunter_PsychicElite>150</SR_Hunter_PsychicElite>
+          <SR_Hunter_MachineGunner>200</SR_Hunter_MachineGunner>
+          <SR_Sirius_TD>1</SR_Sirius_TD>
+          <SR_Sirius_MB>1</SR_Sirius_MB>
+          <SR_Hercules>400</SR_Hercules>
+          <SR_Hercules_GL>400</SR_Hercules_GL>
+          <SR_Hercules_Marksman>400</SR_Hercules_Marksman>
+          <SR_Sirius_TD>200</SR_Sirius_TD>
+          <SR_Sirius_MB>100</SR_Sirius_MB>
+        </options>
+      </li>
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>30</commonality>
+        <options>
+          <SR_Hercules>300</SR_Hercules>
+          <SR_Hercules_GL>400</SR_Hercules_GL>
+          <SR_Hercules_Marksman>400</SR_Hercules_Marksman>
+          <SR_Hunter_InfantryElite>300</SR_Hunter_InfantryElite>
+          <SR_Hunter_PsychicElite>150</SR_Hunter_PsychicElite>
+          <Miho_Soldier_MilitiaCaptain>30</Miho_Soldier_MilitiaCaptain>
+          <SR_Seginus_guard>1000</SR_Seginus_guard>
+          <SR_Hunter_MachineGunner>200</SR_Hunter_MachineGunner>
+          <SR_Hunter_CommandoElite>200</SR_Hunter_CommandoElite>
+          <SR_Sirius_TD>10</SR_Sirius_TD>
+          <SR_Lyra_Luminance>100</SR_Lyra_Luminance>
+        </options>
+      </li>
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>20</commonality>
+        <options>
+          <SR_Hunter_InfantryElite>100</SR_Hunter_InfantryElite>
+          <SR_Hercules>400</SR_Hercules>
+          <SR_Hunter_PsychicElite>20</SR_Hunter_PsychicElite>
+          <SR_Sirius_AC>100</SR_Sirius_AC>
+        </options>
+      </li>
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>20</commonality>
+        <options>
+          <SR_Hunter_InfantryElite>10</SR_Hunter_InfantryElite>
+          <SR_Hercules>400</SR_Hercules>
+          <SR_Hercules_GL>400</SR_Hercules_GL>
+          <SR_Hercules_Marksman>400</SR_Hercules_Marksman>
+          <SR_Sirius_AC>100</SR_Sirius_AC>
+        </options>
+      </li>
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>10</commonality>
+        <commonality>30</commonality>
+        <options>
+          <SR_Hunter_InfantryElite>20</SR_Hunter_InfantryElite>
+          <SR_Hercules>400</SR_Hercules>
+          <SR_Hunter_PsychicElite>20</SR_Hunter_PsychicElite>
+          <SR_Hercules>400</SR_Hercules>
+          <SR_Hercules_GL>400</SR_Hercules_GL>
+          <SR_Hercules_Marksman>400</SR_Hercules_Marksman>
+        </options>
+      </li>
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>10</commonality>
+        <options>
+          <SR_Seginus_guard>200</SR_Seginus_guard>
+          <SR_Hercules>400</SR_Hercules>
+          <SR_Hunter_Infantry>40</SR_Hunter_Infantry>
+          <SR_Hunter_Sniper>80</SR_Hunter_Sniper>
+        </options>
+      </li>
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>10</commonality>
+        <options>
+          <SR_Seginus_guard>300</SR_Seginus_guard>
+          <SR_Hercules_Marksman>400</SR_Hercules_Marksman>
+          <SR_Lyra_Polarday>20</SR_Lyra_Polarday>
+          <SR_Lyra_StarFire>500</SR_Lyra_StarFire>
+          <SR_Sirius_MB>900</SR_Sirius_MB>
+          <SR_Sirius_SF>500</SR_Sirius_SF>
+          <SR_Seginus_Vanguard>4000</SR_Seginus_Vanguard>
+        </options>
+      </li>
+      <!-- 精英袭击 -->
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>10</commonality>
+        <options>
+          <SR_Hunter_InfantryElite>10</SR_Hunter_InfantryElite>
+          <SR_Hunter_CommandoElite>10</SR_Hunter_CommandoElite>
+          <SR_Hunter_PsychicElite>10</SR_Hunter_PsychicElite>
+          <SR_Sirius_FB>30</SR_Sirius_FB>
+          <SR_Sirius_MB>50</SR_Sirius_MB>
+        </options>
+      </li>
+      <!-- 破墙袭击 -->
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>0.1</commonality>
+        <options>
+          <SR_Hercules_Marksman>50</SR_Hercules_Marksman>
+          <SR_Hunter_Infantry>40</SR_Hunter_Infantry>
+          <SR_Hunter_Grenadier>10</SR_Hunter_Grenadier>
+          <!-- 破墙兵 -->
+          <SR_Hunter_WallBreaker>0.1</SR_Hunter_WallBreaker>
+        </options>
+      </li>
+      <!-- 破墙袭击 -->
+      <li>
+        <kindDef>Combat</kindDef>
+        <commonality>0.1</commonality>
+        <options>
+          <SR_Seginus_guard>100</SR_Seginus_guard>
+          <SR_Seginus_Vanguard>100</SR_Seginus_Vanguard>
+          <!-- 破墙兵 -->
+          <SR_Lyra_Polarday>0.1</SR_Lyra_Polarday>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <SR_Hunter_Colonist>10</SR_Hunter_Colonist>
+        </options>
+      </li>
+      <li>
+        <kindDef>Trader</kindDef>
+        <commonality>1</commonality>
+        <traders>
+          <SR_Hunter_Trade>1</SR_Hunter_Trade>
+        </traders>
+        <carriers>
+          <Muffalo>5</Muffalo>
+        </carriers>
+        <guards>
+          <SR_Hunter_Colonist>2</SR_Hunter_Colonist>
+          <SR_Seginus_guard>10</SR_Seginus_guard>
+          <SR_Hunter_Commando>5</SR_Hunter_Commando>
+          <SR_Hercules>10</SR_Hercules>
+        </guards>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <SR_Hunter_Colonist>100</SR_Hunter_Colonist>
+          <SR_Hunter_Leader>1</SR_Hunter_Leader>
+          <SR_Hunter_Infantry>300</SR_Hunter_Infantry>
+          <SR_Hunter_Police>150</SR_Hunter_Police>
+          <SR_Sirius_TD>400</SR_Sirius_TD>
+          <SR_Sirius_AC>300</SR_Sirius_AC>
+          <SR_Hercules>150</SR_Hercules>
+        </options>
+      </li>
+    </pawnGroupMakers>
+    <raidCommonalityFromPointsCurve>
+      <points>
+        <li>(10, 2)</li>
+        <li>(700, 2.5)</li>
+        <li>(2400, 2.5)</li>
+        <li>(3800, 2.1)</li>
+        <li>(5000, 2.2)</li>
+        <li>(6500, 3.4)</li>
+        <li>(8000, 3.8)</li>
+      </points>
+    </raidCommonalityFromPointsCurve>
+    <apparelStuffFilter>
+      <thingDefs>
+        <li>Miho_Ebony_SilkCloth</li>
+        <li>Cloth</li>
+        <li>Miho_MilitaryGradeBalisticCeramics</li>
+        <li>Miho_Ceramics</li>
+        <li>WoolSheep</li>
+      </thingDefs>
+    </apparelStuffFilter>
+    <naturalEnemy>true</naturalEnemy>
+
+    <settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
+    <factionIconPath>Icons/Factions/SRPirate</factionIconPath>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>31</configurationListOrderPriority>
+  </FactionDef>
+
+</Defs>

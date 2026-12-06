@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <PawnKindDef ParentName="MihoCivBase" Name="SR_HunterCivBase"  Abstract="True">
+    <defaultFactionType>SR_Faction_Pirate</defaultFactionType>
+    <apparelTags>
+	    <li>MihoCommonNecessary</li>
+    </apparelTags>
+    <invNutrition>2.55</invNutrition>
+    <xenotypeSet>
+			<xenotypeChances Inherit="false">
+				<Xeno_CelestialMiho MayRequire="Ludeon.RimWorld.Biotech">0.78</Xeno_CelestialMiho>
+				<Xeno_CelestialMiho_Arctic MayRequire="Ludeon.RimWorld.Biotech">0.22</Xeno_CelestialMiho_Arctic>
+				<!-- <Xeno_CelestialMiho_Desert MayRequire="Ludeon.RimWorld.Biotech">0.12</Xeno_CelestialMiho_Desert> -->
+				<Xeno_CelestialMiho_Highland MayRequire="Ludeon.RimWorld.Biotech">0.08</Xeno_CelestialMiho_Highland>
+        <Xeno_CelestialMiho_Highmate MayRequire="Ludeon.RimWorld.Biotech">0.02</Xeno_CelestialMiho_Highmate>
+				<Baseliner MayRequire="Ludeon.RimWorld.Biotech">0</Baseliner>
+				<Dirtmole MayRequire="Ludeon.RimWorld.Biotech">0</Dirtmole>
+				<Genie MayRequire="Ludeon.RimWorld.Biotech">0</Genie>
+				<Hussar MayRequire="Ludeon.RimWorld.Biotech">0</Hussar>
+				<Sanguophage MayRequire="Ludeon.RimWorld.Biotech">0</Sanguophage>
+				<Neanderthal MayRequire="Ludeon.RimWorld.Biotech">0</Neanderthal>
+				<Pigskin MayRequire="Ludeon.RimWorld.Biotech">0</Pigskin>
+				<Impid MayRequire="Ludeon.RimWorld.Biotech">0</Impid>
+				<Waster MayRequire="Ludeon.RimWorld.Biotech">0</Waster>
+				<Yttakin MayRequire="Ludeon.RimWorld.Biotech">0</Yttakin>
+				<Highmate MayRequire="Ludeon.RimWorld.Biotech">0</Highmate>
+			</xenotypeChances>
+		</xenotypeSet>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="SR_HunterCivBase">
+    <defName>SR_Hunter_Colonist</defName>
+    <label>miho citizen</label>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="SR_HunterCivBase">
+    <defName>SR_Hunter_Police</defName>
+    <label>miho police</label>
+    <combatPower>90</combatPower>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <weaponMoney>
+      <min>2000</min>
+      <max>2000</max>
+    </weaponMoney>
+    <apparelMoney>
+      <min>3000</min>
+      <max>6000</max>
+    </apparelMoney>
+    <specificApparelRequirements>
+      <li>
+        <apparelLayer>OnSkin</apparelLayer>
+        <requiredTag>SR_Police</requiredTag>
+      </li>
+      <li>
+        <apparelLayer>Middle</apparelLayer>
+        <requiredTag>SR_Police</requiredTag>
+      </li>
+      <li>
+        <bodyPartGroup>FullHead</bodyPartGroup>
+        <requiredTag>SR_Police</requiredTag>
+      </li>
+    </specificApparelRequirements>
+    <backstoryFiltersOverride>
+      <li>
+        <categories>
+          <li>SR_Ship</li>
+        </categories>
+      </li>
+    </backstoryFiltersOverride>
+    <weaponTags>
+      <li>SR_Police</li>
+    </weaponTags>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="SR_HunterCivBase">
+    <defName>SR_Hunter_Trade</defName>
+    <label>miho trader</label>
+    <combatPower>10</combatPower>
+    <trader>true</trader>
+    <apparelMoney>
+      <min>3000</min>
+      <max>6000</max>
+    </apparelMoney>
+    <specificApparelRequirements>
+      <li>
+        <bodyPartGroup>Torso</bodyPartGroup>
+        <apparelLayer>Miho_Under</apparelLayer>
+        <requiredTag>MihoRoyal</requiredTag>
+      </li>
+      <li>
+        <bodyPartGroup>Torso</bodyPartGroup>
+        <requiredTag>MihoRoyal</requiredTag>
+      </li>
+    </specificApparelRequirements>
+    <backstoryFiltersOverride>
+      <li>
+        <categories>
+          <li>MihoPioneer</li>
+        </categories>
+      </li>
+    </backstoryFiltersOverride>
+    <minGenerationAge>21</minGenerationAge>
+  </PawnKindDef>
+
+  <PawnKindDef ParentName="SR_HunterCivBase">
+    <defName>SR_Hunter_Leader</defName>
+    <label>miho leader</label>
+    <isFighter>true</isFighter>
+    <factionLeader>true</factionLeader>
+    <combatPower>135</combatPower>
+    <itemQuality>Excellent</itemQuality>
+    <apparelMoney>
+      <min>9999999</min>
+      <max>9999999</max>
+    </apparelMoney>
+    <weaponMoney>
+      <min>9999999</min>
+      <max>9999999</max>
+    </weaponMoney>
+    <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+    <gearHealthRange>
+      <min>1</min>
+      <max>1</max>
+    </gearHealthRange>
+    <ignoreFactionApparelStuffRequirements>true</ignoreFactionApparelStuffRequirements>
+    <apparelTags Inherit="false">
+	    <li>None</li>
+    </apparelTags>
+    <!--不能绑定材质-->
+    <!-- <apparelRequired>
+      <li>Miho_Apparel_Hat_EltexCaptain</li>
+      <li>Miho_Apparel_OnSkin_OrnatedCaptain</li>
+      <li>Miho_Apparel_Shell_PMC</li>
+      <li>Miho_Apparel_Under_Armor</li>
+    </apparelRequired> -->
+    <specificApparelRequirements>
+      <li>
+        <requiredTag>SR_HunterLeader</requiredTag>
+        <apparelDef>Miho_Apparel_Hat_EltexCaptain</apparelDef>
+        <color>(255, 255, 255)</color>
+      </li>
+      <li>
+        <requiredTag>SR_HunterLeader</requiredTag>
+        <apparelDef>Miho_Apparel_OnSkin_OrnatedCaptain</apparelDef>
+        <color>(255, 255, 255)</color>
+      </li>
+      <li>
+        <requiredTag>SR_HunterLeader</requiredTag>
+        <apparelDef>Miho_Apparel_Shell_PMC</apparelDef>
+        <stuff>SR_Fiber</stuff>
+        <color>(255, 255, 255)</color>
+      </li>
+      <li>
+        <requiredTag>SR_HunterLeader</requiredTag>
+        <apparelDef>Miho_Apparel_Under_Armor</apparelDef>
+        <stuff>SR_Fiber</stuff>
+        <color>(255, 255, 255)</color>
+      </li>
+    </specificApparelRequirements>
+    <weaponTags>
+      <li>SR_Pistol3050</li>
+    </weaponTags>
+    <initialWillRange>16~19</initialWillRange>
+    <initialResistanceRange>38~58</initialResistanceRange>
+    <backstoryFiltersOverride>
+      <li>
+        <categories>
+          <li>MihoPioneer</li>
+        </categories>
+      </li>
+    </backstoryFiltersOverride>
+  </PawnKindDef>
+</Defs>

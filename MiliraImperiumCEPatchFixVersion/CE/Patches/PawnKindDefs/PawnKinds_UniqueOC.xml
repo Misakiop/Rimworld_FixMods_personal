@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  OC unique pawns with Imperium CE ranged weapons.
+
+  CE LoadoutPropertiesExtension only generates spare ammo for the equipped (primary) weapon.
+  Pawns that spawn melee-equipped with a ranged weapon in inventory (Sariel) need forcedSidearm
+  so CE loads the rifle into inventory with magazine + spare ammo.
+
+  Katia / Huibing equip their OC guns as primary — child LoadoutPropertiesExtension overrides
+  the inherited Milira_PawnBase extension (GetModExtension checks this def first).
+
+  Spare ammo scales with weapon AmmoGenPerMagOverride (1000 on OC guns) × primaryMagazineCount.
+-->
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira Faction: Milira Imperium</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+
+        <!-- Talia Castilla — Milira_Rifle_Katia_II (primary) -->
+        <li Class="PatchOperationAddModExtension">
+          <xpath>Defs/PawnKindDef[defName="Milira_Katia_OC"]</xpath>
+          <value>
+            <li Class="CombatExtended.LoadoutPropertiesExtension">
+              <primaryMagazineCount>
+                <min>4</min>
+                <max>4</max>
+              </primaryMagazineCount>
+            </li>
+          </value>
+        </li>
+
+        <!-- Hui bing — Milira_AstesiaAutoCannon_II (primary); spare AP shells for CE ammo switch -->
+        <li Class="PatchOperationAddModExtension">
+          <xpath>Defs/PawnKindDef[defName="Milira_Huibing_OC"]</xpath>
+          <value>
+            <li Class="CombatExtended.LoadoutPropertiesExtension">
+              <primaryMagazineCount>
+                <min>4</min>
+                <max>4</max>
+              </primaryMagazineCount>
+            </li>
+          </value>
+        </li>
+
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/PawnKindDef[defName="Milira_Huibing_OC"]</xpath>
+          <value>
+            <inventoryOptions>
+              <skipChance>0</skipChance>
+              <subOptionsTakeAll>
+                <li>
+                  <thingDef>Ammo_Milira_35x228_AP</thingDef>
+                  <countRange>
+                    <min>4000</min>
+                    <max>4000</max>
+                  </countRange>
+                </li>
+              </subOptionsTakeAll>
+            </inventoryOptions>
+          </value>
+        </li>
+
+        <!-- Sariel Orion — melee primary; PLAMiliraSariel_Gun via CE forcedSidearm -->
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/PawnKindDef[defName="Milira_Sariel_OC"]/inventoryOptions/subOptionsTakeAll/li[thingDef="PLAMiliraSariel_Gun"]</xpath>
+        </li>
+
+        <li Class="PatchOperationAddModExtension">
+          <xpath>Defs/PawnKindDef[defName="Milira_Sariel_OC"]</xpath>
+          <value>
+            <li Class="CombatExtended.LoadoutPropertiesExtension">
+              <primaryMagazineCount>
+                <min>0</min>
+                <max>0</max>
+              </primaryMagazineCount>
+              <forcedSidearm>
+                <generateChance>1</generateChance>
+                <sidearmMoney>
+                  <min>99999</min>
+                  <max>99999</max>
+                </sidearmMoney>
+                <weaponTags>
+                  <li>Milira_Range_Marksman_Sariel</li>
+                </weaponTags>
+                <magazineCount>
+                  <min>4</min>
+                  <max>4</max>
+                </magazineCount>
+              </forcedSidearm>
+            </li>
+          </value>
+        </li>
+
+      </operations>
+    </match>
+  </Operation>
+</Patch>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: rally point -->
+  <SR_RallyPoint.label>集結點</SR_RallyPoint.label>
+  <!-- EN: A rally point. -->
+  <SR_RallyPoint.description>一處敵人進攻前的集結點</SR_RallyPoint.description>
+  <!-- EN: Attacking {0} -->
+  <SR_RallyPoint.approachingReportString>進攻{0}</SR_RallyPoint.approachingReportString>
+  <!-- EN: Attack {0} -->
+  <SR_RallyPoint.approachOrderString>進攻{0}</SR_RallyPoint.approachOrderString>
+  <!-- EN: There is an enemy outpost in this area. -->
+  <SR_RallyPoint.arrivedLetter>此處有一個敵人的集結點。</SR_RallyPoint.arrivedLetter>
+  
+</LanguageData>

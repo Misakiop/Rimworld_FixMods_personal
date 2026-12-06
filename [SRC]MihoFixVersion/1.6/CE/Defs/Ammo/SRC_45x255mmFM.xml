@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ThingCategoryDef>
+		<defName>Ammo45x255mmFMRound</defName>
+		<label>45x255mm FM Round</label>
+		<parent>AmmoShells</parent>
+		<iconPath>UI/Icons/ThingCategories/CaliberCannon</iconPath>
+	</ThingCategoryDef>
+
+	<!-- ==================== AmmoSet ========================== -->
+
+	<CombatExtended.AmmoSetDef>
+		<defName>AmmoSet_45x255mmFMRoundShell</defName>
+		<label>45x255mm FMRound shells</label>
+		<ammoTypes>
+			<Ammo_45x255mmMRound_HEAT>Bullet_45x255mmMRound_HEAT</Ammo_45x255mmMRound_HEAT>
+			<Ammo_45x255mmMRound_HE>Bullet_45x255mmMRound_HE</Ammo_45x255mmMRound_HE>
+			<Ammo_45x255mmFRound_HEAT>Bullet_45x255mmFRound_HEAT</Ammo_45x255mmFRound_HEAT>
+			<Ammo_45x255mmFRound_HE>Bullet_45x255mmFRound_HE</Ammo_45x255mmFRound_HE>
+		</ammoTypes>
+		<similarTo>AmmoSet_HeavyCannon</similarTo>
+	</CombatExtended.AmmoSetDef>
+
+	<!-- ==================== Ammo ========================== -->
+
+	<ThingDef Class="CombatExtended.AmmoDef" Name="45x255mmFMRoundShellBase" ParentName="HeavyAmmoBase" Abstract="True">
+		<description>Relatively small cannon shell.</description>
+		<thingCategories>
+			<li>Ammo45x255mmFMRound</li>
+		</thingCategories>
+		<stackLimit>25</stackLimit>
+		<tradeTags>
+			<li>CE_AutoEnableTrade</li>
+			<li>CE_AutoEnableCrafting_TableMachining</li>
+			<li>CE_AutoEnableCrafting_SR_WorkBench</li>
+		</tradeTags>
+		<statBases>
+			<Mass>2</Mass>
+			<Bulk>4</Bulk>
+		</statBases>
+		<cookOffFlashScale>30</cookOffFlashScale>
+		<cookOffSound>MortarBomb_Explode</cookOffSound>
+		<isMortarAmmo>true</isMortarAmmo>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="45x255mmFMRoundShellBase">
+		<defName>Ammo_45x255mmMRound_HEAT</defName>
+		<label>45x255mm MRound shell (HEAT)</label>
+		<graphicData>
+			<texPath>Things/Ammo/Cannon/Tank/HEAT</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<ammoClass>RocketHEAT</ammoClass>
+		<detonateProjectile>Bullet_45x255mmMRound_HEAT</detonateProjectile>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="45x255mmFMRoundShellBase">
+		<defName>Ammo_45x255mmMRound_HE</defName>
+		<label>45x255mm MRound shell (HE)</label>
+		<graphicData>
+			<texPath>Things/Ammo/Cannon/Tank/HE</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<ammoClass>GrenadeHE</ammoClass>
+		<detonateProjectile>Bullet_45x255mmMRound_HE</detonateProjectile>
+	</ThingDef>
+
+	<CombatExtended.AmmoCategoryDef>
+		<defName>RocketHEAT_Fusion</defName>
+		<label>high-explosive anti-tank(Fusion)</label>
+		<labelShort>HEAT(F)</labelShort>
+		<description>Shaped charge warhead. Detonates on impact, creating a super-heated stream of molten metal that punches through enemy armor.</description>
+	</CombatExtended.AmmoCategoryDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="45x255mmFMRoundShellBase">
+		<defName>Ammo_45x255mmFRound_HEAT</defName>
+		<label>45x255mm FRound shell (HEAT)</label>
+		<graphicData>
+			<texPath>Things/Ammo/Cannon/Tank/HEAT</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<ammoClass>RocketHEAT_Fusion</ammoClass>
+		<detonateProjectile>Bullet_45x255mmMRound_HEAT</detonateProjectile>
+	</ThingDef>
+
+	<CombatExtended.AmmoCategoryDef>
+		<defName>GrenadeHE_Fusion</defName>
+		<label>high-explosive(Fusion)</label>
+		<labelShort>HE(F)</labelShort>
+		<description>The high-explosive charge detonates on impact, scattering lethal shell fragments in a large area.</description>
+	</CombatExtended.AmmoCategoryDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="45x255mmFMRoundShellBase">
+		<defName>Ammo_45x255mmFRound_HE</defName>
+		<label>45x255mm FRound shell (HE)</label>
+		<graphicData>
+			<texPath>Things/Ammo/Cannon/Tank/HE</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<ammoClass>GrenadeHE_Fusion</ammoClass>
+		<detonateProjectile>Bullet_45x255mmMRound_HE</detonateProjectile>
+	</ThingDef>
+
+	<!-- ================== Projectiles ================== -->
+
+	<ThingDef Name="Base45x255mmFMRoundShell" ParentName="BaseExplosiveBullet" Abstract="true">
+		<graphicData>
+			<shaderType>TransparentPostLight</shaderType>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<speed>100</speed>
+			<soundExplode>MortarBomb_Explode</soundExplode>
+			<flyOverhead>false</flyOverhead>
+			<dropsCasings>true</dropsCasings>
+			<casingMoteDefname>Fleck_BigShell</casingMoteDefname>
+			<casingFilthDefname>Filth_CannonAmmoCasings</casingFilthDefname>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base45x255mmFMRoundShell">
+		<defName>Bullet_45x255mmMRound_HEAT</defName>
+		<label>45x255mm MRound shell (HEAT)</label>
+		<graphicData>
+			<texPath>Things/Projectile/Cannon/HEAT</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>170</damageAmountBase>
+			<soundExplode>MortarBomb_Explode</soundExplode>
+			<armorPenetrationSharp>300</armorPenetrationSharp>
+			<armorPenetrationBlunt>40.33</armorPenetrationBlunt>
+		</projectile>
+		<comps>
+			<li Class="CombatExtended.CompProperties_ExplosiveCE">
+				<damageAmountBase>50</damageAmountBase>
+				<explosiveDamageType>Bomb</explosiveDamageType>
+				<explosiveRadius>1</explosiveRadius>
+				<applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+			</li>
+			<li Class="CombatExtended.CompProperties_Fragments">
+				<fragments>
+					<SRC_Fragment_Large>20</SRC_Fragment_Large>
+					<SRC_Fragment_Small>48</SRC_Fragment_Small>
+				</fragments>
+				<fragAngleRange>0~2</fragAngleRange>
+				<fragXZAngleRange>-60~60</fragXZAngleRange>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="Base45x255mmFMRoundShell">
+		<defName>Bullet_45x255mmMRound_HE</defName>
+		<label>45x255mm MRound shell (HE)</label>
+		<thingClass>CombatExtended.ProjectileCE_Explosive</thingClass>
+		<graphicData>
+			<texPath>Things/Projectile/Cannon/HE</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>SR_UrbanCrash</damageDef>
+			<damageAmountBase>80</damageAmountBase>
+			<explosionRadius>4</explosionRadius>
+			<soundExplode>MortarBomb_Explode</soundExplode>
+			<applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+		</projectile>
+		<comps>
+			<li Class="CombatExtended.CompProperties_Fragments">
+				<fragments>
+					<Bullet_164x284mmDemo_ASA>1</Bullet_164x284mmDemo_ASA>
+					<Bullet_164x284mmDemo_ASB>2</Bullet_164x284mmDemo_ASB>
+				</fragments>
+				<fragXZAngleRange>-5~5</fragXZAngleRange>
+				<fragAngleRange>0~5</fragAngleRange>
+				<fragSpeedFactor>0.01</fragSpeedFactor>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="Base45x255mmFMRoundShell">
+		<defName>Bullet_45x255mmFRound_HEAT</defName>
+		<label>45x255mm FRound shell (HEAT)</label>
+		<graphicData>
+			<texPath>Things/Projectile/Cannon/HEAT</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<speed>300</speed>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>1854</damageAmountBase>
+			<soundExplode>MortarBomb_Explode</soundExplode>
+			<armorPenetrationSharp>30500</armorPenetrationSharp>
+			<armorPenetrationBlunt>2318</armorPenetrationBlunt>
+			<secondaryDamage>
+				<li>
+					<def>EMP</def>
+					<amount>5000</amount>
+				</li>
+			</secondaryDamage>
+		</projectile>
+		<comps>
+			<li Class="CombatExtended.CompProperties_ExplosiveCE">
+				<damageAmountBase>15000</damageAmountBase>
+				<explosiveDamageType>Bomb</explosiveDamageType>
+				<explosiveRadius>1</explosiveRadius>
+				<applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+			</li>
+			<li Class="CombatExtended.CompProperties_Fragments">
+				<fragments>
+					<SRC_Fragment_XXXL>150</SRC_Fragment_XXXL>
+				</fragments>
+				<fragAngleRange>0~2</fragAngleRange>
+				<fragXZAngleRange>-45~45</fragXZAngleRange>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="Base45x255mmFMRoundShell">
+		<defName>Bullet_45x255mmFRound_HE</defName>
+		<label>45x255mm FRound shell (HE)</label>
+		<thingClass>CombatExtended.ProjectileCE_Explosive</thingClass>
+		<graphicData>
+			<texPath>Things/Projectile/Cannon/HE</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>SR_UrbanCrash</damageDef>
+			<damageAmountBase>11475</damageAmountBase>
+			<explosionRadius>30</explosionRadius>
+			<applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+			<explosionEffect>GiantExplosion</explosionEffect>
+			<soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+			<soundExplode>Explosion_GiantBomb</soundExplode>
+			<soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+			<soundAmbient>MortarRound_Ambient</soundAmbient>
+		</projectile>
+		<comps>
+			<li Class="CombatExtended.CompProperties_ExplosiveCE">
+				<damageAmountBase>5000</damageAmountBase>
+				<explosiveDamageType>EMP</explosiveDamageType>
+				<explosiveRadius>30</explosiveRadius>
+				<applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!-- ==================== Recipes ========================== -->
+
+	<RecipeDef ParentName="CannonAmmoRecipeBase">
+		<defName>MakeAmmo_45x255mmMRound_HEAT</defName>
+		<label>make 45x255mm (HEAT) MRound shells x5</label>
+		<description>Craft 5 45x255mm (HEAT) MRound shells.</description>
+		<jobString>Making 45x255mm (HEAT) MRound shells.</jobString>
+		<researchPrerequisite Inherit="False" />
+		<researchPrerequisites>
+			<li>CE_TurretHeavyWeapons</li>
+			<li>CE_Launchers</li>
+		</researchPrerequisites>
+		<workAmount>12000</workAmount>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Plasteel</li>
+					</thingDefs>
+				</filter>
+				<count>100</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>FSX</li>
+					</thingDefs>
+				</filter>
+				<count>6</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Plasteel</li>
+				<li>FSX</li>
+				<li>SR_RefinedNanoDust</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_45x255mmMRound_HEAT>5</Ammo_45x255mmMRound_HEAT>
+		</products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="CannonAmmoRecipeBase">
+		<defName>MakeAmmo_45x255mmMRound_HE</defName>
+		<label>make 45x255mm (HE) MRound shells x5</label>
+		<description>Craft 5 45x255mm (HE) MRound shells.</description>
+		<jobString>Making 45x255mm (HE) MRound shells.</jobString>
+		<workAmount>11000</workAmount>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Plasteel</li>
+					</thingDefs>
+				</filter>
+				<count>75</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>FSX</li>
+					</thingDefs>
+				</filter>
+				<count>10</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Plasteel</li>
+				<li>FSX</li>
+				<li>SR_RefinedNanoDust</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_45x255mmMRound_HE>5</Ammo_45x255mmMRound_HE>
+		</products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="CannonAmmoRecipeBase">
+		<defName>MakeAmmo_45x255mmFRound_HEAT</defName>
+		<label>make 45x255mm (HEAT) FRound shells x5</label>
+		<description>Craft 5 45x255mm (HEAT) FRound shells.</description>
+		<jobString>Making 45x255mm (HEAT) FRound shells.</jobString>
+		<researchPrerequisite Inherit="False" />
+		<researchPrerequisites>
+			<li>CE_TurretHeavyWeapons</li>
+			<li>CE_Launchers</li>
+		</researchPrerequisites>
+		<workAmount>120000</workAmount>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Miho_CelestialScale</li>
+					</thingDefs>
+				</filter>
+				<count>100</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_LCFC</li>
+					</thingDefs>
+				</filter>
+				<count>5</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>5</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_Component</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>ComponentSpacer</li>
+					</thingDefs>
+				</filter>
+				<count>2</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Miho_CelestialScale</li>
+				<li>SR_LCFC</li>
+				<li>SR_RefinedNanoDust</li>
+				<li>SR_Component</li>
+				<li>ComponentSpacer</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_45x255mmFRound_HEAT>1</Ammo_45x255mmFRound_HEAT>
+		</products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="CannonAmmoRecipeBase">
+		<defName>MakeAmmo_45x255mmFRound_HE</defName>
+		<label>make 45x255mm (HE) FRound shells x5</label>
+		<description>Craft 5 45x255mm (HE) FRound shells.</description>
+		<jobString>Making 45x255mm (HE) FRound shells.</jobString>
+		<workAmount>140000</workAmount>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Miho_CelestialScale</li>
+					</thingDefs>
+				</filter>
+				<count>50</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_LCFC</li>
+					</thingDefs>
+				</filter>
+				<count>5</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_HCFC</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>10</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_Component</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>ComponentSpacer</li>
+					</thingDefs>
+				</filter>
+				<count>2</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Miho_CelestialScale</li>
+				<li>SR_LCFC</li>
+				<li>SR_HCFC</li>
+				<li>SR_RefinedNanoDust</li>
+				<li>SR_Component</li>
+				<li>ComponentSpacer</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_45x255mmFRound_HE>1</Ammo_45x255mmFRound_HE>
+		</products>
+	</RecipeDef>
+
+</Defs>

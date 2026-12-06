@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <EffecterDef>
+    <defName>CAPPulse</defName>
+        <children>
+        <li>
+            <subEffecterClass>SubEffecter_SprayerContinuous</subEffecterClass>
+            <moteDef>Mote_CAPPulse</moteDef>
+            <burstCount>3</burstCount>
+            <rotation>-150~150</rotation>
+            <ticksBetweenMotes>76</ticksBetweenMotes>
+            <positionRadius>0</positionRadius>
+            <attachToSpawnThing>true</attachToSpawnThing>
+            <spawnLocType>OnSource</spawnLocType>
+        </li>
+        </children>
+    </EffecterDef>
+
+    <ThingDef ParentName="MoteGlowDistorted">
+    <defName>Mote_CAPPulse</defName>
+    <thingClass>MoteAttached</thingClass>
+    <altitudeLayer>MoteOverhead</altitudeLayer>
+    <mote>
+      <fadeInTime>0.2</fadeInTime>
+      <fadeOutTime>0.3</fadeOutTime>
+      <solidTime>0.5</solidTime>
+      <growthRate>4</growthRate>
+    </mote>
+    <graphicData>
+      <graphicClass>Graphic_MoteWithAgeSecs</graphicClass>
+      <shaderType>MoteApocritonPulse</shaderType>
+      <texPath>Things/Mote/PsychicDistortionApocriton</texPath>
+      <shaderParameters>
+        <_PulseTex>/Things/Mote/ApocritonWaves</_PulseTex>
+        <_distortionIntensity>0.18</_distortionIntensity>
+        <_ScrollSpeed>-0.9</_ScrollSpeed>
+        <_ScrollScale>0.14</_ScrollScale>
+        <_distortionTint>(0.15,0,0, 0)</_distortionTint>
+        <_pulseSpeed>4</_pulseSpeed>
+      </shaderParameters>
+      <drawSize>1</drawSize>
+    </graphicData>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: miho fullbody underwear -->
+  <SR_Apparel_Under_Fullbody.label>美狐连体黑丝内衣</SR_Apparel_Under_Fullbody.label>
+  <!-- EN: The inexplicably popular black catsuit tights that many beauties of mihos, both male and female, enjoy wearing. -->
+  <SR_Apparel_Under_Fullbody.description>不知为何而流行的连体黑丝，有很多美狐族喜欢穿，无论男女。</SR_Apparel_Under_Fullbody.description>
+  
+  <!-- EN: miho high-slit Suit -->
+  <SR_Apparel_Under_HighSlited.label>美狐高叉连体内衣</SR_Apparel_Under_HighSlited.label>
+  <!-- EN: A one-piece undergarment with a high side slit, which looks and feels very similar to a one-piece swimsuit when worn. -->
+  <SR_Apparel_Under_HighSlited.description>侧边开了个高叉的连体内衣，无论穿起来还是看起来都很像连体式泳衣。</SR_Apparel_Under_HighSlited.description>
+  
+  <!-- EN: miho mixed-color underwear -->
+  <SR_Apparel_Under_MixedColored.label>美狐混色内衣</SR_Apparel_Under_MixedColored.label>
+  <!-- EN: The stockings on the two legs are different colors, that's all. -->
+  <SR_Apparel_Under_MixedColored.description>两条腿上的丝袜拥有不同的颜色，仅此而已。</SR_Apparel_Under_MixedColored.description>
+  
+</LanguageData>

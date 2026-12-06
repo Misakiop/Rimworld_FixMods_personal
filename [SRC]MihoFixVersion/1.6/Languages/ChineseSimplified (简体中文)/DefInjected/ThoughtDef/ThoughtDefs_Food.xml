@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: ate elno honey cookies -->
+  <SR_AteElnoHoneyCookies.stages.ate_elno_honey_cookies-0.label>享用艾尔诺蜜糖饼</SR_AteElnoHoneyCookies.stages.ate_elno_honey_cookies-0.label>
+  <!-- EN: Oh, my God! It's ten thousand times sweeter than Grandma Maria's apple pie. -->
+  <SR_AteElnoHoneyCookies.stages.ate_elno_honey_cookies-0.description>我的上苍啊！简直比玛利娅奶奶烤的苹果派还甜上一万倍。</SR_AteElnoHoneyCookies.stages.ate_elno_honey_cookies-0.description>
+  <!-- EN: ate elno honey cookies -->
+  <SR_AteElnoHoneyCookies.stages.ate_elno_honey_cookies-1.label>享用艾尔诺蜜糖饼</SR_AteElnoHoneyCookies.stages.ate_elno_honey_cookies-1.label>
+  <!-- EN: The taste of home. -->
+  <SR_AteElnoHoneyCookies.stages.ate_elno_honey_cookies-1.description>嗯嗯，家乡的味道。</SR_AteElnoHoneyCookies.stages.ate_elno_honey_cookies-1.description>
+  
+  <!-- EN: ate marble mousse cake -->
+  <SR_AteMarbleMousseCake.stages.ate_marble_mousse_cake.label>享用了大理石慕斯蛋糕</SR_AteMarbleMousseCake.stages.ate_marble_mousse_cake.label>
+  <!-- EN: Hoom, yummy! -->
+  <SR_AteMarbleMousseCake.stages.ate_marble_mousse_cake.description>呼姆，好吃！</SR_AteMarbleMousseCake.stages.ate_marble_mousse_cake.description>
+  
+  <!-- EN: ate miho daifuku -->
+  <SR_AteMihoDaifuku.stages.ate_miho_daifuku.label>享用美狐大福</SR_AteMihoDaifuku.stages.ate_miho_daifuku.label>
+  <!-- EN: Whoo! Yummy! Still want more! -->
+  <SR_AteMihoDaifuku.stages.ate_miho_daifuku.description>呼呼~好吃！还想要！</SR_AteMihoDaifuku.stages.ate_miho_daifuku.description>
+  
+  <!-- EN: ate sunshine cake -->
+  <SR_AteSunshineCake.stages.ate_sunshine_cake.label>享用了日光蛋糕</SR_AteSunshineCake.stages.ate_sunshine_cake.label>
+  <!-- EN: Oh, sweet taste. I haven't tasted it in a long time. -->
+  <SR_AteSunshineCake.stages.ate_sunshine_cake.description>唔姆，甜甜的味道。好久没有尝到了。</SR_AteSunshineCake.stages.ate_sunshine_cake.description>
+  
+</LanguageData>

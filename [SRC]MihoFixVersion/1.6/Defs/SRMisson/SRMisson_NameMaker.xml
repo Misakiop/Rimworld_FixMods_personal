@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RulePackDef>
+    <defName>NamerFaction_SR_SRC_Researcher</defName>
+      <rulePack>
+      <rulesStrings>
+        <li>r_name->"The Star Architect"</li>
+      </rulesStrings>
+    </rulePack>
+  </RulePackDef>
+</Defs>

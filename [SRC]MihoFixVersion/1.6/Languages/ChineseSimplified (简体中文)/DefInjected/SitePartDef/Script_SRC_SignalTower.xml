@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: signal tower -->
+  <SR_SignalTower.label>老旧信号站</SR_SignalTower.label>
+  <!-- EN: A signal tower. -->
+  <SR_SignalTower.description>未知派系的信号站，目前被机械体巢穴占据</SR_SignalTower.description>
+  <!-- EN: Attacking {0} -->
+  <SR_SignalTower.approachingReportString>进攻{0}</SR_SignalTower.approachingReportString>
+  <!-- EN: Attack {0} -->
+  <SR_SignalTower.approachOrderString>进攻{0}</SR_SignalTower.approachOrderString>
+  <!-- EN: There is an enemy outpost in this area. -->
+  <SR_SignalTower.arrivedLetter>此处有一个未知派系修建的信号站。</SR_SignalTower.arrivedLetter>
+  
+</LanguageData>

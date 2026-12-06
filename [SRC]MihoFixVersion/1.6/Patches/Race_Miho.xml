@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/AlienRace.ThingDef_AlienRace[defName='Alien_Miho']/alienRace/raceRestriction/apparelList</xpath>
+        <value>
+            <!-- <li>SR_Apparel_WeaponBelt</li> -->
+
+            <li>SR_Appareal_RiotHelmet</li>
+            <li>SR_Appareal_HeadHelmet</li>
+            <li>SR_Appareal_HeadPoweredHelmet_Standard</li>
+            <li>SR_Appareal_HeadPoweredHelmet_Heavy</li>
+            <li>SR_Appareal_PoweredHelmet</li>
+            <li>SR_Appareal_HeadDivingHelmet</li>
+            
+            <li>SR_Apparel_MissleArmor_DMG</li>
+            <li>SR_Apparel_MissleArmor_EA</li>
+            <li>SR_Apparel_MissleArmor_PD</li>
+            <li>SR_Apparel_MiddleDivingSuit</li>
+            <li>SR_Apparel_Middle_CarrierArmored</li>
+            <li>SR_Apparel_MiddlePowerArmor_Standard</li>
+            <li>SR_Apparel_MiddlePowerArmor_Police</li>
+            <li>SR_Apparel_MiddlePowerArmor_Heavy</li>
+            <li>SR_Apparel_MiddlePowerArmor</li>
+
+            <li>SR_Apparel_OnSkinPoliceSuit</li>
+            <li>SR_Apparel_OnSkinResearcher</li>
+            <li>SR_Apparel_OnSkinStudent</li>
+            <li>SR_Apparel_OnSkinUniformCraftsman</li>
+            <li>SR_Apparel_OnSkinUniformCook</li>
+            <li>SR_Apparel_OnSkinUniformGardener</li>
+            <li>SR_Apparel_OnSkinUniformCaregiver</li>
+
+            <li>SR_Apparel_ShellRainCoat</li>
+            <li>SR_Apparel_ShellJacket</li>
+            <li>SR_Apparel_ShellWindCoat</li>
+            <li>SR_Apparel_Coat</li>
+            <li>SR_Apparel_ResearcherCoat</li>
+            <li>SR_Apparel_ExoFrameWork</li>
+            <li>SR_Apparel_MiddleCoat_Sorcerer</li>
+
+            <!-- <li>SR_Toxmask</li>-->
+            <li>CAPV2_Helmet_OFF</li>
+            <li>SR_Apparel_SpecialScarf</li>
+
+            <li>SR_Apparel_Under_MixedColored</li>
+            <li>SR_Apparel_Under_Fullbody</li>
+            <li>SR_Apparel_Under_HighSlited</li>     
+            
+            <li>SR_Specialapparel_Drone</li>
+            <li>SR_Specialapparel_Onskin</li>
+        </value>
+    </Operation>
+</Patch>

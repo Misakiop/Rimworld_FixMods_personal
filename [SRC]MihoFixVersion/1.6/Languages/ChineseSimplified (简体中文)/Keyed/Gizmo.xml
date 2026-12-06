@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+    <!-- Gizmo显示 -->
+    <!-- EN: Safety point -->
+  <SR_SafetyPoint>安全系数</SR_SafetyPoint>
+    <!-- EN: Reactivity -->
+  <SR_Reactivity>反应活性</SR_Reactivity>
+    <!-- EN: Power consumption -->
+  <SR_PowerConsumption>工作功率</SR_PowerConsumption>
+
+    <!-- EN: Target fuel level -->
+  <SR_CompNuclearPowerPlant_Fuel_GizmoLabel>目标燃料量</SR_CompNuclearPowerPlant_Fuel_GizmoLabel>
+
+    <!-- Command显示 -->
+    <!-- EN: Prepare for initialization -->
+  <SR_InitiateLabel>准备初始化</SR_InitiateLabel>
+    <!-- EN: Move the core into the reactor -->
+  <SR_InitiateDesc>将核心搬入反应堆</SR_InitiateDesc>
+    <!-- EN: Cancel the loading core -->
+  <SR_CancelActivateLabel>取消装填核心</SR_CancelActivateLabel>
+    <!-- EN: Stop loading the reactor -->
+  <SR_CancelActivateDesc>停止对反应堆的装填</SR_CancelActivateDesc>
+    <!-- EN: Start the reactor -->
+  <SR_TryActivateLabel>启动反应堆</SR_TryActivateLabel>
+    <!-- EN: Activate the reactor and generate electricity -->
+  <SR_TryActivateDesc>激活反应堆并发电</SR_TryActivateDesc>
+    <!-- EN: No fuel -->
+  <SR_CommandFailReasonNoFuel>没有燃料</SR_CommandFailReasonNoFuel>
+    <!-- EN: Emergency stop -->
+  <SR_EmergencyStopLabel>紧急停止</SR_EmergencyStopLabel>
+    <!-- EN: Forcibly release the fuel in the bunker and stop the reactor relatively safely -->
+  <SR_EmergencyStopDesc>强制释放仓内燃料，相对安全地停止反应堆</SR_EmergencyStopDesc>
+    <!-- EN: Continue to react -->
+  <SR_CancelEmergencyStopLabel>继续反应</SR_CancelEmergencyStopLabel>
+    <!-- EN: Revoke the stop order -->
+  <SR_CancelEmergencyStopDesc>撤销停止命令</SR_CancelEmergencyStopDesc>
+    <!-- EN: Auto Adjust -->
+  <SR_AutoAdjustLabel>自动调节</SR_AutoAdjustLabel>
+    <!-- EN: Automatically adjust the stabilizer power -->
+  <SR_AutoAdjustDesc>自动调节稳定器功率</SR_AutoAdjustDesc>
+
+    <!--Extended-->
+    <!-- EN: Armor integrity -->
+  <SR_ConsumArmorLabel>装甲完整度</SR_ConsumArmorLabel>
+    <!-- EN: The remaining available capacity of the armor -->
+  <SR_ConsumArmorTip>装甲的剩余可用容量</SR_ConsumArmorTip>
+    <!--Individual shield-->
+    <!-- EN: The shield circulator is overloaded and the shield has been disabled.\n\nThe supply will be restored after {0} seconds -->
+  <SR_ShieldIsCharging>护盾循环器过载，护盾已被禁用。\n\n将在{0}秒后恢复供应</SR_ShieldIsCharging>
+
+    <!-- EN: Turn off the directional shield -->
+  <ShutDownShieldLabel>关闭定向护盾</ShutDownShieldLabel>
+    <!-- EN: Turn off the directional shield, and the shield capacity will recover slowly after being turned off -->
+  <ShutDownShieldDesc>关闭定向护盾，护盾容量将在关闭后缓慢恢复</ShutDownShieldDesc>
+
+    <!-- EN: Activate the directional shield -->
+  <EnableShieldLabel>启动定向护盾</EnableShieldLabel>
+    <!-- EN: Activate the directional shield and face the nearest armed enemy, completely blocking all projectiles coming from the front at a {0} degree. The shield capacity will be consumed slowly when in standby mode. -->
+  <EnableShieldDesc>启动定向护盾并朝向最近的持枪敌人，完全阻隔正面{0}度袭来的所有射弹。待机时将缓慢消耗盾容。</EnableShieldDesc>
+
+    <!-- EN: directional shield -->
+  <SR_AngleShieldLabel>定角护盾</SR_AngleShieldLabel>
+    <!-- EN: Remaining directional shield capacity -->
+  <SR_AngleShieldDesc>剩余定角护盾容量</SR_AngleShieldDesc>
+
+    <!--Interceptor-->
+    <!-- EN: Interceptor ammo loading consumption -->
+  <SR_AmmoLabel>拦截弹装填消耗</SR_AmmoLabel>
+    <!-- EN: Materials that can be used to load interceptor ammo -->
+  <SR_AmmoFilterDesc>能够用来装填拦截弹的材料</SR_AmmoFilterDesc>
+    <!-- EN: active defense switch -->
+  <SR_TargetFindingActiveLabel>切换主动防御开关</SR_TargetFindingActiveLabel>
+    <!-- EN: After activation, the active defense search radar will be activated. This kind of search usually occupies a large amount of computing resources of the mechanical body. This will greatly increase energy consumption and reduce aiming efficiency. -->
+  <SR_TargetFindingActiveDesc>开启后将启动主动防御搜索雷达，这种搜索通常会占用机械体的大量计算资源。这将极大幅度增大能量消耗并降低瞄准效率。</SR_TargetFindingActiveDesc>
+    <!-- EN: Available interceptor ammo -->
+  <IntereceptAmmo>可用拦截弹</IntereceptAmmo>
+
+    <!-- EN: Overclocking targeting system -->
+  <SR_CommandToggleOverclock>超频索敌系统</SR_CommandToggleOverclock>
+    <!-- EN: Overclock the enemy detection system of this armor to enable it to fire projectiles at the maximum rate.\nAttention: This mode has a negative impact on the user's health. -->
+  <SR_CommandToggleOverclockDesc>超频该护甲的索敌系统，使其能按照最高速率发射投射物\n注意：该模式对使用者的身体有负面影响。</SR_CommandToggleOverclockDesc>
+
+    <!-- EN: shield off -->
+  <SR_ResetShieldLabel>主动关闭护盾</SR_ResetShieldLabel>
+    <!-- EN: Turn off shield power supply to force restart the shield -->
+  <SR_ResetShieldDesc>关闭护盾供能来强制重启护盾</SR_ResetShieldDesc>
+
+    <!-- EN: {Xenotype} conversion -->
+  <SR_GenePurifierLabel>{Xenotype}转化</SR_GenePurifierLabel>
+    <!-- EN: Set xenotype to {Xenotype} -->
+  <SR_GenePurifierDesc>植入原始{Xenotype}胚芽</SR_GenePurifierDesc>
+    <!-- EN: {PAWN_labelShort}'s conversion is complete. -->
+  <SR_GenePurified>{PAWN_labelShort}的转化完成了</SR_GenePurified>
+</LanguageData>

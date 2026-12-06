@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: [PAWN_nameDef] is extremely popular in the miho fleet and enjoys attending all kinds of parties and gatherings. Whenever the other little foxes weren't paying attention, {PAWN_pronoun} would quietly catch their ears and tails, give them a mischievous pull, and then pretend that nothing had happened. -->
+  <SR_Child_Courtesan_Psychic.description>[PAWN_nameDef]在美狐族舰队中人缘极好，且喜爱参加各类派对和聚会。每当其他小狐狸不注意时，{PAWN_pronoun}便会悄悄捉住她们的耳朵和尾巴，调皮地扯一把，然后装作什么事也没发生。</SR_Child_Courtesan_Psychic.description>
+  <!-- EN: courtesan of miho fleet -->
+  <SR_Child_Courtesan_Psychic.title>美狐族舰队交际花</SR_Child_Courtesan_Psychic.title>
+  <!-- EN: courtesan -->
+  <SR_Child_Courtesan_Psychic.titleShort>舰队交际花</SR_Child_Courtesan_Psychic.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] witnessed the tragedy that occurred on Plyusade -10b in his childhood and was rescued by a Star Ring orbital Commando. After that, {PAWN_pronoun} began to dream of joining the fleet. For this purpose, {PAWN_pronoun} also learned a lot of mechanical and medical knowledge. -->
+  <SR_Child_Dreamer_Psychic.description>[PAWN_nameDef]在幼年在目睹了发生在普利萨德10b上的惨剧，并在被一名星环公司轨道突击队员所救。在那之后，{PAWN_pronoun}就开始憧憬加入舰队，为此{PAWN_pronoun}还学习了大量机械和医疗知识。</SR_Child_Dreamer_Psychic.description>
+  <!-- EN: miho longing child -->
+  <SR_Child_Dreamer_Psychic.title>憧憬加入舰队的美狐</SR_Child_Dreamer_Psychic.title>
+  <!-- EN: fleet child -->
+  <SR_Child_Dreamer_Psychic.titleShort>舰队孩童</SR_Child_Dreamer_Psychic.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] have always felt that flames are both powerful and beautiful since {PAWN_pronoun} was a child. It was precisely this obsession with flames that got {PAWN_pronoun} into trouble at school and even led to his expulsion. -->
+  <SR_Child_FireLover_Psychic.description>[PAWN_nameDef]从小便觉得火焰既强大又美丽。正是这份迷恋火焰的心态，让{PAWN_pronoun}在学校里惹上麻烦，甚至因此被学校退学。</SR_Child_FireLover_Psychic.description>
+  <!-- EN: miho fire lover -->
+  <SR_Child_FireLover_Psychic.title>美狐族儿童恋火者</SR_Child_FireLover_Psychic.title>
+  <!-- EN: fire lover -->
+  <SR_Child_FireLover_Psychic.titleShort>儿童恋火者</SR_Child_FireLover_Psychic.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] was born in the miho fleet and has been interested in various mechanoids on ships since childhood. Often observing mechanitors doing repairs beside them gradually cultivated a strong interest in mechanoids structures. For {PAWN_pronoun}, the mechanoids is the best friend. Precisely because of this, {PAWN_pronoun} doesn't have many friends. -->
+  <SR_Child_Mechanitor_Psychic.description>[PAWN_nameDef]出生在美狐族舰队，小时候便对舰船上的各种机械体充满兴趣。常常在机械师旁边观察他们维修，逐渐培养了对机械结构的浓厚兴趣。对{PAWN_pronoun}来说，机械体就是最好的朋友。也正因如此，{PAWN_pronoun}的朋友并不多。</SR_Child_Mechanitor_Psychic.description>
+  <!-- EN: miho little mechanitor -->
+  <SR_Child_Mechanitor_Psychic.title>美狐族小小机械师</SR_Child_Mechanitor_Psychic.title>
+  <!-- EN: little mechanitor -->
+  <SR_Child_Mechanitor_Psychic.titleShort>小机械师</SR_Child_Mechanitor_Psychic.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] grew up in a military family. The identities of his parents made {PAWN_pronoun} have boundless aspirations for being a soldier, but his parents were always reluctant to let {PAWN_objective} join the military, which greatly troubled {PAWN_objective}. -->
+  <SR_Child_MilitaryEnthusiast_Psychic.description>[PAWN_nameDef]在一个军人家庭里长大，父母的身份让[PAWN_nameDef]对军人有着无限憧憬，但父母却始终不愿意让[PAWN_nameDef]加入军队，这让[PAWN_nameDef]十分烦恼。</SR_Child_MilitaryEnthusiast_Psychic.description>
+  <!-- EN: little military enthusiast -->
+  <SR_Child_MilitaryEnthusiast_Psychic.title>美狐族小小军迷</SR_Child_MilitaryEnthusiast_Psychic.title>
+  <!-- EN: military enthusiast -->
+  <SR_Child_MilitaryEnthusiast_Psychic.titleShort>小军迷</SR_Child_MilitaryEnthusiast_Psychic.titleShort>
+  
+  <!-- EN: [PAWN_nameDef]'s parents were members of the Orbit Commando in the miho fleet, which gave {PAWN_pronoun} plenty of time to come into contact with and practice various firearms since childhood. Through continuous training, {PAWN_pronoun} won his first gold medal in the shooting competition on one of his birthdays. -->
+  <SR_Child_Shooter_Psychic.description>[PAWN_nameDef]的父母是美狐族舰队中的轨道突击队成员，这使得{PAWN_pronoun}从小便有大把时间接触和练习各种枪械。通过不断的训练，{PAWN_pronoun}在自己的一次生日上，获得了人生中的第一枚射击比赛金牌。</SR_Child_Shooter_Psychic.description>
+  <!-- EN: miho shooting champion -->
+  <SR_Child_Shooter_Psychic.title>美狐族少年射击冠军</SR_Child_Shooter_Psychic.title>
+  <!-- EN: shooting champion -->
+  <SR_Child_Shooter_Psychic.titleShort>少年冠军</SR_Child_Shooter_Psychic.titleShort>
+  
+</LanguageData>

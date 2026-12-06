@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <ThingDef ParentName="MoteBase">
+        <defName>SR_Mote_Heavy_Target</defName>
+        <thingClass>MoteAttached</thingClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <mote>
+            <fadeInTime>1</fadeInTime>
+            <fadeOutTime>1</fadeOutTime>
+            <solidTime>999999</solidTime>
+            <needsMaintenance>True</needsMaintenance>
+        </mote>
+        <graphicData>
+            <texPath>Things/Mote/AimHeavy/Target</texPath>
+            <graphicClass>Graphic_MoteWithAgeSecs</graphicClass>
+            <shaderType>MoteHellfireCannon_Target</shaderType>
+            <shaderParameters>
+                <_ScanTex>/Things/Mote/AimHeavy/MoteHeavy_Target_Scan</_ScanTex>
+                <_ScanMask>/Things/Mote/MoteHellfireCannon_Target_Scan_Mask</_ScanMask>
+            </shaderParameters>
+            <drawSize>(10,10)</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MoteBase">
+        <defName>SR_Mote_Light_Target</defName>
+        <thingClass>MoteAttached</thingClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <mote>
+            <fadeInTime>1</fadeInTime>
+            <fadeOutTime>1</fadeOutTime>
+            <solidTime>999999</solidTime>
+            <needsMaintenance>True</needsMaintenance>
+        </mote>
+        <graphicData>
+            <texPath>Things/Mote/AimLight/Target</texPath>
+            <graphicClass>Graphic_MoteWithAgeSecs</graphicClass>
+            <shaderType>MoteHellfireCannon_Target</shaderType>
+            <shaderParameters>
+                <_ScanTex>/Things/Mote/AimHeavy/MoteHeavy_Target_Scan</_ScanTex>
+                <_ScanMask>/Things/Mote/MoteHellfireCannon_Target_Scan_Mask</_ScanMask>
+            </shaderParameters>
+            <drawSize>(1.6,1.6)</drawSize>
+        </graphicData>
+    </ThingDef>
+
+    <ThingDef ParentName="MoteBase">
+        <defName>SR_Mote_Heavy_Target_Aim</defName>
+        <thingClass>MoteDualAttached</thingClass>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <mote>
+          <fadeInTime>0.15</fadeInTime>
+          <fadeOutTime>0.3</fadeOutTime>
+          <solidTime>999999</solidTime>
+          <needsMaintenance>True</needsMaintenance>
+          <rotateTowardsTarget>True</rotateTowardsTarget>
+          <scaleToConnectTargets>True</scaleToConnectTargets>
+          <fadeOutUnmaintained>True</fadeOutUnmaintained>
+          <archHeight>0</archHeight>
+        </mote>
+        <graphicData>
+          <texPath>Things/Mote/AimHeavy/line</texPath>
+          <graphicClass>Graphic_MoteWithAgeSecs</graphicClass>
+          <shaderType>MoteHellfireCannon_Aim</shaderType>
+          <shaderParameters>
+            <_DistortionTex>/Things/Mote/Cloudy_C</_DistortionTex>
+            <_NumFrames>9</_NumFrames>
+            <_FramesPerSec>0.5</_FramesPerSec>
+            <_DistortionScrollSpeed>1.35</_DistortionScrollSpeed>
+            <_Intensity>3</_Intensity>
+            <_DistortionScale>0.082</_DistortionScale>
+          </shaderParameters>
+          <drawSize>(3, 0.9)</drawSize>
+        </graphicData>
+      </ThingDef>
+</Defs>

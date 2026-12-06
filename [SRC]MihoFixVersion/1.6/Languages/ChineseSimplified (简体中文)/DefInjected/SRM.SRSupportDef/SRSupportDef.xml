@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Accurate shelling -->
+  <SRSupport_Accurate.label>轨道精准打击</SRSupport_Accurate.label>
+  <!-- EN: Call the battlecruisers in orbit for a total of ten rounds of high-explosive precision strikes on the target location, one per round.\n\nAfter a few seconds of locking, it will continue to hit the highest value of the locked targets, and switch to the next target after the target is destroyed. -->
+  <SRSupport_Accurate.description>呼叫轨道上的驱逐舰对目标位置进行每轮一发，一共十五轮次的高爆弹精确打击。\n\n在数秒的锁定后，将持续打击价值最高的被锁定目标，并在目标摧毁后切换至下一个目标。</SRSupport_Accurate.description>
+  
+  <!-- EN: AirBurst shelling -->
+  <SRSupport_AirBurst.label>轨道集束炮击</SRSupport_AirBurst.label>
+  <!-- EN: Call the Battlecruiser in orbit to conduct cluster bomb strikes on the target position, three rounds per turn, for a total of five rounds.\n\nEach cluster bomb will split into fifteen sub-bombs upon detonation. -->
+  <SRSupport_AirBurst.description>呼叫轨道上的驱逐舰对目标位置进行每轮三发，一共五轮次的集束弹打击。\n\n每枚集束炸弹在引爆后会分裂为十五枚子炸弹。</SRSupport_AirBurst.description>
+  
+  <!-- EN: Disposable anti armor missle launcher -->
+  <SRSupport_AT120_Launcher.label>反坦克导弹发射器</SRSupport_AT120_Launcher.label>
+  <!-- EN: Call the Battlecruiser in low Earth orbit to drop a AT120 at the target location. -->
+  <SRSupport_AT120_Launcher.description>呼叫近地轨道上的驱逐舰对目标位置投放AT-120反坦克导弹发射器。</SRSupport_AT120_Launcher.description>
+  
+  <!-- EN: Orbit Beam -->
+  <SRSupport_Beam.label>轨道粒子光束</SRSupport_Beam.label>
+  <!-- EN: Order the Battlecruiser in orbit to conduct continuous linear particle beam sweeps on the target position.\n\nThe linear particle beam will efficiently destroy buildings within range and vaporize all carbon-based life forms. -->
+  <SRSupport_Beam.description>呼叫轨道上的驱逐舰对目标位置进行持续的线粒子束扫射。\n\n线粒子束将高效摧毁范围内的建筑并气化所有碳基生命。</SRSupport_Beam.description>
+  
+  <!-- EN: Orbit Beam Tracker(WIP,don't use) -->
+  <SRSupport_BeamTracker.label>轨道游走粒子光束</SRSupport_BeamTracker.label>
+  <!-- EN: (WIP,don't use)Order the Battlecruiser in orbit to conduct a moving particle-beam sweep. After deployment, the beam continuously tracks and advances toward the nearest hostile unit. -->
+  <SRSupport_BeamTracker.description>（未完工，不要使用！）（未完工，不要使用！）（未完工，不要使用！）呼叫轨道上的驱逐舰对目标位置进行持续的游走线粒子束扫射。\n\n线粒子束部署后会朝最近的敌对目标移动且玻璃化地面格。</SRSupport_BeamTracker.description>
+  
+  <!-- EN: Orbit Blaster -->
+  <SRSupport_Blaster.label>轨道辐能波</SRSupport_Blaster.label>
+  <!-- EN: Call the Battlecruiser in orbit to initiate an electromagnetic pulse strike on the target map. This will force all electronic devices within a radius of 40 tiles into a malfunction state.\n\nThe powerful pulse wave may potentially damage certain buildings and ammunition. -->
+  <SRSupport_Blaster.description>呼叫轨道上的驱逐舰对目标地图进行辐能波打击。这将强制半径40格范围内的所有电器进入故障状态。\n\n强大的脉冲波有可能会损坏某些建筑和弹药</SRSupport_Blaster.description>
+  
+  <!-- EN: Engineering components package -->
+  <SRSupport_Components.label>工程零件包</SRSupport_Components.label>
+  <!-- EN: Call the Battlecruiser in low Earth orbit to deploy some components at the target location. -->
+  <SRSupport_Components.description>呼叫近地轨道上的驱逐舰对目标位置投放工程零件包。\n\n内含20单位零部件、10单位军用零部件、5单位高级零部件。</SRSupport_Components.description>
+  
+  <!-- EN: Orbit Deep Resource Scan(WIP,don't use) -->
+  <SRSupport_DeepResourceScan.label>轨道深层矿脉扫描</SRSupport_DeepResourceScan.label>
+  <!-- EN: (WIP,don't use)Call the orbital survey array to perform an immediate deep geological scan on the target area and mark underground drillable mineral patches.\n\nThis support creates visible deep-resource deposits that can be mined by Deep Drills. -->
+  <SRSupport_DeepResourceScan.description>（未完工，不要使用！）（未完工，不要使用！）（未完工，不要使用！）呼叫轨道勘测阵列对目标区域进行瞬时深层地质扫描，并标定可深钻的地下矿脉。该支援会直接生成可探明的深层资源点，可由深钻机开采。</SRSupport_DeepResourceScan.description>
+  
+  <!-- EN: Orbit EMP -->
+  <SRSupport_EMP.label>轨道电磁冲击波</SRSupport_EMP.label>
+  <!-- EN: Call the Battlecruiser in orbit to conduct an EMP wave strike on the target map. This will force all electronic devices and mechanical beings within a radius of 40 tiles into an EMP-disabled state.\n\nThe powerful pulse wave may potentially damage certain buildings and ammunition. -->
+  <SRSupport_EMP.description>呼叫轨道上的驱逐舰对目标地图进行EMP波打击。这将强制半径40格范围内的所有电器和机械族进入被EMP瘫痪状态。\n\n强大的脉冲波有可能会损坏某些建筑和弹药</SRSupport_EMP.description>
+  
+  <!-- EN: packaged survival meal -->
+  <SRSupport_Foods.label>生存食品包</SRSupport_Foods.label>
+  <!-- EN: Call the Battlecruiser in low Earth orbit to drop some packaged survival meals at the target location. -->
+  <SRSupport_Foods.description>呼叫近地轨道上的驱逐舰对目标位置投放生存包装食品包。\n\n内含20单位包装生存食品。</SRSupport_Foods.description>
+  
+  <!-- EN: Low Orbit Jammer -->
+  <SRSupport_Jammer.label>近地轨道拦截尘烟雾弹</SRSupport_Jammer.label>
+  <!-- EN: Order the Battlecruiser in low Earth orbit to project intercepting nanomechanical smoke dust at the target location. -->
+  <SRSupport_Jammer.description>呼叫近地轨道上的驱逐舰对目标位置投射拦截纳米机械烟雾尘。</SRSupport_Jammer.description>
+  
+  <!-- EN: Low Orbit Myth -->
+  <SRSupport_Myth.label>近地轨道秘灵尘烟雾弹</SRSupport_Myth.label>
+  <!-- EN: Call the Battlecruiser in low Earth orbit to deploy anti-mechanical nanomechanical smoke dust at the target location. -->
+  <SRSupport_Myth.description>呼叫近地轨道上的驱逐舰对目标位置投射反机械纳米机械烟雾尘。</SRSupport_Myth.description>
+  
+  <!-- EN: Promo code -->
+  <SRSupport_PromoCode.label>兑换优惠码</SRSupport_PromoCode.label>
+  <!-- EN: Call to get a promo code that can used in Star Ring's store. -->
+  <SRSupport_PromoCode.description>花费2个印花兑换一个可以在星环商店使用的激活码。随机生成！</SRSupport_PromoCode.description>
+  
+  <!-- EN: Promo code X5 -->
+  <SRSupport_PromoCode_Multi.label>兑换五个优惠码</SRSupport_PromoCode_Multi.label>
+  <!-- EN: Call to get five promo code that can used in Star Ring's store. -->
+  <SRSupport_PromoCode_Multi.description>花费8个印花兑换五个可以在星环商店使用的激活码。整整多送了一个！</SRSupport_PromoCode_Multi.description>
+  
+  <!-- EN: Low Orbit Shield -->
+  <SRSupport_Shield.label>全角护盾发射器</SRSupport_Shield.label>
+  <!-- EN: Call the Battlecruiser in low Earth orbit to deploy shield at the target location. -->
+  <SRSupport_Shield.description>呼叫近地轨道上的驱逐舰对目标位置投射全角度护盾。</SRSupport_Shield.description>
+  
+  <!-- EN: Low Orbit Smoke -->
+  <SRSupport_Smoke.label>近地轨道烟雾弹</SRSupport_Smoke.label>
+  <!-- EN: Call the Battlecruiser in low Earth orbit to deploy blinding smoke dust at the target location. -->
+  <SRSupport_Smoke.description>呼叫近地轨道上的驱逐舰对目标位置投射致盲烟雾尘。</SRSupport_Smoke.description>
+  
+  <!-- EN: Orbit Thermobaric -->
+  <SRSupport_Thermobaric.label>轨道温压火力网</SRSupport_Thermobaric.label>
+  <!-- EN: Call the Battlecruiser in orbit to conduct thermobaric bomb strikes on the target position, with three rounds per turn, for a total of five rounds.\n\nThermobaric bombs are highly effective in killing organic life over a wide area and have a chance to ignite flammable materials within the range. -->
+  <SRSupport_Thermobaric.description>呼叫轨道上的驱逐舰对目标位置进行每轮三发，一共五轮次的温压弹打击。\n\n温压弹能高效杀伤大范围内的有机生命，并概率点燃范围内的可燃物。</SRSupport_Thermobaric.description>
+  
+  <!-- EN: Disposable machine gun -->
+  <SRSupport_Volcano.label>可抛弃机枪</SRSupport_Volcano.label>
+  <!-- EN: Call the Battlecruiser in low Earth orbit to drop a Volcano at the target location. -->
+  <SRSupport_Volcano.description>呼叫近地轨道上的驱逐舰对目标位置投放“火山”可抛弃机枪。</SRSupport_Volcano.description>
+  
+</LanguageData>

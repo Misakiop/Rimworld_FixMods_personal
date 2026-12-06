@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <SR_StoryNode_Stage2_A.choices.0.choiceText>PMC 公司？總覺得好像在哪裡見過？接通試試吧</SR_StoryNode_Stage2_A.choices.0.choiceText>
+  <SR_StoryNode_Stage2_A.choices.1.choiceText>這是什麼？PMC 公司？推銷嗎？還是掛掉算了</SR_StoryNode_Stage2_A.choices.1.choiceText>
+  <SR_StoryNode_Stage2_A.Text>通訊終端突然亮起請求接入的指示燈，解析顯示訊號來源來自——嗯？起初系統識別為星環科技的標準頻段，但進一步校驗後，資料流中浮現出 PMC 公司的字樣\n\n</SR_StoryNode_Stage2_A.Text>
+  
+  <SR_StoryNode_Stage2_AA.choices.0.choiceText>？！是你？我說怎麼這麼熟悉，這不像你的風格啊，怎麼回事，太陽從西邊出來了？</SR_StoryNode_Stage2_AA.choices.0.choiceText>
+  <SR_StoryNode_Stage2_AA.Text>通訊器中響起一個似曾相識的女聲，帶著專業卻不失親和力的語調……但好像有些違和？\n\n「您好，這裡是 PMC 公司區域代理負責人赤鴞。」\n\n「數據顯示您所在的貿易區近期活躍度顯著提升……」\n\n「總部特別指示需對重點客戶進行滿意度回訪，不知現在是否方便占用您幾分鐘時間？」</SR_StoryNode_Stage2_AA.Text>
+  
+  <SR_StoryNode_Stage2_AAA.choices.0.choiceText>欸欸欸，別這麼急掛掉啊，你不是要回訪嗎？就這樣跳過我真的好嗎？</SR_StoryNode_Stage2_AAA.choices.0.choiceText>
+  <SR_StoryNode_Stage2_AAA.choices.1.choiceText>掛了就掛了，上次態度那麼差，我要投訴你！</SR_StoryNode_Stage2_AAA.choices.1.choiceText>
+  <SR_StoryNode_Stage2_AAA.Text>「是你？！」\n\n「抱歉！這明顯是系統失誤！」\n「我會立即核查回訪名單——」\n\n「打擾了！告辭————！」</SR_StoryNode_Stage2_AAA.Text>
+  
+  <SR_StoryNode_Stage2_AAAA.choices.0.choiceText>額…..上次確實是我誤觸，我…道歉，是我的問題，但就算那樣也不至於態度那麼惡劣吧？！</SR_StoryNode_Stage2_AAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage2_AAAA.Text>「無妨，我有的是辦法，頂多扣我點績效，能有什麼？」\n\n「倒是你，為什麼這個通訊號碼是你啊，為什麼啊？為什麼啊？！我好氣啊」\n\n「上次你私自闖入 PCM 管制的加密頻道，為我們後續工作帶來很多麻煩！」\n\n「要不是姐姐一直在旁邊，我早就跟你翻臉了！」</SR_StoryNode_Stage2_AAAA.Text>
+  
+  <SR_StoryNode_Stage2_AAAAA.choices.0.choiceText>啊這，加班有加班費還行，沒有那就有點…..我的問題好吧\n不說這個了，這次你姐姐沒在嗎？</SR_StoryNode_Stage2_AAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage2_AAAAA.Text>「吼！你還好意思說，之後我們還得找安全科排查問題，連著我們一起要加班啊！」\n\n「加班啊！加班！你喜歡加班啊？！誰都不會喜歡吧？！」\n\n</SR_StoryNode_Stage2_AAAAA.Text>
+  
+  <SR_StoryNode_Stage2_AAAAAA.choices.0.choiceText>唔姆唔姆，洗耳恭聽</SR_StoryNode_Stage2_AAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage2_AAAAAA.Text>「姐姐今天出任務了，這跟你有什麼關係？」\n\n「算了，既然你都認錯了…..我們還是言歸正傳吧，回訪內容呢……」\n\n「哈……其實都還挺簡單的，主要是幾個問題，問問客戶的反饋，有沒有需要改進的地方……」</SR_StoryNode_Stage2_AAAAAA.Text>
+  
+  <SR_StoryNode_Stage2_AAAAAAA.choices.0.choiceText>你？我可是尊貴的客戶，不是說客戶就是上帝嘛，這怎麼能行呢？</SR_StoryNode_Stage2_AAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage2_AAAAAAA.Text>「吸~呼———」\n\n「首先第一個問題，你覺得物流系統怎麼樣？」</SR_StoryNode_Stage2_AAAAAAA.Text>
+  
+  <SR_StoryNode_Stage2_AAAAAAAA.choices.0.choiceText>這還差不多，嗯——物流系統嘛，嗯....還可以</SR_StoryNode_Stage2_AAAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage2_AAAAAAAA.choices.1.choiceText>這還差不多，嗯——\n物流系統嘛，嗯....我覺得不行，能不能秒送啊，還得等半天</SR_StoryNode_Stage2_AAAAAAAA.choices.1.choiceText>
+  <SR_StoryNode_Stage2_AAAAAAAA.Text>「你————！咳咳....您覺得物流系統怎麼樣？需..需要改進嗎？」</SR_StoryNode_Stage2_AAAAAAAA.Text>
+  
+  <SR_StoryNode_Stage2_AAAAAAAAA.choices.0.choiceText>商品種類我覺得還挺全的，現在態度挺好，這你不也挺好嗎？\n敬稱就算了，那是跟你開玩笑的，都認識了對吧。</SR_StoryNode_Stage2_AAAAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage2_AAAAAAAAA.Text>「嗯.....明白了，這邊會先記下的」\n\n「第二個，你...唔！您——覺得商品類型如何，是否齊全，符合您的期望嗎？」</SR_StoryNode_Stage2_AAAAAAAAA.Text>
+  
+  <SR_StoryNode_Stage2_AAAAAAAAAA.choices.0.choiceText>不說這個了，剛才你說你的姐姐出任務去了\n你們不是只負責與客戶交流嗎，怎麼還出任務？</SR_StoryNode_Stage2_AAAAAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage2_AAAAAAAAAA.Text>「你————！我就知道，拿我尋開心很好玩嗎？！很好玩嗎？！我要去你的殖民地拧掉你的頭——！」</SR_StoryNode_Stage2_AAAAAAAAAA.Text>
+  
+  <SR_StoryNode_Stage2_AAAAAAAAAAA.choices.0.choiceText>行吧，本來是打算當作填表期間打發時間用的，既然不想說就算了</SR_StoryNode_Stage2_AAAAAAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage2_AAAAAAAAAAA.Text>「這個.....這個跟你無關！」\n\n「現在你只要把這個表填完就行了，其他的事與你無關！」</SR_StoryNode_Stage2_AAAAAAAAAAA.Text>
+  
+  <SR_StoryNode_Stage2_AAAAAAAAAAAA.choices.0.choiceText>嗯，沒事，去吧</SR_StoryNode_Stage2_AAAAAAAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage2_AAAAAAAAAAAA.Text>「打發時間嘛....？也不是不行，其實.....」\n\n嘀嘀嘀，通訊台那邊有新的通訊提示聲響起\n\n「啊...姐姐，現在打電話來是有什麼事嗎？沒出事吧？....啊，沒事就好，沒事就好」\n\n「啊....不好意思我先回避一下...」</SR_StoryNode_Stage2_AAAAAAAAAAAA.Text>
+  
+  <SR_StoryNode_Stage2_AAAAAAAAAAAAA.choices.0.choiceText>發生了什麼事，不要緊吧</SR_StoryNode_Stage2_AAAAAAAAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage2_AAAAAAAAAAAAA.Text>通訊台陷入詭異的寂靜，靜得令人不安，不好的預感....\n\n「什...什麼？！有新消息？！」\n赤鴞突然拔高的聲音打破了沉默，隨即又像意識到什麼似的立即壓低\n「抱歉...」\n\n那邊傳來模糊的交談聲，只能從赤鴞時斷時續的回應中聽出她的情緒正在逐漸失控。語調時而急促，時而陰沉，間或夾雜著神經質的低笑。\n\n現在的氛圍有些詭異，太詭異了，難道是發生了什麼事嗎？\n\n（一陣雜音後，通訊重新接通）\n（深呼吸）「...如果填完了就把表格發過來」\n\n她的聲音突然恢復平靜，卻像是繃緊的弦\n\n「我還有其他工作要處理。」</SR_StoryNode_Stage2_AAAAAAAAAAAAA.Text>
+  
+  <SR_StoryNode_Stage2_AAAAAAAAAAAAAA.choices.0.choiceText>喂——！你還沒——\n啊，切斷了，總覺得有不好的預感...</SR_StoryNode_Stage2_AAAAAAAAAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage2_AAAAAAAAAAAAAA.Text>（通訊器傳來一陣輕微的紙張抖動聲）\n\n「啊...不，沒什麼」\n赤鴞的語調突然輕快得有些刻意，隨即她又切到營業聲線\n\n「非~常感謝您寶貴的意見回饋呢！」\n「如有任何貿易需求，請記得撥打 SRC-4-7-2-0 頻段哦~會有專人處理相關問題~祝你生活愉快~」\n\n「以上~」</SR_StoryNode_Stage2_AAAAAAAAAAAAAA.Text>
+  
+  <SR_StoryNode_Stage2_AAAAAAAAB.choices.0.choiceText>還可以？！喂喂，我可是說的不行啊，我要的秒送，你這記錄有問題啊！</SR_StoryNode_Stage2_AAAAAAAAB.choices.0.choiceText>
+  <SR_StoryNode_Stage2_AAAAAAAAB.Text>「唔——！額....好的，這邊給您記下還可以...」\n\n「那麼那麼，第二個，你...唔！您——覺得商品類型如何，是否齊全，符合您的期望嗎？」</SR_StoryNode_Stage2_AAAAAAAAB.Text>
+  
+  <SR_StoryNode_Stage2_AAAAAAAABA.choices.0.choiceText>難道就不能讓你們這些區域負責人兼任倉庫的職責嗎？</SR_StoryNode_Stage2_AAAAAAAABA.choices.0.choiceText>
+  <SR_StoryNode_Stage2_AAAAAAAABA.Text>「有什麼關係嘛？！反正這些回訪最後交給公司也就是簡單看一眼丟了，好不好沒啥所謂啊」\n\n「這個已經有很多客戶反饋了，但是，再怎麼快物流也是要從本部運往中間站再送到殖民地手中啊」</SR_StoryNode_Stage2_AAAAAAAABA.Text>
+  
+  <SR_StoryNode_Stage2_AAAAAAAABAA.choices.0.choiceText>你們的情況好像還挺窘迫，行吧。商品種類我覺得還挺全的，挺好，還有其他問題嗎？</SR_StoryNode_Stage2_AAAAAAAABAA.choices.0.choiceText>
+  <SR_StoryNode_Stage2_AAAAAAAABAA.Text>「成為倉庫不太行，雖然我們說是 PMC 子公司，但位置也只是在一個空間站上」\n\n「而且要擴建的話我們是需要自費的」\n\n「PMC 公司只是與星環公司合作，我們使用星環公司的運送和打擊服務，同時向星環公司繳納服務費用」\n\n「這塊區域這麼多客戶，我們沒有太多的庫存位置存放物資，也只能存一些生活的基本用品」\n\n「大件物資又非常佔地方，只有少量，但是每次客戶交易都是大件，我們也很難辦啊」</SR_StoryNode_Stage2_AAAAAAAABAA.Text>
+  
+  <SR_StoryNode_Stage2_AAAAAAAABAAA.choices.0.choiceText>唔姆，現在態度挺好，這你不也挺好嗎？\n敬稱就算了，那是跟你開玩笑的，都認識了對吧。</SR_StoryNode_Stage2_AAAAAAAABAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage2_AAAAAAAABAAA.Text>「主要的大問題就這些，剩下都是一些小的」\n\n「例如品質啊，售後服務啊什麼的，這些都不太是非常重要的東西了，之後我會給你...唔！您一個文件填完發送過來就可以了」\n\n「嗯....好了，請注意查收，我會在這邊等著，有任何事都可以問我」</SR_StoryNode_Stage2_AAAAAAAABAAA.Text>
+  
+</LanguageData>

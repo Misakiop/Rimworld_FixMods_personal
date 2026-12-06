@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<LanguageData>
+
+    <!-- 整備架 -->
+    <SR_NotAMechanoid>非機械體</SR_NotAMechanoid>
+    <SR_NotColonyMechPlayerControlled>非玩家控制的機械體</SR_NotColonyMechPlayerControlled>
+
+    <SR_CommandRelease>釋放機械體</SR_CommandRelease>
+    <SR_CommandReleaseDesc>將機械體從整備架上釋放。</SR_CommandReleaseDesc>
+
+    <SR_CommandToggleAutoRelease>自動釋放</SR_CommandToggleAutoRelease>
+    <SR_CommandToggleAutoReleaseDesc>維護完成后，機械體將自行離開整備架。</SR_CommandToggleAutoReleaseDesc>
+
+    <SR_CommandMechContainerSetOwnerDesc>將此整備架分配給特定機械體所有。</SR_CommandMechContainerSetOwnerDesc>
+
+    <SR_CannotCarryToMechContainer>無法帶{PAWN_labelShort}到機械整備架</SR_CannotCarryToMechContainer>
+    <SR_CannotCarryToMechContainerNoneAvailable>沒有可用的機械整備架</SR_CannotCarryToMechContainerNoneAvailable>
+    <SR_CarryToMechContainerOrdered>帶{PAWN_labelShort}到機械整備架</SR_CarryToMechContainerOrdered>
+</LanguageData>

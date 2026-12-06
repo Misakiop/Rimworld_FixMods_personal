@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--Heat Dust-->
+  <ThingDef ParentName="GasBase">
+    <defName>SR_HeatGas</defName>
+    <label>heat dust</label>
+    <thingClass>SRM.HeatGas</thingClass>
+    <graphicData>
+      <texPath>Things/Mote/Smoke</texPath>
+    </graphicData>
+    <gas Class="SRM.GasProperties_HeatGas">
+      <expireSeconds>30</expireSeconds>
+      <rotationSpeed>1.0</rotationSpeed>
+      <tickEffectRate>60</tickEffectRate>
+      <damageDefsToDestroyGas>
+        <li>EMP</li>
+      </damageDefsToDestroyGas>
+      <preDestroySpawnThingDef>Filth_MihoMechanite</preDestroySpawnThingDef>
+      <preDestroySpawnThingChance>0.3</preDestroySpawnThingChance>
+      <preDestroySpawnThingCount>1</preDestroySpawnThingCount>
+      <heatOutput>0.167</heatOutput>
+
+      <!-- <hediff>SR_PyrolyticDecomposition</hediff>
+      <hediffSeverity>0.1</hediffSeverity> -->
+
+      <damageDef>SR_HeatGas</damageDef>
+      <damageAmount>6</damageAmount>
+      <damagePenetration>0</damagePenetration>
+
+      <chanceToMakeFireMultipiler>0.00167</chanceToMakeFireMultipiler>
+      <densityDecreasePerEffect>0.05</densityDecreasePerEffect>
+    </gas>
+  </ThingDef>
+
+</Defs>

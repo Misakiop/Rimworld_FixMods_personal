@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira Faction: Milira Imperium</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_DragonslayerSpear"]/tools</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_DragonslayerSpear"]</xpath>
+            <value>
+              <tools />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_DragonslayerSpear"]/tools</xpath>
+          <value>
+            <tools Inherit="False">
+              <li Class="CombatExtended.ToolCE">
+                <label>顺劈</label>
+                <capacities>
+                  <li>Cut</li>
+                </capacities>
+                <surpriseAttack>
+                  <extraMeleeDamages />
+                </surpriseAttack>
+                <extraMeleeDamages />
+                <armorPenetrationBlunt>4.5</armorPenetrationBlunt>
+                <armorPenetrationSharp>27</armorPenetrationSharp>
+                <power>70</power>
+                <cooldownTime>1.4</cooldownTime>
+                <chanceFactor>50</chanceFactor>
+              </li>
+              <li Class="CombatExtended.ToolCE">
+                <label>突刺</label>
+                <capacities>
+                  <li>Stab</li>
+                </capacities>
+                <surpriseAttack>
+                  <extraMeleeDamages />
+                </surpriseAttack>
+                <extraMeleeDamages />
+                <armorPenetrationBlunt>5.5</armorPenetrationBlunt>
+                <armorPenetrationSharp>38</armorPenetrationSharp>
+                <power>95</power>
+                <cooldownTime>2</cooldownTime>
+                <chanceFactor>50</chanceFactor>
+              </li>
+            </tools>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_DragonslayerSpear"]/equippedStatOffsets</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_DragonslayerSpear"]</xpath>
+            <value>
+              <equippedStatOffsets />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_DragonslayerSpear"]/equippedStatOffsets</xpath>
+          <value>
+            <equippedStatOffsets Inherit="False">
+              <MoveSpeed>-0.1</MoveSpeed>
+              <MeleeHitChance>10</MeleeHitChance>
+              <PsychicSensitivity>0.5</PsychicSensitivity>
+              <PsychicEntropyRecoveryRate>0.1</PsychicEntropyRecoveryRate>
+            </equippedStatOffsets>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_DragonslayerSpear"]/comps</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_DragonslayerSpear"]</xpath>
+            <value>
+              <comps />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_DragonslayerSpear"]/statBases</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_DragonslayerSpear"]</xpath>
+            <value>
+              <statBases />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_DragonslayerSpear"]/statBases</xpath>
+          <value>
+            <statBases Inherit="False">
+              <MaxHitPoints>10000</MaxHitPoints>
+              <Flammability>0</Flammability>
+              <DeteriorationRate>2</DeteriorationRate>
+              <Beauty>65</Beauty>
+              <SellPriceFactor>0.2</SellPriceFactor>
+              <WorkToMake>84000</WorkToMake>
+              <Mass>1.5</Mass>
+              <Bulk>10.03</Bulk>
+            </statBases>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_DragonslayerSpear"]/weaponTags</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_DragonslayerSpear"]</xpath>
+            <value>
+              <weaponTags />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_DragonslayerSpear"]/weaponTags</xpath>
+          <value>
+            <weaponTags Inherit="False">
+              <li>Milira_ImperiumMelee</li>
+              <li>Milira_DragonslayerSpear</li>
+            </weaponTags>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

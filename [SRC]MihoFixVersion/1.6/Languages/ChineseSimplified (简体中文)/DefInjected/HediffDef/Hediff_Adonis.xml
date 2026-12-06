@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: adonis need -->
+  <SR_AdonisAddiction.label>阿多尼斯维护需求</SR_AdonisAddiction.label>
+  <!-- EN: Adonis nanomachine in the body. Adonis mechanites decohere over time; only regular doses of preprogrammed nanodust can prevent this process.\n\nWithout preprogrammed nanodust, the mechanite decoherence will reach a critical state, causing irretrievable failure. -->
+  <SR_AdonisAddiction.description>体内来源于阿多尼斯血清的纳米机械正在随着时间的推移而失活；只有定期服用预编程纳米尘才能阻止这个过程。如果没有及时摄入，机械体的分解将会达到临界状态，从而导致无法挽回的血清失活。</SR_AdonisAddiction.description>
+  
+  <!-- EN: adonis -->
+  <SR_AdonisHigh.label>阿多尼斯血清附着</SR_AdonisHigh.label>
+  <!-- EN: Adonis nanomachine is repairing the body and protecting this person from death. -->
+  <SR_AdonisHigh.description>纳米机械正在修复这个人的身体，并使其免受死亡的威胁。</SR_AdonisHigh.description>
+  
+</LanguageData>

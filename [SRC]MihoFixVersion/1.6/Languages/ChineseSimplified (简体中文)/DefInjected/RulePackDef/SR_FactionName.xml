@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>r_name->"The Hunter"</li>
+  -->
+  <NamerFaction_SR_Pirate.rulePack.rulesStrings>
+    <li>_name->猎手</li>
+  </NamerFaction_SR_Pirate.rulePack.rulesStrings>
+  
+  <!-- EN:
+    <li>r_name->Star Ring Corp</li>
+  -->
+  <NamerFaction_SR_SRC.rulePack.rulesStrings>
+    <li>r_name->星环公司</li>
+  </NamerFaction_SR_SRC.rulePack.rulesStrings>
+  
+</LanguageData>

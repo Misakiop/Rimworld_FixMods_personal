@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <FactionDef ParentName="FactionBase">
+    <defName>SR_Faction_SRC_Researcher</defName>
+    <label>StarRing Research Team</label>
+    <description>A research team from Plyusade-10b has recently arrived at this frontier world; their true purpose is shrouded in a mysterious mission.\n\nGiven their friendly demeanor, assisting them with certain objectives could yield advanced technology gifts and long-term benefits.</description>
+    <colorSpectrum>
+      <li>(1, 1, 1)</li>
+    </colorSpectrum>
+    <hidden>true</hidden>
+    <melaninRange>0~0.31</melaninRange>
+    <pawnSingular>Miho</pawnSingular>
+    <pawnsPlural>Mihos</pawnsPlural>
+    <categoryTag>SR_Faction</categoryTag>
+    <listOrderPriority>3000</listOrderPriority>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <leaderTitle>commander</leaderTitle>
+    <settlementGenerationWeight>0.5</settlementGenerationWeight>
+    <rescueesCanJoin>false</rescueesCanJoin>
+    <autoFlee>false</autoFlee>
+    <factionNameMaker>NamerFaction_SR_SRC</factionNameMaker>
+    <settlementNameMaker>NamerSettlement_Miho</settlementNameMaker>
+    <allowedCultures>
+      <li>MihoCultures</li>
+    </allowedCultures>
+    <requiredMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Miho_MihoicCodeofLaw</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Loyalist</li>
+
+    </requiredMemes>
+    <disallowedPrecepts>
+      <li MayRequire="Ludeon.RimWorld.Ideology">ApparelDesired_Strong_Subordinate</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">ApparelDesired_Soft_Subordinate</li>
+    </disallowedPrecepts>
+
+
+    <disallowedMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Nudism</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Blindsight</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">MaleSupremacy</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">AnimalPersonhood</li>
+    </disallowedMemes>
+
+    <techLevel>Spacer</techLevel>
+    <!--<minSettlementTemperatureChanceCurve> 
+      <points>
+        <li>(-40.1,  0.00001)</li>
+        <li>(-40,    1)</li>
+        <li>(-20,    0.00001)</li>
+      </points>
+    </minSettlementTemperatureChanceCurve> -->
+    <naturalEnemy>false</naturalEnemy>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>SR_Corp</li>
+          <li>SR_Corp_Armed</li>
+          <li>SR_Corp_Ground</li>
+          <!-- <li>SR_Corp_Elite</li> -->
+        </categories>
+      </li>
+    </backstoryFilters>
+    <visitorTraderKinds>
+      <li>Visitor_Outlander_Standard</li>
+    </visitorTraderKinds>
+    <allowedArrivalTemperatureRange>-50~55</allowedArrivalTemperatureRange>
+    <apparelStuffFilter>
+      <thingDefs>
+        <li>Miho_Ebony_SilkCloth</li>
+        <li>Cloth</li>
+        <li>Miho_MilitaryGradeBalisticCeramics</li>
+        <li>Miho_Ceramics</li>
+        <li>WoolSheep</li>
+        <li>SR_Fiber</li>
+        <li>SR_Eglin</li>
+      </thingDefs>
+    </apparelStuffFilter>
+    <settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
+    <factionIconPath>Icons/Mod/111</factionIconPath>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>31</configurationListOrderPriority>
+    <fixedLeaderKinds>
+      <li>SR_Corp_Professor_Misson</li>
+    </fixedLeaderKinds>
+    <pawnGroupMakers Inherit="False">
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <SR_Corp_Professor_Misson>1</SR_Corp_Professor_Misson>
+        </options>
+      </li>
+    </pawnGroupMakers><!--为了允许生成派系首领-->
+    <maxPawnCostPerTotalPointsCurve>
+      <points>
+        <li>(200,20)</li>
+        <li>(100000,10000)</li>
+      </points>
+    </maxPawnCostPerTotalPointsCurve>
+  </FactionDef>
+</Defs>

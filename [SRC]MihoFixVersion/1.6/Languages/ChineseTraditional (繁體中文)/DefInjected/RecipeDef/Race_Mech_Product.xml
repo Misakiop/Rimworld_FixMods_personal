@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: manufacture a "Hercules" Obstacle Breaking Drone -->
+  <SR_Recipe_Hercules_GL_Product.label>制造一臺武仙座</SR_Recipe_Hercules_GL_Product.label>
+  <!-- EN: Manufacture a "Hercules" universal infantry mech. -->
+  <SR_Recipe_Hercules_GL_Product.description>制造一臺武仙座破障無人機</SR_Recipe_Hercules_GL_Product.description>
+  <!-- EN: Gestating mech. -->
+  <SR_Recipe_Hercules_GL_Product.jobString>正在制造機械體。</SR_Recipe_Hercules_GL_Product.jobString>
+  
+  <!-- EN: manufacture a "Hercules" Precise Strike drone -->
+  <SR_Recipe_Hercules_Marksman_Product.label>制造一臺武仙座</SR_Recipe_Hercules_Marksman_Product.label>
+  <!-- EN: Manufacture a "Hercules" universal infantry mech. -->
+  <SR_Recipe_Hercules_Marksman_Product.description>制造一臺武仙座精擊無人機</SR_Recipe_Hercules_Marksman_Product.description>
+  <!-- EN: Gestating mech. -->
+  <SR_Recipe_Hercules_Marksman_Product.jobString>正在制造機械體。</SR_Recipe_Hercules_Marksman_Product.jobString>
+  
+  <!-- EN: manufacture a "Hercules" -->
+  <SR_Recipe_Hercules_Product.label>制造一臺武仙座</SR_Recipe_Hercules_Product.label>
+  <!-- EN: Manufacture a "Hercules" universal infantry mech. -->
+  <SR_Recipe_Hercules_Product.description>組裝一臺武仙座通用步戰機械體。</SR_Recipe_Hercules_Product.description>
+  <!-- EN: Gestating mech. -->
+  <SR_Recipe_Hercules_Product.jobString>正在制造機械體。</SR_Recipe_Hercules_Product.jobString>
+  
+  <!-- EN: manufacture a “Lyra B" class Luminance model -->
+  <SR_Recipe_Lyra_Luminance.label>制造一臺AM3L"天琴座"B耀光型</SR_Recipe_Lyra_Luminance.label>
+  <!-- EN: Manufacture a “Lyra B" class Luminance model. -->
+  <SR_Recipe_Lyra_Luminance.description>組裝一臺AM3L"天琴座"B耀光型。</SR_Recipe_Lyra_Luminance.description>
+  <!-- EN: Gestating mech. -->
+  <SR_Recipe_Lyra_Luminance.jobString>正在制造機械體。</SR_Recipe_Lyra_Luminance.jobString>
+  
+  <!-- EN: manufacture a “Lyra B" class Polarday model -->
+  <SR_Recipe_Lyra_Polarday.label>制造一臺AM3P"天琴座"B極晝型</SR_Recipe_Lyra_Polarday.label>
+  <!-- EN: Manufacture a “Lyra B" class Polarday model. -->
+  <SR_Recipe_Lyra_Polarday.description>組裝一臺AM3P"天琴座"B極晝型。</SR_Recipe_Lyra_Polarday.description>
+  <!-- EN: Gestating mech. -->
+  <SR_Recipe_Lyra_Polarday.jobString>正在制造機械體。</SR_Recipe_Lyra_Polarday.jobString>
+  
+  <!-- EN: manufacture a “Lyra B" class Starfire model -->
+  <SR_Recipe_Lyra_StarFire.label>制造一臺AM3S"天琴座"B星火型</SR_Recipe_Lyra_StarFire.label>
+  <!-- EN: Manufacture a “Lyra B" class Starfire model. -->
+  <SR_Recipe_Lyra_StarFire.description>組裝一臺AM3S"天琴座"B星火型。</SR_Recipe_Lyra_StarFire.description>
+  <!-- EN: Gestating mech. -->
+  <SR_Recipe_Lyra_StarFire.jobString>正在制造機械體。</SR_Recipe_Lyra_StarFire.jobString>
+  
+  <!-- EN: 制造一臺“牧夫座”近衛無人機 -->
+  <SR_Recipe_Seginus_guard.label>制造一臺AM27G“牧夫座”Γ級近衛無人機</SR_Recipe_Seginus_guard.label>
+  <!-- EN: 制造一臺AM27G牧夫座γ級突襲無人機近衛型 -->
+  <SR_Recipe_Seginus_guard.description>組裝一臺AM27G牧夫座Γ級突襲無人機近衛型。</SR_Recipe_Seginus_guard.description>
+  <!-- EN: Gestating mech. -->
+  <SR_Recipe_Seginus_guard.jobString>正在制造機械體。</SR_Recipe_Seginus_guard.jobString>
+  
+  <!-- EN: 制造一臺“牧夫座”尖兵無人機 -->
+  <SR_Recipe_Seginus_Vanguard.label>制造一臺AM27V“牧夫座”Γ級尖兵無人機</SR_Recipe_Seginus_Vanguard.label>
+  <!-- EN: 制造一臺AM27V牧夫座γ級突襲無人機尖兵型 -->
+  <SR_Recipe_Seginus_Vanguard.description>組裝一臺AM27V牧夫座Γ級突襲無人機尖兵型。</SR_Recipe_Seginus_Vanguard.description>
+  <!-- EN: Gestating mech. -->
+  <SR_Recipe_Seginus_Vanguard.jobString>正在制造機械體。</SR_Recipe_Seginus_Vanguard.jobString>
+  
+  <!-- EN: manufacture a "Sirius" artillery-carrying drone. -->
+  <SR_Recipe_Sirius_AC.label>制造一臺AM9A“大犬座”δ級火炮運載無人機</SR_Recipe_Sirius_AC.label>
+  <!-- EN: Manufacture an AM9A "Sirius"δ class artillery-carrying drone. -->
+  <SR_Recipe_Sirius_AC.description>組裝一臺AM9A大犬座δ級火炮運載無人機。</SR_Recipe_Sirius_AC.description>
+  <!-- EN: Gestating mech. -->
+  <SR_Recipe_Sirius_AC.jobString>正在制造機械體。</SR_Recipe_Sirius_AC.jobString>
+  
+  <!-- EN: manufacture a "Sirius" field-battle drone. -->
+  <SR_Recipe_Sirius_FB.label>制造一臺AM9F“大犬座”α級野戰無人機</SR_Recipe_Sirius_FB.label>
+  <!-- EN: Manufacture an AM9F "Sirius"α class field-battle drone. -->
+  <SR_Recipe_Sirius_FB.description>組裝一臺AM9F大犬座α級野戰無人機。</SR_Recipe_Sirius_FB.description>
+  <!-- EN: Gestating mech. -->
+  <SR_Recipe_Sirius_FB.jobString>正在制造機械體。</SR_Recipe_Sirius_FB.jobString>
+  
+  <!-- EN: manufacture a "Sirius" main-battle drone. -->
+  <SR_Recipe_Sirius_MB.label>制造一臺AM9T“大犬座”α級主戰無人機</SR_Recipe_Sirius_MB.label>
+  <!-- EN: Manufacture an AM9T "Sirius"α class main-battle drone. -->
+  <SR_Recipe_Sirius_MB.description>組裝一臺AM9T大犬座α級主戰無人機。</SR_Recipe_Sirius_MB.description>
+  <!-- EN: Gestating mech. -->
+  <SR_Recipe_Sirius_MB.jobString>正在制造機械體。</SR_Recipe_Sirius_MB.jobString>
+  
+  <!-- EN: manufacture a "Sirius" flame-throwing drone. -->
+  <SR_Recipe_Sirius_SF.label>制造一臺AM9F2A“大犬座”δ級噴火無人機</SR_Recipe_Sirius_SF.label>
+  <!-- EN: Manufacture an AM9F2A "Sirius"δ class flame-throwing drone. -->
+  <SR_Recipe_Sirius_SF.description>組裝一臺AM9F2A大犬座δ級噴火無人機。</SR_Recipe_Sirius_SF.description>
+  <!-- EN: Gestating mech. -->
+  <SR_Recipe_Sirius_SF.jobString>正在制造機械體。</SR_Recipe_Sirius_SF.jobString>
+  
+  <!-- EN: manufacture a "Sirius" tank-destroyer drone. -->
+  <SR_Recipe_Sirius_TD.label>制造一臺AM9T21“大犬座”ε級坦殲無人機</SR_Recipe_Sirius_TD.label>
+  <!-- EN: Manufacture an AM9T21"Sirius"ε class tank-destroyer drone. -->
+  <SR_Recipe_Sirius_TD.description>組裝一臺AM9T21大犬座ε級坦殲無人機。</SR_Recipe_Sirius_TD.description>
+  <!-- EN: Gestating mech. -->
+  <SR_Recipe_Sirius_TD.jobString>正在制造機械體。</SR_Recipe_Sirius_TD.jobString>
+  
+</LanguageData>

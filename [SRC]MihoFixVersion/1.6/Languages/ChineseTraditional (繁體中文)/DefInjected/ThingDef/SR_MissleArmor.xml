@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: battlefield support armor -->
+  <SR_Apparel_MissleArmor_DMG.label>戰場支援護甲</SR_Apparel_MissleArmor_DMG.label>
+  <!-- EN: This armor integrates a miniature missile launcher and is capable of launching a guided missile over a long distance. However, due to the volume limitation of the armor, its normal working aiming efficiency is very low.\n\n After the safety restrictions are lifted, the efficiency of its missile launch will increase dramatically, but it will also cause damage to the armor. -->
+  <SR_Apparel_MissleArmor_DMG.description>該護甲集成了一個微型飛彈發射器，能夠遠距離發射一枚制導飛彈。但由于護甲體積限制，其正常工作瞄準效率十分低下。\n\n解除安全限制后，其發射飛彈的效率將飛躍式提升，但也會對護甲造成損害。</SR_Apparel_MissleArmor_DMG.description>
+  
+  <!-- EN: battlefield support armor(EA) -->
+  <SR_Apparel_MissleArmor_EA.label>戰場支援護甲（電弧）</SR_Apparel_MissleArmor_EA.label>
+  <!-- EN: This armor integrates a miniature missile launcher and is capable of launching a guided missile over a long distance. However, due to the volume limitation of the armor, its normal working aiming efficiency is very low.\n\n After the safety restrictions are lifted, the efficiency of its missile launch will increase dramatically, but it will also cause damage to the armor.Compared with the original version, this version has replaced the conventional missile with the electric arc missile. Although its firepower has decreased, it can better support the battlefield. -->
+  <SR_Apparel_MissleArmor_EA.description>該護甲集成了一個微型飛彈發射器，能夠遠距離發射一枚制導飛彈。但由于護甲體積限制，其正常工作瞄準效率十分低下。\n\n解除安全限制后，其發射飛彈的效率將飛躍式提升，但也會對護甲造成損害。\n\n相較于原版，該版本將常規飛彈替換為了電弧飛彈，雖然火力有所下降，但它能夠更好的支援戰場。</SR_Apparel_MissleArmor_EA.description>
+  
+  <!-- EN: battlefield support armor(PD) -->
+  <SR_Apparel_MissleArmor_PD.label>戰場支援護甲（燃解）</SR_Apparel_MissleArmor_PD.label>
+  <!-- EN: This armor integrates a miniature missile launcher and is capable of launching a guided missile over a long distance. However, due to the volume limitation of the armor, its normal working aiming efficiency is very low.\n\n After the safety restrictions are lifted, the efficiency of its missile launch will increase dramatically, but it will also cause damage to the armor.\n\nCompared with the original version, this version has replaced the conventional missile with the pyrolytic decomposition missile. Although its firepower has decreased, it can better support the battlefield. -->
+  <SR_Apparel_MissleArmor_PD.description>該護甲集成了一個微型飛彈發射器，能夠遠距離發射一枚制導飛彈。但由于護甲體積限制，其正常工作瞄準效率十分低下。\n\n解除安全限制后，其發射飛彈的效率將飛躍式提升，但也會對護甲造成損害。\n\n相較于原版，該版本將常規飛彈替換為了燃解飛彈，雖然火力有所下降，但它能夠更好的支援戰場。</SR_Apparel_MissleArmor_PD.description>
+  
+</LanguageData>

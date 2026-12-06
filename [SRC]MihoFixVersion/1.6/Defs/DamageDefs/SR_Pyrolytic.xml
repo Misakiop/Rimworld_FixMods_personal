@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <DamageDef>
+        <defName>OverheatedChargeShot</defName>
+        <workerClass>DamageWorker_Flame</workerClass>
+        <label>SR_HeatedCharge</label>
+        <additionalHediffs>
+        <li>
+            <hediff>SR_PyrolyticDecomposition</hediff>
+            <severityPerDamageDealt>0.03</severityPerDamageDealt>
+            <victimSeverityScalingByInvBodySize>true</victimSeverityScalingByInvBodySize>
+        </li>
+        </additionalHediffs>
+        <isRanged>true</isRanged>
+        <hasForcefulImpact>false</hasForcefulImpact>
+        <makesBlood>false</makesBlood>
+        <canInterruptJobs>false</canInterruptJobs>
+        <externalViolence>true</externalViolence>
+        <deathMessage>{0} has burned to death.</deathMessage>
+        <hediff>Burn</hediff>
+        <armorCategory>Blunt</armorCategory>
+        <defaultDamage>3</defaultDamage>
+        <buildingDamageFactor>0.2</buildingDamageFactor>
+        <defaultArmorPenetration>0</defaultArmorPenetration>
+        <combatLogRules>Damage_Flame</combatLogRules>
+        <canUseDeflectMetalEffect>false</canUseDeflectMetalEffect>
+    </DamageDef>
+</Defs>

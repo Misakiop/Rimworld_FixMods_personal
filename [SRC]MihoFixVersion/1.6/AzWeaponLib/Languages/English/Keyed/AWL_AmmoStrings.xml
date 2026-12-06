@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LanguageData>
+    <AWL_Disposable>Disposable</AWL_Disposable>
+
+    <AWL_SingleShotLoadingLabel>single reload</AWL_SingleShotLoadingLabel>
+    <AWL_SingleShotLoadingText>This weapon is a single-reload weapon.</AWL_SingleShotLoadingText>
+
+    <AWL_AmmunitionCostLabel>ammunition cost</AWL_AmmunitionCostLabel>
+    <AWL_AmmunitionCostText>The amount of ammunition provided by each item.</AWL_AmmunitionCostText>
+    
+    <AWL_CanLoadExtra>Ammunition can be stored in the barrel</AWL_CanLoadExtra>
+
+    <AWL_ShootingSkillMultipiler>shooting skill multipiler</AWL_ShootingSkillMultipiler>
+    <AWL_ShootingSkillMultipiler_Tips>The calculation formula for the shooting skill multiplier is 28/(20+ the shooting skill level of the current unit)</AWL_ShootingSkillMultipiler_Tips>
+    <AWL_ManipulationMultipiler>manipulation capability multiplier</AWL_ManipulationMultipiler>
+    <AWL_ManipulationMultipiler_Tips>The calculation formula for the operational capability multiplier is 150%/(50%+ operational capability (up to 200%)).</AWL_ManipulationMultipiler_Tips>
+    <AWL_ReloadingTimeFactor>reload multipiler</AWL_ReloadingTimeFactor>
+    <AWL_ReloadingTimeFactor_Tips>The reload multipiler of this pawn.</AWL_ReloadingTimeFactor_Tips>
+
+    <AWL_MoveReloadLabel>mobile reload</AWL_MoveReloadLabel>
+    <AWL_MoveReloadText>This weapon can be reloaded while moving.</AWL_MoveReloadText>
+
+</LanguageData>

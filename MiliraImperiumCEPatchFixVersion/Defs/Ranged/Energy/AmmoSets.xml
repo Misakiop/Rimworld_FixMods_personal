@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!--
+    Imperium energy weapons share one CE ammo item + per-weapon projectiles.
+    I / II (red) variants use separate AmmoSets (red projectile skin).
+    Projectiles: Ranged/Energy/Projectiles.xml
+  -->
+
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="SpacerSmallAmmoBase">
+    <defName>Ammo_MiliraLaserChargePack</defName>
+    <label>Milira laser charge pack</label>
+    <description>Charge pack for Milira Imperium laser weapons (HAVOC, Devotion, Volt, Peacekeeper, charge rifle, printer).</description>
+    <statBases>
+      <Mass>0.008</Mass>
+      <Bulk>0.01</Bulk>
+      <MarketValue>0.15</MarketValue>
+    </statBases>
+    <tradeTags>
+      <li>CE_AutoEnableTrade</li>
+      <li>CE_AutoEnableCrafting_Milira_UniversalBench</li>
+      <li>CE_AutoEnableCrafting_Milira_SunBlastFurnace</li>
+      <li>CE_AutoEnableCrafting_Milira_GravityLoom</li>
+    </tradeTags>
+    <thingCategories>
+      <li>AmmoMiliraImperiumLaser</li>
+    </thingCategories>
+    <stackLimit>5000</stackLimit>
+    <graphicData>
+      <texPath>Things/Ammo/LaserPack</texPath>
+      <graphicClass>Graphic_StackCount</graphicClass>
+    </graphicData>
+    <ammoClass>Laser</ammoClass>
+  </ThingDef>
+
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_MiliraImperium_HAVOCRifle</defName>
+    <label>Milira laser charge (HAVOC)</label>
+    <ammoTypes>
+      <Ammo_MiliraLaserChargePack>Bullet_Milira_LaserHAVOC</Ammo_MiliraLaserChargePack>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_MiliraImperium_HAVOCRifle_Red</defName>
+    <label>Milira laser charge (HAVOC red)</label>
+    <ammoTypes>
+      <Ammo_MiliraLaserChargePack>Bullet_Milira_LaserHAVOC_Red</Ammo_MiliraLaserChargePack>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_MiliraImperium_DevotionLMG</defName>
+    <label>Milira laser charge (Devotion)</label>
+    <ammoTypes>
+      <Ammo_MiliraLaserChargePack>Bullet_Milira_LaserDevotion</Ammo_MiliraLaserChargePack>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_MiliraImperium_DevotionLMG_Red</defName>
+    <label>Milira laser charge (Devotion red)</label>
+    <ammoTypes>
+      <Ammo_MiliraLaserChargePack>Bullet_Milira_LaserDevotion_Red</Ammo_MiliraLaserChargePack>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_MiliraImperium_VoltSMG</defName>
+    <label>Milira laser charge (Volt)</label>
+    <ammoTypes>
+      <Ammo_MiliraLaserChargePack>Bullet_Milira_LaserVolt</Ammo_MiliraLaserChargePack>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_MiliraImperium_VoltSMG_Red</defName>
+    <label>Milira laser charge (Volt red)</label>
+    <ammoTypes>
+      <Ammo_MiliraLaserChargePack>Bullet_Milira_LaserVolt_Red</Ammo_MiliraLaserChargePack>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_MiliraImperium_Peacekeeper</defName>
+    <label>Milira laser charge (Peacekeeper)</label>
+    <ammoTypes>
+      <Ammo_MiliraLaserChargePack>Bullet_Milira_LaserPeacekeeper</Ammo_MiliraLaserChargePack>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_MiliraImperium_Peacekeeper_Focused</defName>
+    <label>Milira laser charge (Peacekeeper focused)</label>
+    <ammoTypes>
+      <Ammo_MiliraLaserChargePack>Bullet_Milira_LaserPeacekeeperFocused</Ammo_MiliraLaserChargePack>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_MiliraImperium_ChargeRifle</defName>
+    <label>Milira laser charge (charge rifle)</label>
+    <ammoTypes>
+      <Ammo_MiliraLaserChargePack>Bullet_Milira_LaserChargeRifle</Ammo_MiliraLaserChargePack>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_MiliraImperium_ChargeRifle_Red</defName>
+    <label>Milira laser charge (charge rifle red)</label>
+    <ammoTypes>
+      <Ammo_MiliraLaserChargePack>Bullet_Milira_LaserChargeRifle_Red</Ammo_MiliraLaserChargePack>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_MiliraImperium_PrinterGun</defName>
+    <label>Milira laser charge (printer)</label>
+    <ammoTypes>
+      <Ammo_MiliraLaserChargePack>Bullet_Milira_LaserPistol</Ammo_MiliraLaserChargePack>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+
+</Defs>

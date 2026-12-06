@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ThingCategoryDef>
+		<defName>AmmoSmart</defName>
+		<label>Smart Ammo</label>
+		<parent>AmmoAdvanced</parent>
+		<iconPath>UI/Icons/ThingCategories/CaliberCharge</iconPath>
+	</ThingCategoryDef>
+
+	<!-- ==================== AmmoSet ========================== -->
+
+	<CombatExtended.AmmoSetDef>
+		<defName>AmmoSet_SmartLight_SRC</defName>
+		<label>Smart Ammo</label>
+		<ammoTypes>
+			<Ammo_Smart_SRC>Bullet_SmartLight_SRC</Ammo_Smart_SRC>
+			<Ammo_Smart_SRC_AP>Bullet_SmartLight_SRC_AP</Ammo_Smart_SRC_AP>
+			<Ammo_Smart_SRC_Ion>Bullet_SmartLight_SRC_Ion</Ammo_Smart_SRC_Ion>
+		</ammoTypes>
+		<similarTo>AmmoSet_ChargedRifle</similarTo>
+	</CombatExtended.AmmoSetDef>
+
+	<CombatExtended.AmmoSetDef>
+		<defName>AmmoSet_SmartHeavy_SRC</defName>
+		<label>Smart Ammo</label>
+		<ammoTypes>
+			<Ammo_Smart_SRC>Bullet_SmartHeavy_SRC</Ammo_Smart_SRC>
+			<Ammo_Smart_SRC_AP>Bullet_SmartHeavy_SRC_AP</Ammo_Smart_SRC_AP>
+			<Ammo_Smart_SRC_Ion>Bullet_SmartHeavy_SRC_Ion</Ammo_Smart_SRC_Ion>
+		</ammoTypes>
+		<similarTo>AmmoSet_ChargedRifle</similarTo>
+	</CombatExtended.AmmoSetDef>
+
+	<!-- ==================== Ammo ========================== -->
+
+	<ThingDef Class="CombatExtended.AmmoDef" Name="SmartSRCBase" ParentName="SpacerAmmoBase" Abstract="True">
+		<description>High power charged shot ammo used by advanced battle rifles, machineguns and sniper rifles.</description>
+		<statBases>
+			<Mass>0.02</Mass>
+			<Bulk>0.015</Bulk>
+		</statBases>
+		<tradeTags>
+			<li>CE_AutoEnableTrade</li>
+			<li>CE_AutoEnableCrafting</li>
+			<li>CE_AutoEnableCrafting_FabricationBench</li>
+			<li>CE_AutoEnableCrafting_SR_WorkBench</li>
+		</tradeTags>
+		<thingCategories>
+			<li>AmmoSmart</li>
+		</thingCategories>
+		<stackLimit>5000</stackLimit>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="SmartSRCBase">
+		<defName>Ammo_Smart_SRC</defName>
+		<label>Smart Ammo</label>
+		<graphicData>
+			<texPath>Things/Items/Ammo/SmartAmmo/S4-50SR</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<ammoClass>Charged</ammoClass>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="SmartSRCBase">
+		<defName>Ammo_Smart_SRC_AP</defName>
+		<label>Smart Ammo (Conc.)</label>
+		<graphicData>
+			<texPath>Things/Items/Ammo/SmartAmmo/S4-225LR</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<ammoClass>ChargedAP</ammoClass>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="SmartSRCBase">
+		<defName>Ammo_Smart_SRC_Ion</defName>
+		<label>Smart Ammo (Ion)</label>
+		<graphicData>
+			<texPath>Things/Items/Ammo/SmartAmmo/S4-225LRE</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<ammoClass>Ionized</ammoClass>
+	</ThingDef>
+
+	<!-- ================== Projectiles ================== -->
+
+	<ThingDef Name="BaseSmartBulletSRC" ParentName="Base20x105mmChargedBullet" Abstract="true">
+		<graphicData>
+			<texPath>Things/Projectile/Needle</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.3</drawSize>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<trajectoryWorker>D_FuncAmmoLib.MissileTrajectoryWorker</trajectoryWorker>
+		</projectile>
+		<comps>
+			<li Class="D_FuncAmmoLib.CompProperties_GuidanceCE">
+				<KeepTracking>true</KeepTracking>				<!-- ※是否保持跟踪(Missile), 默认为false.如果true需要修改trajectoryWorker -->
+				<GuidancePara>					<!--※ 如果你不需要修改其内部的值，可以把这个节点整个删掉. -->
+					<lockAngle>270</lockAngle>					<!--※ 如果速度与目标视线角超过该值，则会脱锁.  -->
+					<rotPerSec>90</rotPerSec>					<!--※ 最大水平转向角速度 °/s -->
+					<pitchPerSec>120</pitchPerSec>				<!--※ 最大垂直转向角速度 °/s -->
+				</GuidancePara>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseSmartBulletSRC">
+		<defName>Bullet_SmartLight_SRC</defName>
+		<label>Smart bullet SRC</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>40</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>SR_EXP_Small</def>
+					<amount>12</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>30</armorPenetrationSharp>
+			<armorPenetrationBlunt>400</armorPenetrationBlunt>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseSmartBulletSRC">
+		<defName>Bullet_SmartLight_SRC_AP</defName>
+		<label>Smart bullet SRC (Conc.)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>30</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>SR_EXP_Small</def>
+					<amount>5</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>60</armorPenetrationSharp>
+			<armorPenetrationBlunt>400</armorPenetrationBlunt>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseSmartBulletSRC">
+		<defName>Bullet_SmartLight_SRC_Ion</defName>
+		<label>Smart bullet SRC (Ion)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>30</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>SR_EXP_Small</def>
+					<amount>5</amount>
+				</li>
+				<li>
+					<def>EMP</def>
+					<amount>20</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>45</armorPenetrationSharp>
+			<armorPenetrationBlunt>400</armorPenetrationBlunt>
+			<empShieldBreakChance>1</empShieldBreakChance>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseSmartBulletSRC">
+		<defName>Bullet_SmartHeavy_SRC</defName>
+		<label>Smart bullet SRC</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>70</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>SR_MissleExplosion</def>
+					<amount>30</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>40</armorPenetrationSharp>
+			<armorPenetrationBlunt>800</armorPenetrationBlunt>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseSmartBulletSRC">
+		<defName>Bullet_SmartHeavy_SRC_AP</defName>
+		<label>Smart bullet SRC (Conc.)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>55</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>SR_MissleExplosion</def>
+					<amount>15</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>80</armorPenetrationSharp>
+			<armorPenetrationBlunt>800</armorPenetrationBlunt>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseSmartBulletSRC">
+		<defName>Bullet_SmartHeavy_SRC_Ion</defName>
+		<label>Smart bullet SRC (Ion)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>55</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>SR_MissleExplosion</def>
+					<amount>15</amount>
+				</li>
+				<li>
+					<def>EMP</def>
+					<amount>45</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>60</armorPenetrationSharp>
+			<armorPenetrationBlunt>800</armorPenetrationBlunt>
+			<empShieldBreakChance>1</empShieldBreakChance>
+		</projectile>
+	</ThingDef>
+
+	<!-- ==================== Recipes ========================== -->
+
+	<RecipeDef ParentName="ChargeAmmoRecipeBase">
+		<defName>MakeAmmo_Smart_SRC</defName>
+		<label>make smart cartridge x200</label>
+		<description>Craft 200 smart cartridges.</description>
+		<jobString>Making smart cartridges.</jobString>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Plasteel</li>
+					</thingDefs>
+				</filter>
+				<count>60</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>40</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>2</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>ComponentSpacer</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Plasteel</li>
+				<li>Steel</li>
+				<li>SR_RefinedNanoDust</li>
+				<li>ComponentSpacer</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_Smart_SRC>200</Ammo_Smart_SRC>
+		</products>
+		<workAmount>17800</workAmount>
+	</RecipeDef>
+
+	<RecipeDef ParentName="ChargeAmmoRecipeBase">
+		<defName>MakeAmmo_Smart_SRC_AP</defName>
+		<label>make Smart (Conc.) cartridge x200</label>
+		<description>Craft 200 Smart (Conc.) cartridges.</description>
+		<jobString>Making Smart (Conc.) cartridges.</jobString>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Plasteel</li>
+					</thingDefs>
+				</filter>
+				<count>60</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>40</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>2</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>ComponentSpacer</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Plasteel</li>
+				<li>Steel</li>
+				<li>SR_RefinedNanoDust</li>
+				<li>ComponentSpacer</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_Smart_SRC_AP>200</Ammo_Smart_SRC_AP>
+		</products>
+		<workAmount>17800</workAmount>
+	</RecipeDef>
+
+	<RecipeDef ParentName="ChargeAmmoRecipeBase">
+		<defName>MakeAmmo_Smart_SRC_Ion</defName>
+		<label>make Smart (Ion) cartridge x200</label>
+		<description>Craft 200 Smart (Ion) cartridges.</description>
+		<jobString>Making Smart (Ion) cartridges.</jobString>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Plasteel</li>
+					</thingDefs>
+				</filter>
+				<count>60</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>40</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>3</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>ComponentSpacer</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Plasteel</li>
+				<li>Steel</li>
+				<li>SR_RefinedNanoDust</li>
+				<li>ComponentSpacer</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_Smart_SRC_Ion>200</Ammo_Smart_SRC_Ion>
+		</products>
+		<workAmount>17800</workAmount>
+	</RecipeDef>
+
+</Defs>

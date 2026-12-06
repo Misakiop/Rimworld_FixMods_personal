@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira CE Patch</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Bullet_MiliraPlasmaCannonCharged"]/comps</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Bullet_MiliraPlasmaCannonCharged"]</xpath>
+            <value>
+              <comps />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Bullet_MiliraPlasmaCannonCharged"]/projectile</xpath>
+          <value>
+            <projectile Class="CombatExtended.ProjectilePropertiesCE">
+              <speed>125</speed>
+              <explosionRadius>2</explosionRadius>
+              <suppressionFactor>3</suppressionFactor>
+              <stoppingPower>2.4</stoppingPower>
+              <dangerFactor>2</dangerFactor>
+              <damageDef>Milira_PlasmaBombBig</damageDef>
+              <damageAmountBase>91</damageAmountBase>
+            </projectile>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: arc poke -->
+  <SR_ArcPoke.label>电能戳击</SR_ArcPoke.label>
+  
+  <!-- EN: oscillation cut -->
+  <SR_OscillationCut.label>爆能斩击</SR_OscillationCut.label>
+  
+  <!-- EN: oscillation stab -->
+  <SR_OscillationStab.label>爆能穿刺</SR_OscillationStab.label>
+  
+</LanguageData>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Milira Imperium plasma ranged — Taran precision indirect mortar (Verb_ShootMortarCE).
+  Shared prep: Ranged/Common/Ranged_Common.xml
+  Ammo: Ranged/Plasma/{AmmoSets,Projectiles,Recipes}.xml
+-->
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+
+        <!-- Taran plasma gun · precision indirect mortar · magazine(Excellent): 3 -->
+        <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+          <defName>Milira_TaranPlasmaGun</defName>
+          <statBases>
+            <RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
+            <Bulk>14</Bulk>
+            <SightsEfficiency>25</SightsEfficiency>
+            <ShotSpread>0</ShotSpread>
+            <SwayFactor>0</SwayFactor>
+            <TicksBetweenBurstShots>60</TicksBetweenBurstShots>
+            <BurstShotCount>1</BurstShotCount>
+          </statBases>
+          <Properties>
+            <verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <recoilAmount>0</recoilAmount>
+            <defaultProjectile>MiliraBullet_TaranPlasmaGun</defaultProjectile>
+            <warmupTime>1.5</warmupTime>
+            <minRange>3</minRange>
+            <range>86</range>
+            <burstShotCount>1</burstShotCount>
+            <ticksBetweenBurstShots>60</ticksBetweenBurstShots>
+            <requireLineOfSight>false</requireLineOfSight>
+            <circularError>0</circularError>
+            <indirectFirePenalty>0</indirectFirePenalty>
+            <soundCast>Milira_Shot_HeavyPlasma</soundCast>
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+            <muzzleFlashScale>8</muzzleFlashScale>
+            <targetParams>
+              <canTargetPawns>true</canTargetPawns>
+              <canTargetLocations>true</canTargetLocations>
+              <canTargetBuildings>true</canTargetBuildings>
+            </targetParams>
+            <ai_AvoidFriendlyFireRadius>6</ai_AvoidFriendlyFireRadius>
+            <ai_ProjectileLaunchingIgnoresMeleeThreats>true</ai_ProjectileLaunchingIgnoresMeleeThreats>
+          </Properties>
+          <AmmoUser>
+            <magazineSize>3</magazineSize>
+            <reloadTime>2.3</reloadTime>
+            <ammoSet>AmmoSet_Milira_TaranPlasmaGun</ammoSet>
+            <AmmoGenPerMagOverride>24</AmmoGenPerMagOverride>
+          </AmmoUser>
+          <FireModes>
+            <aiAimMode>AimedShot</aiAimMode>
+            <aiUseBurstMode>true</aiUseBurstMode>
+            <noSnapshot>true</noSnapshot>
+            <aimedBurstShotCount>1</aimedBurstShotCount>
+          </FireModes>
+        </li>
+
+        <!-- Mortar arc: max charge must reach weapon range (86) at g=80 — see SunLightGatheringTower. -->
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_TaranPlasmaGun"]/comps</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_TaranPlasmaGun"]</xpath>
+            <value><comps /></value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="Milira_TaranPlasmaGun"]/comps</xpath>
+          <value>
+            <li Class="CombatExtended.CompProperties_Charges">
+              <chargeSpeeds>
+                <li>80</li>
+                <li>105</li>
+                <li>130</li>
+                <li>150</li>
+                <li>180</li>
+              </chargeSpeeds>
+            </li>
+          </value>
+        </li>
+
+    </operations>
+  </Operation>
+</Patch>

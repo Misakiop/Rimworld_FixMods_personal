@@ -1,0 +1,474 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+
+
+
+  <!--
+
+    CE laser bolts — Bullet primary + MI_Energy_Ray secondary (Peacekeeper focused: MI_Energy_Ray_Peacekeeper, LaserBeamDefCE hitscan).
+
+    Craftable ammo: ONE item (Ammo_MiliraLaserChargePack).
+
+    *_Red projectiles: graphic + impact FX only (II / pirate guns). Same stats as base bolt.
+
+  -->
+
+
+
+  <ThingDef Name="MiliraImperiumLaserBoltBase" ParentName="BaseBulletCE" Abstract="True">
+
+    <label>Milira laser bolt</label>
+
+    <graphicData>
+
+      <texPath>Things/Projectile/Laser_CE</texPath>
+
+      <shaderType>TransparentPostLight</shaderType>
+
+      <graphicClass>Graphic_Single</graphicClass>
+
+      <drawSize>1.2</drawSize>
+
+    </graphicData>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <damageDef>Bullet</damageDef>
+
+      <speed>140</speed>
+
+      <dropsCasings>false</dropsCasings>
+
+      <armorPenetrationBlunt>2</armorPenetrationBlunt>
+
+    </projectile>
+
+  </ThingDef>
+
+
+
+  <!-- HAVOC -->
+
+  <ThingDef Name="MiliraImperiumLaserBoltHAVOC" ParentName="MiliraImperiumLaserBoltBase" Abstract="True">
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <damageAmountBase>22</damageAmountBase>
+
+      <armorPenetrationSharp>62</armorPenetrationSharp>
+
+      <stoppingPower>1.4</stoppingPower>
+
+      <secondaryDamage>
+
+        <li><def>MI_Energy_Ray</def><amount>6</amount></li>
+
+      </secondaryDamage>
+
+    </projectile>
+
+  </ThingDef>
+
+  <ThingDef ParentName="MiliraImperiumLaserBoltHAVOC">
+
+    <defName>Bullet_Milira_LaserHAVOC</defName>
+
+  </ThingDef>
+
+  <ThingDef Name="MiliraImperiumLaserBoltHAVOC_RedSkin" ParentName="MiliraImperiumLaserBoltHAVOC" Abstract="True">
+
+    <graphicData>
+
+      <texPath>Things/Projectile/Laser_CE</texPath>
+
+      <shaderType>TransparentPostLight</shaderType>
+
+      <graphicClass>Graphic_Single</graphicClass>
+
+      <drawSize>1.2</drawSize>
+
+      <color>(255, 100, 100)</color>
+
+    </graphicData>
+
+    <modExtensions>
+
+      <li Class="AncotLibrary.Projectile_Custom_Extension">
+
+        <impactEffecter>MI_Effecter_PlasmaChargeFire_Backward_Red</impactEffecter>
+
+      </li>
+
+    </modExtensions>
+
+  </ThingDef>
+
+  <ThingDef ParentName="MiliraImperiumLaserBoltHAVOC_RedSkin">
+
+    <defName>Bullet_Milira_LaserHAVOC_Red</defName>
+
+  </ThingDef>
+
+
+
+  <!-- Devotion -->
+
+  <ThingDef Name="MiliraImperiumLaserBoltDevotion" ParentName="MiliraImperiumLaserBoltBase" Abstract="True">
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <damageAmountBase>16</damageAmountBase>
+
+      <armorPenetrationSharp>60</armorPenetrationSharp>
+
+      <stoppingPower>1.4</stoppingPower>
+
+      <secondaryDamage>
+
+        <li><def>MI_Energy_Ray</def><amount>5</amount></li>
+
+      </secondaryDamage>
+
+    </projectile>
+
+  </ThingDef>
+
+  <ThingDef ParentName="MiliraImperiumLaserBoltDevotion">
+
+    <defName>Bullet_Milira_LaserDevotion</defName>
+
+  </ThingDef>
+
+  <ThingDef Name="MiliraImperiumLaserBoltDevotion_RedSkin" ParentName="MiliraImperiumLaserBoltDevotion" Abstract="True">
+
+    <graphicData>
+
+      <texPath>Things/Projectile/Laser_CE</texPath>
+
+      <shaderType>TransparentPostLight</shaderType>
+
+      <graphicClass>Graphic_Single</graphicClass>
+
+      <drawSize>1.2</drawSize>
+
+      <color>(255, 100, 100)</color>
+
+    </graphicData>
+
+    <modExtensions>
+
+      <li Class="AncotLibrary.Projectile_Custom_Extension">
+
+        <impactEffecter>MI_Effecter_PlasmaChargeFire_Backward_Red</impactEffecter>
+
+      </li>
+
+    </modExtensions>
+
+  </ThingDef>
+
+  <ThingDef ParentName="MiliraImperiumLaserBoltDevotion_RedSkin">
+
+    <defName>Bullet_Milira_LaserDevotion_Red</defName>
+
+  </ThingDef>
+
+
+
+  <!-- Volt -->
+
+  <ThingDef Name="MiliraImperiumLaserBoltVolt" ParentName="MiliraImperiumLaserBoltBase" Abstract="True">
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <damageAmountBase>11</damageAmountBase>
+
+      <armorPenetrationSharp>58</armorPenetrationSharp>
+
+      <stoppingPower>0.4</stoppingPower>
+
+      <secondaryDamage>
+
+        <li><def>MI_Energy_Ray</def><amount>4</amount></li>
+
+      </secondaryDamage>
+
+    </projectile>
+
+  </ThingDef>
+
+  <ThingDef ParentName="MiliraImperiumLaserBoltVolt">
+
+    <defName>Bullet_Milira_LaserVolt</defName>
+
+  </ThingDef>
+
+  <ThingDef Name="MiliraImperiumLaserBoltVolt_RedSkin" ParentName="MiliraImperiumLaserBoltVolt" Abstract="True">
+
+    <graphicData>
+
+      <texPath>Things/Projectile/Laser_CE</texPath>
+
+      <shaderType>TransparentPostLight</shaderType>
+
+      <graphicClass>Graphic_Single</graphicClass>
+
+      <drawSize>1.2</drawSize>
+
+      <color>(255, 100, 100)</color>
+
+    </graphicData>
+
+    <modExtensions>
+
+      <li Class="AncotLibrary.Projectile_Custom_Extension">
+
+        <impactEffecter>MI_Effecter_PlasmaChargeFire_Backward_Red</impactEffecter>
+
+      </li>
+
+    </modExtensions>
+
+  </ThingDef>
+
+  <ThingDef ParentName="MiliraImperiumLaserBoltVolt_RedSkin">
+
+    <defName>Bullet_Milira_LaserVolt_Red</defName>
+
+  </ThingDef>
+
+
+
+  <!-- Charge rifle -->
+
+  <ThingDef Name="MiliraImperiumLaserBoltChargeRifle" ParentName="MiliraImperiumLaserBoltBase" Abstract="True">
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <damageAmountBase>22</damageAmountBase>
+
+      <armorPenetrationSharp>62</armorPenetrationSharp>
+
+      <stoppingPower>0.1</stoppingPower>
+
+      <secondaryDamage>
+
+        <li><def>MI_Energy_Ray</def><amount>6</amount></li>
+
+      </secondaryDamage>
+
+    </projectile>
+
+  </ThingDef>
+
+  <ThingDef ParentName="MiliraImperiumLaserBoltChargeRifle">
+
+    <defName>Bullet_Milira_LaserChargeRifle</defName>
+
+  </ThingDef>
+
+  <ThingDef Name="MiliraImperiumLaserBoltChargeRifle_RedSkin" ParentName="MiliraImperiumLaserBoltChargeRifle" Abstract="True">
+
+    <graphicData>
+
+      <texPath>Things/Projectile/Laser_CE</texPath>
+
+      <shaderType>TransparentPostLight</shaderType>
+
+      <graphicClass>Graphic_Single</graphicClass>
+
+      <drawSize>1.2</drawSize>
+
+      <color>(255, 100, 100)</color>
+
+    </graphicData>
+
+    <modExtensions>
+
+      <li Class="AncotLibrary.Projectile_Custom_Extension">
+
+        <impactEffecter>MI_Effecter_PlasmaChargeFire_Backward_Red</impactEffecter>
+
+      </li>
+
+    </modExtensions>
+
+  </ThingDef>
+
+  <ThingDef ParentName="MiliraImperiumLaserBoltChargeRifle_RedSkin">
+
+    <defName>Bullet_Milira_LaserChargeRifle_Red</defName>
+
+  </ThingDef>
+
+
+
+  <!-- Peacekeeper -->
+
+  <ThingDef ParentName="MiliraImperiumLaserBoltBase">
+
+    <defName>Bullet_Milira_LaserPeacekeeper</defName>
+
+    <label>Milira laser scatter</label>
+
+    <graphicData>
+
+      <texPath>MiliraImperium/Effect/Bullet</texPath>
+
+      <drawSize>0.8</drawSize>
+
+    </graphicData>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <damageAmountBase>11</damageAmountBase>
+
+      <armorPenetrationSharp>58</armorPenetrationSharp>
+
+      <stoppingPower>3</stoppingPower>
+
+      <speed>82</speed>
+
+      <pelletCount>3</pelletCount>
+
+      <spreadMult>2</spreadMult>
+
+      <secondaryDamage>
+
+        <li><def>MI_Energy_Ray</def><amount>4</amount></li>
+        <li><def>Bomb</def><amount>4</amount></li>
+
+      </secondaryDamage>
+
+    </projectile>
+
+  </ThingDef>
+
+
+
+  <!-- Peacekeeper scatter · charged (+10% direct hit) -->
+
+  <ThingDef ParentName="MiliraImperiumLaserBoltBase">
+
+    <defName>Bullet_Milira_LaserPeacekeeper_Charged</defName>
+
+    <label>Milira laser scatter (charged)</label>
+
+    <graphicData>
+
+      <texPath>MiliraImperium/Effect/Bullet</texPath>
+
+      <drawSize>0.8</drawSize>
+
+    </graphicData>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <damageAmountBase>13</damageAmountBase>
+
+      <armorPenetrationSharp>60</armorPenetrationSharp>
+
+      <stoppingPower>3</stoppingPower>
+
+      <speed>82</speed>
+
+      <pelletCount>3</pelletCount>
+
+      <spreadMult>3</spreadMult>
+
+      <secondaryDamage>
+
+        <li><def>MI_Energy_Ray</def><amount>5</amount></li>
+        <li><def>Bomb</def><amount>5</amount></li>
+
+      </secondaryDamage>
+
+    </projectile>
+
+  </ThingDef>
+
+
+
+  <!-- Peacekeeper focused — CE hitscan laser (dual-mode secondary verb) -->
+  <ThingDef Class="CombatExtended.Lasers.LaserBeamDefCE" ParentName="BaseLaserBulletTextured">
+    <defName>Bullet_Milira_LaserPeacekeeperFocused</defName>
+    <label>Milira laser beam (focused)</label>
+    <graphicData>
+      <color>(255, 200, 64)</color>
+    </graphicData>
+    <beamWidth>1.2</beamWidth>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>42</damageAmountBase>
+      <armorPenetrationSharp>62</armorPenetrationSharp>
+      <armorPenetrationBlunt>24</armorPenetrationBlunt>
+      <stoppingPower>3</stoppingPower>
+      <secondaryDamage>
+        <li><def>MI_Energy_Ray_Peacekeeper</def><amount>14</amount></li>
+      </secondaryDamage>
+    </projectile>
+    <modExtensions>
+      <li Class="AncotLibrary.Projectile_Custom_Extension">
+        <impactEffecter>Milira_PlasmaChargeFire_Backward_Big</impactEffecter>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+
+
+  <!-- Peacekeeper focused · charged (+10%) -->
+
+  <ThingDef Class="CombatExtended.Lasers.LaserBeamDefCE" ParentName="BaseLaserBulletTextured">
+    <defName>Bullet_Milira_LaserPeacekeeperFocused_Charged</defName>
+    <label>Milira laser beam (focused, charged)</label>
+    <graphicData>
+      <color>(255, 200, 64)</color>
+    </graphicData>
+    <beamWidth>1.2</beamWidth>
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>48</damageAmountBase>
+      <armorPenetrationSharp>62</armorPenetrationSharp>
+      <armorPenetrationBlunt>24</armorPenetrationBlunt>
+      <stoppingPower>3</stoppingPower>
+      <secondaryDamage>
+        <li><def>MI_Energy_Ray_Peacekeeper</def><amount>16</amount></li>
+      </secondaryDamage>
+    </projectile>
+    <modExtensions>
+      <li Class="AncotLibrary.Projectile_Custom_Extension">
+        <impactEffecter>Milira_PlasmaChargeFire_Backward_Big</impactEffecter>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+
+
+  <!-- Pistol / printer -->
+
+  <ThingDef ParentName="MiliraImperiumLaserBoltBase">
+
+    <defName>Bullet_Milira_LaserPistol</defName>
+
+    <label>Milira laser bolt (pistol)</label>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <damageAmountBase>8</damageAmountBase>
+
+      <armorPenetrationSharp>22</armorPenetrationSharp>
+
+      <secondaryDamage>
+
+        <li><def>MI_Energy_Ray</def><amount>6</amount></li>
+
+      </secondaryDamage>
+
+    </projectile>
+
+  </ThingDef>
+
+
+
+</Defs>

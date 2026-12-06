@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: heat-dust infiltration -->
+  <SR_HeatGas.label>蝕燃塵滲透</SR_HeatGas.label>
+  <!-- EN: {0} has been melted. -->
+  <SR_HeatGas.deathMessage>{0}被從內到外蒸熟了。</SR_HeatGas.deathMessage>
+  
+</LanguageData>

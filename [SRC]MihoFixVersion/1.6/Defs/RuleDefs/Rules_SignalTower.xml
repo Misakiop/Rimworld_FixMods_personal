@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <RuleDef>
+    <defName>SR_SignalTower</defName>
+    <symbol>SRsignalTower</symbol>
+    <resolvers>
+      <li Class="SRM.SymbolResolver_SignalTower"/>
+    </resolvers>
+  </RuleDef>
+  <RuleDef>
+    <defName>SR_RallyPoint</defName>
+    <symbol>SRrallypoint</symbol>
+    <resolvers>
+      <li Class="SRM.SymbolResolver_RallyPoint"/>
+    </resolvers>
+  </RuleDef>
+</Defs>

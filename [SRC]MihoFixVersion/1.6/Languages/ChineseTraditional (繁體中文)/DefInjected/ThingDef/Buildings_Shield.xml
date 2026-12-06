@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: support shield -->
+  <SR_AirDrop_ShieldFullDirection.label>“弧光”護盾生成器</SR_AirDrop_ShieldFullDirection.label>
+  <!-- EN: A one-time shield with a limited lifespan can intercept projectiles from all angles simultaneously, provided that it still has remaining shield capacity. The shield capacity of this kind of shield will decrease slowly. -->
+  <SR_AirDrop_ShieldFullDirection.description>壽命有限的一次性護盾，能同時攔截各個角度的投射物，前提是它還有剩余的護盾容量。\n\n這種護盾的護盾容量會緩慢減少。</SR_AirDrop_ShieldFullDirection.description>
+  
+</LanguageData>

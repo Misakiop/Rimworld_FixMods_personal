@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: If it weren't for a mistake, [PAWN_nameDef] wouldn't have been demoted to the position of frontline commander, commanding every day at the risk of being blown up by artillery fire or drones. {PAWN_pronoun} regrets what he has done all the time, but this also makes {PAWN_objective} even less articulate. -->
+  <SR_Commander.description>若不是一次失誤，[PAWN_nameDef]也不會被降職為前線指揮官，每天頂著被炮火或者無人機炸碎的風險進行指揮。{PAWN_pronoun}每時每刻都后悔自己的所為，但這也讓{PAWN_pronoun}更加地不善言辭。</SR_Commander.description>
+  <!-- EN: frontline commander of S.R.C -->
+  <SR_Commander.title>星環公司前線指揮官</SR_Commander.title>
+  <!-- EN: failed commander -->
+  <SR_Commander.titleShort>失敗的指揮官</SR_Commander.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] has participated in dozens of battles, big and small, and survived all of them with his own will and skills. Usually, {PAWN_pronoun} likes to listen to pop music with one ear and clear the scorched soil that has been plowed by artillery drones over and over again through thermal imaging. -->
+  <SR_Elite.description>[PAWN_nameDef]參加過大大小小數十個戰役，并且都憑借自己的意志和技巧活下來。通常，{PAWN_pronoun}喜歡一只耳朵聽著流行音樂，透過熱成像清掃被火炮無人機犁了一遍又一遍的焦土。</SR_Elite.description>
+  <!-- EN: miho ground force elite -->
+  <SR_Elite.title>美狐族歷戰精銳</SR_Elite.title>
+  <!-- EN: elite -->
+  <SR_Elite.titleShort>歷戰精銳</SR_Elite.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] has been serving as a gunner for the troops until the S.R.C's artillery drones were delivered to the ground. Although affiliated with the military, {PAWN_pronoun} is quite laid-back most of the time. After the artillery unmanned aircraft arrived at the base, {PAWN_pronoun} was left with nothing but transporting the shells. -->
+  <SR_Gunner.description>[PAWN_nameDef]在星環公司的火炮無人機運至地面前一直作為部隊的炮手。盡管隸屬于軍隊，但{PAWN_pronoun}在大部分時間都挺悠閑的。在火炮無人機到達駐地之后，{PAWN_pronoun}便只剩下了搬運炮彈。</SR_Gunner.description>
+  <!-- EN: miho ground force gunner -->
+  <SR_Gunner.title>美狐族地面部隊炮手</SR_Gunner.title>
+  <!-- EN: gunner -->
+  <SR_Gunner.titleShort>炮手</SR_Gunner.titleShort>
+  
+  <!-- EN: Belonging to the First Ground Unit of S.R.C, [PAWN_nameDef] is just an ordinary soldier. On those marches without transport planes, the only pleasure left was fiddling with the antennas on top of the accompanying mechanoids. -->
+  <SR_Infantry.description>隸屬于星環公司第一地面部隊，[PAWN_nameDef]只是一名普通士兵。在那些沒有運輸機的行軍途中，{PAWN_pronoun}唯一的樂趣就只剩下擺弄隨行機械體頂上的天線了。</SR_Infantry.description>
+  <!-- EN: miho ground force infantry -->
+  <SR_Infantry.title>美狐族地面部隊士兵</SR_Infantry.title>
+  <!-- EN: ordinary infantry -->
+  <SR_Infantry.titleShort>普通士兵</SR_Infantry.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] has always been very much looking forward to the military and the battlefield since childhood. However, due to his poor health since childhood, {PAWN_pronoun} could only be responsible for logistics and maintenance in the military. But despite this, {PAWN_pronoun} has never given up training himself, only hoping that one day he could pick up weapons and rush to the front line with his comrades. -->
+  <SR_Maintenancer.description>[PAWN_nameDef]從小就對于軍隊和戰場十分憧憬，但自小體弱多病導致[PAWN_nameDef]只能在軍隊中負責后勤維護，但盡管如此[PAWN_nameDef]也從未放棄對自己的訓練，只希望有朝一日能夠拿起武器和戰友們一起沖上前線。</SR_Maintenancer.description>
+  <!-- EN: miho maintenancer -->
+  <SR_Maintenancer.title>美狐族武器維修工</SR_Maintenancer.title>
+  <!-- EN: maintenancer -->
+  <SR_Maintenancer.titleShort>武器維修工</SR_Maintenancer.titleShort>
+  
+  <!-- EN: Belonging to the First Ground Unit of S.R.C, [PAWN_nameDef] became a sniper through his own hard work. Long-term training has made {PAWN_pronoun} realize that killing enemies is not as simple as aiming and shooting. -->
+  <SR_Sniper.description>加入星環公司第一地面部隊后，[PAWN_nameDef]用自己的辛勤努力成為了一名狙擊手。長久以來的訓練讓{PAWN_pronoun}意識到殺敵不僅僅是瞄準然后射擊那么簡單。</SR_Sniper.description>
+  <!-- EN: miho ground force sniper -->
+  <SR_Sniper.title>美狐族地面部隊狙擊手</SR_Sniper.title>
+  <!-- EN: sniper -->
+  <SR_Sniper.titleShort>狙擊手</SR_Sniper.titleShort>
+  
+</LanguageData>

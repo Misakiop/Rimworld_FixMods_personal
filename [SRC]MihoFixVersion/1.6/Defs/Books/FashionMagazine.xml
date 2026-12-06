@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="BookBase">
+    <thingClass>Book</thingClass>
+    <defName>SR_FashionMagazine</defName>
+    <label>fashion magazine</label>
+    <description>A magazine dedicated to the latest fashion trends, showcasing runway looks, styling tips, and exclusive interviews with top designers. It's a must-read for fashion enthusiasts seeking inspiration and the latest industry news.</description>
+    <graphicData>
+      <texPath>Things/Items/Book/FashionMagazine/FashionMagazine</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Items/Book/FashionMagazine/FashionMagazine</uiIconPath>
+    <statBases>
+      <MarketValue>500</MarketValue>
+    </statBases>
+    <tradeability>Sellable</tradeability>
+    <comps>
+      <li Class="CompProperties_Book">
+        <nameMaker>Namer_FashionMagazine</nameMaker>
+        <descriptionMaker>Description_FashionMagazine</descriptionMaker>
+        <ageYearsRange>1~10</ageYearsRange>
+        <openGraphic>
+          <texPath>Things/Items/Book/FashionMagazine/FashionMagazine_Open</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>0.7</drawSize>
+        </openGraphic>
+        <verticalGraphic>
+          <texPath>Things/Items/Book/FashionMagazine/FashionMagazine_Vertical</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <addTopAltitudeBias>true</addTopAltitudeBias>
+        </verticalGraphic>
+        <doers>
+          <li Class="BookOutcomeProperties_GainSkillExp">
+            <skills>
+              <Artistic />
+            </skills>
+          </li>
+          <li Class="BookOutcomeProperties_JoyFactorModifier" />
+          <li Class="SRM.BookOutcomeProperties_Inspiration">
+            <chancePerHourRange>0.05~0.2</chancePerHourRange>
+            <minDaysPassed>15</minDaysPassed>
+            <inspirationDef>Inspired_Creativity</inspirationDef>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <thingSetMakerTags Inherit="False" />
+  </ThingDef>
+  
+</Defs>

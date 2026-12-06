@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: standard carrier -->
+  <SR_Apparel_Middle_CarrierArmored.label>標準型攜行具</SR_Apparel_Middle_CarrierArmored.label>
+  <!-- EN: The old-fashioned carrying device equipped with several layers of ceramium bulletproof inserts is lightweight and reliable, and still has room for upgrading. This kind of bulletproof carrying gear is widely equipped by the police forces in the urban miho world. -->
+  <SR_Apparel_Middle_CarrierArmored.description>裝載了數層瓷金防彈插板的老式攜行具，輕便可靠，仍有升級空間。這種防彈攜行具被美狐族都市世界的警察部隊大量裝備。</SR_Apparel_Middle_CarrierArmored.description>
+  
+  <!-- EN: diving suit -->
+  <SR_Apparel_MiddleDivingSuit.label>潛航外骨骼作戰服</SR_Apparel_MiddleDivingSuit.label>
+  <!-- EN: The Submersible Exoskeleton Combat Suit: A combat suit for the Star Ring Corporation's orbital strike team, equipped with a powered exoskeleton.\n\nWhen entering combat readiness, the repulsion layer emitter at the waist forms environmental blocking particles, creating a layer of protective shield. This shield can partially block projectiles and provide the wearer with temporary protection against decompression, as long as the shield remains intact. Based on the same principle, the Star Ring Corporation's orbital strike team sometimes uses it for submersion into deep waters. The suit is equipped with an exoskeleton and a space maneuvering device, making it highly suitable for movement in low-gravity environments. However, if entering an underwater environment, the maneuvering module must be unloaded in advance to prevent damage. The exoskeleton's arm guards have a system lock that can operate weapons with encrypted authentication features.\nWhen the shield is active, wearing just this suit can prevent decompression sickness and hypoxia. -->
+  <SR_Apparel_MiddleDivingSuit.description>附有動力外骨骼的星環公司軌道突擊隊戰斗服。\n\n\n進入臨戰狀態時，腰間的斥力層發射器會形成環境阻滯粒子，形成一層護盾層。這層護盾能一定程度阻擋射彈并為裝備者暫時提供失壓保護，前提是護盾還在。根據同樣的原理，有時候星環公司的軌道突擊隊會穿著它來潛入深海。作戰服外附帶外骨骼和空間機動裝置，相當適合在低引力環境中移動。不過，若要進入水下環境，需要提前卸載機動模塊以免損壞。這具外骨骼的手臂護套上有一個系統鎖，能夠使用一些擁有加密認證功能的武器。\n\n\n擁有護盾時，只穿這一件即可避免減壓傷和缺氧。</SR_Apparel_MiddleDivingSuit.description>
+  <!-- EN: jump -->
+  <SR_Apparel_MiddleDivingSuit.comps.CompApparelReloadable.chargeNoun>跳躍</SR_Apparel_MiddleDivingSuit.comps.CompApparelReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <SR_Apparel_MiddleDivingSuit.comps.CompApparelReloadable.cooldownGerund>冷卻中</SR_Apparel_MiddleDivingSuit.comps.CompApparelReloadable.cooldownGerund>
+  <!-- EN: jump -->
+  <SR_Apparel_MiddleDivingSuit.verbs.jump.label>跳躍</SR_Apparel_MiddleDivingSuit.verbs.jump.label>
+  
+  <!-- EN: "Dangerous Situation" protective exoskeleton armor -->
+  <SR_Apparel_MiddlePowerArmor.label>“險境”防護性外骨骼裝甲</SR_Apparel_MiddlePowerArmor.label>
+  <!-- EN: The last generation of old-fashioned exoskeleton power armor before the war was equipped with a lightweight Eglin alloy armor plate and a cushioning lining made of fiber-21 to ensure the main body's resistance to light weapons. This kind of power armor was only designed to deal with local unrest and potential mechanical body threats. However, due to long-term stability, only tens of thousands of this exoskeleton power armor were eventually produced and all were distributed during the war. This kind of exoskeleton is lighter and more mobile, and can easily enter and exit porches and ordinary vehicles. The armor is equipped with various mounting points and clips, enabling the hanging of magazines, grenades, and a large rifle. -->
+  <SR_Apparel_MiddlePowerArmor.description>戰前最后一代老式外骨骼動力甲，披掛了輕型埃格林合金護甲板和21號纖維制成的緩沖內襯以保證主體對于輕武器的抵抗能力。這種動力甲只被設計用于處理局部的動亂和潛在的機械體威脅，但由于長久以來的安定，這種外骨骼動力甲最終只生產了寥寥數萬件并在戰爭時盡數下發。這種外骨骼更輕便且機動性更強，而且能輕易出入門廊和普通載具。裝甲上有各種掛載點和夾扣，能夠懸掛彈匣和手雷，以及一把大型步槍。</SR_Apparel_MiddlePowerArmor.description>
+  
+  <!-- EN: propulsion power armor -->
+  <SR_Apparel_MiddlePowerArmor_Heavy.label>推進動力裝甲</SR_Apparel_MiddlePowerArmor_Heavy.label>
+  <!-- EN: The heavy-duty power system that matches the propulsion helmet takes into account both maximum maneuverability and protection. The built-in psychic link in the armor enables the wearer to wear this armor as comfortably and conveniently as wearing lightweight clothing. The armor is equipped with various mounting points and clips, enabling the hanging of magazines, grenades, and a large rifle. -->
+  <SR_Apparel_MiddlePowerArmor_Heavy.description>推進頭盔相搭配的重型動力系統，兼顧最大程度的機動性和防護性。裝甲內置的靈能鏈接能夠讓穿戴者穿上這幅盔甲時和穿著輕質衣物一樣的舒適且行動方便。裝甲上有各種掛載點和夾扣，能夠懸掛彈匣和手雷，以及一把大型步槍。</SR_Apparel_MiddlePowerArmor_Heavy.description>
+  
+  <!-- EN: Police Armor -->
+  <SR_Apparel_MiddlePowerArmor_Police.label>重型鎮暴裝甲</SR_Apparel_MiddlePowerArmor_Police.label>
+  <!-- EN: A set of exoskeleton power armor with skirt armor used by miho riot police on the Plyusade 10b. The hard shoulder guard and soft cushion layer can provide the wearer with a relatively comfortable wearing experience and protective performance. The abbreviation of Star Ring Company is printed on the chest and back of the armor. -->
+  <SR_Apparel_MiddlePowerArmor_Police.description>一套普利薩德10b上美狐族防暴警察使用的帶有裙甲的外骨骼動力甲。硬質的護肩和軟質墊層能夠為穿戴者提供相對舒適的穿戴體驗和防護性能。盔甲的胸前和背后印著星環公司的縮寫。</SR_Apparel_MiddlePowerArmor_Police.description>
+  
+  <!-- EN: MKIII power system -->
+  <SR_Apparel_MiddlePowerArmor_Standard.label>MKIII動力系統</SR_Apparel_MiddlePowerArmor_Standard.label>
+  <!-- EN: This is a classic work of Star Ring's early power armor series. The standard model of the power exoskeleton frame can support the entire protective module and provide relatively good protection for the personnel inside. This kind of cheap but high-performance exoskeleton is still being produced and supplied to Meihu personal safety contractors as the main equipment to this day. -->
+  <SR_Apparel_MiddlePowerArmor_Standard.description>星環公司早期動力裝甲系列的經典之作，標準型號的動力外骨骼框架能夠支撐起整套防護模塊，并為其中的人員提供相對不錯的防護。\n\n這種廉價但性能優異的外骨骼至今仍在生產并提供給美狐個人安全承包商作為主力設備使用。</SR_Apparel_MiddlePowerArmor_Standard.description>
+  
+</LanguageData>

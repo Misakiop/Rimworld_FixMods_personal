@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <HediffDef>
+        <defName>SR_PyrolyticDecomposition</defName>
+        <label>pyrolytic decomposition</label>
+        <description>Special thermal energy signals gathered the nanomechanics of the atmospheric environment onto the surface of the target. This will seriously affect the target's mobility and significantly reduce the target's armor.</description>
+        <hediffClass>HediffWithComps</hediffClass>
+        <defaultLabelColor>(1.0, 1.0, 0.9)</defaultLabelColor>
+        <scenarioCanAdd>true</scenarioCanAdd>
+        <comps>
+            <li Class="HediffCompProperties_SeverityPerDay">
+                <compClass>SRM.HediffComp_SeverityPerDayGas</compClass>
+                <severityPerDay>-60</severityPerDay>
+                <showHoursToRecover>true</showHoursToRecover>
+            </li>
+            <li Class="HediffCompProperties_Effecter">
+                <stateEffecter></stateEffecter>
+            </li>
+        </comps>
+        <stages>
+            <li>
+                <label>Initial</label>
+                <becomeVisible>false</becomeVisible>
+            </li>
+            <li>
+                <label>Slight</label>
+                <minSeverity>0.1</minSeverity>
+                <statOffsets>
+                    <ArmorRating_Sharp>-0.05</ArmorRating_Sharp>
+                    <ArmorRating_Blunt>-0.05</ArmorRating_Blunt>
+                    <ArmorRating_Heat>-0.1</ArmorRating_Heat>
+                    <EMPResistance>-0.1</EMPResistance>
+                </statOffsets>
+            </li>
+            <li>
+                <label>Detonation</label>
+                <minSeverity>0.40</minSeverity>
+                <statOffsets>
+                    <ArmorRating_Sharp>-0.1</ArmorRating_Sharp>
+                    <ArmorRating_Blunt>-0.1</ArmorRating_Blunt>
+                    <ArmorRating_Heat>-0.3</ArmorRating_Heat>
+                    <Flammability>+0.3</Flammability>
+                </statOffsets>
+                <statFactors>
+                    <RangedCooldownFactor>1.1</RangedCooldownFactor>                                      
+                    <MeleeDodgeChance>0.7</MeleeDodgeChance>
+                    <StaggerDurationFactor>1.1</StaggerDurationFactor>
+                </statFactors>
+            </li>
+            <li>
+                <label>Disintegration</label>
+                <minSeverity>0.75</minSeverity>
+                <statOffsets>
+                    <ArmorRating_Sharp>-0.15</ArmorRating_Sharp>
+                    <ArmorRating_Blunt>-0.15</ArmorRating_Blunt>
+                    <ArmorRating_Heat>-0.4</ArmorRating_Heat>
+                    <Flammability>+0.6</Flammability>
+                    <MoveSpeed>-1</MoveSpeed>
+                </statOffsets>
+                <statFactors>
+                    <RangedCooldownFactor>1.2</RangedCooldownFactor>                                      
+                    <MeleeDodgeChance>0.5</MeleeDodgeChance>
+                    <StaggerDurationFactor>1.5</StaggerDurationFactor>
+                </statFactors>
+            </li>
+            <li>
+                <label>Meltdown</label>
+                <minSeverity>0.95</minSeverity>
+                <statOffsets>
+                    <ArmorRating_Sharp>-0.17</ArmorRating_Sharp>
+                    <ArmorRating_Blunt>-0.17</ArmorRating_Blunt>
+                    <ArmorRating_Heat>-0.6</ArmorRating_Heat>
+                    <Flammability>+1</Flammability>
+                    <MoveSpeed>-2</MoveSpeed>
+                </statOffsets>
+                <statFactors>
+                    <RangedCooldownFactor>1.5</RangedCooldownFactor>                                      
+                    <MeleeDodgeChance>0.5</MeleeDodgeChance>
+                    <StaggerDurationFactor>2</StaggerDurationFactor>
+                </statFactors>
+            </li>
+        </stages>
+    </HediffDef>
+</Defs>

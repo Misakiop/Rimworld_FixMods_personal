@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: adonis -->
+  <SR_Chemical_Adonis.label>阿多尼斯</SR_Chemical_Adonis.label>
+  <!-- EN: This person's body is enhanced by adonis mechanites.\n\nWithout regular doses of preprogrammed nanodust, the mechanites will lose efficacy. -->
+  <SR_Chemical_Adonis.description>这个人的身体因来源于阿多尼斯血清的纳米机械而得到增强。\n\n如果不定期摄入预编程纳米尘，这些纳米机械就会失活。</SR_Chemical_Adonis.description>
+  
+</LanguageData>

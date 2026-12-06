@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LanguageData>
+
+    <SR_CaravanStoreEnter>進入地點</SR_CaravanStoreEnter>
+    <SR_CaravanStoreEntering>進入中</SR_CaravanStoreEntering>
+    <SR_CaravanStoreEnterDesc>進入該地點。</SR_CaravanStoreEnterDesc>
+    <SR_CaravanStoreCannotEnterNow>現在無法進入該地點。</SR_CaravanStoreCannotEnterNow>
+    <SR_CaravanStoreSplit>拆分</SR_CaravanStoreSplit>
+    <SR_CaravanStoreSplitDesc>將這支遠行隊拆分成另一個隊伍。</SR_CaravanStoreSplitDesc>
+    <SR_NoPawnsInInternalCaravan>內部遠行隊中沒有人員。</SR_NoPawnsInInternalCaravan>
+    <SR_TransportPodSendLabel>發射運輸艙</SR_TransportPodSendLabel>
+    <SR_TransportPodSendDesc>透過運輸艙發送遠行隊。\n消耗：{COST} 印花。</SR_TransportPodSendDesc>
+    <SR_ShuttleSendLabel>透過穿梭機發送</SR_ShuttleSendLabel>
+    <SR_ShuttleSendDesc>透過穿梭機發送遠行隊。\n消耗：{COST} 印花。</SR_ShuttleSendDesc>
+    <SR_ShuttleReceiveLabel>透過穿梭機接收</SR_ShuttleReceiveLabel>
+    <SR_ShuttleReceiveDesc>透過穿梭機接收遠行隊。\n消耗：{COST} 印花。</SR_ShuttleReceiveDesc>
+    <SR_HosptalPawnHealed>{PAWN} 已被治癒。</SR_HosptalPawnHealed>
+    <SR_PawnLend_Progress>{CUR}/{MAX} ({PROGRESS})</SR_PawnLend_Progress>
+    <SR_PawnLend_Speed>{SPEED} 工作量/秒</SR_PawnLend_Speed>
+    <SR_PawnLend_TimeToComplete>完成所需時間：{TIME}</SR_PawnLend_TimeToComplete>
+    <SR_PawnLend_Skill>需求技能：{SKILL}</SR_PawnLend_Skill>
+
+</LanguageData>

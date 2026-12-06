@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+    <!-- ========== Remove other verbs =========== -->
+
+    <Operation Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[
+            defName="SR_TAC" or
+            defName="SR_ROA"
+            ]/comps/li[@Class="AzWeaponLib.AmmoSystem.CompProperties_Ammo"]</xpath>
+    </Operation>
+
+    <!-- ========== Melee =========== -->
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[
+            defName="SR_TAC" or 
+            defName="SR_ROA"
+            ]/tools</xpath>
+        <value>
+            <tools>
+                <li Class="CombatExtended.ToolCE">
+                    <label>stock</label>
+                    <capacities>
+                        <li>Blunt</li>
+                    </capacities>
+                    <power>10</power>
+                    <cooldownTime>1.3</cooldownTime>
+                    <chanceFactor>1.5</chanceFactor>
+                    <armorPenetrationBlunt>3</armorPenetrationBlunt>
+                    <linkedBodyPartsGroup>Stock</linkedBodyPartsGroup>
+                </li>
+                <li Class="CombatExtended.ToolCE">
+                    <label>barrel</label>
+                    <capacities>
+                        <li>Blunt</li>
+                    </capacities>
+                    <power>6</power>
+                    <cooldownTime>1.8</cooldownTime>
+                    <armorPenetrationBlunt>2</armorPenetrationBlunt>
+                    <linkedBodyPartsGroup>Barrel</linkedBodyPartsGroup>
+                </li>
+                <li Class="CombatExtended.ToolCE">
+                    <label>muzzle</label>
+                    <capacities>
+                        <li>Poke</li>
+                    </capacities>
+                    <power>10</power>
+                    <cooldownTime>1.3</cooldownTime>
+                    <armorPenetrationBlunt>3</armorPenetrationBlunt>
+                    <linkedBodyPartsGroup>Muzzle</linkedBodyPartsGroup>
+                </li>
+            </tools>
+        </value>
+    </Operation>
+
+    <!-- ========== SR_TAC =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_TAC</defName>
+        <statBases>
+            <SightsEfficiency>1.25</SightsEfficiency>
+            <ShotSpread>0.02</ShotSpread>
+            <SwayFactor>0.8</SwayFactor>
+            <Bulk>20</Bulk>
+            <Mass>15</Mass>
+            <RangedWeapon_Cooldown>0.3</RangedWeapon_Cooldown>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>80</magazineSize>
+            <reloadTime>8</reloadTime>
+            <ammoSet>AmmoSet_20x102mmSRC</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aimedBurstShotCount>3</aimedBurstShotCount>
+            <aiUseBurstMode>FALSE</aiUseBurstMode>
+            <aiAimMode>Snapshot</aiAimMode>
+        </FireModes>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_TAC"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>1.4</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_20x102mmSRC_AP</defaultProjectile>
+                    <warmupTime>1</warmupTime>
+                    <burstShotCount>5</burstShotCount>
+                    <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+                    <range>70</range>
+                    <soundCast>Shot_Autocannon</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>9</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="SR_TAC"]/equippedStatOffsets</xpath>
+		<value>
+			<CarryBulk>60</CarryBulk>
+			<CarryWeight>100</CarryWeight>
+		</value>
+	</Operation>
+
+    <!-- ========== SR_ROA =========== -->
+
+    <Operation Class="CombatExtended.PatchOperationMakeGunCECompatible">
+        <defName>SR_ROA</defName>
+        <statBases>
+            <SightsEfficiency>1.75</SightsEfficiency>
+            <ShotSpread>0.02</ShotSpread>
+            <SwayFactor>0.8</SwayFactor>
+            <Bulk>20</Bulk>
+            <Mass>10</Mass>
+            <RangedWeapon_Cooldown>0.2</RangedWeapon_Cooldown>
+        </statBases>
+        <AmmoUser>
+            <magazineSize>80</magazineSize>
+            <reloadTime>8</reloadTime>
+            <ammoSet>AmmoSet_20x105mmCharged_SRC</ammoSet>
+        </AmmoUser>
+        <FireModes>
+            <aimedBurstShotCount>10</aimedBurstShotCount>
+            <aiUseBurstMode>FALSE</aiUseBurstMode>
+            <aiAimMode>Snapshot</aiAimMode>
+        </FireModes>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="SR_ROA"]/verbs</xpath>
+        <value>
+            <verbs>
+                <li Class="CombatExtended.VerbPropertiesCE">
+                    <recoilAmount>1.1</recoilAmount>
+                    <verbClass>CombatExtended.Verb_ShootCE</verbClass>
+                    <hasStandardCommand>true</hasStandardCommand>
+                    <defaultProjectile>Bullet_20x105mmCharged_SRC</defaultProjectile>
+                    <warmupTime>1</warmupTime>
+                    <burstShotCount>20</burstShotCount>
+                    <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+                    <range>80</range>
+                    <soundCast>ChargeLance_Fire</soundCast>
+                    <soundCastTail>GunTail_Medium</soundCastTail>
+                    <muzzleFlashScale>9</muzzleFlashScale>
+                </li>
+            </verbs>
+        </value>
+    </Operation>
+
+</Patch>

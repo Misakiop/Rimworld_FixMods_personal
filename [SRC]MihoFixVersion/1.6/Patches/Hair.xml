@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- <Operation Class="PatchOperationAdd">
+    <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Miho"]/alienRace/generalSettings/alienPartGenerator/bodyAddons/li[
+      path="Miho/Addon/Hair/Hair"]/conditions</xpath>
+    <value>
+      <Apparel>
+        <hiddenUnderApparelTag>
+          <li>MihoHair</li>
+        </hiddenUnderApparelTag>
+      </Apparel>
+    </value>
+  </Operation> -->
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Miho"]/alienRace/generalSettings/alienPartGenerator/bodyAddons/li[
+      path="Miho/Addon/HairBack/HairBack"]/conditions</xpath>
+    <value>
+      <Apparel>
+        <hiddenUnderApparelTag>
+          <li>MihoHairBack</li>
+        </hiddenUnderApparelTag>
+      </Apparel>
+    </value>
+  </Operation>
+
+  <!-- <Operation Class="PatchOperationAdd">
+    <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Miho"]/alienRace/generalSettings/alienPartGenerator/bodyAddons/li[
+      path="Miho/Addon/Hair/Hair" or
+      path="Miho/Addon/HairBack/HairBack"]</xpath>
+    <value>
+      <conditions>
+        <Apparel>
+          <hiddenUnderApparelTag>
+            <li>MihoHairs</li>
+          </hiddenUnderApparelTag>
+        </Apparel>
+      </conditions>
+    </value>
+  </Operation> -->
+</Patch>

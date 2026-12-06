@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira Faction: Milira Imperium</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_Spear_Pirate"]/tools</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_Spear_Pirate"]</xpath>
+            <value>
+              <tools />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Spear_Pirate"]/tools</xpath>
+          <value>
+            <tools Inherit="False">
+              <li Class="CombatExtended.ToolCE">
+                <label>창끝</label>
+                <capacities>
+                  <li>Stab</li>
+                </capacities>
+                <armorPenetrationBlunt>8</armorPenetrationBlunt>
+                <armorPenetrationSharp>38</armorPenetrationSharp>
+                <power>68</power>
+                <cooldownTime>1.4</cooldownTime>
+              </li>
+              <li Class="CombatExtended.ToolCE">
+                <label>창날</label>
+                <capacities>
+                  <li>Cut</li>
+                </capacities>
+                <armorPenetrationBlunt>4</armorPenetrationBlunt>
+                <armorPenetrationSharp>27</armorPenetrationSharp>
+                <power>52</power>
+                <cooldownTime>0.88</cooldownTime>
+              </li>
+            </tools>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_Spear_Pirate"]/equippedStatOffsets</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_Spear_Pirate"]</xpath>
+            <value>
+              <equippedStatOffsets />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Spear_Pirate"]/equippedStatOffsets</xpath>
+          <value>
+            <equippedStatOffsets Inherit="False">
+              <MoveSpeed>0.6</MoveSpeed>
+              <MeleeHitChance>10</MeleeHitChance>
+              <MeleeDodgeChance>10</MeleeDodgeChance>
+            </equippedStatOffsets>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_Spear_Pirate"]/comps</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_Spear_Pirate"]</xpath>
+            <value>
+              <comps />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_Spear_Pirate"]/statBases</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_Spear_Pirate"]</xpath>
+            <value>
+              <statBases />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Spear_Pirate"]/statBases</xpath>
+          <value>
+            <statBases Inherit="False">
+              <MaxHitPoints>10000</MaxHitPoints>
+              <Flammability>0</Flammability>
+              <DeteriorationRate>2</DeteriorationRate>
+              <Beauty>65</Beauty>
+              <SellPriceFactor>0.2</SellPriceFactor>
+              <WorkToMake>84000</WorkToMake>
+              <Mass>2</Mass>
+              <Ancot_WeaponMaxCharge>100</Ancot_WeaponMaxCharge>
+              <Ancot_WeaponChargeTick>1800</Ancot_WeaponChargeTick>
+              <Ancot_EnergyWeaponCorrectionFactor>0.2</Ancot_EnergyWeaponCorrectionFactor>
+            </statBases>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_Spear_Pirate"]/weaponTags</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_Spear_Pirate"]</xpath>
+            <value>
+              <weaponTags />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_Spear_Pirate"]/weaponTags</xpath>
+          <value>
+            <weaponTags Inherit="False">
+              <li>Milira_ImperiumMelee</li>
+              <li>Milira_Spear_Pirate</li>
+            </weaponTags>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

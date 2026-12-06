@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira Faction: Milira Imperium</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_SisterDress_Skuld"]/statBases</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_SisterDress_Skuld"]</xpath>
+            <value>
+              <statBases />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_SisterDress_Skuld"]/statBases</xpath>
+          <value>
+            <statBases Inherit="False">
+              <MaxHitPoints>2000</MaxHitPoints>
+              <Flammability>0</Flammability>
+              <DeteriorationRate>0</DeteriorationRate>
+              <Beauty>1</Beauty>
+              <Mass>0.2</Mass>
+              <EquipDelay>1.6</EquipDelay>
+              <Bulk>1.5</Bulk>
+              <WornBulk>1</WornBulk>
+              <WorkToMake>600000</WorkToMake>
+              <ArmorRating_Sharp>21.5</ArmorRating_Sharp>
+              <ArmorRating_Blunt>37</ArmorRating_Blunt>
+              <ArmorRating_Heat>1</ArmorRating_Heat>
+              <Insulation_Cold>40</Insulation_Cold>
+              <Insulation_Heat>40</Insulation_Heat>
+            </statBases>
+          </value>
+        </li>
+        <li Class="PatchOperationAddModExtension">
+          <xpath>Defs/ThingDef[defName="Milira_SisterDress_Skuld"]</xpath>
+          <value>
+            <li Class="CombatExtended.PartialArmorExt">
+              <stats />
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_SisterDress_Skuld"]/equippedStatOffsets</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_SisterDress_Skuld"]</xpath>
+            <value>
+              <equippedStatOffsets />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_SisterDress_Skuld"]/equippedStatOffsets</xpath>
+          <value>
+            <equippedStatOffsets Inherit="False">
+              <PsychicSensitivity>3</PsychicSensitivity>
+              <MeditationFocusGain>1</MeditationFocusGain>
+              <PsychicEntropyRecoveryRate>0.5</PsychicEntropyRecoveryRate>
+              <ToxicEnvironmentResistance>1</ToxicEnvironmentResistance>
+              <ToxicResistance>1</ToxicResistance>
+              <MoveSpeed>0.4</MoveSpeed>
+              <AL_ShroudPotential>0.35</AL_ShroudPotential>
+            </equippedStatOffsets>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_SisterDress_Skuld"]/apparel</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_SisterDress_Skuld"]</xpath>
+            <value>
+              <apparel />
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

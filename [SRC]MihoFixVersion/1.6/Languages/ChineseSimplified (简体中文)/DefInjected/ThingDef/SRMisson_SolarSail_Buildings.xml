@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Ray Receiver Station -->
+  <SR_RayReceiverStation.label>射线接收站</SR_RayReceiverStation.label>
+  <!-- EN: Receiving the high-energy rays transmitted back from the Dyson cloud or Dyson sphere, the received energy can be directly output to the power grid or stored as a critical state of photons. -->
+  <SR_RayReceiverStation.description>接收从戴森云或戴森球上传输回来的高能射线，可以将接收到的能量直接输出到电网或者存储为临界状态的光子。</SR_RayReceiverStation.description>
+  
+</LanguageData>

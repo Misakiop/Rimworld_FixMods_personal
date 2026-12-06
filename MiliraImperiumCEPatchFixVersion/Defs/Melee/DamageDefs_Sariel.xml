@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+
+
+
+  <!-- Sariel sickle: MI_Cut (ignore Incoming Damage Factor) + high structure damage -->
+
+  <DamageDef ParentName="MI_Cut">
+
+    <defName>Cut_Sariel</defName>
+
+    <label>void slash</label>
+
+    <buildingDamageFactor>4</buildingDamageFactor>
+
+  </DamageDef>
+
+
+
+</Defs>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <ThingDef ParentName="BuildingBase">
+        <defName>SR_CommsConsole</defName>
+        <label>comms console</label>
+        <description>An console with an attached communications dish. Valuable parts are missing, and everything else is degraded to uselessness.</description>
+        <thingClass>Building_AncientCommsConsole</thingClass>
+        <size>(3, 2)</size>
+        <fillPercent>0.50</fillPercent>
+        <graphicData>
+            <texPath>Things/Buildings/SR_CommsConsole/SR_CommsConsole</texPath>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>(3, 2)</drawSize>
+            <shadowData>
+                <offset>(0.5, 0, 0)</offset>
+                <volume>(2, 0.5, 1.8)</volume>
+            </shadowData>
+        </graphicData>
+        <altitudeLayer>Building</altitudeLayer>
+        <hasInteractionCell>true</hasInteractionCell>
+        <interactionCellOffset>(0,0,2)</interactionCellOffset>
+        <statBases>
+            <MaxHitPoints>250</MaxHitPoints>
+            <WorkToBuild>2000</WorkToBuild>
+            <Flammability>0.5</Flammability>
+        </statBases>
+        <passability>PassThroughOnly</passability>
+        <pathCost>50</pathCost>
+        <comps>
+            <li Class="CompProperties_Hackable">
+                <compClass>SRM.Comp_HackableExtra</compClass>
+                <defence>200</defence>
+                <effectHacking>HackingTerminal</effectHacking>
+                <hackingCompletedSound>AncientCommsConsoleActivated</hackingCompletedSound>
+            </li>
+            <li Class="CompProperties_ThrownFleckEmitter">
+                <fleck>TerminalScreenLensFlare</fleck>
+                <offsetMin>(-0.3,0,0.3)</offsetMin>
+                <offsetMax>(0.3,0,0.3)</offsetMax>
+                <emissionInterval>90</emissionInterval>
+                <scale>1~1.1</scale>
+                <colorA>(239,133,50,255)</colorA>
+                <colorB>(239,133,50,255)</colorB>
+            </li>
+            <li Class="CompProperties_Glower">
+                <glowRadius>4.5</glowRadius>
+                <glowColor>(239,133,50,0)</glowColor>
+            </li>
+        </comps>
+        <tickerType>Normal</tickerType>
+    </ThingDef>
+</Defs>

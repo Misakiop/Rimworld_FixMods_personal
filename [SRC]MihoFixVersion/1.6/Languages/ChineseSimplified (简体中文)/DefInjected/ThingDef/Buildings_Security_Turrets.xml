@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: intercept beam -->
+  <Beam_Intercept.label>拦截激光</Beam_Intercept.label>
+  
+  <!-- EN: intercept bullet -->
+  <Bullet_Intercept.label>拦截弹</Bullet_Intercept.label>
+  
+  <!-- EN: intercept grenade -->
+  <Grenade_Intercept.label>拦截榴弹</Grenade_Intercept.label>
+  
+  <!-- EN: beam interceptor -->
+  <Gun_BeamInterceptor.label>激光拦截器</Gun_BeamInterceptor.label>
+  <!-- EN: A beam interceptor. -->
+  <Gun_BeamInterceptor.description>用于拦截来袭飞弹的激光拦截器。</Gun_BeamInterceptor.description>
+  <!-- EN: beam interceptor -->
+  <Gun_BeamInterceptor.verbs.Verb_ShooBeamIntercept.label>激光拦截</Gun_BeamInterceptor.verbs.Verb_ShooBeamIntercept.label>
+  
+  <!-- EN: intercept gun -->
+  <Gun_GrenadeInterceptor.label>拦截弹发射器</Gun_GrenadeInterceptor.label>
+  <!-- EN: A intercept gun. -->
+  <Gun_GrenadeInterceptor.description>发射拦截弹引爆来袭射弹的拦截弹发射器。</Gun_GrenadeInterceptor.description>
+  <!-- EN: intercept gun -->
+  <Gun_GrenadeInterceptor.verbs.Verb_Shoot.label>榴弹拦截</Gun_GrenadeInterceptor.verbs.Verb_Shoot.label>
+  
+  <!-- EN: intercept gun -->
+  <Gun_Interceptor.label>实弹拦截器</Gun_Interceptor.label>
+  <!-- EN: A intercept gun. -->
+  <Gun_Interceptor.description>用于拦截来袭飞弹的实弹拦截器。</Gun_Interceptor.description>
+  <!-- EN: intercept gun -->
+  <Gun_Interceptor.verbs.Verb_Shoot.label>实弹拦截</Gun_Interceptor.verbs.Verb_Shoot.label>
+  
+  <!-- EN: Mote -->
+  <SR_Mote_Laser.label>尘埃</SR_Mote_Laser.label>
+  
+</LanguageData>

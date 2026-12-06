@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<CombatExtended.BipodCategoryDef>
+		<defName>Bipod_Miho_SR</defName>
+		<label>Miho_SR</label>	
+		<bipod_id>Bipod_Miho_SR</bipod_id>
+		<ad_Range>10</ad_Range>
+		<setuptime>180</setuptime>
+		<recoil_mult_setup>0.5</recoil_mult_setup>
+		<recoil_mult_NOT_setup>1</recoil_mult_NOT_setup>
+		<warmup_mult_setup>0.5</warmup_mult_setup>
+		<warmup_mult_NOT_setup>1</warmup_mult_NOT_setup>
+		<swayMult>0.5</swayMult>
+		<swayPenalty>1</swayPenalty>
+		<autosetMode>AimedShot</autosetMode>
+		<useAutoSetMode>true</useAutoSetMode>
+	</CombatExtended.BipodCategoryDef>
+
+</Defs>

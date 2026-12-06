@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Active Launcher -->
+  <SR_OverHeatedPlasma_HF.label>激活發射器</SR_OverHeatedPlasma_HF.label>
+  <!-- EN: Start the transmitter to shower some plasma. -->
+  <SR_OverHeatedPlasma_HF.description>給敵方來點等離子射流。</SR_OverHeatedPlasma_HF.description>
+  
+</LanguageData>

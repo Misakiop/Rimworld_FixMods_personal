@@ -1,0 +1,436 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	
+	<ThingCategoryDef>
+		<defName>AmmoCategory92x352mmRail</defName>
+		<label>92x352mmRail</label>
+		<parent>AmmoAdvanced</parent>
+		<iconPath>UI/Icons/ThingCategories/CaliberRailgunHighCaliber</iconPath>
+	</ThingCategoryDef>
+
+	<!-- ==================== AmmoSet ========================== -->
+
+	<CombatExtended.AmmoSetDef>
+		<defName>AmmoSet_92x352mmRail</defName>
+		<label>92x352mmRail</label>
+		<ammoTypes>
+			<Ammo_92x352mmRail_INC>Bullet_92x352mmRail_INC</Ammo_92x352mmRail_INC>
+			<Ammo_92x352mmRail_HE>Bullet_92x352mmRail_HE</Ammo_92x352mmRail_HE>
+			<Ammo_92x352mmRail_Buck>Bullet_92x352mmRail_Buck</Ammo_92x352mmRail_Buck>
+			<Ammo_92x352mmRail_Sabot>Bullet_92x352mmRail_sabot</Ammo_92x352mmRail_Sabot>
+		</ammoTypes>
+	</CombatExtended.AmmoSetDef>
+
+	<!-- ==================== Ammo ========================== -->
+
+	<ThingDef Class="CombatExtended.AmmoDef" Name="Ammo_92x352mmRail_Base" ParentName="HeavyAmmoBase" Abstract="True">
+		<tradeTags>
+			<li>CE_AutoEnableTrade</li>
+			<li>CE_AutoEnableCrafting_TableMachining</li>
+			<li>CE_AutoEnableCrafting_SR_WorkBench</li>
+		</tradeTags>
+		<statBases>
+			<MaxHitPoints>500</MaxHitPoints>
+			<Mass>20.2</Mass>
+			<Bulk>7.02</Bulk>
+		</statBases>
+		<thingCategories>
+			<li>AmmoCategory92x352mmRail</li>
+		</thingCategories>
+		<stackLimit>25</stackLimit>
+		<cookOffFlashScale>30</cookOffFlashScale>
+		<cookOffSound>MortarBomb_Explode</cookOffSound>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo_92x352mmRail_Base">
+		<defName>Ammo_92x352mmRail_Buck</defName>
+		<label>92x352mm Rail (Buck)</label>
+		<graphicData>
+			<texPath>Things/Items/Ammo/92x352mmRail/R177L5HE</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>160</MarketValue>
+		</statBases>
+		<ammoClass>BuckShot</ammoClass>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo_92x352mmRail_Base">
+		<defName>Ammo_92x352mmRail_HE</defName>
+		<label>92x352mm Rail (HE)</label>
+		<graphicData>
+			<texPath>Things/Items/Ammo/92x352mmRail/R177L5HE</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>160</MarketValue>
+		</statBases>
+		<ammoClass>ExplosiveAP</ammoClass>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo_92x352mmRail_Base">
+		<defName>Ammo_92x352mmRail_Sabot</defName>
+		<label>92x352mm Rail (sabot)</label>
+		<graphicData>
+			<texPath>Things/Items/Ammo/92x352mmRail/R177M13APFSDS</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>120</MarketValue>
+		</statBases>
+		<ammoClass>Sabot</ammoClass>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo_92x352mmRail_Base">
+		<defName>Ammo_92x352mmRail_INC</defName>
+		<label>92x352mm Rail (INC)</label>
+		<graphicData>
+			<texPath>Things/Items/Ammo/92x352mmRail/R177A12INC</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>140</MarketValue>
+		</statBases>
+		<ammoClass>GrenadeIncendiary</ammoClass>
+	</ThingDef>
+
+	<!-- ================== Projectiles ================== -->
+
+	<ThingDef Name="Base92x352mmRailBullet" ParentName="BaseBulletCE" Abstract="true">
+		<graphicData>
+			<texPath>Things/Projectile/ChargeLanceShot</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>Bullet</damageDef>
+			<speed>595</speed>
+			<dropsCasings>true</dropsCasings>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base92x352mmRailBullet">
+		<defName>Bullet_92x352mmRail_INC</defName>
+		<label>92x352mm Rail (INC)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>304</damageAmountBase>
+			<armorPenetrationSharp>224</armorPenetrationSharp>
+			<armorPenetrationBlunt>65640</armorPenetrationBlunt>
+		</projectile>
+		<comps>
+			<li Class="CombatExtended.CompProperties_ExplosiveCE">
+				<damageAmountBase>1196</damageAmountBase>
+				<explosiveDamageType>PrometheumFlame</explosiveDamageType>
+				<explosiveRadius>6</explosiveRadius>
+				<preExplosionSpawnThingDef>FilthPrometheum</preExplosionSpawnThingDef>
+				<preExplosionSpawnChance>1</preExplosionSpawnChance>
+				<explosionSound>MortarIncendiary_Explode</explosionSound>
+				<applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="Base92x352mmRailBullet">
+		<defName>Bullet_92x352mmRail_HE</defName>
+		<label>92x352mm Rail (HE)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>1400</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>Bomb_Secondary</def>
+					<amount>600</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>338</armorPenetrationSharp>
+			<armorPenetrationBlunt>35000000</armorPenetrationBlunt>
+		</projectile>
+		<comps>
+			<li Class="CombatExtended.CompProperties_ExplosiveCE">
+				<damageAmountBase>200</damageAmountBase>
+				<explosiveDamageType>Bomb_Secondary</explosiveDamageType>
+				<explosiveRadius>5</explosiveRadius>
+				<explosionSound>Explosion_Stun</explosionSound>
+				<applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+			</li>
+			<li Class="CombatExtended.CompProperties_Fragments">
+				<fragments>
+					<SRC_Fragment_XXL>12</SRC_Fragment_XXL>
+					<SRC_Fragment_XL>23</SRC_Fragment_XL>
+				</fragments>
+				<fragAngleRange>0~2</fragAngleRange>
+				<fragXZAngleRange>-90~90</fragXZAngleRange>
+			</li>
+		</comps>
+		<thingClass>SRMCE.PiercingProjectileCE</thingClass>
+		<modExtensions>
+			<li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+				<penetratingPower>5</penetratingPower>
+				<penetratingPowerCostByShield>1</penetratingPowerCostByShield>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<ThingDef ParentName="Base92x352mmRailBullet">
+		<defName>Bullet_92x352mmRail_Buck</defName>
+		<label>92x352mm Rail (Buck)</label>
+		<graphicData>
+			<texPath>Things/Projectile/Shotgun_Pellet</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>12</damageAmountBase>
+			<speed>100</speed>
+			<pelletCount>800</pelletCount>
+			<armorPenetrationSharp>16</armorPenetrationSharp>
+			<armorPenetrationBlunt>90</armorPenetrationBlunt>
+			<spreadMult>256</spreadMult>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base92x352mmRailBullet">
+		<defName>Bullet_92x352mmRail_sabot</defName>
+		<label>92x352mm Rail (sabot)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>1227</damageAmountBase>
+			<armorPenetrationSharp>1122</armorPenetrationSharp>
+			<armorPenetrationBlunt>50000000</armorPenetrationBlunt>
+		</projectile>
+		<comps>
+			<li Class="CombatExtended.CompProperties_ExplosiveCE">
+				<damageAmountBase>200</damageAmountBase>
+				<explosiveDamageType>Bomb_Secondary</explosiveDamageType>
+				<explosiveRadius>1</explosiveRadius>
+				<explosionSound>Explosion_Stun</explosionSound>
+				<applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+			</li>
+			<li Class="CombatExtended.CompProperties_Fragments">
+				<fragments>
+					<SRC_Fragment_XXXL>3</SRC_Fragment_XXXL>
+					<SRC_Fragment_XXL>6</SRC_Fragment_XXL>
+				</fragments>
+				<fragAngleRange>0~2</fragAngleRange>
+				<fragXZAngleRange>-1~1</fragXZAngleRange>
+			</li>
+		</comps>
+		<thingClass>SRMCE.PiercingProjectileCE</thingClass>
+		<modExtensions>
+			<li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+				<penetratingPower>20</penetratingPower>
+				<penetratingPowerCostByShield>1</penetratingPowerCostByShield>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<!-- ==================== Recipes ========================== -->
+
+	<RecipeDef ParentName="AmmoRecipeBase">
+		<defName>MakeAmmo_92x352mmRail_Sabot</defName>
+		<label>make 92mm Railgun cartridge (Sabot) x5</label>
+		<description>Craft 5 92mm Railgun (Sabot) cartridges.</description>
+		<jobString>Making 92mm Railgun (Sabot) cartridges.</jobString>
+		<workAmount>15000</workAmount>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_Component</li>
+					</thingDefs>
+				</filter>
+				<count>2</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_Eglin</li>
+					</thingDefs>
+				</filter>
+				<count>40</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Uranium</li>
+					</thingDefs>
+				</filter>
+				<count>100</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>SR_Component</li>
+				<li>SR_Eglin</li>
+				<li>Uranium</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_92x352mmRail_Sabot>5</Ammo_92x352mmRail_Sabot>
+		</products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="AmmoRecipeBase">
+		<defName>MakeAmmo_92x352mmRail_HE</defName>
+		<label>make 92mm Railgun cartridge (HE) x5</label>
+		<description>Craft 5 92mm Railgun (HE) cartridges.</description>
+		<jobString>Making 92mm Railgun (HE) cartridges.</jobString>
+		<workAmount>18000</workAmount>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_Component</li>
+					</thingDefs>
+				</filter>
+				<count>2</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_Eglin</li>
+					</thingDefs>
+				</filter>
+				<count>40</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Uranium</li>
+					</thingDefs>
+				</filter>
+				<count>40</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>FSX</li>
+					</thingDefs>
+				</filter>
+				<count>50</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>5</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>SR_Component</li>
+				<li>SR_Eglin</li>
+				<li>Uranium</li>
+				<li>FSX</li>
+				<li>SR_RefinedNanoDust</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_92x352mmRail_HE>5</Ammo_92x352mmRail_HE>
+		</products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="AmmoRecipeBase">
+		<defName>MakeAmmo_92x352mmRail_Buck</defName>
+		<label>make 92mm Railgun cartridge (Buck) x5</label>
+		<description>Craft 5 92mm Railgun (Buck) cartridges.</description>
+		<jobString>Making 92mm Railgun (Buck) cartridges.</jobString>
+		<workAmount>18000</workAmount>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_Eglin</li>
+					</thingDefs>
+				</filter>
+				<count>40</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Uranium</li>
+					</thingDefs>
+				</filter>
+				<count>20</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>2</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>SR_Eglin</li>
+				<li>Uranium</li>
+				<li>SR_RefinedNanoDust</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_92x352mmRail_Buck>5</Ammo_92x352mmRail_Buck>
+		</products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="AmmoRecipeBase">
+		<defName>MakeAmmo_92x352mmRail_INC</defName>
+		<label>make 92mm Railgun cartridge (INC) x5</label>
+		<description>Craft 5 92mm Railgun (INC) cartridges.</description>
+		<jobString>Making 92mm Railgun (INC) cartridges.</jobString>
+		<workAmount>15000</workAmount>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_Component</li>
+					</thingDefs>
+				</filter>
+				<count>2</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_Eglin</li>
+					</thingDefs>
+				</filter>
+				<count>20</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Uranium</li>
+					</thingDefs>
+				</filter>
+				<count>20</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Prometheum</li>
+					</thingDefs>
+				</filter>
+				<count>50</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>6</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>SR_Component</li>
+				<li>SR_Eglin</li>
+				<li>Uranium</li>
+				<li>Prometheum</li>
+				<li>SR_RefinedNanoDust</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_92x352mmRail_INC>5</Ammo_92x352mmRail_INC>
+		</products>
+	</RecipeDef>
+</Defs>

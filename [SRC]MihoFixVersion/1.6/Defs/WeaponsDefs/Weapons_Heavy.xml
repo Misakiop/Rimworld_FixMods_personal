@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="SR_Unsmeltable">
+    <defName>SR_TAC</defName>
+    <label>"Pheromone" tracking auto cannon</label>
+    <description>The prototype is a rapid-fire auto cannon developed in the early 50th century, which can provide relatively intensive fire support for large targets. However, due to its weight, soldiers cannot use it without the assistance of an exoskeleton. However, in the past few decades since the practical application of energy weapons, the firepower of this cannon at the same weight is far inferior to that of the "Rod of Asclepius" charged cannon.\n\nBut in fact, the characteristics of the bullet give engineers room for modification - the ammunition it fires can help the missile quickly lock onto the target, making it possible to significantly improve the efficiency of battlefield support armor.</description>
+    <relicChance>0</relicChance>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <graphicData>
+      <texPath>Things/Weapons/Player_Heavy/TAC</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <statBases>
+      <WorkToMake>48000</WorkToMake>
+      <Mass>20</Mass>
+      <AccuracyTouch>0.40</AccuracyTouch>
+      <AccuracyShort>0.60</AccuracyShort>
+      <AccuracyMedium>0.63</AccuracyMedium>
+      <AccuracyLong>0.50</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+      <AWL_AmmoCapacity>60</AWL_AmmoCapacity>
+      <AWL_BackAmmoCapacity>240</AWL_BackAmmoCapacity>
+      <AWL_ReloadingTime>7</AWL_ReloadingTime>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>SR_HeavyEquipment</li>
+        <li>SR_DynamicMassBalance</li>
+      </researchPrerequisites>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>SR_WorkBench</li>
+      </recipeUsers>
+      <displayPriority>200</displayPriority>
+    </recipeMaker>
+    <equippedStatOffsets>
+      <MoveSpeed>-0.8</MoveSpeed>
+    </equippedStatOffsets>
+    <costList>
+      <SR_Eglin>25</SR_Eglin>
+      <SR_Ceramium>60</SR_Ceramium>
+      <ComponentIndustrial>8</ComponentIndustrial>
+      <SR_Component>6</SR_Component>
+    </costList>
+    <thingSetMakerTags Inherit="False"/>
+    <modExtensions>
+      <li Class="AzWeaponLib.HeavyWeapon.HeavyWeaponDef">
+        <apparelGroupDef>SR_TAC</apparelGroupDef>
+      </li>
+    </modExtensions>
+    <verbs>
+      <li Class="AzWeaponLib.AmmoSystem.VerbProperties_ShootWithAmmo">
+        <verbClass>AzWeaponLib.AmmoSystem.Verb_ShootWithAmmoConstantly</verbClass>
+        <retargetRange>3.9</retargetRange>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_TAC</defaultProjectile>
+        <warmupTime>1.5</warmupTime>
+        <range>37</range>
+        <ticksBetweenBurstShots>20</ticksBetweenBurstShots>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>Shot_Autocannon</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>12</muzzleFlashScale>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="AzWeaponLib.AmmoSystem.CompProperties_Ammo">
+        <canLoadExtra>false</canLoadExtra>
+        
+        <ammunitionDef>SR_Eglin</ammunitionDef>
+        <ammoCountPerAmmunitionBox>10</ammoCountPerAmmunitionBox>
+      </li>
+    </comps>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags Inherit="False"><li>SR_TAC</li></weaponTags>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_TAC</defName>
+    <label>"Pheromone" shot</label>
+    <thingClass>SRM.Bullet_TurretTracking</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/LauncherShot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.5</drawSize>
+    </graphicData>
+    <modExtensions>
+      <li Class="SRM.Bullet_TurretTrackingDef">
+        <severity>0.4</severity>
+      </li>
+    </modExtensions>
+    <projectile>
+      <damageDef>Bullet</damageDef>
+      <damageAmountBase>40</damageAmountBase>
+      <!-- <armorPenetrationBase>0.40</armorPenetrationBase> -->
+      <stoppingPower>2</stoppingPower>
+      <speed>120</speed>
+    </projectile>
+  </ThingDef>
+
+  <!--Rod of Asclepius-->
+  <ThingDef ParentName="SR_Unsmeltable">
+    <defName>SR_ROA</defName>
+    <label>"Rod of Asclepius" charged cannon</label>
+    <description>A self-powered heavy individual support firepower that can also be powered by an external power source. Its signature four unidirectional beam plates at the muzzle provide plasma stabilization and full acceleration. Each beam of plasma can quickly melt and strip off the enemy's armor. After a brief aiming charge, it can burst out firing until the nuclear energy of the reaction is exhausted, although soldiers hardly do that. The sight on it cannot be used directly like the ordinary one. Instead, it is transmitted to a screen or the head-mounted display of the matching device through an internal link. The priority self-locking mechanism of the protection mechanism of the reaction nuclear interface leads to a rather slow recharging speed of this weapon.\n\nDue to its excessive weight and recoating force, it is necessary to wear the matching exoskeleton and helmet to use it.</description>
+    <relicChance>0</relicChance>
+    <equippedAngleOffset>45</equippedAngleOffset>
+    <graphicData>
+      <texPath>Things/Weapons/Player_Heavy/Asclepius</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.3</drawSize>
+    </graphicData>
+    <soundInteract>Interact_Rifle</soundInteract>
+    <statBases>
+      <WorkToMake>52000</WorkToMake>
+      <Mass>26.2</Mass>
+      <AccuracyTouch>0.4</AccuracyTouch>
+      <AccuracyShort>0.45</AccuracyShort>
+      <AccuracyMedium>0.5</AccuracyMedium>
+      <AccuracyLong>0.55</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+      <AWL_AmmoCapacity>60</AWL_AmmoCapacity>
+      <AWL_BackAmmoCapacity>180</AWL_BackAmmoCapacity>
+      <AWL_ReloadingTime>6</AWL_ReloadingTime>
+    </statBases>
+    <equippedStatOffsets>
+      <MoveSpeed>-1.2</MoveSpeed>
+    </equippedStatOffsets>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>SR_HeavyEquipment</li>
+        <li>SR_ElectricFusionBalance</li>
+        <li>SR_CircularEnergySupplyOptimization</li>
+      </researchPrerequisites>
+      <skillRequirements>
+        <Crafting>12</Crafting>
+        <Intellectual>10</Intellectual>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>SR_WorkBench</li>
+      </recipeUsers>
+      <displayPriority>200</displayPriority>
+    </recipeMaker>
+    <costList>
+      <SR_Eglin>75</SR_Eglin>
+      <ComponentIndustrial>3</ComponentIndustrial>
+      <SR_Component>5</SR_Component>
+      <ComponentSpacer>1</ComponentSpacer>
+      <SR_HCFC>1</SR_HCFC>
+    </costList>
+    <thingSetMakerTags Inherit="False"/>
+    <modExtensions>
+      <li Class="AzWeaponLib.HeavyWeapon.HeavyWeaponDef">
+        <apparelGroupDef>SR_GunHeavy</apparelGroupDef>
+      </li>
+    </modExtensions>
+    <verbs>
+      <li Class="AzWeaponLib.AmmoSystem.VerbProperties_ShootWithAmmo">
+        <forcedMissRadius>1</forcedMissRadius>
+        <verbClass>AzWeaponLib.AmmoSystem.Verb_ShootWithAmmoConstantly</verbClass>
+        <retargetRange>3.9</retargetRange>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_ROA</defaultProjectile>
+        <warmupTime>1.0</warmupTime>
+        <range>35.9</range>
+        <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+        <burstShotCount>1</burstShotCount>
+        <soundCast>ChargeLance_Fire</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>12</muzzleFlashScale>
+      </li>
+    </verbs>
+    <comps>
+      <li Class="AzWeaponLib.AmmoSystem.CompProperties_Ammo">
+        <canLoadExtra>false</canLoadExtra>
+        <ammunitionDef>SR_HCFC</ammunitionDef>
+        <ammoCountPerAmmunitionBox>150</ammoCountPerAmmunitionBox>
+      </li>
+    </comps>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <weaponTags Inherit="False"><li>SR_ROA</li></weaponTags>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_ROA</defName>
+    <label>Unstable plasma cluster</label>
+    <thingClass>Projectile_Explosive</thingClass>
+    <graphicData>
+      <texPath>Things/Projectile/LauncherShot</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.5</drawSize>
+    </graphicData>
+    <projectile>
+      <screenShakeFactor>0</screenShakeFactor>
+      <damageDef>SR_EXP_Heat</damageDef>
+      <damageAmountBase>30</damageAmountBase>
+      <armorPenetrationBase>0.6</armorPenetrationBase>
+      <stoppingPower>20</stoppingPower>
+      <explosionRadius>1.9</explosionRadius>
+      <speed>100</speed>
+    </projectile>
+  </ThingDef>
+</Defs>

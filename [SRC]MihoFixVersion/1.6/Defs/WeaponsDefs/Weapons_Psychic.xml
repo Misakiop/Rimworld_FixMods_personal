@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="SR_Unsmeltable">
+    <defName>SR_TT2Pistol</defName>
+    <label>"Sand of Time" time domain pistol</label>
+    <description>"Sand of Time" is the result of the first collaboration between the Psycho-Kinetic String Research Institute and the Time Sequence Research Institute. It is equipped with the latest achievement of the Time Sequence Research Institute, "Time-Domain Core". This weapon can launch twisted psychic clumps as bullets. The twisted part hits the nearby space-time field and extracts the "time" of the target. During this process, the target ages rapidly. In emergency situations, this weapon can also directly use solid time as ammunition, quickly launching several time clumps with the same aging function. However, in this mode, the space-time field is too chaotic and can only allow the target's "time" to dissipate without being able to collect it.\n\nSince this weapon is still in the verification stage, only extremely high-level psychic sorcerer can use the time-domain core to assemble the clumps.</description>
+    <techLevel>Archotech</techLevel>
+    <tradeability>Sellable</tradeability>
+    <graphicData>
+      <texPath>Things/Weapons/Player_Special/TT2</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>Interact_ChargeRifle</soundInteract>
+    <statBases>
+      <MarketValue>8000</MarketValue>
+      <Mass>1.2</Mass>
+      <AccuracyTouch>0.80</AccuracyTouch>
+      <AccuracyShort>0.70</AccuracyShort>
+      <AccuracyMedium>0.40</AccuracyMedium>
+      <AccuracyLong>0.30</AccuracyLong>
+      <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+      <AWL_AmmoCapacity>100</AWL_AmmoCapacity>
+      <AWL_ReloadingTime>3.5</AWL_ReloadingTime>
+    </statBases>
+    <thingSetMakerTags IsNull="True" />
+    <recipeMaker IsNull="True" />
+    <weaponTags IsNull="True" />
+    <tradeTags>
+      <li>WeaponRanged</li>
+    </tradeTags>
+    <weaponClasses>
+      <li>RangedLight</li>
+    </weaponClasses>
+    <verbs>
+      <li Class="SRM.VerbProperties_Psychic">
+        <verbClass>SRM.Verb_ShootPsychic</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_TT2shoot_Collect</defaultProjectile>
+        <warmupTime>0.3</warmupTime>
+        <range>25.9</range>
+        <soundCast>Shot_NeedleGun</soundCast>
+        <soundCastTail>GunTail_Light</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <psychicLevel>6</psychicLevel>
+        <entropyGain>10</entropyGain>
+        <psyfocusCost>0.02</psyfocusCost>
+      </li>
+      <li Class="AzWeaponLib.AmmoSystem.VerbProperties_ShootWithAmmo">
+        <verbClass>AzWeaponLib.AmmoSystem.Verb_ShootWithAmmo</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_TT2shoot</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>25.9</range>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <burstShotCount>1</burstShotCount>
+        <bulletsPerShot>5</bulletsPerShot>
+        <ammoCostPerShot>5</ammoCostPerShot>
+        <soundCast>Shot_NeedleGun</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>grip</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <comps>
+      <li Class="SRM.CompProperties_SPAmmo">
+        <ammunitionDef>SR_SoildTime</ammunitionDef>
+        <ammoCountPerAmmunitionBox>10</ammoCountPerAmmunitionBox>
+      </li>
+      <li Class="AzWeaponLib.MultiVerb.CompProperties_MultiVerb">
+        <compClass>AzWeaponLib.MultiVerb.CompMultiVerbByHediff</compClass>
+        <verbInfos>
+          <li>
+            <iconPath>Icons/Ability/Weapons/TT2_Standard</iconPath>
+            <defaultLabel>standard mode</defaultLabel>
+            <defaultDesc>Using psychic abilities to assemble bullets</defaultDesc>
+            <verbSwitchWorker>SRM.VerbSwitchWorker_Psychic</verbSwitchWorker>
+          </li>
+          <li>
+            <iconPath>Icons/Ability/Weapons/TT2_Overclock</iconPath>
+            <defaultLabel>overclock mode</defaultLabel>
+            <defaultDesc>Using soild time to assemble bullets</defaultDesc>
+            <verbSwitchWorker>AzWeaponLib.MultiVerb.VerbSwitchWorker_NoBackupAmmo</verbSwitchWorker>
+          </li>
+        </verbInfos>
+      </li>
+    </comps>
+    <thingSetMakerTags>
+      <li>SR_QuestRewardWeapon</li>
+    </thingSetMakerTags>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_TT2shoot</defName>
+    <label>time bolt</label>
+    <graphicData>
+      <texPath>Things/Projectile/MihoKnife</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>SR_TimeTurbulence</damageDef>
+      <damageAmountBase>10</damageAmountBase><!--对生物伤害（寿命百分比叠算），对建筑伤害（百分比）-->
+      <armorPenetrationBase>0.40</armorPenetrationBase><!--对护甲伤害（百分比）-->
+      <speed>40</speed>
+      <stoppingPower>20</stoppingPower>
+    </projectile>
+    <thingClass>SRM.Missle</thingClass>
+    <modExtensions>
+      <li Class="AzWeaponLib.SpecialProjectile.HomingProjectileDef">
+        <destroyTicksAfterLosingTrack>0~2</destroyTicksAfterLosingTrack>
+        <hitChance>100</hitChance>
+        <homingSpeed>0.1</homingSpeed>
+        <initRotateAngle>60</initRotateAngle>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_TT2shoot_Collect</defName>
+    <label>time bolt</label>
+    <graphicData>
+      <texPath>Things/Projectile/MihoKnife</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>SR_TimeTurbulence_Collect</damageDef>
+      <damageAmountBase>10</damageAmountBase>
+      <armorPenetrationBase>0.40</armorPenetrationBase>
+      <speed>40</speed>
+      <stoppingPower>20</stoppingPower>
+    </projectile>
+  </ThingDef>
+
+  <ThingDef ParentName="SR_Unsmeltable">
+    <defName>SR_PsychicPistol</defName>
+    <label>"White"</label>
+    <description>"Black &amp; White" is a psychic pistol developed by the Spirit String Research Institute. It is essentially a very special staff, with an energy circuit inside that is used to generate psychic pulses. It can either consume mental energy to release non-lethal paralyzing pulses, or guide the psychic entropy to release burning pulses to attack the enemy. The higher the level of the sorcerer, the stronger the psychic pulse emitted by this pistol will be.\nThe way the circuit is linked inside will affect the surface reflectivity, which is the origin of its name.\n\n"White": Causes dizziness to a small area of the target.\n"Black": Causes burning to a small area of the target. Although it won't ignite the target, the psychic pulses can penetrate any armor.</description>
+    <techLevel>Archotech</techLevel>
+    <tradeability>Sellable</tradeability>
+    <graphicData>
+      <texPath>Things/Weapons/Player_Special/PsychicPistol_W</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>Interact_ChargeRifle</soundInteract>
+    <statBases>
+      <MarketValue>8000</MarketValue>
+      <Mass>1.2</Mass>
+      <AccuracyTouch>1</AccuracyTouch>
+      <AccuracyShort>1</AccuracyShort>
+      <AccuracyMedium>1</AccuracyMedium>
+      <AccuracyLong>1</AccuracyLong>
+      <RangedWeapon_Cooldown>0.7</RangedWeapon_Cooldown>
+    </statBases>
+    <thingSetMakerTags IsNull="True" />
+    <recipeMaker IsNull="True" />
+    <weaponTags IsNull="True" />
+    <tradeTags>
+      <li>WeaponRanged</li>
+    </tradeTags>
+    <weaponClasses>
+      <li>RangedLight</li>
+    </weaponClasses>
+    <verbs>
+      <li Class="SRM.VerbProperties_Psychic">
+        <verbClass>SRM.Verb_ShootPsychic</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_PsychicStun</defaultProjectile>
+        <warmupTime>0.3</warmupTime>
+        <range>25.9</range>
+        <forcedMissRadius>1.9</forcedMissRadius>  
+        <!-- <soundCast>SR_PsychicPistol_White</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail> -->
+        <muzzleFlashScale>12</muzzleFlashScale>
+        <psychicLevel>1</psychicLevel>
+        <entropyGain>50</entropyGain>
+        <psyfocusCost>0.02</psyfocusCost>
+      </li>
+      <li Class="SRM.VerbProperties_Psychic">
+        <verbClass>SRM.Verb_ShootPsychic</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>Bullet_PsychicDmg</defaultProjectile>
+        <warmupTime>0.3</warmupTime>
+        <range>25.9</range>
+        <forcedMissRadius>1.9</forcedMissRadius>  
+        <!-- <soundCast>SR_PsychicPistol_Black</soundCast>
+        <soundCastTail>GunTail_Medium</soundCastTail> -->
+        <muzzleFlashScale>21</muzzleFlashScale>
+        <psychicLevel>1</psychicLevel>
+        <entropyGain>-25</entropyGain>
+        <psyfocusCost>0</psyfocusCost>
+      </li>
+    </verbs>
+    <tools>
+      <li>
+        <label>grip</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+    <comps>
+      <li Class="AzWeaponLib.MultiVerb.CompProperties_MultiVerb">
+        <compClass>AzWeaponLib.MultiVerb.CompMultiVerbByHediff</compClass>
+        <verbInfos>
+          <li>
+            <iconPath>Icons/Ability/Weapons/TT2_Standard</iconPath>
+            <defaultLabel>standard mode</defaultLabel>
+            <defaultDesc>Using psychic abilities to assemble bullets</defaultDesc>
+            <verbSwitchWorker>SRM.VerbSwitchWorker_Psychic</verbSwitchWorker>
+          </li>
+          <li>
+            <iconPath>Icons/Ability/Weapons/TT2_Overclock</iconPath>
+            <defaultLabel>overclock mode</defaultLabel>
+            <defaultDesc>Using soild time to assemble bullets</defaultDesc>
+            <verbSwitchWorker>SRM.VerbSwitchWorker_Psychic</verbSwitchWorker>
+            <styleDef>SR_Weapon_PsychicPistol_B</styleDef>
+          </li>
+        </verbInfos>
+      </li>
+    </comps>
+    <thingSetMakerTags>
+      <li>SR_QuestRewardWeapon</li>
+    </thingSetMakerTags>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_PsychicStun</defName>
+    <label>Ding</label>
+    <thingClass>SRM.PsychicProjectile_Explosive_Instant</thingClass>
+    <graphicData>
+      <texPath>Things/NullDraw</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>Stun</damageDef>
+      <damageAmountBase>4</damageAmountBase>
+      <speed>40</speed>
+      <stoppingPower>20</stoppingPower>
+      <landedEffecter>SR_TerrorRoar</landedEffecter>
+      <explosionRadius>2.49</explosionRadius>
+      <soundExplode>SR_PsychicPistol_White</soundExplode>
+      <doExplosionVFX>false</doExplosionVFX>
+    </projectile>
+    <comps>
+			<li Class="CompProperties_ProjectileEffecter">
+				<effecterDef>SR_MuzzleFlashW</effecterDef>
+			</li>
+		</comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BaseBullet">
+    <defName>Bullet_PsychicDmg</defName>
+    <label>Dong</label>
+    <thingClass>SRM.PsychicProjectile_Explosive_Instant</thingClass>
+    <graphicData>
+      <texPath>Things/NullDraw</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <projectile>
+      <damageDef>SR_Psychic</damageDef>
+      <damageAmountBase>15</damageAmountBase>
+      <speed>40</speed>
+      <stoppingPower>20</stoppingPower>
+      <landedEffecter>SR_VoidTerror_Target</landedEffecter>
+      <explosionRadius>2.49</explosionRadius>
+      <soundExplode>SR_PsychicPistol_Black</soundExplode>
+      <doExplosionVFX>false</doExplosionVFX>
+    </projectile>
+    <comps>
+			<li Class="CompProperties_ProjectileEffecter">
+				<effecterDef>SR_MuzzleFlashB</effecterDef>
+			</li>
+		</comps>
+  </ThingDef>
+</Defs>

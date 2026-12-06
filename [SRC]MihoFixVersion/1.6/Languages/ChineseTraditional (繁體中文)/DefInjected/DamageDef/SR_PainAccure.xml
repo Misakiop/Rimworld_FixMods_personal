@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: SR_PainAccure -->
+  <SR_PainAccure.label>鞭笞</SR_PainAccure.label>
+  <!-- EN: {0} has been beaten to death. -->
+  <SR_PainAccure.deathMessage>{0}被活活打死了。</SR_PainAccure.deathMessage>
+  
+</LanguageData>

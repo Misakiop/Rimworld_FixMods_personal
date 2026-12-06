@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: 25mm VT Cannon Cartridge -->
+  <Bullet_25mmVT.label>25mm VT引信彈</Bullet_25mmVT.label>
+  
+  <!-- EN: 30mm Cannon Cartridge -->
+  <Bullet_30mm.label>30mm高爆機炮彈</Bullet_30mm.label>
+  
+  <!-- EN: 30x165mm AP-I Cannon Cartridge -->
+  <Bullet_30mmcannon.label>30x165mm 穿甲燃燒彈</Bullet_30mmcannon.label>
+  
+  <!-- EN: 57X295mm AP-E Cannon Cartridge -->
+  <Bullet_57mmcannon.label>57X295mm 高爆穿甲彈</Bullet_57mmcannon.label>
+  
+  <!-- EN: Light grenade -->
+  <Bullet_HAPBullet.label>小型榴彈</Bullet_HAPBullet.label>
+  
+  <!-- EN: 7.62x51mm AP -->
+  <Bullet_HAR.label>7.62x51mm 穿甲彈</Bullet_HAR.label>
+  
+  <!-- EN: .338LM +P Rounds -->
+  <Bullet_RFM.label>.338LM 增壓彈</Bullet_RFM.label>
+  
+  <!-- EN: napalm Rocket -->
+  <Bullet_Sirius_Incendiary.label>凝固汽油火箭彈</Bullet_Sirius_Incendiary.label>
+  
+  <!-- EN: Light grenade -->
+  <Bullet_Sirius_Mortar.label>高爆迫擊炮炮彈</Bullet_Sirius_Mortar.label>
+  
+  <!-- EN: 92mmRailgun Bullet(HE) -->
+  <Bullet_SiriusRailGun.label>92mm 磁軌彈(高爆)</Bullet_SiriusRailGun.label>
+  
+  <!-- EN: 92mmRailgun Bullet(AP) -->
+  <Bullet_SiriusRailGunAP.label>92mm 磁軌彈(穿甲)</Bullet_SiriusRailGunAP.label>
+  
+  <!-- EN: shrapnel shell -->
+  <Bullet_SiriusRailGunCanister.label>榴霰彈</Bullet_SiriusRailGunCanister.label>
+  
+  <!-- EN: missle -->
+  <Bullet_SiriusRailGunMissle.label>炮射飛彈</Bullet_SiriusRailGunMissle.label>
+  
+  <!-- EN: 120mm Thermobaric Rocket -->
+  <Bullet_UltranovaRocket.label>120mm 溫壓火箭</Bullet_UltranovaRocket.label>
+  
+  <!-- EN: 45x255mm Fusion-Magnetic Hybrid Round -->
+  <Bullet_Urban.label>45x255mm 聚變磁混合彈</Bullet_Urban.label>
+  
+  <!-- EN: 40 mm Rocket -->
+  <SR_40ROCKET.label>40mm 火箭彈</SR_40ROCKET.label>
+  
+  <!-- EN: "Symphony" HC25-AA Combined Weapon System -->
+  <SR_AA_Sirius.label>“交響曲”HC25-AA彈炮結合武器系統</SR_AA_Sirius.label>
+  <!-- EN: The weapon station system equipped with a 25mm Gatling anti-aircraft cannon and guided loitering missiles.It was designed as a point-defense and area-saturation weapon for super-heavy mechs. Although it has been lightened for this role, the system's overall performance remains impressive. Its main cannon is capable of firing at an extreme elevation of ninety degrees, allowing it to engage aerial targets effectively.\n\nWhile it may not match the explosive power of a 57mm cannon, the 25mm Gatling gun benefits from VT fuse technology, making it highly effective against airborne units. In certain situations, it can also be used to suppress infantry and lightly armored vehicles, providing a versatile and potent tool for mech operators in various combat scenarios. -->
+  <SR_AA_Sirius.description>配備25mm轉管防空機炮和制導巡飛彈的武器站系統。作為一種適配超重型機械體的點面殺傷武器，它進行了輕型化改裝，但武器的綜合性能仍然不俗，它的主炮甚至可以在極限八十度仰角進行射擊。雖遠不及57mm機炮那樣炸裂的威力，但得益于近炸引信技術，它非常適合阻擊空中單位，在某些情況下也會被用于壓制步兵和輕甲單位。</SR_AA_Sirius.description>
+  <!-- EN: missile charges -->
+  <SR_AA_Sirius.comps.CompEquippableAbilityReloadable.chargeNoun>充能</SR_AA_Sirius.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <SR_AA_Sirius.comps.CompEquippableAbilityReloadable.cooldownGerund>冷卻中</SR_AA_Sirius.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: barrel -->
+  <SR_AA_Sirius.tools.barrel-0.label>槍管</SR_AA_Sirius.tools.barrel-0.label>
+  <!-- EN: barrel -->
+  <SR_AA_Sirius.tools.barrel-1.label>槍管</SR_AA_Sirius.tools.barrel-1.label>
+  <!-- EN: "Symphony" HC25-AA Combined Weapon System -->
+  <SR_AA_Sirius.verbs.Verb_ShootWithAmmo.label>“交響曲”HC25-AA彈炮結合武器系統</SR_AA_Sirius.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: shrapnel -->
+  <SR_Bullet_Shrapnel.label>彈片</SR_Bullet_Shrapnel.label>
+  
+  <!-- EN: "Organum"HC30WS Joint Automatic Weapon Station -->
+  <SR_FireSupport_Sirius.label>“奧爾加農”hc30WS聯裝自動武器站</SR_FireSupport_Sirius.label>
+  <!-- EN: The heavy weapons station is equipped with two HC30-1 30MM automatic guns and quadruplets of anti-tank missiles. Grenade launchers are installed on the top of the weapon station for efficient self-defense. This kind of weapon station, which was originally used for fire support vehicles, was installed on the mechanical body after undergoing lightweight upgrades. The cost is a significant reduction in the thickness of the armor. Ordinary soldiers are eager to stay away from mechanical bodies equipped with such weapons, but when suppressed by fire, they often pin their hopes on such mechanical bodies to crush the enemy and rescue themselves. -->
+  <SR_FireSupport_Sirius.description>重型武器站，裝配了兩門HC30-1型30MM自動炮和四聯裝反坦克飛彈。武器站頂上安裝有榴彈發射器用于高效自衛。這種原來用于火力支援載具的武器站在經過輕量化升級后被安裝于機械體上。代價是護甲厚度的大幅度降低。一般的士兵都巴不得遠離裝備這種武器的機械體，但在被火力壓制時又往往寄希望于這種機械體來打爆敵人，解救自己。</SR_FireSupport_Sirius.description>
+  <!-- EN: missile charges -->
+  <SR_FireSupport_Sirius.comps.CompEquippableAbilityReloadable.chargeNoun>飛彈數</SR_FireSupport_Sirius.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <SR_FireSupport_Sirius.comps.CompEquippableAbilityReloadable.cooldownGerund>切換火控中</SR_FireSupport_Sirius.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: barrel -->
+  <SR_FireSupport_Sirius.tools.barrel-0.label>炮管</SR_FireSupport_Sirius.tools.barrel-0.label>
+  <!-- EN: barrel -->
+  <SR_FireSupport_Sirius.tools.barrel-1.label>炮管</SR_FireSupport_Sirius.tools.barrel-1.label>
+  <!-- EN: "Organum"HC30WS Joint Automatic Weapon Station -->
+  <SR_FireSupport_Sirius.verbs.Verb_ShootWithAmmo.label>“奧爾加農”hc30WS聯裝自動武器站</SR_FireSupport_Sirius.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: HAP-20 -->
+  <SR_HAP.label>HAP-20</SR_HAP.label>
+  <!-- EN: The heavy machine gun designed for the Hercules mech fires small-caliber grenades, making it perhaps more aptly named a light mortar. There is a heavy shield at the front of the weapon to prevent shrapnel from bouncing back and hitting the shooter or anything else. On the grip, there is a universal interface that appears to be Type-C, which can work with the mech's targeting system for more precise shooting. Although it looks intimidating, it's not actually that dangerous, right? -->
+  <SR_HAP.description>為武仙座機械體配備的重型機槍，發射的卻是小口徑榴彈，也許把它稱為輕型榴彈炮更合適。在武器的前段有個重型炮盾防止彈片彈回來擊中射手或者其他什么東西。在握把上有一個看起來是type-c的通用接口，可以協同機械體的瞄準系統來更好的射擊。</SR_HAP.description>
+  <!-- EN: barrel -->
+  <SR_HAP.tools.barrel-0.label>槍管</SR_HAP.tools.barrel-0.label>
+  <!-- EN: barrel -->
+  <SR_HAP.tools.barrel-1.label>槍管</SR_HAP.tools.barrel-1.label>
+  <!-- EN: HAP-20 -->
+  <SR_HAP.verbs.Verb_ShootWithAmmo.label>HAP-20</SR_HAP.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: HAR762 -->
+  <SR_HAR.label>HAR762</SR_HAR.label>
+  <!-- EN: An ancient heavy assault rifle that boasts considerable lethality at all ranges. This version has been designed for mechs, with the stock removed. -->
+  <SR_HAR.description>為機械體設計的突擊步槍，在所有距離都有不錯的精度</SR_HAR.description>
+  <!-- EN: barrel -->
+  <SR_HAR.tools.barrel-0.label>槍管</SR_HAR.tools.barrel-0.label>
+  <!-- EN: barrel -->
+  <SR_HAR.tools.barrel-1.label>槍管</SR_HAR.tools.barrel-1.label>
+  <!-- EN: HAR762 -->
+  <SR_HAR.verbs.Verb_ShootWithAmmo.label>HAR762</SR_HAR.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: "Fugue" HC57A0-12 Integrated Weapon Station System -->
+  <SR_HC57A12Cannon.label>“賦格曲”HC57A-12 集成武器站系統</SR_HC57A12Cannon.label>
+  <!-- EN: A weapon station system equipped with a large-caliber automatic cannon, supplemented with a smoke grenade launcher and a quad-barrel rocket launcher. The main gun features a classic rotary automatic mechanism and fires large-caliber 57X224mm Cased Telescoped Ammunition, capable of fulfilling various roles in combat, from destroying fortifications to suppressing infantry. However, some Mihos think its firepower is still too insufficient. -->
+  <SR_HC57A12Cannon.description>裝備了大口徑自動炮的武器站系統，上面額外集成了煙霧彈發射器和一座火箭巢發射架。主炮采用鏈式自動機結構并且發射大口徑的57X295mm埋頭彈，它能夠在作戰中擔任多面手的角色，上到摧毀掩體，下到壓制步兵。不過有些狐貍覺得它的威力遠遠不夠。</SR_HC57A12Cannon.description>
+  <!-- EN: charges -->
+  <SR_HC57A12Cannon.comps.CompEquippableAbilityReloadable.chargeNoun>火箭巢備彈</SR_HC57A12Cannon.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <SR_HC57A12Cannon.comps.CompEquippableAbilityReloadable.cooldownGerund>冷卻中</SR_HC57A12Cannon.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: barrel -->
+  <SR_HC57A12Cannon.tools.barrel-0.label>槍管</SR_HC57A12Cannon.tools.barrel-0.label>
+  <!-- EN: barrel -->
+  <SR_HC57A12Cannon.tools.barrel-1.label>槍管</SR_HC57A12Cannon.tools.barrel-1.label>
+  <!-- EN: "Fugue" HC57A0-12 Integrated Weapon Station System -->
+  <SR_HC57A12Cannon.verbs.Verb_ShootWithAmmo.label>“賦格曲”HC57A-12 集成武器站系統</SR_HC57A12Cannon.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: HC30A Cannon -->
+  <SR_HeavyCannon.label>HC30A自動炮</SR_HeavyCannon.label>
+  <!-- EN: The HC30A machine cannon is designed for front-line mechs, boasting impressive firepower. It also integrates an advanced sighting system, which can serve as a secondary eye for the mech. -->
+  <SR_HeavyCannon.description>為前線機械體設計的能快速開火的自動炮，通常用于壓制敵人和清除輕裝甲目標。</SR_HeavyCannon.description>
+  <!-- EN: barrel -->
+  <SR_HeavyCannon.tools.barrel-0.label>槍管</SR_HeavyCannon.tools.barrel-0.label>
+  <!-- EN: barrel -->
+  <SR_HeavyCannon.tools.barrel-1.label>槍管</SR_HeavyCannon.tools.barrel-1.label>
+  <!-- EN: HC30A Cannon -->
+  <SR_HeavyCannon.verbs.Verb_Shoot.label>HC30A自動炮</SR_HeavyCannon.verbs.Verb_Shoot.label>
+  
+  <!-- EN: "Waltz"M1225-2 Incendiary Launcher -->
+  <SR_Incendiary_Sirius.label>“圓舞曲”M1225-2燃燒彈發射器</SR_Incendiary_Sirius.label>
+  <!-- EN: A twelve-barrel incendiary launcher that is part of the Star Ring Corporation's Skyline system, the "Waltz" M1225-2 is designed to fire cylindrical rocket-propelled incendiary rounds. Each rocket is filled with a gel-like polymer that adheres to surfaces upon impact and is nearly impossible to remove, leading to sustained combustion. The gel's intense burning capabilities are such that it can even cause machinery to ignite.\n\nThe "Waltz" M1225-2 is a fearsome weapon in the arsenal of the Skyline system, intended for use in creating firestorms that can engulf targets, causing both immediate and lasting damage. The incendiary effects are not only lethal to living targets but also highly effective in disabling or destroying equipment and structures, making it a versatile tool for tactical engagements where control of the battlefield is paramount. The "Waltz" M1225-2's deployment in the Skyline system underscores its role in providing heavy and specialized fire support. -->
+  <SR_Incendiary_Sirius.description>十二管燃燒彈發射器，星環公司天穹系統的一部分，發射柱狀帶推進劑的燃燒火箭彈。火箭彈內裝填凝膠狀聚合物，在覆蓋物體后幾乎無法移除且能夠持續燃燒，在這種凝膠的加持下，甚至機械也能燃燒。</SR_Incendiary_Sirius.description>
+  <!-- EN: barrel -->
+  <SR_Incendiary_Sirius.tools.barrel-0.label>槍管</SR_Incendiary_Sirius.tools.barrel-0.label>
+  <!-- EN: barrel -->
+  <SR_Incendiary_Sirius.tools.barrel-1.label>槍管</SR_Incendiary_Sirius.tools.barrel-1.label>
+  <!-- EN: "Waltz"M1225-2 Incendiary Launcher -->
+  <SR_Incendiary_Sirius.verbs.Verb_ShootWithAmmo.label>“圓舞曲”M1225-2燃燒彈發射器</SR_Incendiary_Sirius.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: Jammer Dust Grenade -->
+  <SR_JammerDustGrenade.label>攔截塵榴彈</SR_JammerDustGrenade.label>
+  
+  <!-- EN: "Aria" M120E Self-Loading Mortar -->
+  <SR_Mortar_Sirius.label>“詠嘆調”M120E自裝填迫擊炮</SR_Mortar_Sirius.label>
+  <!-- EN: A heavy mortar designed for rear-loading due to structural limitations. It features a rapid reload capability and can engage enemies at extended ranges. Originally designed as an equipment for certain vehicles, the mortar has been adapted for use on mechs.\n\nThe "Aria" M120E's self-loading motar allows for quick successive firings, which is particularly advantageous in providing sustained indirect fire support. Despite its heavy weight and the constraints of rear-loading, the mortar's integration into a mech framework enhances its mobility and flexibility on the battlefield. This adaptation enables the mech to deliver precise and powerful mortar strikes from various positions, making it a formidable weapon in both offensive and defensive operations. -->
+  <SR_Mortar_Sirius.description>因為結構受限所以由后膛裝填的重型迫擊炮，裝填相當快，能夠超遠距離打擊敵人。這種迫擊炮原來是某種載具上的裝備，后來被移植到了機械體上。</SR_Mortar_Sirius.description>
+  <!-- EN: barrel -->
+  <SR_Mortar_Sirius.tools.barrel-0.label>槍管</SR_Mortar_Sirius.tools.barrel-0.label>
+  <!-- EN: barrel -->
+  <SR_Mortar_Sirius.tools.barrel-1.label>槍管</SR_Mortar_Sirius.tools.barrel-1.label>
+  <!-- EN: "Aria" M120E Self-Loading Mortar -->
+  <SR_Mortar_Sirius.verbs.Verb_ShootWithAmmo.label>“詠嘆調”M120E自裝填迫擊炮</SR_Mortar_Sirius.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: PDW-2A -->
+  <SR_PDW2A.label>PDW-2A</SR_PDW2A.label>
+  <!-- EN: Originally designed as a personal self-defense weapon for command-type humanoid mechs, this compact energy submachine gun was conceived with the principles of simplicity and convenience in mind. Compared to other larger weapons, this little guy has a shorter range, but within its effective range, it packs a considerable punch. It uses a castrated version of the A5 rifle's battery cycle for power, greatly reducing its weight and expected service life. This version was designed specifically for mechs and can only be activated by detecting a legitimate operating interface, greatly reducing the likelihood of the weapon being picked up and used by rebels. Of course, you can also use it by wearing a certified power skeleton, or by other means (if you insist on using this poor gun), after all, the interface is exposed right there on the gun's grip. -->
+  <SR_PDW2A.description>最初為指揮型人型機械體設計的單兵自衛武器，這把短小的能量沖鋒槍的設計理念就是簡單便捷。相較其他更大的武器，這個小家伙擁有更短的射程，但在有效射程內，也有不容小覷的威力。它使用A5步槍的閹割版電池循環供能，大大減小了它的重量和使用壽命預期。這個版本就是為了機械體設計的，只有檢測到合法的操作接口才能正常啟動電容，大大避免了武器被叛亂分子拾取盜用的情況。當然，你也可以穿戴受到認證的動力骨骼來使用它，或者使用別的方法。</SR_PDW2A.description>
+  <!-- EN: barrel -->
+  <SR_PDW2A.tools.barrel-0.label>槍管</SR_PDW2A.tools.barrel-0.label>
+  <!-- EN: Stock -->
+  <SR_PDW2A.tools.Stock.label>槍托</SR_PDW2A.tools.Stock.label>
+  <!-- EN: barrel -->
+  <SR_PDW2A.tools.barrel-1.label>槍管</SR_PDW2A.tools.barrel-1.label>
+  <!-- EN: PDW-2A -->
+  <SR_PDW2A.verbs.Verb_ShootWithAmmo.label>PDW-2A</SR_PDW2A.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: "Phlegethon II"Hellfire Beam Cannon -->
+  <SR_Phlegethon.label>“熾淵II”獄火束流炮</SR_Phlegethon.label>
+  <!-- EN: An heavy energy particle weapon designed and manufactured by the Star Ring Corporation and equipped on super-heavy mechs. After a brief capacitor charging phase, it fires a cascading beam of energy before entering a cooling phase. This powerful beam can easily melt fiberglass and vaporize any carbon-based lifeforms in its path. You can switch the firing mode to spray or focus during the non-charging phase. However, after firing, it requires a long cooling period or the immediate use of coolant. This mass-produced model is tied to the mech's power source, and for the purpose of lightweight design, it does not have a coolant cooling mode. -->
+  <SR_Phlegethon.description>由星環公司設計制造，并由超重型機械體裝備的能量粒子武器。非常的重，非常的強大。在經過短暫的電容充能后，將發射雪崩般的能量束流，然后進入散熱階段。這種強大的束流能夠輕松融化玻璃鋼并氣化一切阻撓的碳基生物。你可以在非充能階段切換射擊模式為掃射或是聚焦。但在射擊后，需要長時間的散熱或是直接消耗冷媒。這個量產型號綁定了機械體的動力源，并且出于輕量化目的，沒有冷媒冷卻模式。</SR_Phlegethon.description>
+  <!-- EN: barrel -->
+  <SR_Phlegethon.tools.barrel-0.label>槍管</SR_Phlegethon.tools.barrel-0.label>
+  <!-- EN: barrel -->
+  <SR_Phlegethon.tools.barrel-1.label>槍管</SR_Phlegethon.tools.barrel-1.label>
+  <!-- EN: Wide Mode -->
+  <SR_Phlegethon.verbs.Wide_Mode.label>“熾淵II”獄火束流炮</SR_Phlegethon.verbs.Wide_Mode.label>
+  
+  <!-- EN: "Konduktus"E221R3 Dual-Track Electromagnetic Anti-Tank Cannon -->
+  <SR_RailGun_Sirius.label>“孔杜克圖斯”E221R3雙軌電磁炮</SR_RailGun_Sirius.label>
+  <!-- EN: The electromagnetic railgun powered by bipolar magnetic rails is encased in a reinforced Eglinite alloy armor plate within an unmanned turret, with a structure similar to the electromagnetic cannons found on medium to large interceptors. The 92mm magnetically induced anti-armor rounds it fires are not entirely composed of a warhead; a small portion is high-energy propellant to provide initial momentum.\n\nThis design results in an increase in the number of rounds carried and the muzzle velocity of the railgun, but it also leads to a decrease in accuracy and lifespan compared to the original expectations. The compromise in design reflects a trade-off between firepower and precision, making the railgun a potent but less than ideal choice for long-range, high-precision engagements. Instead, it is better suited for situations where rapid fire and overwhelming force are more critical than pinpoint accuracy. -->
+  <SR_RailGun_Sirius.description>由雙極磁軌驅動的電磁軌道炮，被強化型艾格林合金裝甲板包裹在一座無人炮塔中，結構類似于中大型截擊機的電磁機炮。其發射的92mm磁感應戰防彈并不完全是戰斗部，也存在小部分高能發射藥以提供初始動力。這樣的結構帶來了載彈量的和膛口初速的提升但導致了這門電磁炮的精度和壽命不及預期。</SR_RailGun_Sirius.description>
+  <!-- EN: charges -->
+  <SR_RailGun_Sirius.comps.CompEquippableAbilityReloadable.chargeNoun>備彈數</SR_RailGun_Sirius.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <!-- EN: on cooldown -->
+  <SR_RailGun_Sirius.comps.CompEquippableAbilityReloadable.cooldownGerund>裝填</SR_RailGun_Sirius.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <!-- EN: Shoot with high-explosive fragmentation projectiles -->
+  <SR_RailGun_Sirius.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>使用高爆破片彈射擊</SR_RailGun_Sirius.comps.CompMultiVerbByHediff.verbInfos.0.defaultDesc>
+  <!-- EN: high explosion -->
+  <SR_RailGun_Sirius.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>高爆戰防彈</SR_RailGun_Sirius.comps.CompMultiVerbByHediff.verbInfos.0.defaultLabel>
+  <!-- EN: Shoot with armor-piercing shells -->
+  <SR_RailGun_Sirius.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>使用穿甲彈射擊</SR_RailGun_Sirius.comps.CompMultiVerbByHediff.verbInfos.1.defaultDesc>
+  <!-- EN: high penetration -->
+  <SR_RailGun_Sirius.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>穿甲彈</SR_RailGun_Sirius.comps.CompMultiVerbByHediff.verbInfos.1.defaultLabel>
+  <!-- EN: Shoot with shotgun shells -->
+  <SR_RailGun_Sirius.comps.CompMultiVerbByHediff.verbInfos.2.defaultDesc>使用炮射霰彈射擊</SR_RailGun_Sirius.comps.CompMultiVerbByHediff.verbInfos.2.defaultDesc>
+  <!-- EN: shell -->
+  <SR_RailGun_Sirius.comps.CompMultiVerbByHediff.verbInfos.2.defaultLabel>炮射霰彈</SR_RailGun_Sirius.comps.CompMultiVerbByHediff.verbInfos.2.defaultLabel>
+  <!-- EN: Shoot with gun-fired missiles -->
+  <SR_RailGun_Sirius.comps.CompMultiVerbByHediff.verbInfos.3.defaultDesc>使用炮射飛彈射擊</SR_RailGun_Sirius.comps.CompMultiVerbByHediff.verbInfos.3.defaultDesc>
+  <!-- EN: missile -->
+  <SR_RailGun_Sirius.comps.CompMultiVerbByHediff.verbInfos.3.defaultLabel>炮射飛彈</SR_RailGun_Sirius.comps.CompMultiVerbByHediff.verbInfos.3.defaultLabel>
+  <!-- EN: barrel -->
+  <SR_RailGun_Sirius.tools.barrel-0.label>槍管</SR_RailGun_Sirius.tools.barrel-0.label>
+  <!-- EN: barrel -->
+  <SR_RailGun_Sirius.tools.barrel-1.label>槍管</SR_RailGun_Sirius.tools.barrel-1.label>
+  
+  <!-- EN: “Sentry” Anti-Materiel Sniper Cannon -->
+  <SR_Sentinel.label>“哨兵”反器材狙擊炮</SR_Sentinel.label>
+  <!-- EN: A large-caliber sniper cannon designed for mechs, firing 30mm machine gun rounds, specifically for countering enemy equipment and eliminating high-value targets. It’s too heavy for regular use by humans. -->
+  <SR_Sentinel.description>為機械體設計的大口徑狙擊炮，發射30mm機炮彈，專門用來反制敵方設備和抹殺高價值目標。太重了，一般人不會考慮去用它。</SR_Sentinel.description>
+  <!-- EN: barrel -->
+  <SR_Sentinel.tools.barrel-0.label>槍管</SR_Sentinel.tools.barrel-0.label>
+  <!-- EN: barrel -->
+  <SR_Sentinel.tools.barrel-1.label>槍管</SR_Sentinel.tools.barrel-1.label>
+  <!-- EN: “Sentry” Anti-Materiel Sniper Cannon -->
+  <SR_Sentinel.verbs.Verb_ShootWithAmmo.label>“哨兵”反器材狙擊炮</SR_Sentinel.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: Anti-Tank Missile -->
+  <SR_SiriusATRocket.label>“花崗巖”反坦克飛彈</SR_SiriusATRocket.label>
+  
+  <!-- EN: “Tempest”Suppression Rapid-Fire Machine Gun -->
+  <SR_Tempest.label>“風暴”壓制速射機槍</SR_Tempest.label>
+  <!-- EN: A suppression machine gun designed for mechs, firing .338 Lapua Magnum +p rounds. This gun prioritizes firepower over ergonomics and weight, using a large capacity magazine. Additionally, the sights on the rail are directly connected to the mech’s targeting system for rapid aiming and shooting. -->
+  <SR_Tempest.description>為機械體設計的壓制機槍，發射.338拉普馬格南增壓彈。這把槍不考慮人機功效和重量，使用了一個加大的擴容彈藥箱。同時，導軌上的瞄準具直接連接機械體的瞄準系統，實現快速瞄準射擊。</SR_Tempest.description>
+  <!-- EN: barrel -->
+  <SR_Tempest.tools.barrel-0.label>槍管</SR_Tempest.tools.barrel-0.label>
+  <!-- EN: barrel -->
+  <SR_Tempest.tools.barrel-1.label>槍管</SR_Tempest.tools.barrel-1.label>
+  <!-- EN: “Tempest”Suppression Rapid-Fire Machine Gun -->
+  <SR_Tempest.verbs.Verb_ShootWithAmmo.label>“風暴”壓制速射機槍</SR_Tempest.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: "Urban" Triple-Rail Heavy Railgun -->
+  <SR_Urban.label>“烏爾班”三軌重裝磁軌炮</SR_Urban.label>
+  <!-- EN: The heavy siege railgun, designed and manufactured by the Star Ring Corporation and equipped on super-heavy mechs, uses a special fusion-magnetic mixed round for loading. The projectile is stabilized and accelerated by three full-length levitation tracks and can destroy targets at several times the speed of sound, cutting through them like a hot knife through butter. This type of railgun is typically used to destroy enemy heavy armor units or permanent fortifications, and it is not very efficient for soft targets. This mass-produced model is tied to the mech’s power source and is equipped with an ultra-long-range fire control module. -->
+  <SR_Urban.description>由星環公司設計制造，并由超重型機械體裝備的重型攻城磁軌炮。使用特制的聚變-磁混合彈裝填。彈丸經由三條全長懸浮軌道穩定加速后，能夠以數倍于音速，像熱刀切黃油一樣摧毀目標。這種軌道炮通常用來摧毀敵方的重裝甲單位或者永備工事，用來打軟目標效果并不好，除非使用特殊的彈藥。這個量產型號綁定了機械體的動力源，并且裝備超距離火控模塊。</SR_Urban.description>
+  <!-- EN: barrel -->
+  <SR_Urban.tools.barrel-0.label>槍管</SR_Urban.tools.barrel-0.label>
+  <!-- EN: barrel -->
+  <SR_Urban.tools.barrel-1.label>槍管</SR_Urban.tools.barrel-1.label>
+  <!-- EN: "Urban" Triple-Rail Heavy Railgun -->
+  <SR_Urban.verbs.Verb_ShootWithAmmo.label>“烏爾班”三軌重裝磁軌炮</SR_Urban.verbs.Verb_ShootWithAmmo.label>
+  
+  <!-- EN: "Utranova" Eight-Barrel Cluster Rocket Launcher -->
+  <SR_Utranova.label>“新星”八管集束火箭發射器</SR_Utranova.label>
+  <!-- EN: A kind of support rocket launcher designed and manufactured by the Star Ring Corporation and equipped on super-heavy mechs. In combat, as long as frontline soldiers send coordinates, this behemoth will align its shot to cover the target area. However, sometimes this launcher can also be used for other tasks, such as laying mines or distributing leaflets, etc. This mass-produced model is tied to the mech's power source and is equipped with a standard fire control module. -->
+  <SR_Utranova.description>由星環公司設計制造，并由超重型機械體裝備的支援火箭發射器。作戰時，只要前線的士兵發送坐標定位，這臺大家伙便會校準射擊，覆蓋目標區域。但有時候，這種發射器也能干點別的，比如布設地雷或者發傳單等等。這個量產型號綁定了機械體的動力源，并且裝備標準火控模塊。</SR_Utranova.description>
+  <!-- EN: barrel -->
+  <SR_Utranova.tools.barrel-0.label>槍管</SR_Utranova.tools.barrel-0.label>
+  <!-- EN: barrel -->
+  <SR_Utranova.tools.barrel-1.label>槍管</SR_Utranova.tools.barrel-1.label>
+  <!-- EN: "Utranova" Eight-Barrel Cluster Rocket Launcher -->
+  <SR_Utranova.verbs.Verb_ShootWithAmmo.label>“新星”八管集束火箭發射器</SR_Utranova.verbs.Verb_ShootWithAmmo.label>
+  
+</LanguageData>

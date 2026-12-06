@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+
+  PLAMiliraSariel_Gun — MiliraCE chargable 14.5mm kinetic, semi / sniper UnderBarrel.
+
+  Prep: Ranged/Common/Ranged_Common.xml (WeaponCharge kept; verbs stripped)
+
+  Ammo/projectiles: Defs/Ranged/Kinetic/{AmmoSets_Sariel,Projectiles_Sariel}.xml
+
+  Requires: Milira CE Patch (pntfvur) for MiliraCE.* verb/comp.
+
+-->
+
+<Patch>
+
+  <Operation Class="PatchOperationFindMod">
+
+    <mods>
+
+      <li>Milira Faction: Milira Imperium</li>
+
+    </mods>
+
+    <match Class="PatchOperationSequence">
+
+      <operations>
+
+
+
+        <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+
+          <defName>PLAMiliraSariel_Gun</defName>
+
+          <statBases>
+
+            <Bulk>8</Bulk>
+
+            <SightsEfficiency>2.0</SightsEfficiency>
+
+            <ShotSpread>0.018</ShotSpread>
+
+            <SwayFactor>1.35</SwayFactor>
+
+            <RangedWeapon_Cooldown>0.55</RangedWeapon_Cooldown>
+
+            <TicksBetweenBurstShots>6</TicksBetweenBurstShots>
+
+            <BurstShotCount>3</BurstShotCount>
+
+          </statBases>
+
+          <Properties>
+
+            <verbClass>MiliraCE.Verb_ShootCEChargable</verbClass>
+
+            <hasStandardCommand>true</hasStandardCommand>
+
+            <recoilAmount>1.45</recoilAmount>
+
+            <defaultProjectile>Bullet_MiliraImperium_SarielSemi</defaultProjectile>
+
+            <warmupTime>1.5</warmupTime>
+
+            <range>60</range>
+
+            <burstShotCount>3</burstShotCount>
+
+            <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
+
+            <soundCast>Milira_Shot_MagneticRailRifle</soundCast>
+
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+
+            <muzzleFlashScale>2</muzzleFlashScale>
+
+          </Properties>
+
+          <AmmoUser>
+
+            <magazineSize>12</magazineSize>
+
+            <reloadTime>3.5</reloadTime>
+
+            <ammoSet>AmmoSet_MiliraImperium_SarielSemi</ammoSet>
+
+            <chargedAmmoSet>AmmoSet_MiliraImperium_SarielSemiCharged</chargedAmmoSet>
+
+            <AmmoGenPerMagOverride>1000</AmmoGenPerMagOverride>
+
+          </AmmoUser>
+
+          <FireModes>
+
+            <aiAimMode>AimedShot</aiAimMode>
+
+            <aiUseBurstMode>true</aiUseBurstMode>
+
+            <aimedBurstShotCount>3</aimedBurstShotCount>
+
+          </FireModes>
+
+          <weaponTags>
+
+            <li>CE_AI_Rifle</li>
+
+          </weaponTags>
+
+        </li>
+
+
+
+        <li Class="PatchOperationAttributeSet">
+
+          <xpath>Defs/ThingDef[defName="PLAMiliraSariel_Gun"]/comps/li[@Class="CombatExtended.CompProperties_AmmoUser"]</xpath>
+
+          <attribute>Class</attribute>
+
+          <value>MiliraCE.CompProperties_AmmoUserChargable</value>
+
+        </li>
+
+
+
+        <li Class="PatchOperationReplace">
+
+          <xpath>Defs/ThingDef[defName="PLAMiliraSariel_Gun"]/comps/li[@Class="AncotLibrary.CompProperties_RangeWeaponVerbSwitch"]</xpath>
+
+          <value>
+
+            <li Class="CombatExtended.CompProperties_UnderBarrel">
+
+              <standardLabel>Switch to Semi-Automatic Mode.</standardLabel>
+
+              <underBarrelLabel>Switch to Sniper Mode.</underBarrelLabel>
+
+              <standardIconTexPath>AncotLibrary/Gizmos/Switch_II</standardIconTexPath>
+
+              <underBarrelIconTexPath>AncotLibrary/Gizmos/Switch_I</underBarrelIconTexPath>
+
+              <oneAmmoHolder>true</oneAmmoHolder>
+
+              <verbPropsUnderBarrel>
+
+                <verbClass>MiliraCE.Verb_ShootCEChargable</verbClass>
+
+                <isPrimary>true</isPrimary>
+
+                <hasStandardCommand>true</hasStandardCommand>
+
+                <defaultProjectile>Bullet_MiliraImperium_SarielSniper</defaultProjectile>
+
+                <warmupTime>2.8</warmupTime>
+
+                <recoilAmount>2.1</recoilAmount>
+
+                <range>120</range>
+
+                <burstShotCount>1</burstShotCount>
+
+                <ticksBetweenBurstShots>0</ticksBetweenBurstShots>
+
+                <soundCast>Milira_Shot_MagneticRailRifle</soundCast>
+
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+
+                <muzzleFlashScale>6</muzzleFlashScale>
+
+              </verbPropsUnderBarrel>
+
+              <propsUnderBarrel Class="MiliraCE.CompProperties_AmmoUserChargable">
+
+                <magazineSize>12</magazineSize>
+
+                <reloadTime>3.5</reloadTime>
+
+                <ammoSet>AmmoSet_MiliraImperium_SarielSniper</ammoSet>
+
+                <chargedAmmoSet>AmmoSet_MiliraImperium_SarielSniperCharged</chargedAmmoSet>
+
+              </propsUnderBarrel>
+
+              <propsFireModesUnderBarrel>
+
+                <aiAimMode>AimedShot</aiAimMode>
+
+                <aiUseBurstMode>false</aiUseBurstMode>
+
+                <aimedBurstShotCount>1</aimedBurstShotCount>
+
+              </propsFireModesUnderBarrel>
+
+            </li>
+
+          </value>
+
+        </li>
+
+
+
+        <li Class="PatchOperationAdd">
+
+          <xpath>Defs/ThingDef[defName="PLAMiliraSariel_Gun"]/comps/li[@Class="AncotLibrary.CompProperties_WeaponCharge"]</xpath>
+
+          <value>
+
+            <projectileCharged>Bullet_MiliraImperium_SarielSemiCharged</projectileCharged>
+
+            <projectileCharged_Switched>Bullet_MiliraImperium_SarielSniperCharged</projectileCharged_Switched>
+
+          </value>
+
+        </li>
+
+
+
+        <li Class="PatchOperationReplace">
+
+          <xpath>Defs/ThingDef[defName="PLAMiliraSariel_Gun"]/equippedStatOffsets</xpath>
+
+          <value>
+
+            <equippedStatOffsets>
+
+              <ShootingAccuracyPawn>3.0</ShootingAccuracyPawn>
+
+              <AimingAccuracy>0.22</AimingAccuracy>
+
+              <MoveSpeed>-0.25</MoveSpeed>
+
+            </equippedStatOffsets>
+
+          </value>
+
+        </li>
+
+
+
+      </operations>
+
+    </match>
+
+  </Operation>
+
+</Patch>

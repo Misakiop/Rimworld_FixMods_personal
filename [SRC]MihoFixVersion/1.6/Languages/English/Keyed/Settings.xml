@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LanguageData>
+    <SR_Mod>[SRC]Miho,Star Ring Corporation</SR_Mod>
+
+    <SR_Settings>Star Ring Settings</SR_Settings>
+    <AWL_Settings>Ammunition Settings</AWL_Settings>
+
+    <Reset>Reset to default</Reset>
+
+    <SR_EnableMissingGoodsChanceLabel>Probability of delivery error event \nCurrent error chance: {0}</SR_EnableMissingGoodsChanceLabel>
+    <SR_EnableMissingGoodsChanceDesc>Enable the delivery error event. When your goods arrive, trigger this event according to probability and transfer your goods to an item storage point on a large map. When there is no valid airdrop location on your map, the delivery of goods will forcibly trigger this event.</SR_EnableMissingGoodsChanceDesc>
+
+    <SR_GrandTotalIntermediateLabel>Quota for intermediate goods</SR_GrandTotalIntermediateLabel>
+    <SR_GrandTotalIntermediateDesc>When the total trade volume exceeds this value, intermediate goods will appear during the next goods refresh and cannot exceed the limit of advanced goods.</SR_GrandTotalIntermediateDesc>
+
+    <SR_GrandTotalAdvancedLabel>Quota for advanced goods</SR_GrandTotalAdvancedLabel>
+    <SR_GrandTotalAdvancedDesc>When the total trade volume exceeds this value, advanced goods will appear during the next goods refresh and cannot be lower than the intermediate goods limit.</SR_GrandTotalAdvancedDesc>
+
+    <SR_StampPerCostLabel>Stamp conversion rate</SR_StampPerCostLabel>
+    <SR_StampPerCostDesc>It defines how much consumption can be exchanged for one stamp. The default ratio is 1000:1.</SR_StampPerCostDesc>
+
+    <SR_TradePriceFactorLabel>Market value multiple</SR_TradePriceFactorLabel>
+    <SR_TradePriceFactorDesc>It is defines how many times the purchase price of the goods provided by Star Ring is the market value of the items. The default value is 1.2.</SR_TradePriceFactorDesc>
+
+    <SR_RaidPointMultipilerLabel>Raid Point Multiplier</SR_RaidPointMultipilerLabel>
+    <SR_RaidPointMultipilerDesc>The raid points of "The Hunter" faction will all be multiplied by this value.</SR_RaidPointMultipilerDesc>
+
+    <SR_EarliestRaidDaysLabel>Earliest Raid Time (Days)</SR_EarliestRaidDaysLabel>
+    <SR_EarliestRaidDaysDesc>"The Hunter" faction will not launch raids before this time. Enter 0 to restore the default value.</SR_EarliestRaidDaysDesc>
+
+    <SR_EnableJammerDustInterceptAirProjectilesLabel>Jammer dust can intercept air projectiles</SR_EnableJammerDustInterceptAirProjectilesLabel>
+    <SR_EnableJammerDustInterceptAirProjectilesDesc>Jammer dust will intercept air projectiles if this is enabled.</SR_EnableJammerDustInterceptAirProjectilesDesc>
+
+    <SR_WarningDaysToClearLabel>clear warning day(s)</SR_WarningDaysToClearLabel>
+    <SR_WarningDaysToClearDesc>If the value is not 0,there will be a letter sent before the cleaning of stamps.</SR_WarningDaysToClearDesc>
+
+    <SR_DropSpotSelectLabel>trade point deployment</SR_DropSpotSelectLabel>
+    <SR_DropSpotSelectDesc>When enabled, it will randomly deploy supply boxes at various locations. When disabled, the boxes will be dropped at the optimal transportation depot and no supply boxes will be generated. </SR_DropSpotSelectDesc>
+
+    <SR_Setting_Folder_Main>setting main</SR_Setting_Folder_Main>
+    <SR_Setting_Folder_Combat>setting combat</SR_Setting_Folder_Combat>
+    <SR_Setting_Folder_Trade>setting trade</SR_Setting_Folder_Trade>
+
+    <SR_MaxMassPerDroppodLabel>max mass per droppod</SR_MaxMassPerDroppodLabel>
+    <SR_MaxMassPerDroppodDesc>It defines the maximum mass that each droppod in each store can carry. The default is 150KG.</SR_MaxMassPerDroppodDesc>
+    
+    <SR_CostPerDroppodLabel>cost per droppod</SR_CostPerDroppodLabel>
+    <SR_CostPerDroppodDesc>It defines the price of a single droppod in quality billing mode when settling accounts in the store. The default is $150 per droppod.</SR_CostPerDroppodDesc>
+    
+    <SR_CostPerHundredUnitLabel>cost per hundred units of goods</SR_CostPerHundredUnitLabel>
+    <SR_CostPerHundredUnitDesc>It defines the silver that will be charged for each hundred units of goods exceeding the free shipping volume in volume billing mode when settling accounts in the store. The default is $5 per hundred units.</SR_CostPerHundredUnitDesc>
+    
+    <SR_CostFreeCountLabel>free shipping unit count</SR_CostFreeCountLabel>
+    <SR_CostFreeCountDesc>It defines the maximum number of goods units that will not be charged extra volume fees in volume billing mode when settling accounts in the store. The default is 3000 units.</SR_CostFreeCountDesc>
+    
+    <SR_BasicCountDoNotAddCostLabel>standard shipping volume</SR_BasicCountDoNotAddCostLabel>
+    <SR_BasicCountDoNotAddCostDesc>It defines the maximum number of goods units that will not increase shipping time in volume billing mode when settling accounts in the store. The default is 3000 units.</SR_BasicCountDoNotAddCostDesc>
+    
+    <SR_BasicArriveTimeLabel>basic arrival time</SR_BasicArriveTimeLabel>
+    <SR_BasicArriveTimeDesc>It defines the basic arrival time when settling accounts in the store. The default is 1 day (60000 ticks).</SR_BasicArriveTimeDesc>
+    
+    <SR_BasicFreightLabel>basic freight</SR_BasicFreightLabel>
+    <SR_BasicFreightDesc>It defines the minimum freight required for small and low-volume purchases. The default is $200 .</SR_BasicFreightDesc>
+    
+    <SR_GoodsListSpecialGrandLevelLabel>minimum special channel unlock cost</SR_GoodsListSpecialGrandLevelLabel>
+    <SR_GoodsListSpecialGrandLevelDesc>It defines the minimum consumption required to unlock special channels. The default is $7000 .</SR_GoodsListSpecialGrandLevelDesc>
+    
+    <SR_JuniorGoodsPriceFactorLabel>junior goods price factor</SR_JuniorGoodsPriceFactorLabel>
+    <SR_JuniorGoodsPriceFactorDesc>It defines the price factor of junior goods. The default is 1.2.</SR_JuniorGoodsPriceFactorDesc>
+    
+    <SR_IntermediateGoodsPriceFactorLabel>intermediate goods price factor</SR_IntermediateGoodsPriceFactorLabel>
+    <SR_IntermediateGoodsPriceFactorDesc>It defines the price factor of intermediate goods. The default is 1.5.</SR_IntermediateGoodsPriceFactorDesc>
+    
+    <SR_AdvancedGoodsPriceFactorLabel>advanced goods price factor</SR_AdvancedGoodsPriceFactorLabel>
+    <SR_AdvancedGoodsPriceFactorDesc>It defines the price factor of advanced goods. The default is 2.0.</SR_AdvancedGoodsPriceFactorDesc>
+    
+    <SR_BasicCountDoNotAddTimeLabel>standard shipping time volume</SR_BasicCountDoNotAddTimeLabel>
+    <SR_BasicCountDoNotAddTimeDesc>It defines the maximum number of goods units that will not increase shipping time in volume billing mode when settling accounts in the store. The default is 3000 units.</SR_BasicCountDoNotAddTimeDesc>
+</LanguageData>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Miho_Apparel_Hat_EltexCaptain"]/apparel/tags</xpath>
+    <value>
+      <li>SR_HunterLeader</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Miho_Apparel_OnSkin_OrnatedCaptain"]/apparel/tags</xpath>
+    <value>
+      <li>SR_HunterLeader</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Miho_Apparel_Shell_PMC"]/apparel/tags</xpath>
+    <value>
+      <li>SR_HunterLeader</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Miho_Apparel_Under_Armor"]/apparel/tags</xpath>
+    <value>
+      <li>SR_HunterLeader</li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Joywire"]/techHediffsTags</xpath>
+    <value>
+      <li>SR_Banned</li>
+    </value>
+  </Operation>
+</Patch>

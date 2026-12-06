@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- 加速步枪 / 等离子射弹（Milira_ImperiumRange_Plasma.xml） -->
+
+  <CombatExtended.AmmoSetDef>
+    <defName>AmmoSet_Milira_TaranPlasmaGun</defName>
+    <label>Milira plasma cluster</label>
+    <ammoTypes>
+      <Ammo_Milira_PlasmaCluster>MiliraBullet_TaranPlasmaGun</Ammo_Milira_PlasmaCluster>
+    </ammoTypes>
+  </CombatExtended.AmmoSetDef>
+
+  <ThingDef Class="CombatExtended.AmmoDef" ParentName="SpacerMediumAmmoBase">
+    <defName>Ammo_Milira_PlasmaCluster</defName>
+    <label>Milira plasma cluster</label>
+    <description>High-angle anti-structure plasma shell for Taran plasma rifles.</description>
+    <statBases>
+      <Mass>4</Mass>
+      <Bulk>7</Bulk>
+      <MarketValue>3.5</MarketValue>
+    </statBases>
+    <tradeTags>
+      <li>CE_AutoEnableTrade</li>
+      <li>CE_AutoEnableCrafting_Milira_UniversalBench</li>
+      <li>CE_AutoEnableCrafting_Milira_SunBlastFurnace</li>
+    </tradeTags>
+    <thingCategories>
+      <li>AmmoMiliraImperiumPlasma</li>
+    </thingCategories>
+    <graphicData>
+      <texPath>Things/Ammo/PlasmaCell/Heavy</texPath>
+      <graphicClass>CombatExtended.Graphic_StackCountRanged</graphicClass>
+    </graphicData>
+    <ammoClass>Plasma</ammoClass>
+    <cookOffProjectile>MiliraBullet_TaranPlasmaGun</cookOffProjectile>
+  </ThingDef>
+
+</Defs>

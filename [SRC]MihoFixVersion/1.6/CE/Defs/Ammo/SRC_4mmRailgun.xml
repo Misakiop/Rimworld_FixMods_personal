@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ThingCategoryDef>
+		<defName>Ammo4mmRailgun</defName>
+		<label>4mm Railgun</label>
+		<parent>AmmoAdvanced</parent>
+		<iconPath>UI/Icons/ThingCategories/CaliberRailgunRifle</iconPath>
+	</ThingCategoryDef>
+
+	<!-- ==================== AmmoSet ========================== -->
+
+	<CombatExtended.AmmoSetDef>
+		<defName>AmmoSet_4mmRailgun_S</defName>
+		<label>4mm Railgun S</label>
+		<ammoTypes>
+			<Ammo_4mmRailgun_Sabot>Bullet_4mmRailgun_Sabot_S</Ammo_4mmRailgun_Sabot>
+			<Ammo_4mmRailgun_FAP>Bullet_4mmRailgun_FAP_S</Ammo_4mmRailgun_FAP>
+		</ammoTypes>
+	</CombatExtended.AmmoSetDef>
+
+	<CombatExtended.AmmoSetDef>
+		<defName>AmmoSet_4mmRailgun_L</defName>
+		<label>4mm Railgun L</label>
+		<ammoTypes>
+			<Ammo_4mmRailgun_Sabot>Bullet_4mmRailgun_Sabot_L</Ammo_4mmRailgun_Sabot>
+			<Ammo_4mmRailgun_FAP>Bullet_4mmRailgun_FAP_L</Ammo_4mmRailgun_FAP>
+		</ammoTypes>
+	</CombatExtended.AmmoSetDef>
+
+	<!-- ==================== Ammo ========================== -->
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="SpacerSmallAmmoBase">
+		<defName>Ammo_4mmRailgun_Sabot</defName>
+		<label>4mm Railgun (Sabot)</label>
+		<description>Fin-stabilized tungsten carbide penetrator with discarding sabot, designed for railgun rifles.</description>
+		<statBases>
+			<Mass>0.01</Mass>
+			<Bulk>0.006</Bulk>
+			<MarketValue>0.06</MarketValue>
+		</statBases>
+		<tradeTags>
+			<li>CE_AutoEnableTrade</li>
+			<li>CE_AutoEnableCrafting_FabricationBench</li>
+			<li>CE_AutoEnableCrafting_TableMachining</li>
+		</tradeTags>
+		<thingCategories>
+			<li>Ammo4mmRailgun</li>
+		</thingCategories>
+		<graphicData>
+			<texPath>Things/Ammo/Railgun/Rifle</texPath>
+			<graphicClass>CombatExtended.Graphic_StackCountRanged</graphicClass>
+		</graphicData>
+		<ammoClass>RailgunSabot</ammoClass>
+	</ThingDef>
+
+	<CombatExtended.AmmoCategoryDef>
+        <defName>FAP</defName>
+        <label>易碎弹</label>
+        <labelShort>FAP</labelShort>
+        <description>轻质磁性金属包裹着脆性陶瓷弹芯，在命中后能够碎裂以造成高效毁伤。在面对着甲敌人时略显无力。</description>
+    </CombatExtended.AmmoCategoryDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="SpacerSmallAmmoBase">
+		<defName>Ammo_4mmRailgun_FAP</defName>
+		<label>4mm Railgun (FAP)</label>
+		<description>轻质磁性金属包裹着脆性陶瓷弹芯，在命中后能够碎裂以造成高效毁伤。在面对着甲敌人时略显无力。</description>
+		<statBases>
+			<Mass>0.01</Mass>
+			<Bulk>0.006</Bulk>
+			<MarketValue>0.06</MarketValue>
+		</statBases>
+		<tradeTags>
+			<li>CE_AutoEnableTrade</li>
+			<li>CE_AutoEnableCrafting_FabricationBench</li>
+			<li>CE_AutoEnableCrafting_TableMachining</li>
+		</tradeTags>
+		<thingCategories>
+			<li>Ammo4mmRailgun</li>
+		</thingCategories>
+		<graphicData>
+			<texPath>Things/Ammo/Railgun/Rifle</texPath>
+			<graphicClass>CombatExtended.Graphic_StackCountRanged</graphicClass>
+		</graphicData>
+		<ammoClass>FAP</ammoClass>
+	</ThingDef>
+
+	<!-- ================== Projectiles ================== -->
+
+	<ThingDef ParentName="BaseBulletCE">
+		<defName>Bullet_4mmRailgun_Sabot_S</defName>
+		<label>4mm Railgun bullet S (Sabot)</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Small</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>12</damageAmountBase>
+			<armorPenetrationSharp>34</armorPenetrationSharp>
+			<armorPenetrationBlunt>152</armorPenetrationBlunt>
+			<speed>170</speed>
+		</projectile>
+		<thingClass>SRMCE.PiercingProjectileCE</thingClass>
+		<modExtensions>
+			<li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+				<penetratingPower>2</penetratingPower>				<!-- 可以对多少thing造成伤害 -->
+				<penetratingPowerCostByShield>1</penetratingPowerCostByShield>				<!-- 碰到护盾的能量削减 -->
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseBulletCE">
+		<defName>Bullet_4mmRailgun_FAP_S</defName>
+		<label>4mm Railgun bullet S (FAP)</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Small</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>4</damageAmountBase>
+			<secondaryDamage>
+                <li>
+                    <def>Bullet</def>
+                    <amount>4</amount>
+                </li>
+				<li>
+                    <def>Bullet</def>
+                    <amount>4</amount>
+                </li>
+				<li>
+                    <def>Bullet</def>
+                    <amount>4</amount>
+                </li>
+            </secondaryDamage>
+			<armorPenetrationSharp>6</armorPenetrationSharp>
+			<armorPenetrationBlunt>34</armorPenetrationBlunt>
+			<speed>170</speed>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseBulletCE">
+		<defName>Bullet_4mmRailgun_Sabot_L</defName>
+		<label>4mm Railgun bullet L (Sabot)</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Small</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>14</damageAmountBase>
+			<armorPenetrationSharp>40</armorPenetrationSharp>
+			<armorPenetrationBlunt>160</armorPenetrationBlunt>
+			<speed>190</speed>
+		</projectile>
+		<thingClass>SRMCE.PiercingProjectileCE</thingClass>
+		<modExtensions>
+			<li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+				<penetratingPower>4</penetratingPower>
+				<penetratingPowerCostByShield>1</penetratingPowerCostByShield>
+			</li>
+		</modExtensions>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseBulletCE">
+		<defName>Bullet_4mmRailgun_FAP_L</defName>
+		<label>4mm Railgun bullet L (FAP)</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Small</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>5</damageAmountBase>
+			<secondaryDamage>
+                <li>
+                    <def>Bullet</def>
+                    <amount>5</amount>
+                </li>
+				<li>
+                    <def>Bullet</def>
+                    <amount>5</amount>
+                </li>
+				<li>
+                    <def>Bullet</def>
+                    <amount>5</amount>
+                </li>
+            </secondaryDamage>
+			<armorPenetrationSharp>8</armorPenetrationSharp>
+			<armorPenetrationBlunt>46</armorPenetrationBlunt>
+			<speed>190</speed>
+		</projectile>
+	</ThingDef>
+
+	<!-- ==================== Recipes ========================== -->
+
+	<RecipeDef ParentName="AmmoRecipeBase">
+		<defName>MakeAmmo_4mmRailgun_Sabot</defName>
+		<label>make 4mm Railgun cartridge (Sabot) x500</label>
+		<description>Craft 500 4mm Railgun (Sabot) cartridges.</description>
+		<jobString>Making 4mm Railgun (Sabot) cartridges.</jobString>
+		<workAmount>1000</workAmount>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>20</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Uranium</li>
+					</thingDefs>
+				</filter>
+				<count>15</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Steel</li>
+				<li>Uranium</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_4mmRailgun_Sabot>500</Ammo_4mmRailgun_Sabot>
+		</products>
+	</RecipeDef>
+
+	<RecipeDef ParentName="AmmoRecipeBase">
+		<defName>MakeAmmo_4mmRailgun_FAP</defName>
+		<label>make 4mm Railgun cartridge (FAP) x500</label>
+		<description>Craft 500 4mm Railgun (FAP) cartridges.</description>
+		<jobString>Making 4mm Railgun (FAP) cartridges.</jobString>
+		<workAmount>1000</workAmount>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>20</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Miho_Ceramics</li>
+					</thingDefs>
+				</filter>
+				<count>15</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Steel</li>
+				<li>Miho_Ceramics</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_4mmRailgun_FAP>500</Ammo_4mmRailgun_FAP>
+		</products>
+	</RecipeDef>
+
+</Defs>

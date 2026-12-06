@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<RecipeDef>
+		<defName>SR_Volcano_Recycle_recipe</defName>
+		<label>Recycle "Volcano"</label>
+		<description>Recycle the "Volcano" machine gun.</description>
+		<jobString>Recycling the "Volcano" machine gun.</jobString>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<effectWorking>Smith</effectWorking>
+		<soundWorking>Recipe_Machining</soundWorking>
+		<researchPrerequisite>SR_DynamicMassBalance</researchPrerequisite>
+		<unfinishedThingDef>UnfinishedWeapon</unfinishedThingDef>
+		<workAmount>500</workAmount>
+		<recipeUsers Inherit="False">
+			<li>SR_WorkBench</li>
+		</recipeUsers>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_Volcano_Empty</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>SR_Volcano_Empty</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Plasteel>20</Plasteel>
+			<SR_Eglin>10</SR_Eglin>
+			<SR_Component>1</SR_Component>
+		</products>
+		<workSkill>Crafting</workSkill>
+	</RecipeDef>
+</Defs>

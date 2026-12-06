@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <IncidentDef ParentName="GiveQuestBase">
+    <defName>SR_GiveQuest_Misson</defName>
+    <label>visitors from beyond</label>
+    <letterLabel>Visitors from Beyond</letterLabel>
+    <questScriptDef>SR_Misson</questScriptDef>
+    <baseChance>0</baseChance>
+    <targetTags>
+      <li>World</li>
+    </targetTags>
+  </IncidentDef>
+</Defs>

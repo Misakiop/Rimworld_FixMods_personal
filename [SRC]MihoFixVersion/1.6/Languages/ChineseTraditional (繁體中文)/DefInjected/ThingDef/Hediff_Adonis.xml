@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: serum adonis -->
+  <SR_SerumAdonis.label>阿多尼斯血清</SR_SerumAdonis.label>
+  <!-- EN: The life-supporting auxiliary serum monopolized by StarRing is a modified product derived from reverse research on luciferium. It not only possesses more stable regeneration assistance and life-sustaining capabilities, but also successfully avoids the side effects caused by the inactivation of nanomachines. It can even use preprogrammed nanodust to maintain the nanomachines, making it the best protection for workers in dangerous environments. However, the excessively high cost and maintenance fees of this product have prevented its widespread use, and the lack of preprogrammed nanodust may even cause it to deactivate. \n\n- The above reads "The elderly, children, and those allergic to this product are prohibited from using it." -->
+  <SR_SerumAdonis.description>星環公司壟斷的維生輔助血清，該血清是魔鬼素逆向研究的改良產物。它不僅具有更穩定的再生輔助功能、強衝擊吸收能力和生命維持機能，還成功避免了奈米機械失活產生的副作用，甚至可以利用可編程奈米塵對奈米機械進行維護，是在危險環境工作的職員的最佳保障。不過，該產品過高的造價和維護費用導致其無法普及，未能即時補充可編程奈米塵甚至會使其失活。\n\n上面寫着「老人、兒童及對本品過敏者禁止使用。」</SR_SerumAdonis.description>
+  
+</LanguageData>

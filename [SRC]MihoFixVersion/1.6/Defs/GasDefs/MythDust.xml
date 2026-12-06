@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!--Myth Dust-->
+  <ThingDef ParentName="GasBase">
+    <defName>SR_EMPGas</defName>
+    <label>myth dust</label>
+    <thingClass>SRM.EMPGas</thingClass>
+    <graphicData>
+      <texPath>Things/Mote/Smoke</texPath>
+    </graphicData>
+    <gas Class="SRM.GasProperties_EMPGas">
+      <expireSeconds>24</expireSeconds>
+      <rotationSpeed>1.0</rotationSpeed>
+      <tickEffectRate>60</tickEffectRate>
+      <damageDefsToDestroyGas>
+        <li>EMP</li>
+      </damageDefsToDestroyGas>
+      <preDestroySpawnThingDef>Filth_MihoMechanite</preDestroySpawnThingDef>
+      <preDestroySpawnThingChance>0.3</preDestroySpawnThingChance>
+      <preDestroySpawnThingCount>1</preDestroySpawnThingCount>
+
+      <hediffToEMPImplantationOwner>SR_MythStun_Mankind</hediffToEMPImplantationOwner>      <!--给予植入物Pawn的hediff，持续时间与气体持续时间相同-->
+      <hediffToEMPImplantationOwnerSeverity>0.7</hediffToEMPImplantationOwnerSeverity>      <!--每次增加的严重度，默认为1f-->
+
+      <hediffToMechanoid>SR_MythStun_Mech</hediffToMechanoid>      <!--给予机械体的hediff-->
+      <hediffToMechanoidSeverity>0.7</hediffToMechanoidSeverity>      <!--默认为1f-->
+
+      <isHediffSeverityAffectedByDensity>True</isHediffSeverityAffectedByDensity>      <!--hediff的严重度是否和浓度有关，默认为False-->
+
+      <damageDefToMechanoid>EMP</damageDefToMechanoid>      <!--对机械体造成的伤害类型，穿甲取伤害类型默认穿甲-->
+      <damageAmount>5</damageAmount>      <!--对机械体造成的伤害，默认为伤害类型的默认值-->
+      <isDamageAmountAffectedByDensity>False</isDamageAmountAffectedByDensity>      <!--伤害的大小是否和浓度相关，默认为False-->
+    </gas>
+  </ThingDef>
+</Defs>

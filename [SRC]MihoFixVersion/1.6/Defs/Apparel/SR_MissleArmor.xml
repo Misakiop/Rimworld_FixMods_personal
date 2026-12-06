@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Abstract="True" Name="SR_Apparel_MissleArmor" ParentName="ApparelMakeableBase">
+    <costList>
+      <SR_Component>3</SR_Component>
+      <Miho_Ebony_SilkCloth>60</Miho_Ebony_SilkCloth>
+      <ComponentSpacer>2</ComponentSpacer>
+      <SR_Fiber>55</SR_Fiber>
+      <SR_Eglin>20</SR_Eglin>
+      <Plasteel>100</Plasteel>
+    </costList>
+    <recipeMaker>
+      <researchPrerequisites>
+        <li>SR_SRCCombatClothesAdvanced</li>
+        <li>ReconArmor</li>
+      </researchPrerequisites>
+      <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+      <skillRequirements>
+        <Crafting>8</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="false">
+        <li>SR_WorkBench</li>
+      </recipeUsers>
+    </recipeMaker>
+    <thingCategories>
+      <li>SR_OnSkin</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>600</MaxHitPoints>
+      <WorkToMake>65000</WorkToMake>
+      <Mass>12</Mass>
+      <ArmorRating_Sharp>1.06</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.82</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.96</ArmorRating_Heat>
+      <Insulation_Heat>9</Insulation_Heat>
+      <Insulation_Cold>64</Insulation_Cold>
+      <EquipDelay>11</EquipDelay>
+    </statBases>
+    <equippedStatOffsets>
+      <CarryingCapacity>30</CarryingCapacity>
+      <AWL_ReloadingTimeFactor>-0.2</AWL_ReloadingTimeFactor>
+      <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
+      <VacuumSpeedMultiplier MayRequire="kentington.saveourship2">4</VacuumSpeedMultiplier>
+      <DecompressionResistance MayRequire="kentington.saveourship2">0.75</DecompressionResistance>
+    </equippedStatOffsets>
+    <apparel>
+      <bodyPartGroups>
+        <li>Torso</li>
+        <li>Neck</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Legs</li>
+      </bodyPartGroups>
+      <layers>
+        <li>Middle</li>
+        <li>Shell</li>
+      </layers>
+      <tags Inherit="false">
+        <li>SR_TAC</li>
+      </tags>
+      <defaultOutfitTags>
+        <li>Soldier</li>
+      </defaultOutfitTags>
+      <wornGraphicPath>Apparel/MiddlePoweredArmor_Support/MiddlePoweredArmor_Support</wornGraphicPath>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>10</weight>
+          <only>(255,255,255)</only>
+        </li>
+        <li>
+          <weight>15</weight>
+          <only>(255,255,255)</only>
+        </li>
+        <li>
+          <weight>20</weight>
+          <only>(255,255,255)</only>
+        </li>
+      </options>
+    </colorGenerator>
+    <thingSetMakerTags>
+      <li>SR_ApparelMilitary</li>
+    </thingSetMakerTags>
+  </ThingDef>
+  <AbilityDef Abstract="True" Name="SR_MissleLaunch">
+    <cooldownTicksRange>5000</cooldownTicksRange>
+    <displayOrder>200</displayOrder>
+    <aiCanUse>true</aiCanUse>
+    <warmupPreEndSound>Explosion_EMP</warmupPreEndSound>
+    <iconPath>Icons/Ability/Weapons/LockOn</iconPath>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <range>55.9</range>
+      <warmupTime>0.5</warmupTime>
+      <!-- <soundCast>PiercingSpine_Launch</soundCast> -->
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+  </AbilityDef>
+
+  <ThingDef ParentName="SR_Apparel_MissleArmor">
+    <defName>SR_Apparel_MissleArmor_DMG</defName>
+    <label>battlefield support armor</label>
+    <description>This armor integrates a miniature missile launcher and is capable of launching a guided missile over a long distance. However, due to the volume limitation of the armor, its normal working aiming efficiency is very low.\n\n After the safety restrictions are lifted, the efficiency of its missile launch will increase dramatically, but it will also cause damage to the armor.</description>
+    <graphicData>
+      <texPath>Apparel/MiddlePoweredArmor_Support/MiddlePoweredArmor_Support</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <apparel>
+      <abilities>
+        <li>SR_MissleLaunch_DMG</li>
+      </abilities>
+    </apparel>
+    <comps>
+      <li Class="CompProperties_CauseHediff_Apparel">
+        <hediff>SR_MissleLauncher_DMG</hediff>
+        <part>Torso</part>
+      </li>
+    </comps>
+  </ThingDef>
+  <AbilityDef ParentName="SR_MissleLaunch">
+    <defName>SR_MissleLaunch_DMG</defName>
+    <label>missle launch</label>
+    <description>A large number of missiles will be fired towards the area, and each missile will be independently guided.</description>
+    <warmupPreEndSound>Explosion_EMP</warmupPreEndSound>
+    <comps>
+      <li Class="SRM.CompProperties_AbilityLaunchProjectileArea">
+        <projectileDef>SR_Missle_DMG</projectileDef>
+        <burstShotCount>3</burstShotCount>
+        <radius>9.9</radius>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <ThingDef ParentName="SR_Apparel_MissleArmor">
+    <defName>SR_Apparel_MissleArmor_EA</defName>
+    <label>battlefield support armor(EA)</label>
+    <description>This armor integrates a miniature missile launcher and is capable of launching a guided missile over a long distance. However, due to the volume limitation of the armor, its normal working aiming efficiency is very low.\n\n After the safety restrictions are lifted, the efficiency of its missile launch will increase dramatically, but it will also cause damage to the armor.Compared with the original version, this version has replaced the conventional missile with the electric arc missile. Although its firepower has decreased, it can better support the battlefield.</description>
+    <graphicData>
+      <texPath>Apparel/MiddlePoweredArmor_Support/MiddlePoweredArmor_Support</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <apparel>
+      <abilities>
+        <li>SR_MissleLaunch_EA</li>
+      </abilities>
+    </apparel>
+    <comps>
+      <li Class="CompProperties_CauseHediff_Apparel">
+        <hediff>SR_MissleLauncher_EA</hediff>
+        <part>Torso</part>
+      </li>
+    </comps>
+  </ThingDef>
+  <AbilityDef ParentName="SR_MissleLaunch">
+    <defName>SR_MissleLaunch_EA</defName>
+    <label>missle launch(EA)</label>
+    <description>A small number of electric arc missiles will be fired towards the area, and each missile will be independently guided.</description>
+    <warmupPreEndSound>Explosion_EMP</warmupPreEndSound>
+    <comps>
+      <li Class="SRM.CompProperties_AbilityLaunchProjectileArea">
+        <projectileDef>SR_Missle_EA</projectileDef>
+        <burstShotCount>4</burstShotCount>
+        <radius>9.9</radius>
+      </li>
+    </comps>
+  </AbilityDef>
+
+  <ThingDef ParentName="SR_Apparel_MissleArmor">
+    <defName>SR_Apparel_MissleArmor_PD</defName>
+    <label>battlefield support armor(PD)</label>
+    <description>This armor integrates a miniature missile launcher and is capable of launching a guided missile over a long distance. However, due to the volume limitation of the armor, its normal working aiming efficiency is very low.\n\n After the safety restrictions are lifted, the efficiency of its missile launch will increase dramatically, but it will also cause damage to the armor.\n\nCompared with the original version, this version has replaced the conventional missile with the pyrolytic decomposition missile. Although its firepower has decreased, it can better support the battlefield.</description>
+    <graphicData>
+      <texPath>Apparel/MiddlePoweredArmor_Support/MiddlePoweredArmor_Support</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.2</drawSize>
+    </graphicData>
+    <apparel>
+      <abilities>
+        <li>SR_MissleLaunch_PD</li>
+      </abilities>
+    </apparel>
+    <comps>
+      <li Class="CompProperties_CauseHediff_Apparel">
+        <hediff>SR_MissleLauncher_PD</hediff>
+        <part>Torso</part>
+      </li>
+    </comps>
+  </ThingDef>
+  <AbilityDef ParentName="SR_MissleLaunch">
+    <defName>SR_MissleLaunch_PD</defName>
+    <label>missle launch(PD)</label>
+    <description>A small number of pyrolytic decomposition missiles will be fired towards the area, and each missile will be independently guided.</description>
+    <warmupPreEndSound>Explosion_EMP</warmupPreEndSound>
+    <comps>
+      <li Class="SRM.CompProperties_AbilityLaunchProjectileArea">
+        <projectileDef>SR_Missle_PD</projectileDef>
+        <burstShotCount>4</burstShotCount>
+        <radius>9.9</radius>
+      </li>
+    </comps>
+  </AbilityDef>
+</Defs>

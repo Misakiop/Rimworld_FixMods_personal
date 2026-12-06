@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>questDescription->We have discovered a large communication facility on the horizon, left behind by an unknown force. Despite the varying degrees of damage and ageing of its installations, observations suggest that it is still operational and emitting some sort of unknown encrypted signal at a fixed frequency. Perhaps we might venture forth and explore it.\n\nThis unoccupied facility is tightly guarded, with a multitude of defensive turrets and unknown models of mechanical entities on duty. It promises to be a fierce battle.</li>
+  -->
+  <SR_Interaction_SignalTower.questDescriptionRules.rulesStrings>
+    <li>questDescription->我们在地平线上发现了一座未知势力所遗留下来的大型通讯设施，尽管它的所有设施均有不同程度的损坏和老化，但各种观察表明它依旧在运作并以固定的频率发射某种未知加密讯号，也许我们可以前往并进行探索。\n\n这座无人设施防守严密，有大量的防卫装置和未知型号的机械体值守，可以预测这将是一场恶战。</li>
+  </SR_Interaction_SignalTower.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->Encounters of the Third Kind</li>
+  -->
+  <SR_Interaction_SignalTower.questNameRules.rulesStrings>
+    <li>questName->第三类接触</li>
+  </SR_Interaction_SignalTower.questNameRules.rulesStrings>
+  
+</LanguageData>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<LanguageData>
+
+    <!-- 信件显示 -->
+    <SR_MeltdownExplodeLabel>Reactor meltdown</SR_MeltdownExplodeLabel>
+    <SR_MeltdownExplodeDesc>A powerful EMP pulse swept across the colony, and all the electrical appliances in the colony were damaged.</SR_MeltdownExplodeDesc>
+
+    <SR_AnnualSummary>Data reset</SR_AnnualSummary>
+    <SR_StampAndGrandTotalCleared>Two years have passed, and the {0} point stamp and {1} silver trade quota have been reset. The stamp and trade quota records are time-limited and will be reset every two years. To prevent unnecessary losses, please use it in time.</SR_StampAndGrandTotalCleared>
+
+    <SR_UnacceptedGoods>Goods unaccepted</SR_UnacceptedGoods>
+    <SR_UnacceptedGoodsDesc>Star Ring informed us that due to force majeure interference, the delivery location of our goods has deviated. We can reach the target point within a certain period of time to retrieve our things.</SR_UnacceptedGoodsDesc>
+
+    <SR_Introduce_Label>Star Ring introduce</SR_Introduce_Label>
+    <SR_Introduce_Text>The naming rules of weapons in the Star Ring :\nPrefix CSG: Shotgun A: Magnetic Rail Gun (penetration) D2A: Gunpowder weapon D2UE: Universal Charge Weapon (Ignition) D2N: Modular Charge Weapon (pyrolytic decomposition)\nSuffix AR: Rifle MG: Machine Gun PDW/K: Submachine gun SG: Shotgun</SR_Introduce_Text>
+
+    <SR_InteractionFailed_Label>Misson failed</SR_InteractionFailed_Label>
+    <SR_InteractionFailed_Text>Unfortunately, the terminal equipment of the facility was completely destroyed physically during the battle, and we are no longer able to restore communication through any known methods.\n\nIt's time to evacuation.</SR_InteractionFailed_Text>
+    <SR_InteractionSucceeded_Label>Misson successed?</SR_InteractionSucceeded_Label>
+    <SR_InteractionSucceeded_Text>After we hacked into the messaging device, the facility stopped operating. Just as we were about to leave in great disappointment, the decoder of the facility made a strange buzzing sound and soon a language we could understand came from the speakers. It was learned from the conversation that this facility belongs to a giant enterprise called Star Ring, and it lost contact from the main network several years ago and was controlled by mechanical nests.\n\nNow, we can contact Star Ring for further communication.</SR_InteractionSucceeded_Text>
+    <SR_InteractionSucceeded_Text_Stamp>\n\nAs a gift for our first meeting, they presented us with {0} electronic vouchers known as "stamps".\n\nWe may go to their online store to see what can be purchased. According to the prompts on the website, when our trade volume reaches a certain level, new and more advanced products will be unlocked.</SR_InteractionSucceeded_Text_Stamp>
+
+    <SR_WarningToClearLabel>Stamp Clearance Notice</SR_WarningToClearLabel>
+    <SR_WarningToClearDesc>This letter is to remind you that your stamps and grand will be cleared in {0} days. Please use them in time.</SR_WarningToClearDesc>
+
+    <SR_GoodsArrivedLabel>Goods Delivered</SR_GoodsArrivedLabel>
+    <SR_GoodsArrivedDesc>The goods you ordered from Star Ring Company have been delivered.</SR_GoodsArrivedDesc>
+
+    <SR_LetterLabelStudentJoins>Student joins: {PAWN_nameDef}</SR_LetterLabelStudentJoins>
+    <SR_LetterStudentJoins>A {PAWN_title} named {PAWN_nameDef} has arrived and wants to join the colony.\n\n[PAWN_pronoun] claimed that he was a student from Prisad-10B, preparing to conduct field investigations on other planets, but the spaceship crashed here. {PAWN_pronoun} hopes to exchange the books carried with {PAWN_objective} for the protection of the colony. \n\nYou can choose to turn {PAWN_objective} down and send {PAWN_objective} away. However, your colonists will be disturbed at sending someone away in need.</SR_LetterStudentJoins>
+
+    <SR_PromoCodeExpired_Label>promo code expired</SR_PromoCodeExpired_Label>
+    <SR_PromoCodeExpired_Desc>promo code {0} has expired\npromo code effect: {1}</SR_PromoCodeExpired_Desc>
+    <SR_PromoCodeUse_Label>promo code used</SR_PromoCodeUse_Label>
+    <SR_PromoCodeUse_Desc>The colony used promo code {0} in recent trade activities\npromo code effect: {1}</SR_PromoCodeUse_Desc>
+    <SR_PromoCodeInBook_Label>Note in a book!</SR_PromoCodeInBook_Label>
+    <SR_PromoCodeInBook_Desc>A small note was found in a book, with "promo code" written on it, followed by a mysterious string of codes: {0}. At the bottom of the note is {1}, which seems to be some kind of deadline.</SR_PromoCodeInBook_Desc>
+
+</LanguageData>

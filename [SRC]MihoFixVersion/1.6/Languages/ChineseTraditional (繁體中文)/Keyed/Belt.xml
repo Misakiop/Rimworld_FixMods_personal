@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LanguageData>
+    <SR_MaxMassRangedLabel>遠程武器極限質量</SR_MaxMassRangedLabel>
+    <SR_MaxMassRangedText>可以容納的遠程武器的最大質量。</SR_MaxMassRangedText>
+    <SR_MaxRangeRangedLabel>遠程武器極限射程</SR_MaxRangeRangedLabel>
+    <SR_MaxRangeRangedText>可以容納的遠程武器的最大射程。</SR_MaxRangeRangedText>
+
+    <SR_MaxMassMeleeLabel>近戰武器極限質量</SR_MaxMassMeleeLabel>
+    <SR_MaxMassMeleeText>可以容納的近戰武器的最大質量。</SR_MaxMassMeleeText>
+    <SR_MaxDpsMeleeLabel>近戰武器極限輸出</SR_MaxDpsMeleeLabel>
+    <SR_MaxDpsMeleeText>可以容納的近戰武器的最大DPS（不考慮材料修正）。</SR_MaxDpsMeleeText>
+    
+    <SR_TakeWeaponFromBelt>將{0}從腰帶拿出</SR_TakeWeaponFromBelt>
+    <SR_CannotTakeOutWeapon>無法拿出武器：{0}</SR_CannotTakeOutWeapon>
+    <SR_PutWeaponInBelt>將{0}放入腰帶</SR_PutWeaponInBelt>
+    <SR_NoWeapon>沒有武器</SR_NoWeapon>
+    <SR_WeaponWasBiocoded>{0}已經被生物編碼</SR_WeaponWasBiocoded>
+    <SR_WeaponWasLinked>{0}已被綁定</SR_WeaponWasLinked>
+    <SR_WeaponTooHeavy>{0}太過沉重</SR_WeaponTooHeavy>
+    <SR_WeaponTooLong>{0}的槍管太長</SR_WeaponTooLong>
+    <SR_WeaponTooSharp>{0}太過鋒利</SR_WeaponTooSharp>
+</LanguageData>

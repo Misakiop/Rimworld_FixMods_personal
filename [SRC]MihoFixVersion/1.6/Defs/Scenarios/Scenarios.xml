@@ -1,0 +1,202 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ScenarioDef ParentName="ScenarioBase">
+    <defName>SR_Student</defName>
+    <label>Academic Trip</label>
+    <description>The three of you had originally planned to go to other miho planets to seek better academic conditions, but you were woken up by the piercing alarm. The guards managed to cram you into the escape pod just before the ship disintegrated. It seems that the personal accident insurance you had purchased before departure came in handy.</description>
+    <scenario>
+      <summary>Three foxes staying in the ivory tower and one hired guard fox</summary>
+      <playerFaction>
+        <factionDef>Miho_PlayerColonyNonMagic</factionDef>
+      </playerFaction>
+      <parts>
+
+        <!-- Game start dialog -->
+        <li Class="ScenPart_GameStartDialog">
+          <def>GameStartDialog</def>
+          <text>You managed to send out a distress signal to the Star Ring before the spaceship crashed. Hopefully, they will fulfill the terms of the contract...</text>
+          <closeSound>GameStartSting</closeSound>
+        </li>
+        <li Class="SRM.ScenPart_SR_Letter">
+          <def>SR_SendLetter</def>
+          <letterDef>PositiveEvent</letterDef>
+          <letterLabel>reply</letterLabel>
+          <letterText>Star Ring stated that they would provide some necessary supplies for survival and send a mercenary to assist you for a period of time.</letterText>
+          <delay>5000</delay>
+        </li>
+
+        <!-- Config pages -->
+        <li Class="ScenPart_ConfigPage_ConfigureStartingPawns_KindDefs">
+          <def>ConfigurePawnsKindDefs</def>
+          <pawnChoiceCount>4</pawnChoiceCount>
+          <leftBehindPawnKind>SR_Corp_Professor</leftBehindPawnKind>
+          <kindCounts>
+            <li>
+              <kindDef>SR_Corp_Professor</kindDef>
+              <count>1</count>
+              <requiredAtStart>false</requiredAtStart>
+            </li>
+            <li>
+              <kindDef>SR_Corp_StudentA</kindDef>
+              <count>1</count>
+              <requiredAtStart>false</requiredAtStart>
+            </li>
+            <li>
+              <kindDef>SR_Corp_StudentB</kindDef>
+              <count>1</count>
+              <requiredAtStart>false</requiredAtStart>
+            </li>
+            <li>
+              <kindDef>SR_Hunter_Police</kindDef>
+              <count>1</count>
+              <requiredAtStart>false</requiredAtStart>
+            </li>
+          </kindCounts>
+        </li>
+
+        <!-- Player starting stuff spawn method-->
+        <li Class="ScenPart_PlayerPawnsArriveMethod">
+          <def>PlayerPawnsArriveMethod</def>
+          <visible>false</visible>
+          <method>DropPods</method>
+        </li>
+        
+        <!-- Starting research -->
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>Miho_Drone</project>
+        </li>
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>Miho_BasicFactory</project>
+        </li>
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>Miho_ApparelBasic</project>
+        </li>
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>Machining</project>
+        </li>
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>BiofuelRefining</project>
+        </li>
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>Miho_HeavyFactory</project>
+        </li>
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>SR_SRCSimpleClothes</project>
+        </li>
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>SR_AlloyCasting</project>
+        </li>
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>SR_ExplosivesCasting</project>
+        </li>
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>SR_SRCSimpleClothes</project>
+        </li>
+
+        <!-- Player starting things -->
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>Silver</thingDef>
+          <count>800</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>SR_MarbleMousseCake</thingDef>
+          <count>5</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>SR_MihoDaifuku</thingDef>
+          <count>5</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>MedicineIndustrial</thingDef>
+          <count>3</count>
+        </li>
+
+        <li Class="SRM.ScenPart_SR_Goods">
+          <def>SR_Goods</def>
+          <transportGoodsRecord>
+            <thingGoodItems>
+              <li>
+                <thingDef>SR_PE3050_Pistol</thingDef>
+                <goodsInfo>
+                  <purchaseCount>1</purchaseCount>
+                </goodsInfo>
+              </li>
+              <li>
+                <thingDef>SR_Appareal_HeadHelmet</thingDef>
+                <goodsInfo>
+                  <purchaseCount>1</purchaseCount>
+                </goodsInfo>
+              </li>
+              <li>
+                <thingDef>SR_Apparel_MiddlePowerArmor</thingDef>
+                <goodsInfo>
+                  <purchaseCount>1</purchaseCount>
+                </goodsInfo>
+              </li>
+              <li>
+                <thingDef>MealSurvivalPack</thingDef>
+                <goodsInfo>
+                  <purchaseCount>100</purchaseCount>
+                </goodsInfo>
+              </li>
+              <li>
+                <thingDef>MedicineUltratech</thingDef>
+                <goodsInfo>
+                  <purchaseCount>20</purchaseCount>
+                </goodsInfo>
+              </li>
+              <li>
+                <thingDef>ComponentIndustrial</thingDef>
+                <goodsInfo>
+                  <purchaseCount>40</purchaseCount>
+                </goodsInfo>
+              </li>
+              <li>
+                <thingDef>Steel</thingDef>
+                <goodsInfo>
+                  <purchaseCount>600</purchaseCount>
+                </goodsInfo>
+              </li>
+            </thingGoodItems>
+            <arriveTick>90000</arriveTick>
+            <purchaseTick>0</purchaseTick>
+          </transportGoodsRecord>
+        </li>
+        <li Class="SRM.ScenPart_SR_Mercenary">
+          <def>SR_Mercenary</def>
+          <mercenaryListItems>
+            <li>
+              <mercenaryDef>SR_Mercenary_Infantry</mercenaryDef>
+              <hireTime>1440</hireTime>
+              <hireCount>1</hireCount>
+            </li>
+          </mercenaryListItems>
+          <arriveHour>24</arriveHour>
+        </li>
+
+        <li Class="SRM.ScenPart_Rule_FirstConnected">
+          <def>SR_FirstConnection</def>
+        </li>
+        <li Class="SRM.ScenPart_Rule_DisableHARReroll">
+          <def>SR_DisableHARReroll</def>
+        </li>
+      </parts>
+    </scenario>
+  </ScenarioDef>
+
+</Defs>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Ancot / Imperium plasma explosion damageDefs use vanilla armorCategory (often Sharp + low AP).
+  CE Blunt explosions: armorCategory Blunt + defaultArmorPenetration (blunt MPa scale).
+  Projectile splash AP must use armorPenetrationBlunt only (not Sharp).
+  Reference: original Milira CE Patch Damages_RangedWeapon_Plasma.xml (Bomb / Big = 3); Breacher added here.
+-->
+<!-- CE folder only loads when Combat Extended is active (LoadFolders.xml). -->
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+
+        <!-- Small plasma explosion (race plasma rifle charged mode, etc.) -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/DamageDef[defName="Milira_PlasmaBomb"]/armorCategory</xpath>
+          <value><armorCategory>Blunt</armorCategory></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/DamageDef[defName="Milira_PlasmaBomb"]/defaultArmorPenetration</xpath>
+          <value><defaultArmorPenetration>60</defaultArmorPenetration></value>
+        </li>
+
+        <!-- Medium plasma explosion (Taran cluster, heavy plasma cannon) -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/DamageDef[defName="Milira_PlasmaBombBig"]/armorCategory</xpath>
+          <value><armorCategory>Blunt</armorCategory></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/DamageDef[defName="Milira_PlasmaBombBig"]/defaultArmorPenetration</xpath>
+          <value><defaultArmorPenetration>360</defaultArmorPenetration></value>
+        </li>
+
+        <!-- Breacher plasma (anti-structure; still needs Blunt AP for CE pawns) -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/DamageDef[defName="Milira_PlasmaBombBig_Breacher"]/armorCategory</xpath>
+          <value><armorCategory>Blunt</armorCategory></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/DamageDef[defName="Milira_PlasmaBombBig_Breacher"]/defaultArmorPenetration</xpath>
+          <value><defaultArmorPenetration>140</defaultArmorPenetration></value>
+        </li>
+
+        <!-- Disruptor / missile warheads (explosive blunt splash — not Bullet / CE_Laser) -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/DamageDef[defName="Milira_Disruptor"]/armorCategory</xpath>
+          <value><armorCategory>Blunt</armorCategory></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/DamageDef[defName="Milira_Disruptor"]/defaultArmorPenetration</xpath>
+          <value><defaultArmorPenetration>80</defaultArmorPenetration></value>
+        </li>
+        <!-- ParentName=Milira_Disruptor: armorCategory not defined on child XML node -->
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/DamageDef[defName="Milira_Disruptor_Astesia"]</xpath>
+          <value>
+            <armorCategory>Blunt</armorCategory>
+            <defaultArmorPenetration>40</defaultArmorPenetration>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/DamageDef[defName="MI_NeutronBlast"]/armorCategory</xpath>
+          <value><armorCategory>Blunt</armorCategory></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/DamageDef[defName="MI_NeutronBlast"]/defaultArmorPenetration</xpath>
+          <value><defaultArmorPenetration>140</defaultArmorPenetration></value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/DamageDef[defName="Milira_FOXII"]</xpath>
+          <value>
+            <armorCategory>Blunt</armorCategory>
+            <defaultArmorPenetration>40</defaultArmorPenetration>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/DamageDef[defName="Milira_FOXIII"]</xpath>
+          <value>
+            <armorCategory>Blunt</armorCategory>
+            <defaultArmorPenetration>50</defaultArmorPenetration>
+          </value>
+        </li>
+
+    </operations>
+  </Operation>
+</Patch>

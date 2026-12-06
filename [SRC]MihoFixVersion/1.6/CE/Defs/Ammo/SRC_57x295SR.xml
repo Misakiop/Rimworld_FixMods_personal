@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingCategoryDef>
+        <defName>Ammo57x295mmR_SRC</defName>
+        <label>57x295mmR SRC</label>
+        <parent>AmmoShells</parent>
+        <iconPath>UI/Icons/ThingCategories/CaliberAutocannonLarge</iconPath>
+    </ThingCategoryDef>
+
+    <!-- ==================== AmmoSet ========================== -->
+
+    <CombatExtended.AmmoSetDef>
+        <defName>AmmoSet_57x295mmR_SRC</defName>
+        <label>57x295mmR SRC</label>
+        <ammoTypes>
+            <Ammo_57x295mmR_SRC_AP>Bullet_57x295mmR_SRC_AP</Ammo_57x295mmR_SRC_AP>
+            <Ammo_57x295mmR_SRC_HE>Bullet_57x295mmR_SRC_HE</Ammo_57x295mmR_SRC_HE>
+            <Ammo_57x295mmR_SRC_API>Bullet_57x295mmR_SRC_API</Ammo_57x295mmR_SRC_API>
+            <Ammo_57x295mmR_SRC_Sabot>Bullet_57x295mmR_SRC_Sabot</Ammo_57x295mmR_SRC_Sabot>
+        </ammoTypes>
+        <similarTo>AmmoSet_LightCannon</similarTo>
+    </CombatExtended.AmmoSetDef>
+
+    <!-- ==================== Ammo ========================== -->
+
+    <ThingDef Class="CombatExtended.AmmoDef" Name="Ammo57x295mmR_SRCBase" ParentName="HeavyAmmoBase" Abstract="True">
+        <description>Large caliber cartridge used by naval artillery cannons.</description>
+        <thingCategories>
+            <li>Ammo57x295mmR_SRC</li>
+        </thingCategories>
+        <stackLimit>25</stackLimit>
+        <tradeTags>
+            <li>CE_AutoEnableTrade</li>
+            <li>CE_AutoEnableCrafting_TableMachining</li>
+            <li>CE_AutoEnableCrafting_SR_WorkBench</li>
+        </tradeTags>
+        <statBases>
+            <Mass>4.1</Mass>
+            <Bulk>6.56</Bulk>
+        </statBases>
+        <cookOffFlashScale>20</cookOffFlashScale>
+        <cookOffSound>MortarBomb_Explode</cookOffSound>
+    </ThingDef>
+
+    <ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo57x295mmR_SRCBase">
+        <defName>Ammo_57x295mmR_SRC_AP</defName>
+        <label>57x295mmR SRC cartridge (AP)</label>
+        <graphicData>
+            <texPath>Things/Items/Ammo/57x295mmSR/AP</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+        </graphicData>
+        <statBases>
+            <MarketValue>24.4</MarketValue>
+        </statBases>
+        <ammoClass>ArmorPiercing</ammoClass>
+        <cookOffProjectile>Bullet_57x295mmR_SRC_AP</cookOffProjectile>
+    </ThingDef>
+
+    <ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo57x295mmR_SRCBase">
+        <defName>Ammo_57x295mmR_SRC_HE</defName>
+        <label>57x295mmR SRC cartridge (HE)</label>
+        <graphicData>
+            <texPath>Things/Items/Ammo/57x295mmSR/HE</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+        </graphicData>
+        <statBases>
+            <MarketValue>39.32</MarketValue>
+        </statBases>
+        <ammoClass>GrenadeHE</ammoClass>
+        <detonateProjectile>Bullet_57x295mmR_SRC_HE</detonateProjectile>
+    </ThingDef>
+
+    <ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo57x295mmR_SRCBase">
+        <defName>Ammo_57x295mmR_SRC_API</defName>
+        <label>57x295mmR SRC cartridge (API)</label>
+        <graphicData>
+            <texPath>Things/Items/Ammo/57x295mmSR/API</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+        </graphicData>
+        <statBases>
+            <MarketValue>49.07</MarketValue>
+        </statBases>
+        <ammoClass>IncendiaryAP</ammoClass>
+        <cookOffProjectile>Bullet_57x295mmR_SRC_HE</cookOffProjectile>
+    </ThingDef>
+
+    <ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo57x295mmR_SRCBase">
+        <defName>Ammo_57x295mmR_SRC_Sabot</defName>
+        <label>57x295mmR SRC cartridge (Sabot)</label>
+        <graphicData>
+            <texPath>Things/Items/Ammo/57x295mmSR/APFSDS</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+        </graphicData>
+        <statBases>
+            <Mass>5.071</Mass>
+            <MarketValue>27</MarketValue>
+        </statBases>
+        <ammoClass>Sabot</ammoClass>
+        <cookOffProjectile>Bullet_57x295mmR_SRC_Sabot</cookOffProjectile>
+    </ThingDef>
+
+    <!-- ================== Projectiles ================== -->
+
+    <ThingDef Name="Base57x295mmR_SRCBullet" ParentName="BaseExplosiveBullet" Abstract="true">
+        <graphicData>
+            <texPath>Things/Projectile/Bullet_Big</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <speed>150</speed>
+            <flyOverhead>false</flyOverhead>
+            <dropsCasings>true</dropsCasings>
+            <casingMoteDefname>Fleck_BigShell</casingMoteDefname>
+            <casingFilthDefname>Filth_CannonAmmoCasings</casingFilthDefname>
+        </projectile>
+    </ThingDef>
+
+    <ThingDef ParentName="Base57x295mmR_SRCBullet">
+        <defName>Bullet_57x295mmR_SRC_AP</defName>
+        <label>57x295mmR SRC bullet (AP)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageDef>Bullet</damageDef>
+            <damageAmountBase>150</damageAmountBase>
+            <armorPenetrationSharp>90</armorPenetrationSharp>
+            <armorPenetrationBlunt>22710.11</armorPenetrationBlunt>
+        </projectile>
+    </ThingDef>
+
+    <ThingDef ParentName="Base57x295mmR_SRCBullet">
+        <defName>Bullet_57x295mmR_SRC_HE</defName>
+        <label>57x295mmR SRC bullet (HE)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageDef>SR_EXP_Heat</damageDef>
+            <damageAmountBase>70</damageAmountBase>
+            <explosionRadius>1.5</explosionRadius>
+            <soundExplode>MortarBomb_Explode</soundExplode>
+            <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+        </projectile>
+        <comps>
+            <li Class="CombatExtended.CompProperties_Fragments">
+                <fragments>
+                    <SRC_Fragment_Large>6</SRC_Fragment_Large>
+                    <SRC_Fragment_Small>12</SRC_Fragment_Small>
+                </fragments>
+            </li>
+        </comps>
+    </ThingDef>
+
+    <ThingDef ParentName="Base57x295mmR_SRCBullet">
+        <defName>Bullet_57x295mmR_SRC_API</defName>
+        <label>57x295mmR SRC bullet (API)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageDef>Bullet</damageDef>
+            <damageAmountBase>150</damageAmountBase>
+            <armorPenetrationSharp>90</armorPenetrationSharp>
+            <armorPenetrationBlunt>22710.11</armorPenetrationBlunt>
+            <secondaryDamage>
+                <li>
+                    <def>OverheatedChargeShot</def>
+                    <amount>75</amount>
+                </li>
+            </secondaryDamage>
+        </projectile>
+    </ThingDef>
+
+    <ThingDef ParentName="Base57x295mmR_SRCBullet">
+        <defName>Bullet_57x295mmR_SRC_Sabot</defName>
+        <label>57x295mmR SRC bullet (Sabot)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageDef>Bullet</damageDef>
+            <damageAmountBase>110</damageAmountBase>
+            <armorPenetrationSharp>155.5</armorPenetrationSharp>
+            <armorPenetrationBlunt>33465.17</armorPenetrationBlunt>
+            <speed>175</speed>
+        </projectile>
+    </ThingDef>
+
+    <!-- ==================== Recipes ========================== -->
+
+    <RecipeDef ParentName="CannonAmmoRecipeBase">
+        <defName>MakeAmmo_57x295mmR_SRC_AP</defName>
+        <label>make 57x295mmR SRC (AP) cartridge x25</label>
+        <description>Craft 25 57x295mmR SRC (AP) cartridges.</description>
+        <jobString>Making 57x295mmR SRC (AP) cartridges.</jobString>
+        <workAmount>7640</workAmount>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Plasteel</li>
+                    </thingDefs>
+                </filter>
+                <count>40</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>Plasteel</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <Ammo_57x295mmR_SRC_AP>25</Ammo_57x295mmR_SRC_AP>
+        </products>
+    </RecipeDef>
+
+    <RecipeDef ParentName="CannonAmmoRecipeBase">
+        <defName>MakeAmmo_57x295mmR_SRC_HE</defName>
+        <label>make 57x295mmR SRC (HE) cartridge x25</label>
+        <description>Craft 25 57x295mmR SRC (HE) cartridges.</description>
+        <jobString>Making 57x295mmR SRC (HE) cartridges.</jobString>
+        <workAmount>8800</workAmount>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Plasteel</li>
+                    </thingDefs>
+                </filter>
+                <count>40</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>SR_RefinedNanoDust</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FSX</li>
+                    </thingDefs>
+                </filter>
+                <count>7</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>Plasteel</li>
+                <li>SR_RefinedNanoDust</li>
+                <li>FSX</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <Ammo_57x295mmR_SRC_HE>25</Ammo_57x295mmR_SRC_HE>
+        </products>
+    </RecipeDef>
+
+    <RecipeDef ParentName="CannonAmmoRecipeBase">
+        <defName>MakeAmmo_57x295mmR_SRC_API</defName>
+        <label>make 57x295mmR SRC (API) cartridge x25</label>
+        <description>Craft 25 57x295mmR SRC (API) cartridges.</description>
+        <jobString>Making 57x295mmR SRC (API) cartridges.</jobString>
+        <researchPrerequisite Inherit="False" />
+        <researchPrerequisites>
+            <li>CE_TurretHeavyWeapons</li>
+            <li>CE_AdvancedLaunchers</li>
+        </researchPrerequisites>
+        <workAmount>9600</workAmount>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Plasteel</li>
+                    </thingDefs>
+                </filter>
+                <count>40</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>SR_RefinedNanoDust</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Prometheum</li>
+                    </thingDefs>
+                </filter>
+                <count>16</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>Plasteel</li>
+                <li>ComponentIndustrial</li>
+                <li>FSX</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <Ammo_57x295mmR_SRC_API>25</Ammo_57x295mmR_SRC_API>
+        </products>
+    </RecipeDef>
+
+    <RecipeDef ParentName="CannonAmmoRecipeBase">
+        <defName>MakeAmmo_57x295mmR_SRC_Sabot</defName>
+        <label>make 57x295mmR SRC (Sabot) cartridge x25</label>
+        <description>Craft 25 57x295mmR SRC (Sabot) cartridges.</description>
+        <jobString>Making 57x295mmR SRC (Sabot) cartridges.</jobString>
+        <researchPrerequisite Inherit="False" />
+        <researchPrerequisites>
+            <li>CE_TurretHeavyWeapons</li>
+            <li>CE_AdvancedAmmo</li>
+        </researchPrerequisites>
+        <workAmount>15800</workAmount>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Plasteel</li>
+                    </thingDefs>
+                </filter>
+                <count>30</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Uranium</li>
+                    </thingDefs>
+                </filter>
+                <count>14</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Chemfuel</li>
+                    </thingDefs>
+                </filter>
+                <count>8</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>Plasteel</li>
+                <li>Uranium</li>
+                <li>Chemfuel</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <Ammo_57x295mmR_SRC_Sabot>25</Ammo_57x295mmR_SRC_Sabot>
+        </products>
+    </RecipeDef>
+
+</Defs>

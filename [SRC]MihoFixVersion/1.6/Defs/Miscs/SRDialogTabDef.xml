@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+  <SRM.SRDialogTabDef>
+    <defName>SR_Cover</defName>
+    <label>Main</label>
+    <workerClass>SRM.SRDialogTabWorker_Cover</workerClass>
+  </SRM.SRDialogTabDef>
+
+  <SRM.SRDialogTabDef>
+    <defName>SR_Trade</defName>
+    <label>Trade</label>
+    <workerClass>SRM.SRDialogTabWorker_Trade</workerClass>
+  </SRM.SRDialogTabDef>
+
+  <SRM.SRDialogTabDef>
+    <defName>SR_Service</defName>
+    <label>Service</label>
+    <workerClass>SRM.SRDialogTabWorker_Service</workerClass>
+  </SRM.SRDialogTabDef>
+
+  <SRM.SRDialogTabDef>
+    <defName>SR_Logistics</defName>
+    <label>Logistics</label>
+    <workerClass>SRM.SRDialogTabWorker_Logistics</workerClass>
+  </SRM.SRDialogTabDef>
+</Defs>

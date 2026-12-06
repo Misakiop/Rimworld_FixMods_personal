@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Diplomat -->
+  <SR_Mercenary_Diplomat.label>临时外交官</SR_Mercenary_Diplomat.label>
+  <!-- EN: Hire a temp Diplomat -->
+  <SR_Mercenary_Diplomat.description>雇佣一名临时外交官</SR_Mercenary_Diplomat.description>
+  
+  <!-- EN: Hercules -->
+  <SR_Mercenary_Hercules.label>步兵机械</SR_Mercenary_Hercules.label>
+  <!-- EN: Hire an Hercules from SRC -->
+  <SR_Mercenary_Hercules.description>呼叫一架武仙座步兵机械为你作战，费用中包含其带宽租赁费。</SR_Mercenary_Hercules.description>
+  
+  <!-- EN: infantry -->
+  <SR_Mercenary_Infantry.label>步兵</SR_Mercenary_Infantry.label>
+  <!-- EN: Hire an infantry from SRC -->
+  <SR_Mercenary_Infantry.description>从星环公司雇佣一名正规军</SR_Mercenary_Infantry.description>
+  
+  <!-- EN: Professor -->
+  <SR_Mercenary_Professor.label>教授</SR_Mercenary_Professor.label>
+  <!-- EN: Hire a professor to help the colony with the research -->
+  <SR_Mercenary_Professor.description>聘请一位教授来帮助殖民地进行研究</SR_Mercenary_Professor.description>
+  
+  <!-- EN: recon -->
+  <SR_Mercenary_Recon.label>斥候</SR_Mercenary_Recon.label>
+  <!-- EN: Hire an infantry from SRC -->
+  <SR_Mercenary_Recon.description>从星环公司雇佣一名侦察兵</SR_Mercenary_Recon.description>
+  
+  <!-- EN: "Asclepius" -->
+  <SR_Mercenary_ROA.label>打击者</SR_Mercenary_ROA.label>
+  <!-- EN: Hire an "Asclepius" infantry from SRC -->
+  <SR_Mercenary_ROA.description>从星环公司雇佣一名“灵蛇”精锐</SR_Mercenary_ROA.description>
+  
+  <!-- EN: Seginus -->
+  <SR_Mercenary_Seginus_guard.label>突袭机械</SR_Mercenary_Seginus_guard.label>
+  <!-- EN: Hire an Seginus from SRC -->
+  <SR_Mercenary_Seginus_guard.description>呼叫一架牧夫座突袭无人机为你作战，费用中包含其带宽租赁费。</SR_Mercenary_Seginus_guard.description>
+  
+  <!-- EN: AC Drone -->
+  <SR_Mercenary_Sirius_AC.label>火炮机械</SR_Mercenary_Sirius_AC.label>
+  <!-- EN: Hire an AM9T Sirius-A Artillery-Carrying Drone from SRC -->
+  <SR_Mercenary_Sirius_AC.description>呼叫一架大犬座火炮运载无人机为你作战，费用中包含其带宽租赁费。</SR_Mercenary_Sirius_AC.description>
+  
+  <!-- EN: FS Drone -->
+  <SR_Mercenary_Sirius_FS.label>火力支援机械</SR_Mercenary_Sirius_FS.label>
+  <!-- EN: Hire an AM9T Sirius-A Fire Support Drone from SRC -->
+  <SR_Mercenary_Sirius_FS.description>呼叫一架大犬座火力支援无人机为你作战，费用中包含其带宽租赁费。</SR_Mercenary_Sirius_FS.description>
+  
+  <!-- EN: MB Drone -->
+  <SR_Mercenary_Sirius_MB.label>主战机械</SR_Mercenary_Sirius_MB.label>
+  <!-- EN: Hire an AM9T Sirius-A Main Battle Drone from SRC -->
+  <SR_Mercenary_Sirius_MB.description>呼叫一架大犬座主战无人机为你作战，费用中包含其带宽租赁费。</SR_Mercenary_Sirius_MB.description>
+  
+  <!-- EN: "Pheromone" -->
+  <SR_Mercenary_TAC.label>追猎者</SR_Mercenary_TAC.label>
+  <!-- EN: Hire a "Pheromone" infantry from SRC -->
+  <SR_Mercenary_TAC.description>从星环公司雇佣一名“追猎”精锐</SR_Mercenary_TAC.description>
+  
+</LanguageData>

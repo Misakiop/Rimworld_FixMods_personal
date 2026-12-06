@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <TraderKindDef>
+    <defName>Orbital_SR_Recycle</defName>
+    <label>orbital recycle trader</label>
+    <orbital>true</orbital>
+    <commonality>0.1</commonality>
+    <hideThingsNotWillingToTrade>true</hideThingsNotWillingToTrade>
+    <stockGenerators>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>Silver</thingDef>
+        <countRange>20000~40000</countRange>
+      </li>
+      <!-- 想要定义其他的回收价格，在这里加原版的tag标签就行，仅在这个defName生效 -->
+      <li Class="SRM.StockGenerator_BuyTradeBlackList">
+        <price>VeryCheap</price>
+        <defBlackList>
+          <li>Meat_Human</li>
+        </defBlackList>
+        <tagBlackList>
+          <li>WeaponRanged</li>
+          <li>WeaponMelee</li>
+        </tagBlackList>
+      </li>
+    </stockGenerators>
+  </TraderKindDef>
+</Defs>

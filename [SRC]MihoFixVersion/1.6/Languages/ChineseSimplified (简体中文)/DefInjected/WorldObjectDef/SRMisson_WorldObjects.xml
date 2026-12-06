@@ -1,0 +1,164 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Central Kitchen -->
+  <SR_CentralKitchenOutpost.label>中央厨房</SR_CentralKitchenOutpost.label>
+  <!-- EN: A logistical hub for preparing and distributing basic meals. -->
+  <SR_CentralKitchenOutpost.description>集中加工并分发基础餐食的后勤据点。</SR_CentralKitchenOutpost.description>
+  <!-- EN: The central kitchen is under construction; once completed it can prepare meals. -->
+  <SR_CentralKitchenOutpost.comps.PawnLendCompBuildSelfActivate.buildDescription>中央厨房正在搭建，完工后可进行食物加工。</SR_CentralKitchenOutpost.comps.PawnLendCompBuildSelfActivate.buildDescription>
+  <!-- EN: Under construction -->
+  <SR_CentralKitchenOutpost.comps.PawnLendCompBuildSelfActivate.buildLabel>在建设施</SR_CentralKitchenOutpost.comps.PawnLendCompBuildSelfActivate.buildLabel>
+  
+  <!-- EN: Diplomacy Outpost -->
+  <SR_DiplomacyOutpost.label>中央外交所</SR_DiplomacyOutpost.label>
+  <!-- EN: A site for conducting outreach and improving external relations. -->
+  <SR_DiplomacyOutpost.description>用于开展外联沟通并改善对外关系的据点。</SR_DiplomacyOutpost.description>
+  <!-- EN: A diplomatic facility is under construction; once completed it enables actions to improve relationships. -->
+  <SR_DiplomacyOutpost.comps.PawnLendCompDiplomacy.buildDescription>中央外交所正在搭建，完工后可开展关系改善行动。</SR_DiplomacyOutpost.comps.PawnLendCompDiplomacy.buildDescription>
+  <!-- EN: Under construction -->
+  <SR_DiplomacyOutpost.comps.PawnLendCompDiplomacy.buildLabel>在建设施</SR_DiplomacyOutpost.comps.PawnLendCompDiplomacy.buildLabel>
+  
+  <!-- EN: Factory -->
+  <SR_FactoryOutpost.label>工厂</SR_FactoryOutpost.label>
+  <!-- EN: An outpost responsible for manufacturing and processing various goods. -->
+  <SR_FactoryOutpost.description>负责生产和加工各类物资的生产据点。</SR_FactoryOutpost.description>
+  <!-- EN: The factory is under construction; once completed production and processing can begin. -->
+  <SR_FactoryOutpost.comps.PawnLendCompBuildSelfActivate.buildDescription>工厂正在搭建，完工后可进行生产加工作业。</SR_FactoryOutpost.comps.PawnLendCompBuildSelfActivate.buildDescription>
+  <!-- EN: Under construction -->
+  <SR_FactoryOutpost.comps.PawnLendCompBuildSelfActivate.buildLabel>在建设施</SR_FactoryOutpost.comps.PawnLendCompBuildSelfActivate.buildLabel>
+  
+  <!-- EN: Farming Outpost -->
+  <SR_FarmingOutpost.label>农场</SR_FarmingOutpost.label>
+  <!-- EN: A production outpost responsible for basic crop planting and storage. -->
+  <SR_FarmingOutpost.description>负责基础农作物种植与收储的生产据点。</SR_FarmingOutpost.description>
+  <!-- EN: The farming outpost is under construction; once completed crop production can begin. -->
+  <SR_FarmingOutpost.comps.PawnLendCompBuildSelfActivate.buildDescription>农场正在搭建，完工后可进行农作物种植。</SR_FarmingOutpost.comps.PawnLendCompBuildSelfActivate.buildDescription>
+  <!-- EN: Under construction -->
+  <SR_FarmingOutpost.comps.PawnLendCompBuildSelfActivate.buildLabel>在建设施</SR_FarmingOutpost.comps.PawnLendCompBuildSelfActivate.buildLabel>
+  
+  <!-- EN: Gathering Site -->
+  <SR_GatheringOutpost.label>集会</SR_GatheringOutpost.label>
+  <!-- EN: A gathering site used for trading and quick liquidation of goods. -->
+  <SR_GatheringOutpost.description>用于交易与物资快速变卖的集会据点。</SR_GatheringOutpost.description>
+  <!-- EN: The gathering site is under construction; once completed goods can be liquidated. -->
+  <SR_GatheringOutpost.comps.PawnLendCompQuickSell.buildDescription>集会设施正在搭建，完工后可进行物资变现。</SR_GatheringOutpost.comps.PawnLendCompQuickSell.buildDescription>
+  <!-- EN: Under construction -->
+  <SR_GatheringOutpost.comps.PawnLendCompQuickSell.buildLabel>在建设施</SR_GatheringOutpost.comps.PawnLendCompQuickSell.buildLabel>
+  
+  <!-- EN: Hospital -->
+  <SR_Hospital.label>医院</SR_Hospital.label>
+  <!-- EN: A medical facility used to treat the wounded and provide healthcare services. -->
+  <SR_Hospital.description>用于治疗伤员和提供医疗服务的医疗机构。</SR_Hospital.description>
+  <!-- EN: The hospital facility is under construction; once completed it will provide medical services. -->
+  <SR_Hospital.comps.PawnLendCompBuildSelfActivate.buildDescription>医院设施正在搭建，完工后可提供医疗服务。</SR_Hospital.comps.PawnLendCompBuildSelfActivate.buildDescription>
+  <!-- EN: Under construction -->
+  <SR_Hospital.comps.PawnLendCompBuildSelfActivate.buildLabel>在建设施</SR_Hospital.comps.PawnLendCompBuildSelfActivate.buildLabel>
+  
+  <!-- EN: Military Outpost -->
+  <SR_MilitaryOutpostA.label>军事据点</SR_MilitaryOutpostA.label>
+  <!-- EN: An outpost where a caravan can station and conduct military operations. -->
+  <SR_MilitaryOutpostA.description>一个可由远行队驻留并进行军事作业的据点。</SR_MilitaryOutpostA.description>
+  <!-- EN: Military outpost under construction. -->
+  <SR_MilitaryOutpostA.comps.PawnLendCompMilitary.buildDescription>军事据点正在搭建。</SR_MilitaryOutpostA.comps.PawnLendCompMilitary.buildDescription>
+  <!-- EN: Under construction -->
+  <SR_MilitaryOutpostA.comps.PawnLendCompMilitary.buildLabel>在建设施</SR_MilitaryOutpostA.comps.PawnLendCompMilitary.buildLabel>
+  
+  <!-- EN: Military Outpost -->
+  <SR_MilitaryOutpostB.label>军事据点</SR_MilitaryOutpostB.label>
+  <!-- EN: A site where caravans can garrison and conduct military operations. -->
+  <SR_MilitaryOutpostB.description>一个可由远行队驻留并进行军事作业的据点。</SR_MilitaryOutpostB.description>
+  <!-- EN: The military outpost is being constructed. -->
+  <SR_MilitaryOutpostB.comps.PawnLendCompMilitary.buildDescription>军事据点正在搭建。</SR_MilitaryOutpostB.comps.PawnLendCompMilitary.buildDescription>
+  <!-- EN: Under Construction -->
+  <SR_MilitaryOutpostB.comps.PawnLendCompMilitary.buildLabel>在建设施</SR_MilitaryOutpostB.comps.PawnLendCompMilitary.buildLabel>
+  
+  <!-- EN: Mining Outpost -->
+  <SR_MiningOutpost.label>矿场</SR_MiningOutpost.label>
+  <!-- EN: An outpost where a caravan can station and carry out mining operations. -->
+  <SR_MiningOutpost.description>一个可由远行队驻留并进行采矿作业的据点。</SR_MiningOutpost.description>
+  <!-- EN: The mining outpost is under construction; once completed mining operations can begin. -->
+  <SR_MiningOutpost.comps.PawnLendCompBuildSelfActivate.buildDescription>矿场正在搭建，完工后可进行采矿作业。</SR_MiningOutpost.comps.PawnLendCompBuildSelfActivate.buildDescription>
+  <!-- EN: Under construction -->
+  <SR_MiningOutpost.comps.PawnLendCompBuildSelfActivate.buildLabel>在建设施</SR_MiningOutpost.comps.PawnLendCompBuildSelfActivate.buildLabel>
+  
+  <!-- EN: Signal Source -->
+  <SR_NewSettlement.label>信号来源</SR_NewSettlement.label>
+  
+  <!-- EN: Ranch Outpost -->
+  <SR_RanchOutpost.label>牧場</SR_RanchOutpost.label>
+  <!-- EN: An outpost responsible for animal husbandry, milk collection, and livestock product retrieval. -->
+  <SR_RanchOutpost.description>负责畜养、采乳与畜产回收的生产据点。</SR_RanchOutpost.description>
+  <!-- EN: The ranch is under construction; once completed animal husbandry operations can begin. -->
+  <SR_RanchOutpost.comps.PawnLendCompBuildSelfActivate.buildDescription>牧场正在搭建，完工后可进行畜养作业。</SR_RanchOutpost.comps.PawnLendCompBuildSelfActivate.buildDescription>
+  <!-- EN: Under construction -->
+  <SR_RanchOutpost.comps.PawnLendCompBuildSelfActivate.buildLabel>在建设施</SR_RanchOutpost.comps.PawnLendCompBuildSelfActivate.buildLabel>
+  
+  <!-- EN: Research Institute -->
+  <SR_ResearchInstitute.label>研究院</SR_ResearchInstitute.label>
+  <!-- EN: A base for blueprint validation and research. -->
+  <SR_ResearchInstitute.description>研究院</SR_ResearchInstitute.description>
+  <!-- EN: The research institute is being constructed; when finished it will prioritize distributing blueprints, or provide a research core if no blueprints are available. -->
+  <SR_ResearchInstitute.comps.PawnLendCompIntellectualResearch.buildDescription>研究院正在搭建，完工后可优先发放蓝图，若无可用蓝图则给予科研核心。</SR_ResearchInstitute.comps.PawnLendCompIntellectualResearch.buildDescription>
+  <!-- EN: Under construction -->
+  <SR_ResearchInstitute.comps.PawnLendCompIntellectualResearch.buildLabel>在建设施</SR_ResearchInstitute.comps.PawnLendCompIntellectualResearch.buildLabel>
+  
+  <!-- EN: Orbital Solar Sail Launch Station -->
+  <SR_SolarSailLaunchStation.label>在轨太阳帆发射站</SR_SolarSailLaunchStation.label>
+  <!-- EN: An orbital base that deploys solar sail arrays and transmits directed energy to the planet surface, safely converting it into grid power. -->
+  <SR_SolarSailLaunchStation.description>用于部署太阳帆阵列并向行星地表进行定向能量传输的轨道据点。</SR_SolarSailLaunchStation.description>
+  <!-- EN: The solar sail launch station is under construction; once completed it can launch solar sails. -->
+  <SR_SolarSailLaunchStation.comps.PawnLendCompUpgrade.buildDescription>在轨太阳帆发射站正在搭建，完工后可发射太阳帆。</SR_SolarSailLaunchStation.comps.PawnLendCompUpgrade.buildDescription>
+  <!-- EN: Under construction -->
+  <SR_SolarSailLaunchStation.comps.PawnLendCompUpgrade.buildLabel>在建设施</SR_SolarSailLaunchStation.comps.PawnLendCompUpgrade.buildLabel>
+  <!-- EN: Solar Sail Launch Station I -->
+  <SR_SolarSailLaunchStation.modExtensions.0.stages.0.label>太阳帆发射站 I</SR_SolarSailLaunchStation.modExtensions.0.stages.0.label>
+  <!-- EN: Target orbit established; test solar sail successfully launched. -->
+  <SR_SolarSailLaunchStation.modExtensions.0.stages.0.description>已确定好目标轨道，成功发射试验太阳帆。</SR_SolarSailLaunchStation.modExtensions.0.stages.0.description>
+  <!-- EN: Solar Sail Launch Station II -->
+  <SR_SolarSailLaunchStation.modExtensions.0.stages.1.label>太阳帆发射站 II</SR_SolarSailLaunchStation.modExtensions.0.stages.1.label>
+  <!-- EN: A faint solar sail array is visible. -->
+  <SR_SolarSailLaunchStation.modExtensions.0.stages.1.description>隐约可见的太阳帆阵列。</SR_SolarSailLaunchStation.modExtensions.0.stages.1.description>
+  <!-- EN: Solar Sail Launch Station III -->
+  <SR_SolarSailLaunchStation.modExtensions.0.stages.2.label>太阳帆发射站 III</SR_SolarSailLaunchStation.modExtensions.0.stages.2.label>
+  <!-- EN: Faint Dyson-sphere frameworks are visible; where were those frames launched from? -->
+  <SR_SolarSailLaunchStation.modExtensions.0.stages.2.description>隐约可见的戴森球框架，它们在哪发射的框架？</SR_SolarSailLaunchStation.modExtensions.0.stages.2.description>
+  <!-- EN: Solar Sail Launch Station IV -->
+  <SR_SolarSailLaunchStation.modExtensions.0.stages.3.label>太阳帆发射站 IV</SR_SolarSailLaunchStation.modExtensions.0.stages.3.label>
+  <!-- EN: Solar sails attached to the framework. -->
+  <SR_SolarSailLaunchStation.modExtensions.0.stages.3.description>太阳帆已吸附于框架上。</SR_SolarSailLaunchStation.modExtensions.0.stages.3.description>
+  <!-- EN: Solar Sail Launch Station V -->
+  <SR_SolarSailLaunchStation.modExtensions.0.stages.4.label>太阳帆发射站 V</SR_SolarSailLaunchStation.modExtensions.0.stages.4.label>
+  <!-- EN: Partially formed Dyson sphere. -->
+  <SR_SolarSailLaunchStation.modExtensions.0.stages.4.description>部分成型的戴森球。</SR_SolarSailLaunchStation.modExtensions.0.stages.4.description>
+  
+  <!-- EN: StarRing TV Station -->
+  <SR_TVStationOutpost.label>星造电视台</SR_TVStationOutpost.label>
+  <!-- EN: A TV station that provides entertainment broadcasts. -->
+  <SR_TVStationOutpost.description>提供文娱信号的电视台。</SR_TVStationOutpost.description>
+  <!-- EN: The broadcast station is being constructed; once completed it will provide entertainment signals. -->
+  <SR_TVStationOutpost.comps.PawnLendCompUpgrade.buildDescription>星造电视台正在搭建，完工后可提供文娱信号。</SR_TVStationOutpost.comps.PawnLendCompUpgrade.buildDescription>
+  <!-- EN: Under Construction -->
+  <SR_TVStationOutpost.comps.PawnLendCompUpgrade.buildLabel>在建设施</SR_TVStationOutpost.comps.PawnLendCompUpgrade.buildLabel>
+  <!-- EN: StarRing TV Station I -->
+  <SR_TVStationOutpost.modExtensions.0.stages.0.label>星造电视台 I</SR_TVStationOutpost.modExtensions.0.stages.0.label>
+  <!-- EN: An obscure TV station. -->
+  <SR_TVStationOutpost.modExtensions.0.stages.0.description>名不见经传的电视台。</SR_TVStationOutpost.modExtensions.0.stages.0.description>
+  <!-- EN: StarRing TV Station II -->
+  <SR_TVStationOutpost.modExtensions.0.stages.1.label>星造电视台 II</SR_TVStationOutpost.modExtensions.0.stages.1.label>
+  <!-- EN: A medium-sized TV station. -->
+  <SR_TVStationOutpost.modExtensions.0.stages.1.description>中等规模的电视台。</SR_TVStationOutpost.modExtensions.0.stages.1.description>
+  <!-- EN: StarRing TV Station III -->
+  <SR_TVStationOutpost.modExtensions.0.stages.2.label>星造电视台 III</SR_TVStationOutpost.modExtensions.0.stages.2.label>
+  <!-- EN: A modestly popular TV station. -->
+  <SR_TVStationOutpost.modExtensions.0.stages.2.description>小有人气的电视台。</SR_TVStationOutpost.modExtensions.0.stages.2.description>
+  <!-- EN: StarRing TV Station IV -->
+  <SR_TVStationOutpost.modExtensions.0.stages.3.label>星造电视台 IV</SR_TVStationOutpost.modExtensions.0.stages.3.label>
+  <!-- EN: A well-known TV station. -->
+  <SR_TVStationOutpost.modExtensions.0.stages.3.description>知名电视台。</SR_TVStationOutpost.modExtensions.0.stages.3.description>
+  <!-- EN: StarRing TV Station V -->
+  <SR_TVStationOutpost.modExtensions.0.stages.4.label>星造电视台 V</SR_TVStationOutpost.modExtensions.0.stages.4.label>
+  <!-- EN: A large TV station that even distributes some internal materials to us. -->
+  <SR_TVStationOutpost.modExtensions.0.stages.4.description>大型电视台，还会专门给我们发放点内部资料。</SR_TVStationOutpost.modExtensions.0.stages.4.description>
+  
+</LanguageData>

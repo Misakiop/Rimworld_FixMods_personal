@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <SR_Junior>一級貨品</SR_Junior>
+  <SR_Intermediate>二級貨品</SR_Intermediate>
+  <SR_Advanced>三級貨品</SR_Advanced>
+
+  <SR_OpenDialog>聯絡星環公司</SR_OpenDialog>
+  <SR_GoodsListLabel>本期貨品</SR_GoodsListLabel>
+  <SR_ShoppingCartLabel>購物車</SR_ShoppingCartLabel>
+  <SR_Purchase>立即購買</SR_Purchase>
+  <SR_CartNull>尚未選購任何商品</SR_CartNull>
+  <SR_NextLevel>下一貨運等級尚需貿易額度：{0} 白銀</SR_NextLevel>
+  <SR_MaxLevel>已達最高貨運等級</SR_MaxLevel>
+
+  <SR_GoodListNormal>一般管道</SR_GoodListNormal>
+  <SR_GoodListSpecial>專供管道</SR_GoodListSpecial>
+
+  <SR_LogisticsLabel>運輸中的貨品</SR_LogisticsLabel>
+
+  <SR_ReachMaxPurchaseLimit>{0} 的購買數量已達上限</SR_ReachMaxPurchaseLimit>
+  <SR_GoodsLeftCount>剩餘：可購 {0}</SR_GoodsLeftCount>
+  <SR_ArriveTime>預計將於 {0} 抵達</SR_ArriveTime>
+  <SR_TotalCost>總需支付：{0} 白銀</SR_TotalCost>
+  <SR_BasicGoodsValue>基礎貨品價值：{0} 白銀</SR_BasicGoodsValue>
+  <SR_Freight>運輸費用 {0} 白銀。其中：基礎運輸費為 {1} 白銀</SR_Freight>
+
+  <SR_FreightAddition>、額外運輸費用 {0} 白銀。\n\n這是因為您的貨品存在超重或超量情況。每個空投艙可承載的重量上限為 {1} KG，我們的服務中每個空投艙（不足一個亦按一個計算）收費 {2} 白銀。此外，對於重量小但體積大的貨品，超過 {3} 單位後，每滿一百單位（無條件進位）將額外收取 {4} 白銀。\n\n依空投艙數量與體積計算的運費彼此獨立，最終將採用較高者作為額外費用。\n\n目前您的購物車：\n貨品總重量 {5} KG，總數量 {6} 件。</SR_FreightAddition>
+
+  <SR_NegotiatorOffset>您的聯絡人 {0} 所屬種族提供額外折扣 {1}%</SR_NegotiatorOffset>
+  <SR_SilverAroundBeacon>殖民地可用白銀：{0}</SR_SilverAroundBeacon>
+  <SR_GrandTotal>目前與星環公司的貿易總額：{0} 白銀</SR_GrandTotal>
+
+  <SR_GrandTotalTip>依據當年度貿易總額（僅計算基礎貨品價值與使用星環公司服務的費用，不包含運費等其他費用），星環公司提供的貨品清單將顯示不同等級商品。當總額超過門檻後，較高等級貨品將於下一次清單更新時出現。</SR_GrandTotalTip>
+
+  <SR_LevelTip>星環公司一般將貨品由低至高分為三類：一級、二級、三級。當年度貿易總額超過 {0} 時，清單將出現二級商品；超過 {1} 時，將出現三級商品。</SR_LevelTip>
+
+  <SR_AreYouSureTip>確定要執行此操作？</SR_AreYouSureTip>
+  <SR_ClearCart>清空購物車</SR_ClearCart>
+
+  <SR_StampCountExpected>可獲得印花：{0}</SR_StampCountExpected>
+  <SR_StampCountNow>現有印花：{0}</SR_StampCountNow>
+
+  <SR_Refresh>您可以消耗 1 點印花立即刷新商店商品。\n手動刷新不影響商品自動刷新。\n\n目前擁有印花：{0}</SR_Refresh>
+
+  <SR_StampDesc>印花是與星環公司交易時，依單筆貿易額度定量發放的憑證。印花僅作為訂購星環公司服務的準入憑證。</SR_StampDesc>
+
+  <SR_StampTransDesc>印花轉換率為每 {0} 白銀商品價值（不含基礎運費與大宗貨物運費）轉換 1 點印花。多次交易間無法累積差額以獲得額外印花。\n\n印花自首次建立聯繫起計時，每 120 日（即邊緣世界兩年）清空，請及時使用。\n\n每筆交易的印花將於該批貨品抵達後發放。</SR_StampTransDesc>
+
+  <SR_CurrentStamp>目前系統記錄您的印花數量為：{0}</SR_CurrentStamp>
+
+  <SR_OrderNum>訂單 {0}</SR_OrderNum>
+  <SR_OrderPlacedTime>下單時間：</SR_OrderPlacedTime>
+  <SR_OrderArrivedTime>將於 {0} 抵達</SR_OrderArrivedTime>
+  <SR_GoodsOrderLabel>貨品清單：</SR_GoodsOrderLabel>
+
+  <SR_RecycleShipName>星環回收艦</SR_RecycleShipName>
+  <SR_CallRecycleShipLabel>呼叫回收艦</SR_CallRecycleShipLabel>
+  <SR_CallRecycleShipDesc>呼叫回收艦可選擇消耗 1000 白銀或 1 點印花。\n\n回收艦將以低價回收殖民地不需要的物品。</SR_CallRecycleShipDesc>
+
+  <SR_StampCost>印花消耗：{0}</SR_StampCost>
+  <SR_UseStampLabel>使用印花</SR_UseStampLabel>
+  <SR_SilverCost>白銀消耗：{0}</SR_SilverCost>
+  <SR_UseSilverLabel>使用白銀</SR_UseSilverLabel>
+
+  <SR_ConfirmButton>確認支援並選擇目標地格</SR_ConfirmButton>
+  <SR_CurrentMap>(目前地圖)</SR_CurrentMap>
+
+  <SR_TipTipTiplol>圖片僅為示意，請以實際內容為準，最終解釋權歸星環公司™所有</SR_TipTipTiplol>
+
+  <SR_HireFree>僱用免費</SR_HireFree>
+  <SR_WageFree>長期僱用</SR_WageFree>
+  <SR_HireCostSilver>白銀：{0}</SR_HireCostSilver>
+  <SR_HireCostStamp>印花：{0}</SR_HireCostStamp>
+
+  <SR_WeaponLabel>攜帶武器：</SR_WeaponLabel>
+  <SR_ApparelLabel>攜帶裝備：</SR_ApparelLabel>
+  <SR_InventoryLabel>攜帶物品：</SR_InventoryLabel>
+  <SR_CostLabel>僱用費用：</SR_CostLabel>
+  <SR_Null>無</SR_Null>
+
+  <SR_CanNotHireDesc>在貿易額超過 {0} 前無法僱用此單位！</SR_CanNotHireDesc>
+
+  <SR_WagesLabelHour>時薪：{0}</SR_WagesLabelHour>
+  <SR_WagesLabelDay>日薪：{0}</SR_WagesLabelDay>
+
+  <SR_HireTimeText_Hour>僱用時數</SR_HireTimeText_Hour>
+  <SR_HireTimeText_Day>僱用天數</SR_HireTimeText_Day>
+  <SR_HireCountText>僱用人數</SR_HireCountText>
+  <SR_HireLimit>僱用上限</SR_HireLimit>
+
+  <SR_CashRegisterLabel>應付款項：</SR_CashRegisterLabel>
+  <SR_HireConfirmButton>確認僱用</SR_HireConfirmButton>
+
+  <SR_MercenaryArriveTime>{0} 小時內抵達</SR_MercenaryArriveTime>
+  <SR_UrgentTrans>加急</SR_UrgentTrans>
+
+  <SR_UrgentTransDesc>若您急需人員，可選擇加急運送。\n\n選擇加急後，僱用費用將加倍（薪資不變），運送時間減半。\n\n啟用加急時，抵達時間將以黃色顯示。</SR_UrgentTransDesc>
+
+  <SR_MercenaryArrived>您僱用的幹員小隊已抵達</SR_MercenaryArrived>
+
+  <SR_MercenaryOrderLabel>現役幹員：</SR_MercenaryOrderLabel>
+  <SR_MercenaryArrivingLabel>運送中的幹員：</SR_MercenaryArrivingLabel>
+  <SR_MercenaryLeaveLabel>離開於：{0}</SR_MercenaryLeaveLabel>
+  <SR_MercenaryNoLeaveLabel>長期僱用幹員可手動遣散。</SR_MercenaryNoLeaveLabel>
+
+  <SR_IsLeaving>正在離開</SR_IsLeaving>
+  <SR_ConfirmLeavingButton>確認遣散</SR_ConfirmLeavingButton>
+  <SR_MercenaryLeaveButton>遣散</SR_MercenaryLeaveButton>
+  <SR_MercenaryLeaveCancelButton>取消</SR_MercenaryLeaveCancelButton>
+  <SR_MercenaryExtend>續約</SR_MercenaryExtend>
+  <SR_MercenaryExtendNotEnoughSilver>白銀不足</SR_MercenaryExtendNotEnoughSilver>
+
+  <SR_NoUpgrade>此機型無可用升級組件</SR_NoUpgrade>
+  <SR_Unfit>不相容插件：</SR_Unfit>
+  <SR_Installed>（已安裝）</SR_Installed>
+  <SR_Uninstallable>不可拆卸</SR_Uninstallable>
+  <SR_Installing>（安裝中）</SR_Installing>
+  <SR_Uninstalling>（拆卸中）</SR_Uninstalling>
+
+  <SR_Resign_FloatMenuOption>從星環辭職</SR_Resign_FloatMenuOption>
+  <SR_Resign_No>……抱歉，打錯電話。</SR_Resign_No>
+  <SR_Resign_Disabled>沒有理由放棄這麼好的工作</SR_Resign_Disabled>
+  <SR_Resign_Canceled>祝您有美好的一天。</SR_Resign_Canceled>
+
+  <SR_CodeEmpty>等待輸入啟用碼</SR_CodeEmpty>
+  <SR_PromoCodeEffect>啟用碼 {0} 效果：{1}，為您節省 {2} 白銀</SR_PromoCodeEffect>
+  <SR_DataPanel>開啟／收合貿易資料面板</SR_DataPanel>
+  <SR_PromoCode>開啟／收合啟用碼輸入框</SR_PromoCode>
+  <SR_CodePlaceholder>等待輸入啟用碼</SR_CodePlaceholder>
+  <SR_NoPromoCode>沒有可用的啟用碼</SR_NoPromoCode>
+  <SR_NoPromoCodeSelected>有可使用的啟用碼</SR_NoPromoCodeSelected>
+  <SR_PromoCodeLabel>使用啟用碼：</SR_PromoCodeLabel>
+  <SR_PromoCodeExpireWithin>{0} 後到期</SR_PromoCodeExpireWithin>
+
+</LanguageData>

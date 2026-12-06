@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  <SR_StoryNode_Stage3_A.choices.0.choiceText>嗯？怎麼又有陌生通訊？騷擾通訊嗎？難道 PMC 公司把我的個人資訊賣了？！真這樣我可得控制一下你了 PMC 公司。喂？！你是什麼東西？</SR_StoryNode_Stage3_A.choices.0.choiceText>
+  <SR_StoryNode_Stage3_A.Text>一段陌生的通訊訊號突然閃爍起來，又是新的通訊頻段。這次與上次不一樣，好像是來自個人，透過解碼，好像並沒有看到與公司有關的字樣。</SR_StoryNode_Stage3_A.Text>
+
+  <SR_StoryNode_Stage3_AA.choices.0.choiceText>？！怎麼是你，不好意思，我以為是騷擾通訊。不過，你這次怎麼用個人頻段了？公司頻段又壞了？</SR_StoryNode_Stage3_AA.choices.0.choiceText>
+  <SR_StoryNode_Stage3_AA.Text>「？！什麼？！什麼？！你怎麼這麼沒禮貌？！我一定要去你的殖民地把你的頭拧掉！！！」</SR_StoryNode_Stage3_AA.Text>
+
+  <SR_StoryNode_Stage3_AAA.choices.0.choiceText>唉，你這人嘴真硬，誰沒事用個人頻段跟客戶通訊？撒謊也找個合理理由好吧。說吧，怎麼了。</SR_StoryNode_Stage3_AAA.choices.0.choiceText>
+  <SR_StoryNode_Stage3_AAA.Text>「這個....這個嘛，倒不是壞了……」 「我....我只是想不用公司頻段，不行嗎？偶爾用個人頻段跟你通訊也無妨吧？」</SR_StoryNode_Stage3_AAA.Text>
+
+  <SR_StoryNode_Stage3_AAAA.choices.0.choiceText>欸，你這話我怎麼覺得你是來蹭吃蹭喝的。別開玩笑了，我很忙，沒什麼事就掛了啊。</SR_StoryNode_Stage3_AAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage3_AAAA.Text>「就.....沒事啊，沒事，想跟你聊聊天而已，了解一下你們殖民地的情況。」 「有沒有什麼缺人手，或者缺物資之類的，或者.....或者不介意多一兩個人吃飯之類的？」</SR_StoryNode_Stage3_AAAA.Text>
+
+  <SR_StoryNode_Stage3_AAAAA.choices.0.choiceText>？除名？黑名單？這懲罰有點大啊，投訴太多了？那也不至於吧，你是不是有事瞞著我？</SR_StoryNode_Stage3_AAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage3_AAAAA.Text>「欸欸欸，別，別掛，我說，我說還不行嗎，其實.....」 「唉，我，我和姐姐被公司除名了，還被列入黑名單....」 「雖然說也可以回老家，但還是想看看有沒有其他地方去，就想到了你，所以來問問....」</SR_StoryNode_Stage3_AAAAA.Text>
+
+  <SR_StoryNode_Stage3_AAAAAA.choices.0.choiceText>嗯，洗耳恭聽，說吧。</SR_StoryNode_Stage3_AAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage3_AAAAAA.choices.1.choiceText>且慢，現在實在太忙，我先掛了。</SR_StoryNode_Stage3_AAAAAA.choices.1.choiceText>
+  <SR_StoryNode_Stage3_AAAAAA.choices.2.choiceText>我管你這的那的，現在殖民地建設很缺人啊。也就是多一兩張嘴吃飯罷了，快點過來。</SR_StoryNode_Stage3_AAAAAA.choices.2.choiceText>
+  <SR_StoryNode_Stage3_AAAAAA.Text>「哈.....你真的想聽嗎？」 「這可不算什麼開心事，倒不如說...」 「你確定嗎？這些說來話長，先說好啊，聽完可不許安慰我啊！不然我一定要拧掉你的頭！」</SR_StoryNode_Stage3_AAAAAA.Text>
+
+  <SR_StoryNode_Stage3_AAAAAAA.choices.0.choiceText>...</SR_StoryNode_Stage3_AAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage3_AAAAAAA.Text>「哈...這一切都是為了替我的父母報仇...」 「利用 PMC 公司的情報網，找到那個組織，向他們復仇...」 「我的父母...是在黑市最陰暗的角落相遇的。那時他們都還只是無名小卒，靠接一些見不得光的委託維生。」 「從最初的小偷小摸，到後來的暗殺、毒品走私、機密交易...他們手上的活計越來越危險，名聲也越來越大。」 「在黑市那種地方，名聲往往意味著更多麻煩。」 「後來有個神祕組織找上他們，具體條件我不清楚...也許是巨額報酬，也許是權力地位。總之，他們毫不猶豫加入了。」</SR_StoryNode_Stage3_AAAAAAA.Text>
+
+  <SR_StoryNode_Stage3_AAAAAAAA.choices.0.choiceText>...</SR_StoryNode_Stage3_AAAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage3_AAAAAAAA.Text>「在組織的庇護下，他們的'生意'越做越大...但也變得越來越不像人」 「直到...我的出生。」 「說來諷刺，兩個冷血的黑市傭兵，居然會因為一個嬰兒動搖了...」 「他們開始拒絕某些任務，甚至想退出組織。」 （突然的冷笑） 「當然，在那種世界裡，'金盆洗手'從來只是個笑話。」</SR_StoryNode_Stage3_AAAAAAAA.Text>
+
+  <SR_StoryNode_Stage3_AAAAAAAAA.choices.0.choiceText>...</SR_StoryNode_Stage3_AAAAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage3_AAAAAAAAA.Text>「我出生後，他們就像變了個人。突然間放棄所有見不得光的勾當，帶著我躲進深山裡的老宅...」 （輕笑）「你能想像嗎？兩個手上沾滿血的傭兵，每天研究怎麼換尿布。」 「記憶中，爸爸總愛和我玩解謎遊戲，他說這能'培養觀察力'...」 「媽媽會在我解不出題時偷偷給提示，女僕姐姐...也時刻在我身邊關心我」 「那是我一生中最幸福的時光」</SR_StoryNode_Stage3_AAAAAAAAA.Text>
+
+  <SR_StoryNode_Stage3_AAAAAAAAAA.choices.0.choiceText>...</SR_StoryNode_Stage3_AAAAAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage3_AAAAAAAAAA.Text>「可是沾染黑暗的人，無論逃到哪裡，最後都會被黑暗吞噬」 「那天爸爸媽媽去採購生活物資，順路去拜訪朋友，家裡只剩女僕姐姐照料我」 「我永遠記得大門被踹開的聲音。女僕姐姐把我塞進密道時，血滴在我臉上的溫度...」 「因害怕而發出的聲音被那群人發現，之後他們把我帶走，留下紙條，帶到某個廢棄工廠的小黑屋中」</SR_StoryNode_Stage3_AAAAAAAAAA.Text>
+
+  <SR_StoryNode_Stage3_AAAAAAAAAAA.choices.0.choiceText>...</SR_StoryNode_Stage3_AAAAAAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage3_AAAAAAAAAAA.Text>「在飢餓、害怕、黑暗中度過，不知過了多久，我仿佛聽到爸媽的呼喊聲」 「我拼盡全力呼喊，希望他們能發現我，找到我」 「昏暗房間的大門傳來被打開的聲音，一道光亮照進來，我竭盡全力呼喊著爸爸媽媽」 「可當我看到爸爸媽媽時，我感到害怕，他們身上受了傷」 「可就算如此仍微笑著對我說，對不起啊，小鴞，爸爸媽媽來晚了，還跟在他們身後的有位叔叔」 「我用盡最後力量擁入他們懷中，那種溫暖、安全感，至今仍記憶猶新」</SR_StoryNode_Stage3_AAAAAAAAAAA.Text>
+
+  <SR_StoryNode_Stage3_AAAAAAAAAAAA.choices.0.choiceText>...</SR_StoryNode_Stage3_AAAAAAAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage3_AAAAAAAAAAAA.Text>「叔叔催促時間緊迫，不能再耽擱了，爸爸把我抱到叔叔懷中，我很害怕，不想離開爸爸媽媽」 「可爸爸媽媽依然微笑，爸爸說，這是一個新的謎題，小鴞想知道是什麼嗎？那就去找出來吧，不懂得問問叔叔」 「我吵鬧著，為什麼不是問媽媽，我想問他們去哪」 「他們只是笑著說，沒關係，你先去找吧，爸爸媽媽隨後會趕到」</SR_StoryNode_Stage3_AAAAAAAAAAAA.Text>
+
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAA.choices.0.choiceText>你恨他們嗎？</SR_StoryNode_Stage3_AAAAAAAAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAA.Text>「媽媽最後在我耳邊說的話...我至今記得...」 「'這次媽媽給提示哦...答案就在叔叔那裡...要乖乖解謎...'他們的手指...明明在發抖...卻還是...和我拉勾...」 「叔叔抱我跑出去時...我回頭看見...他們...往另一個方向去了...」 「叔叔把我帶到陌生人家，在那裡我遇到姐姐，詩音。之後爸媽再也沒回來找我」 「後來管家和詩音陪我找到了爸媽藏的寶藏，得知整件事」</SR_StoryNode_Stage3_AAAAAAAAAAAAA.Text>
+
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAA.choices.0.choiceText>...</SR_StoryNode_Stage3_AAAAAAAAAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAA.Text>「我恨他們...」 「恨他們讓我一個人承受這一切...恨他們沾滿罪惡的雙手...」 「可是...」 「那些與爸爸一起玩遊戲的日子，向媽媽撒嬌的日子，與女僕姐姐一起嬉笑打鬧的日子...」 「那些星光般的回憶...是我一生最幸福的時光」</SR_StoryNode_Stage3_AAAAAAAAAAAAAA.Text>
+
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAAA.choices.0.choiceText>難道你就沒想過把這件事散出去嗎</SR_StoryNode_Stage3_AAAAAAAAAAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAAA.Text>「隨著追查深入，最後發現那個組織本身就是 PMC 最大股東之一。PMC 一向標榜'絕不將武器用於主動攻擊'」 「當這個組織的行為開始曝光時，PMC 才發現自己已被蠶食已久，因此 PMC 想擺脫控制。而我，就是他們選中的完美棋子」 「等我完成任務，他們就能隨便找個藉口把我除名。這計畫天衣無縫——既不用親自玷污聲譽，又能以歼滅黑暗組織名義，贏得更多聲譽和投資」</SR_StoryNode_Stage3_AAAAAAAAAAAAAAA.Text>
+
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAAAA.choices.0.choiceText>你真的很堅強，這世界也真的不公平啊</SR_StoryNode_Stage3_AAAAAAAAAAAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAAAA.Text>「那只是白費力氣」 「PMC 對內部消息封鎖滴水不漏。外界根本不知道真相，就算那個黑暗組織被消滅，人們也只會以為是 PMC 在維護世界和平」 「要是突然有人跳出來邀功說'是我幹的'，大眾只會當他是瘋子。」 「畢竟沒人會相信，一個普通人能對抗如此龐大的組織。」 「最終，這事只會被當作無稽之談，不了了之」</SR_StoryNode_Stage3_AAAAAAAAAAAAAAAA.Text>
+
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAA.choices.0.choiceText>冷靜點！我只是在感慨而已。所以...你現在打算找個新地方安頓下來？</SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAA.Text>「這世界本來就不公平...」 「還有你剛才安慰我了是吧？！我從一開始就說了，聽我說完不許安慰我！！我要拧掉你的頭哦！」</SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAA.Text>
+
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAAA.choices.0.choiceText>呵...無非就是家裡多雙筷子的事。來吧，歡迎加入我的殖民地——從今天起，這裡就是你的新家了。</SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAAA.Text>「嗯...雖然可以和姐姐一起回老家，但我想繼續看看這個世界。過去的執念已了結，我想重新開始我的人生。」 「所以...你應該不會拒絕收留我吧？」（聲音漸弱，帶著試探）</SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAAA.Text>
+
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAAAA.choices.0.choiceText>關閉通訊</SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAAAA.Text>「我就知道你不會拒絕！」（聲音突然雀躍） 「哦對了，姐姐可能也會過來，目前她得先回老家處理一些事情——」</SR_StoryNode_Stage3_AAAAAAAAAAAAAAAAAAA.Text>
+
+  <SR_StoryNode_Stage3_AAAAAAB.choices.0.choiceText>結束通訊</SR_StoryNode_Stage3_AAAAAAB.choices.0.choiceText>
+  <SR_StoryNode_Stage3_AAAAAAB.Text>「也好，那既然如此我跟姐姐還是回老家吧」 「這邊還有一些我們小隊剩下的補給品，小隊也解散了，之後已用不到了，雖然不多，希望你不嫌棄，就收下吧，拜拜~」</SR_StoryNode_Stage3_AAAAAAB.Text>
+
+  <SR_StoryNode_Stage3_AAAAAAC.choices.0.choiceText>少廢話，快給我過來，現在立刻馬上！</SR_StoryNode_Stage3_AAAAAAC.choices.0.choiceText>
+  <SR_StoryNode_Stage3_AAAAAAC.Text>「欸？我還以為....你會拒絕的」</SR_StoryNode_Stage3_AAAAAAC.Text>
+</LanguageData>

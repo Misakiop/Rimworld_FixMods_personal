@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingSetMakerDef>
+    <defName>SR_Cooking_SelfReward</defName>
+    <root Class="ThingSetMaker_MarketValue">
+      <fixedParams>
+        <filter>
+          <thingSetMakerTagsToAllow>
+            <li>SR_Meal</li>
+          </thingSetMakerTagsToAllow>
+        </filter>
+      </fixedParams>
+    </root>
+  </ThingSetMakerDef>
+
+  <ThingSetMakerDef>
+    <defName>SR_Farming_SelfReward</defName>
+    <root Class="ThingSetMaker_MarketValue">
+      <fixedParams>
+        <filter>
+          <categories>
+            <li>PlantFoodRaw</li>
+            <li>PlantMatter</li>
+          </categories>
+        </filter>
+      </fixedParams>
+    </root>
+  </ThingSetMakerDef>
+
+  <ThingSetMakerDef>
+    <defName>SR_Mining_SelfReward</defName>
+    <root Class="ThingSetMaker_MarketValue">
+      <fixedParams>
+        <filter>
+          <categories>
+            <li>ResourcesRaw</li>
+          </categories>
+          <disallowedThingDefs>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">GravlitePanel</li>
+          </disallowedThingDefs>
+        </filter>
+      </fixedParams>
+    </root>
+  </ThingSetMakerDef>
+
+  <ThingSetMakerDef>
+    <defName>SR_Ranch_SelfReward</defName>
+    <root Class="ThingSetMaker_RandomOption">
+      <options>
+        <li>
+          <weight>1</weight>
+          <thingSetMaker Class="ThingSetMaker_MarketValue">
+            <fixedParams>
+              <filter>
+                <categories>
+                  <li>MeatRaw</li>
+                  <li>AnimalProductRaw</li>
+                  <li>Fish</li>
+                  <li>Leathers</li>
+                </categories>
+              </filter>
+            </fixedParams>
+          </thingSetMaker>
+        </li>
+        <li>
+          <weight>0.1</weight>
+          <thingSetMaker Class="ThingSetMaker_MarketValue">
+            <fixedParams>
+              <filter>
+                <thingSetMakerTagsToAllow>
+                  <li>AnimalPart</li>
+                </thingSetMakerTagsToAllow>
+              </filter>
+            </fixedParams>
+          </thingSetMaker>
+        </li>
+      </options>
+    </root>
+  </ThingSetMakerDef>
+
+  <ThingSetMakerDef>
+    <defName>SR_Factory_SelfReward</defName>
+    <root Class="ThingSetMaker_RandomOption">
+      <options>
+        <li>
+          <weight>1</weight>
+          <thingSetMaker Class="ThingSetMaker_MarketValue">
+            <fixedParams>
+              <qualityGenerator>Reward</qualityGenerator>
+              <filter>
+                <categories>
+                  <li>SR_Weapons</li>
+                </categories>
+                <thingSetMakerTagsToDisallow>
+                  <li>SR_QuestRewardWeapon</li>
+                </thingSetMakerTagsToDisallow>
+                <thingSetMakerTagsToAllow>
+                  <li>SR_ApparelMilitary</li>
+                  <li>SR_Component</li>
+                </thingSetMakerTagsToAllow>
+              </filter>
+            </fixedParams>
+          </thingSetMaker>
+        </li>
+        <li>
+          <weight>0.1</weight>
+          <thingSetMaker Class="ThingSetMaker_MarketValue">
+            <fixedParams>
+              <qualityGenerator>Super</qualityGenerator>
+              <filter>
+                <thingSetMakerTagsToAllow>
+                  <li>SR_QuestRewardWeapon</li>
+                </thingSetMakerTagsToAllow>
+              </filter>
+            </fixedParams>
+          </thingSetMaker>
+        </li>
+      </options>
+    </root>
+  </ThingSetMakerDef>
+</Defs>

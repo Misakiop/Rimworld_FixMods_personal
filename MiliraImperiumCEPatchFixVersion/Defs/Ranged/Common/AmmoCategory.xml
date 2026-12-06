@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Shared Milira Imperium CE ammo categories + recipe abstract bases -->
+
+  <ThingCategoryDef>
+    <defName>AmmoMiliraImperium</defName>
+    <label>Milira Imperium ammo</label>
+    <parent>Ammo</parent>
+    <iconPath>UI/Icons/ThingCategories/AmmoAdvanced</iconPath>
+  </ThingCategoryDef>
+
+  <ThingCategoryDef>
+    <defName>AmmoMiliraImperiumGauss</defName>
+    <label>Milira Imperium gauss</label>
+    <parent>AmmoMiliraImperium</parent>
+    <iconPath>UI/Icons/ThingCategories/CaliberCharge</iconPath>
+  </ThingCategoryDef>
+
+  <ThingCategoryDef>
+    <defName>AmmoMiliraImperiumHeavy</defName>
+    <label>Milira Imperium heavy</label>
+    <parent>AmmoMiliraImperium</parent>
+    <iconPath>UI/Icons/ThingCategories/CaliberCannon</iconPath>
+  </ThingCategoryDef>
+
+  <ThingCategoryDef>
+    <defName>AmmoMiliraImperiumShotgun</defName>
+    <label>Milira Imperium shotshell</label>
+    <parent>AmmoMiliraImperium</parent>
+    <iconPath>UI/Icons/ThingCategories/CaliberShotgun</iconPath>
+  </ThingCategoryDef>
+
+  <ThingCategoryDef>
+    <defName>AmmoMiliraImperiumRail</defName>
+    <label>Milira Imperium rail sabot</label>
+    <parent>AmmoMiliraImperium</parent>
+    <iconPath>UI/Icons/ThingCategories/CaliberRailgunHighCaliber</iconPath>
+  </ThingCategoryDef>
+
+  <ThingCategoryDef>
+    <defName>AmmoMiliraImperiumPlasma</defName>
+    <label>Milira Imperium plasma shell</label>
+    <parent>AmmoMiliraImperium</parent>
+    <iconPath>UI/Icons/ThingCategories/CaliberPlasmaLarge</iconPath>
+  </ThingCategoryDef>
+
+  <RecipeDef Name="MI_AmmoRecipeBenchBase" ParentName="AmmoRecipeBase" Abstract="True">
+    <recipeUsers>
+      <li>Milira_SunBlastFurnace</li>
+      <li>Milira_UniversalBench</li>
+      <li>Milira_GravityLoom</li>
+    </recipeUsers>
+  </RecipeDef>
+
+  <RecipeDef Name="MI_AmmoRecipeGaussMilitary" ParentName="MI_AmmoRecipeBenchBase" Abstract="True">
+    <researchPrerequisite>Milira_ImperiumMilitaryEquipment</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>7</Crafting>
+      <Intellectual>6</Intellectual>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef Name="MI_AmmoRecipeGaussHeavy" ParentName="MI_AmmoRecipeBenchBase" Abstract="True">
+    <researchPrerequisite>MI_ResearchProjectDef_SHC</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>10</Crafting>
+      <Intellectual>8</Intellectual>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef Name="MI_AmmoRecipeGaussCivilian" ParentName="MI_AmmoRecipeBenchBase" Abstract="True">
+    <researchPrerequisite>MI_ResearchProjectDef_NM</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>6</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef Name="MI_AmmoRecipePlasmaJumbo" ParentName="MI_AmmoRecipeBenchBase" Abstract="True">
+    <researchPrerequisite>Milira_ImperiumJumboMilitaryEquipment</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>10</Crafting>
+      <Intellectual>9</Intellectual>
+    </skillRequirements>
+  </RecipeDef>
+
+  <RecipeDef Name="MI_AmmoRecipeSpecial" ParentName="MI_AmmoRecipeBenchBase" Abstract="True">
+    <researchPrerequisite>Milira_SkuldTech</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>8</Crafting>
+    </skillRequirements>
+  </RecipeDef>
+
+</Defs>

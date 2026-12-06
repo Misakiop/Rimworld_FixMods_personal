@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <RecipeDef ParentName="MI_AmmoRecipeLaserEnergy">
+    <defName>MakeAmmo_MiliraLaserChargePack_Imperium</defName>
+    <label>make Milira laser charge pack x500 (Imperium)</label>
+    <description>Craft 500 Milira laser charge packs with Imperium workshop materials.</description>
+    <jobString>Making Milira laser charge packs.</jobString>
+    <workAmount>9200</workAmount>
+    <ingredients>
+      <li><filter><thingDefs><li>Plasteel</li></thingDefs></filter><count>8</count></li>
+      <li><filter><thingDefs><li>Steel</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>ComponentIndustrial</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>Milira_SunPlateSteel</li></thingDefs></filter><count>8</count></li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Plasteel</li><li>Steel</li><li>ComponentIndustrial</li>
+        <li>Milira_SunPlateSteel</li><li>Milira_SolarCrystal</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products><Ammo_MiliraLaserChargePack>500</Ammo_MiliraLaserChargePack></products>
+  </RecipeDef>
+
+</Defs>

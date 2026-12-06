@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: fuel consuming speed -->
+  <SR_FuelConsumingSpeed.label>燃料消耗速率</SR_FuelConsumingSpeed.label>
+  <!-- EN: A multiplier on the fuel consuming speed. -->
+  <SR_FuelConsumingSpeed.description>燃料消耗乘數。</SR_FuelConsumingSpeed.description>
+  
+  <!-- EN: power yield -->
+  <SR_PowerYield.label>電力產出率</SR_PowerYield.label>
+  <!-- EN: A multiplier on the power yield. -->
+  <SR_PowerYield.description>電力產出乘數。</SR_PowerYield.description>
+  
+</LanguageData>

@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: 「试试看吧...」\n（慢慢调高信号强度）「...喂？能听清楚吗？」 -->
+  <SR_StoryNode_Stage1_A.choices.0.choiceText>「試試看吧...」\n（慢慢調高訊號強度）「...喂？聽得清楚嗎？」</SR_StoryNode_Stage1_A.choices.0.choiceText>
+  <!-- EN: "算了，安全第一"\n（果断关闭通讯）\n"还是重新联系贸易商吧" -->
+  <SR_StoryNode_Stage1_A.choices.1.choiceText>「算了，安全第一」\n（果斷關閉通訊）\n「還是重新聯絡貿易商吧」</SR_StoryNode_Stage1_A.choices.1.choiceText>
+  <!-- EN: ... -->
+  <SR_StoryNode_Stage1_A.Text>（持續的電流雜音中，突然傳來斷斷續續的人聲）\n\n「嗞……嗞……你是……嗞……什麼人……嗞……」\n（訊號劇烈波動，句子被撕成碎片）\n「……陌生……嗞……的通訊……頻道……請……嗞……說明來……嗞嗞……」\n\n（嘖，本來想聯絡星環公司訂購一些貨物的，結果點到下面的圖像跑到這個奇怪的頻段……對面聽起來不像商人，但也沒直接切斷……要回應嗎？）\n\n「嗞嗞...調整...嗞....強度...嗞嗞..」\n\n（照對方說的增強訊號？萬一是重要通訊呢……）</SR_StoryNode_Stage1_A.Text>
+  
+  <!-- EN: 关闭通讯 -->
+  <SR_StoryNode_Stage1_A_DeadEnd.choices.0.choiceText>關閉通訊</SR_StoryNode_Stage1_A_DeadEnd.choices.0.choiceText>
+  <!-- EN: （在关闭前似乎听到对面传来模糊的回应...） -->
+  <SR_StoryNode_Stage1_A_DeadEnd.Text>（在關閉前似乎聽到對面傳來模糊的回應……）</SR_StoryNode_Stage1_A_DeadEnd.Text>
+  
+  <!-- EN: 抱、抱歉！我是来找星环贸易部的，通讯台操作意外跳转到了这个频道...。\n -->
+  <SR_StoryNode_Stage1_AA.choices.0.choiceText>抱、抱歉！我是來找星環貿易部的，通訊台操作意外跳轉到這個頻道……\n</SR_StoryNode_Stage1_AA.choices.0.choiceText>
+  <!-- EN: ... -->
+  <SR_StoryNode_Stage1_AA.Text>嘗試放大此頻段的訊號\n\n（訊號逐漸穩定，通訊器中傳來清晰的嗓音，是一名女性的聲音，其中帶著明顯的不耐煩）\n\n「……訊號終於穩定了？聽好，這是一個加密頻道，請解釋你們為什麼在這裡——」\n\n（背景裡有人小聲提醒了什麼，她語氣稍微緩和一些）\n\n「——更正：這裡是星環PMC次級頻段。我是這邊區域的貿易代理負責人赤鴞，請表明你們的身分。」</SR_StoryNode_Stage1_AA.Text>
+  
+  <!-- EN: 重复一次，我只是通讯设备调试时意外接入，没有恶意。\n 如果打扰了，我可以立即切换频段。 -->
+  <SR_StoryNode_Stage1_AAA.choices.0.choiceText>再說一次，我只是通訊設備調試時意外接入，沒有惡意。\n如果打擾了，我可以立刻切換頻段。</SR_StoryNode_Stage1_AAA.choices.0.choiceText>
+  <!-- EN: 「哈？」（故意拖长音调）\n「一口就咬定我是敌对势力的探子？这算哪门子的负责人？」 -->
+  <SR_StoryNode_Stage1_AAA.choices.1.choiceText>「蛤？」（故意拉長音調）\n「一口咬定我是敵對勢力的探子？這算哪門子的負責人啊？」</SR_StoryNode_Stage1_AAA.choices.1.choiceText>
+  <!-- EN: ... -->
+  <SR_StoryNode_Stage1_AAA.Text>（通訊那頭沉默了兩秒）\n\n「……故障？」（發出一聲冷笑）「你最好不是敵對勢力派來的探子。」\n\n（背景裡有人提醒了什麼，那邊的女性又補了一句，聲音壓低了些）\n\n「……不過確實有星環的通訊認證碼……」</SR_StoryNode_Stage1_AAA.Text>
+  
+  <!-- EN: ... -->
+  <SR_StoryNode_Stage1_AAAA.choices.0.choiceText>……</SR_StoryNode_Stage1_AAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage1_AAAA.Text>「……」\n\n（通訊器中傳來赤鴞若有所思的輕哼，伴隨著金屬筆尖有節奏地輕敲控制台的喀嗒聲）\n\n「嗯……系統調試意外？……」（敲擊聲突然停頓）\n「稍等，正在核實認證資訊……」（鍵盤快速敲擊聲）\n\n「認證碼校驗……通過了呢」（語氣中仍帶著些許困惑）\n\n「……明白了。」（指尖輕叩控制台邊緣）\n「既然是誤連接的話……本次通訊將不予記錄」</SR_StoryNode_Stage1_AAAA.Text>
+  
+  <!-- EN: 如果还有下次会发生什么呢，毕竟这个意外是吧...我也拿不准呢~ -->
+  <SR_StoryNode_Stage1_AAAAA.choices.0.choiceText>如果下次還發生會怎樣呢，畢竟這是個意外嘛……我也說不準呢～</SR_StoryNode_Stage1_AAAAA.choices.0.choiceText>
+  <!-- EN: 唔姆，明白了，下次会注意的，这次实在是不好意思，给你们添麻烦了 -->
+  <SR_StoryNode_Stage1_AAAAA.choices.1.choiceText>唔姆，了解了，下次會注意的，這次真的不好意思，麻煩你們了</SR_StoryNode_Stage1_AAAAA.choices.1.choiceText>
+  <SR_StoryNode_Stage1_AAAAA.Text>（傳來紙張翻動的沙沙聲）\n\n「如果沒有其他事務……」（略微停頓）「這邊就先行切斷通訊了」\n「請記住……」\n（突然轉為嚴肅）「下不為例」\n\n（短暫的沉默後，聲線突然轉為明快）\n\n「以上～☆」（尾音俏皮地上揚）\n「如有任何貿易相關問題，歡迎轉接SRC-4720頻道諮詢～」\n「祝您今日生活愉快～」\n（通訊切斷前傳來筆被輕輕放回筆筒的清脆聲響）</SR_StoryNode_Stage1_AAAAA.Text>
+  
+  <!-- EN: ... -->
+  <SR_StoryNode_Stage1_AAAAAA.choices.0.choiceText>……</SR_StoryNode_Stage1_AAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage1_AAAAAA.Text>「開什麼玩笑——？！你一定是手賤連錯了吧，一定是吧？！一定是吧？？！！這次也是吧？？？！！！我警告你！如果還有下次，我就去你們殖民地把你——」\n\n背景中再次響起那個女聲，雖然語氣和上次一樣溫柔，但這次多了幾分惱火……讓人不寒而慄……</SR_StoryNode_Stage1_AAAAAA.Text>
+  
+  <!-- EN: ... -->
+  <SR_StoryNode_Stage1_AAAAAAA.choices.0.choiceText>……</SR_StoryNode_Stage1_AAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage1_AAAAAAA.Text>（深呼吸）\n\n「……咳……」（強行調整呼吸聲）\n「如果……下次再發生這種事……」（每個字都像從牙縫裡擠出來）\n「我們會派專人……為您提供……溫馨的……設備維護服務喔～☆」</SR_StoryNode_Stage1_AAAAAAA.Text>
+  
+  <!-- EN: 哼——，这人真有意思 -->
+  <SR_StoryNode_Stage1_AAAAAAAA.choices.0.choiceText>哼——，這人還真有趣</SR_StoryNode_Stage1_AAAAAAAA.choices.0.choiceText>
+  <SR_StoryNode_Stage1_AAAAAAAA.Text>（通訊器那邊傳來拳頭砸在軟墊上的悶響）\n\n「非常……抱歉……」（突然切換成甜美的營業聲線）\n「現在業務繁忙……」\n「貿易諮詢請前往SRC-4720頻道……祝您愉快～」\n\n（最後傳來通訊台被猛然扣上的巨響）\n「再！見！了！您！啦——！！！」\n\n（對方好像粗暴地切斷了通訊）</SR_StoryNode_Stage1_AAAAAAAA.Text>
+  
+  <!-- EN: 如果还有下次会发生什么呢，毕竟这个意外是吧...我也拿不准呢~ -->
+  <SR_StoryNode_Stage1_AAAAB.choices.0.choiceText>如果下次還發生會怎樣呢，畢竟這是個意外嘛……我也說不準呢～</SR_StoryNode_Stage1_AAAAB.choices.0.choiceText>
+  <!-- EN: 唔姆，明白了，下次会注意的，这次实在是不好意思，给你们添麻烦了 -->
+  <SR_StoryNode_Stage1_AAAAB.choices.1.choiceText>唔姆，了解了，下次會注意的，這次真的不好意思，麻煩你們了</SR_StoryNode_Stage1_AAAAB.choices.1.choiceText>
+  <SR_StoryNode_Stage1_AAAAB.Text>（一段壓抑的沉默）\n\n「親愛的客戶您好～」（聲線突然跳成誇張的甜美）\n「貿易業務請移步SRC-4720頻道洽詢喔～」\n\n（鍵盤快速敲擊聲）\n「認證碼驗證……已完成……」（聲音逐漸低沉）\n「本次通訊……不做記錄……下不為例喔～」\n\n（突然急促）「現在立刻——」\n（強行轉為柔和）「祝您……工作順利……」</SR_StoryNode_Stage1_AAAAB.Text>
+  
+  <!-- EN: ... -->
+  <SR_StoryNode_Stage1_AAAB.choices.0.choiceText>……</SR_StoryNode_Stage1_AAAB.choices.0.choiceText>
+  <SR_StoryNode_Stage1_AAAB.Text>「哈——？」（控制台被重重敲擊的聲響）\n「剛剛已經說了這是PMC管制的加密頻道！」\n「除了白名單的人，一般人根本進不來」\n「但名單上沒有你，如果不是破解，你是怎麼連進來的？！居然還——」\n\n（背景中突然插入一個溫柔俏皮的女聲，像是在提醒什麼）\n\n「……好。」（指節在控制台上緩慢敲了三下）\n「既然是……通訊誤連……」（每個字都透著壓抑的怒氣）\n「請立刻斷開連線……」</SR_StoryNode_Stage1_AAAB.Text>
+  
+</LanguageData>

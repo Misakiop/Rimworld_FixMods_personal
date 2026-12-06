@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: genepurifier pod -->
+  <SR_GenePurifierPod.label>基因回溯艙</SR_GenePurifierPod.label>
+  <!-- EN: An immersion pod with a genetic retroactive device. It can perform various genetic adjustments for the user, including reversion activation and implantation of common germs. -->
+  <SR_GenePurifierPod.description>配備基因回溯器和控制系統的艙體。它可以為使用者進行各類基因學調整，甚至包括返祖活化和常用胚芽植入。</SR_GenePurifierPod.description>
+  <!-- EN: atavism(father) -->
+  <SR_GenePurifierPod.comps.CompGenePurifierPod_SetFatherGene.label>返祖活化（父親）</SR_GenePurifierPod.comps.CompGenePurifierPod_SetFatherGene.label>
+  <!-- EN: Extract maternal genes -->
+  <SR_GenePurifierPod.comps.CompGenePurifierPod_SetFatherGene.description>提取父系基因，以供返祖活化。</SR_GenePurifierPod.comps.CompGenePurifierPod_SetFatherGene.description>
+  <!-- EN: atavism(mother) -->
+  <SR_GenePurifierPod.comps.CompGenePurifierPod_SetMotherGene.label>返祖活化（母親）</SR_GenePurifierPod.comps.CompGenePurifierPod_SetMotherGene.label>
+  <!-- EN: Extract paternal genes -->
+  <SR_GenePurifierPod.comps.CompGenePurifierPod_SetMotherGene.description>提取母系基因，以供返祖活化。</SR_GenePurifierPod.comps.CompGenePurifierPod_SetMotherGene.description>
+    <!-- EN: clear genes -->
+  <GenePurifierPod.comps.CompGenePurifierPod_SetGeneFromXenotype-0.label>清除基因</GenePurifierPod.comps.CompGenePurifierPod_SetGeneFromXenotype-0.label>
+  <!-- EN: Remove all genes -->
+  <GenePurifierPod.comps.CompGenePurifierPod_SetGeneFromXenotype-0.description>清除所有基因</GenePurifierPod.comps.CompGenePurifierPod_SetGeneFromXenotype-0.description>
+  
+</LanguageData>

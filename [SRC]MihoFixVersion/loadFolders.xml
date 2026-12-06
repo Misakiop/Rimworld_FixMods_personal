@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<loadFolders>
+
+	<!-- <v1.5>
+		<li>1.5</li>
+		<li>Content</li>
+		<li IfModActive="CETeam.CombatExtended">1.5/CE</li>
+		<li IfModActive="aoba.deadmanswitch.core">1.5/DMS</li>
+	</v1.5> -->
+	<v1.6>
+		<li IfModNotActive="AzzyH.WeaponLibrary">1.6/AzWeaponLib</li>
+		<li>1.6</li>
+		<li>Content</li>
+		<li IfModActive="CETeam.CombatExtended">1.6/CE</li>
+		<li IfModActiveAll="CETeam.CombatExtended, dws.functionalammunition.library">1.6/CE/Dlib</li>
+		<li IfModActive="aoba.deadmanswitch.core">1.6/DMS</li>
+		<li IfModActive="ancot.milirarace">1.6/Milira/Milira</li>
+		<li IfModActive="ariandel.miliraimperium">1.6/Milira/Milira_I</li>
+	</v1.6>
+</loadFolders>

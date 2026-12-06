@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: heavy cold fusion Core -->
+  <SR_HCFC.label>重型冷聚變單元核心</SR_HCFC.label>
+  <!-- EN: A cold fusion cell core capable of releasing more energy, it is almost a smaller version of a large power battery, but requires more advanced technology. This type of battery is commonly used for starting cold fusion reactors or powering large weapons.\n\n\nExplodes when critically damaged. -->
+  <SR_HCFC.description>裝填更多反應燃料的標準冷聚變單元核心，幾乎是機械動力電池的縮小版，但是其所需的技術更加先進。這種電池通常用于冷聚變反應堆啟動或者給大型武器供能。\n\n\n受損嚴重時爆炸</SR_HCFC.description>
+  
+  <!-- EN: light cold fusion core -->
+  <SR_LCFC.label>輕型冷聚變單元核心</SR_LCFC.label>
+  <!-- EN: A highly integrated fuel cell filled with a polymer substance that provides all the energy needed for a single activation. In most applications, it is disposable. -->
+  <SR_LCFC.description>高度集成化的標準燃料單元，內填充的聚合物質能夠提供一次激發所需的全部能量，在大多用途中是一次性的。\n\n\n受損嚴重時爆炸</SR_LCFC.description>
+  
+</LanguageData>

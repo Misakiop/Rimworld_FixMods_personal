@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<!-- ==================== AmmoSet ========================== -->
+
+	<CombatExtended.AmmoSetDef>
+		<defName>AmmoSet_8x50mmCharged_SRC</defName>
+		<label>8x50mm Charged SRC</label>
+		<ammoTypes>
+			<Ammo_8x50mmCharged_SRC>Bullet_8x50mmCharged_SRC</Ammo_8x50mmCharged_SRC>
+			<Ammo_8x50mmCharged_SRC_AP>Bullet_8x50mmCharged_SRC_AP</Ammo_8x50mmCharged_SRC_AP>
+			<Ammo_8x50mmCharged_SRC_Ion>Bullet_8x50mmCharged_SRC_Ion</Ammo_8x50mmCharged_SRC_Ion>
+			<Ammo_8x50mmCharged_SRC_HECC>Bullet_8x50mmCharged_SRC_HECC</Ammo_8x50mmCharged_SRC_HECC>
+		</ammoTypes>
+		<similarTo>AmmoSet_ChargedRifle</similarTo>
+	</CombatExtended.AmmoSetDef>
+
+	<CombatExtended.AmmoSetDef>
+		<defName>AmmoSet_8x50mmCharged_SRC_CA</defName>
+		<label>8x50mm Charged SRC_CA</label>
+		<ammoTypes>
+			<Ammo_8x50mmCharged_SRC>Bullet_8x50mmCharged_SRC_CA</Ammo_8x50mmCharged_SRC>
+			<Ammo_8x50mmCharged_SRC_AP>Bullet_8x50mmCharged_SRC_AP_CA</Ammo_8x50mmCharged_SRC_AP>
+			<Ammo_8x50mmCharged_SRC_Ion>Bullet_8x50mmCharged_SRC_Ion_CA</Ammo_8x50mmCharged_SRC_Ion>
+			<Ammo_8x50mmCharged_SRC_HECC>Bullet_8x50mmCharged_SRC_HECC_CA</Ammo_8x50mmCharged_SRC_HECC>
+		</ammoTypes>
+		<similarTo>AmmoSet_ChargedRifle</similarTo>
+	</CombatExtended.AmmoSetDef>
+
+	<!-- ==================== Ammo ========================== -->
+
+	<ThingDef Class="CombatExtended.AmmoDef" Name="8x50mmChargedSRCBase" ParentName="SpacerAmmoBase" Abstract="True">
+		<description>High power charged shot ammo used by advanced battle rifles, machineguns and sniper rifles.</description>
+		<statBases>
+			<Mass>0.02</Mass>
+			<Bulk>0.015</Bulk>
+		</statBases>
+		<tradeTags>
+			<li>CE_AutoEnableTrade</li>
+			<li>CE_AutoEnableCrafting_FabricationBench</li>
+			<li>CE_AutoEnableCrafting_SR_WorkBench</li>
+		</tradeTags>
+		<thingCategories>
+			<li>Ammo8x50mmCharged</li>
+		</thingCategories>
+		<stackLimit>5000</stackLimit>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="8x50mmChargedSRCBase">
+		<defName>Ammo_8x50mmCharged_SRC</defName>
+		<label>8x50mm Charged</label>
+		<graphicData>
+			<texPath>Things/Items/Ammo/8x50mmChargeCA/Regular</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>1.23</MarketValue>
+		</statBases>
+		<ammoClass>Charged</ammoClass>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="8x50mmChargedSRCBase">
+		<defName>Ammo_8x50mmCharged_SRC_AP</defName>
+		<label>8x50mm Charged (Conc.)</label>
+		<graphicData>
+			<texPath>Things/Items/Ammo/8x50mmChargeCA/Conc</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>1.23</MarketValue>
+		</statBases>
+		<ammoClass>ChargedAP</ammoClass>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="8x50mmChargedSRCBase">
+		<defName>Ammo_8x50mmCharged_SRC_Ion</defName>
+		<label>8x50mm Charged (Ion)</label>
+		<graphicData>
+			<texPath>Things/Items/Ammo/8x50mmChargeCA/Ion</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>1.23</MarketValue>
+		</statBases>
+		<ammoClass>Ionized</ammoClass>
+		<generateAllowChance>0.5</generateAllowChance>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="8x50mmChargedSRCBase">
+		<defName>Ammo_8x50mmCharged_SRC_HECC</defName>
+		<label>8x50mm Charged (HECC)</label>
+		<graphicData>
+			<texPath>Things/Items/Ammo/8x50mmChargeCA/HECC</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>1.23</MarketValue>
+		</statBases>
+		<ammoClass>HECC</ammoClass>
+		<generateAllowChance>0.5</generateAllowChance>
+	</ThingDef>
+
+	<!-- ================== Projectiles ================== -->
+
+	<ThingDef Name="Base8x50mmChargedBulletSRC" ParentName="Base8x50mmChargedBullet" Abstract="true">
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>OverheatedChargeShot</damageDef>
+			<speed>150</speed>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base8x50mmChargedBulletSRC">
+		<defName>Bullet_8x50mmCharged_SRC</defName>
+		<label>8x50mm Charged bullet SRC</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>28</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>Bomb_Secondary</def>
+					<amount>8</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>21</armorPenetrationSharp>
+			<armorPenetrationBlunt>140</armorPenetrationBlunt>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base8x50mmChargedBulletSRC">
+		<defName>Bullet_8x50mmCharged_SRC_AP</defName>
+		<label>8x50mm Charged bullet SRC (Conc.)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>22</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>Bomb_Secondary</def>
+					<amount>4</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>42</armorPenetrationSharp>
+			<armorPenetrationBlunt>140</armorPenetrationBlunt>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base8x50mmChargedBulletSRC">
+		<defName>Bullet_8x50mmCharged_SRC_Ion</defName>
+		<label>8x50mm Charged bullet SRC (Ion)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>22</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>EMP</def>
+					<amount>13</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>31.5</armorPenetrationSharp>
+			<armorPenetrationBlunt>140</armorPenetrationBlunt>
+			<empShieldBreakChance>1</empShieldBreakChance>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base8x50mmChargedBulletSRC">
+		<defName>Bullet_8x50mmCharged_SRC_HECC</defName>
+		<label>8x50mm Charged bullet SRC (HECC)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>28</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>Bomb_Secondary</def>
+					<amount>8</amount>
+				</li>
+				<li>
+					<def>EMP</def>
+					<amount>8</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>31.5</armorPenetrationSharp>
+			<armorPenetrationBlunt>140</armorPenetrationBlunt>
+			<empShieldBreakChance>1</empShieldBreakChance>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base8x50mmChargedBulletSRC">
+		<defName>Bullet_8x50mmCharged_SRC_CA</defName>
+		<label>8x50mm Charged bullet SRC</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>24</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>Bomb_Secondary</def>
+					<amount>7</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>21</armorPenetrationSharp>
+			<armorPenetrationBlunt>140</armorPenetrationBlunt>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base8x50mmChargedBulletSRC">
+		<defName>Bullet_8x50mmCharged_SRC_AP_CA</defName>
+		<label>8x50mm Charged bullet SRC (Conc.)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>19</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>Bomb_Secondary</def>
+					<amount>3</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>42</armorPenetrationSharp>
+			<armorPenetrationBlunt>140</armorPenetrationBlunt>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base8x50mmChargedBulletSRC">
+		<defName>Bullet_8x50mmCharged_SRC_Ion_CA</defName>
+		<label>8x50mm Charged bullet SRC (Ion)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>19</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>EMP</def>
+					<amount>11</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>31.5</armorPenetrationSharp>
+			<armorPenetrationBlunt>140</armorPenetrationBlunt>
+			<empShieldBreakChance>1</empShieldBreakChance>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base8x50mmChargedBulletSRC">
+		<defName>Bullet_8x50mmCharged_SRC_HECC_CA</defName>
+		<label>8x50mm Charged bullet SRC (HECC)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>24</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>Bomb_Secondary</def>
+					<amount>7</amount>
+				</li>
+				<li>
+					<def>EMP</def>
+					<amount>7</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>31.5</armorPenetrationSharp>
+			<armorPenetrationBlunt>140</armorPenetrationBlunt>
+			<empShieldBreakChance>1</empShieldBreakChance>
+		</projectile>
+	</ThingDef>
+
+	<!-- ==================== Recipes ========================== -->
+
+	<RecipeDef ParentName="ChargeAmmoRecipeBase">
+		<defName>MakeAmmo_8x50mmCharged_SRC</defName>
+		<label>make 8x50mm Charged cartridge x500</label>
+		<description>Craft 500 8x50mm Charged cartridges.</description>
+		<jobString>Making 8x50mm Charged cartridges.</jobString>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Plasteel</li>
+					</thingDefs>
+				</filter>
+				<count>24</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>16</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Plasteel</li>
+				<li>Steel</li>
+				<li>SR_RefinedNanoDust</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_8x50mmCharged_SRC>500</Ammo_8x50mmCharged_SRC>
+		</products>
+		<workAmount>17800</workAmount>
+	</RecipeDef>
+
+	<RecipeDef ParentName="ChargeAmmoRecipeBase">
+		<defName>MakeAmmo_8x50mmCharged_SRC_AP</defName>
+		<label>make 8x50mm Charged (Conc.) cartridge x500</label>
+		<description>Craft 500 8x50mm Charged (Conc.) cartridges.</description>
+		<jobString>Making 8x50mm Charged (Conc.) cartridges.</jobString>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Plasteel</li>
+					</thingDefs>
+				</filter>
+				<count>24</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>16</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Plasteel</li>
+				<li>Steel</li>
+				<li>SR_RefinedNanoDust</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_8x50mmCharged_SRC_AP>500</Ammo_8x50mmCharged_SRC_AP>
+		</products>
+		<workAmount>17800</workAmount>
+	</RecipeDef>
+
+	<RecipeDef ParentName="ChargeAmmoRecipeBase">
+		<defName>MakeAmmo_8x50mmCharged_SRC_Ion</defName>
+		<label>make 8x50mm Charged (Ion) cartridge x500</label>
+		<description>Craft 500 8x50mm Charged (Ion) cartridges.</description>
+		<jobString>Making 8x50mm Charged (Ion) cartridges.</jobString>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Plasteel</li>
+					</thingDefs>
+				</filter>
+				<count>24</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>16</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Plasteel</li>
+				<li>Steel</li>
+				<li>SR_RefinedNanoDust</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_8x50mmCharged_SRC_Ion>500</Ammo_8x50mmCharged_SRC_Ion>
+		</products>
+		<workAmount>17800</workAmount>
+	</RecipeDef>
+
+	<RecipeDef ParentName="ChargeAmmoRecipeBase">
+		<defName>MakeAmmo_8x50mmCharged_SRC_HECC</defName>
+		<label>make 8x50mm Charged (HECC) cartridge x500</label>
+		<description>Craft 500 8x50mm Charged (HECC) cartridges.</description>
+		<jobString>Making 8x50mm Charged (HECC) cartridges.</jobString>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Plasteel</li>
+					</thingDefs>
+				</filter>
+				<count>26</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>18</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Plasteel</li>
+				<li>Steel</li>
+				<li>SR_RefinedNanoDust</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_8x50mmCharged_SRC_HECC>500</Ammo_8x50mmCharged_SRC_HECC>
+		</products>
+		<workAmount>17800</workAmount>
+	</RecipeDef>
+
+</Defs>

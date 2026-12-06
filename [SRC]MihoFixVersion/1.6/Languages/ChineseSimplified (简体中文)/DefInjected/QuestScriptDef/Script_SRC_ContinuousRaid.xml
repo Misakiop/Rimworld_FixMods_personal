@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>questDescription->Your colonizer [askr_nameDef] noticed the wispy smoke rising from the horizon, indicating that a group of people were camping nearby. \n\nAn ominous premonition surged onto everyone's backs, perhaps a wave was about to come. \n\nThis base is heavily guarded, and attacking it requires a lot of preparation.</li>
+    <li>questDescription->An anonymous correspondent contacted us claiming that there are hostile factions camping around our base. \When they are fully prepared, they will launch sustained attacks. \n\nThis base is heavily guarded, and attacking it requires a lot of preparation.</li>
+    <li>detail ->[askr_nameDef] thinks we should take the initiative.</li>
+    <li>detail ->We may be able to take the initiative to end this farce.</li>
+    <li>detail ->[askr_nameDef] thinks we should keep watching.</li>
+  -->
+  <SR_ContinuousRaid.questDescriptionRules.rulesStrings>
+    <li>questDescription->你的殖民者[asker_nameDef]发现了地平线上飘出的袅袅炊烟，似乎有一帮人正在附近安营扎寨。\n\n一种不祥的预感涌上所有人的脊背，也许一股浪潮就要涌来了。\n\n[detail]\n\n这个基地防守森严，进攻它需要不少准备。</li>
+    <li>questDescription->有个匿名通讯者联系了我们，其声称在我们基地的周围有敌对派系正在安营扎寨。\n\n当他们完全准备好时就会发动持续的袭击行动。\n\n[detail]\n\n这个基地防守森严，进攻它需要不少准备。</li>
+    <li>detail ->[asker_nameDef]觉得我们应该主动出击。</li>
+    <li>detail ->我们也许可以主动出击来结束这场闹剧。</li>
+    <li>detail ->[asker_nameDef]觉得我们应该再保持观望。</li>
+  </SR_ContinuousRaid.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->bad omen</li>
+    <li>questName->Suspicious breath</li>
+  -->
+  <SR_ContinuousRaid.questNameRules.rulesStrings>
+    <li>questName->不祥之兆</li>
+    <li>questName->可疑的气息</li>
+  </SR_ContinuousRaid.questNameRules.rulesStrings>
+  <!-- EN: Attack begins -->
+  <SR_ContinuousRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>袭击开始</SR_ContinuousRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+  <!-- EN: The enemies besieging our base are fully prepared and will launch a sustained attack in the coming days! -->
+  <SR_ContinuousRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>在我们基地周围扎寨的敌人已经准备完全，他们将在接下来数日内发动持续的进攻！</SR_ContinuousRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <!-- EN: Action failed -->
+  <SR_ContinuousRaid.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>行动失败</SR_ContinuousRaid.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+  <!-- EN: Our strike operation has failed, and the enemy at the base has noticed and is preparing to launch an attack in advance. \But we noticed that they have set up a supply point in another place, and perhaps we can destroy this place to settle this farce. -->
+  <SR_ContinuousRaid.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>我们的打击行动失败了，基地的敌人有所发觉并准备提前发动袭击。\n\n但我们注意到他们在另一处地方设立了补给点，我们也许可以摧毁此处来摆平这场闹剧。</SR_ContinuousRaid.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+  <!-- EN: Action successful -->
+  <SR_ContinuousRaid.root.nodes.siteAllEnemiesDefeated.node.nodes.Letter.label.slateRef>行动成功</SR_ContinuousRaid.root.nodes.siteAllEnemiesDefeated.node.nodes.Letter.label.slateRef>
+  <!-- EN: Our troops have destroyed the assembly point here, and these guys will not harass us again for a period of time. -->
+  <SR_ContinuousRaid.root.nodes.siteAllEnemiesDefeated.node.nodes.Letter.text.slateRef>我们的部队摧毁了此处的集结点，在一段时间内这群家伙不会再来骚扰我们了。</SR_ContinuousRaid.root.nodes.siteAllEnemiesDefeated.node.nodes.Letter.text.slateRef>
+  <!-- EN: the action of enemy -->
+  <SR_ContinuousRaid.root.nodes.siteReleased-0.node.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>储藏点撤离</SR_ContinuousRaid.root.nodes.siteReleased-0.node.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+  <!-- EN: The enemy at the storage point has withdrawn, and they will launch a sustained attack in the next few days! -->
+  <SR_ContinuousRaid.root.nodes.siteReleased-0.node.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>储藏点的敌人已经撤离，他们将在接下来数日内发动持续的进攻！</SR_ContinuousRaid.root.nodes.siteReleased-0.node.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <!-- EN: The attack is over -->
+  <SR_ContinuousRaid.root.nodes.AllSignals.node.nodes.Letter.label.slateRef>袭击结束</SR_ContinuousRaid.root.nodes.AllSignals.node.nodes.Letter.label.slateRef>
+  <!-- EN: The enemy has deployed attackers on all sites, and they will not harass us again for a period of time. -->
+  <SR_ContinuousRaid.root.nodes.AllSignals.node.nodes.Letter.text.slateRef>敌人投入了所有站点的袭击者，一段时间内他们不会再来骚扰我们了。</SR_ContinuousRaid.root.nodes.AllSignals.node.nodes.Letter.text.slateRef>
+  
+</LanguageData>

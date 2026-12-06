@@ -1,0 +1,540 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingCategoryDef>
+    <defName>SR_Weapons_Melee</defName>
+    <label>Star Ring Corp Weapons Melee</label>
+    <parent>SR_Weapons</parent>
+  </ThingCategoryDef>
+
+  <ThingDef Abstract="True" Name="SR_Melee" ParentName="MeleeWeaponUltratech">
+    <thingCategories Inherit="False">
+      <li>SR_Weapons_Melee</li>
+    </thingCategories>
+    <smeltable>false</smeltable>
+    <burnableByRecipe>true</burnableByRecipe>
+    <weaponTags Inherit="False">
+      <li>UltratechMelee_SR</li>
+    </weaponTags>
+  </ThingDef>
+
+  <ThingDef Abstract="True" Name="SR_MeleeMakable" ParentName="SR_Melee">
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedWeapon</unfinishedThingDef>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workSkill>Crafting</workSkill>
+      <effectWorking>Smith</effectWorking>
+      <soundWorking>Recipe_Machining</soundWorking>
+    </recipeMaker>
+  </ThingDef>
+
+  <ThingDef Name="SR_Melee_Blunt" ParentName="BaseWeapon" Abstract="True">
+    <techLevel>Industrial</techLevel>
+    <smeltable>true</smeltable>
+    <recipeMaker>
+      <unfinishedThingDef>UnfinishedWeapon</unfinishedThingDef>
+    </recipeMaker>
+    <burnableByRecipe>true</burnableByRecipe>
+    <thingCategories Inherit="False">
+      <li>SR_Weapons_Melee</li>
+    </thingCategories>
+    <weaponClasses>
+      <li>MeleeBlunt</li>
+    </weaponClasses>
+    <relicChance>1</relicChance>
+    <inspectorTabs>
+      <li>ITab_Art</li>
+    </inspectorTabs>
+    <tradeability>None</tradeability>
+    <tradeTags>
+      <li>WeaponMelee</li>
+    </tradeTags>
+    <weaponTags Inherit="False">
+      <li>IndustrialMelee_SR</li>
+    </weaponTags>
+  </ThingDef>
+
+  <!--Staff-->
+  <ThingDef ParentName="SR_MeleeMakable">
+    <defName>SR_AdvancedPsyStaff</defName>
+    <label>Standard Sorceress Scepter</label>
+    <description>Designed and manufactured by the Star Ring Corporation.This scepter looks like a spear from the outside, and of course, it can be used like a spear as well. The psionic nerve located at the head can efficiently store and convert mental entropy. Meanwhile, the tip of the staff, encased in dense psionic energy, has no trouble facing thick armor. But what kind of damage can a little staff really do? Right?</description>
+    <graphicData>
+      <texPath>Things/Weapons/Melee/SRStaff</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.7</drawSize>
+    </graphicData>
+    <techLevel>Ultra</techLevel>
+    <weaponTags>
+      <li>SR_MAGI</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>12000</WorkToMake>
+      <Mass>2.3</Mass>
+      <MarketValue>1200</MarketValue>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>SR_PsychoKineticStringTheory</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>12</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>SR_WorkBench</li>
+      </recipeUsers>
+      <displayPriority>200</displayPriority>
+    </recipeMaker>
+    <costList>
+      <SR_Ceramium>30</SR_Ceramium>
+      <SR_Fiber>20</SR_Fiber>
+      <RawPosFlower_Dust>100</RawPosFlower_Dust>
+    </costList>
+    <equippedAngleOffset>-25</equippedAngleOffset>
+    <equippedStatOffsets>
+      <PsychicSensitivityOffset>0.50</PsychicSensitivityOffset>
+      <PsychicEntropyRecoveryRate>3</PsychicEntropyRecoveryRate>
+      <PsychicEntropyMax>100</PsychicEntropyMax>
+    </equippedStatOffsets>
+    <tools>
+      <li>
+        <label>handle</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>13</power>
+        <cooldownTime>2.6</cooldownTime>
+      </li>
+      <li>
+        <label>Top</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>12</power>
+        <armorPenetration>0.90</armorPenetration>
+        <cooldownTime>2.6</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+<!--Staff_Flash-->
+  <ThingDef ParentName="SR_MeleeMakable">
+    <defName>SR_AdvancedPsyStaff_Lightning</defName>
+    <label>standard lightning sorceress scepter</label>
+    <description>The standard sorceress scepter designed and manufactured by Star Ring Company can release the electric charge stored at the tip of the scepter, creating a powerful chain of electric shocks that penetrate the air. This scepter can only function effectively when held by a skilled sorceress. The electric shock will be more powerful in humid environments. \n\nIt is said that some sorceress particularly enjoy using this scepter to make their colleagues' tails puffed. Warning: The damage caused by hitting someone with this scepter is not covered by the warranty.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Melee/SRStaff_Flash</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.7</drawSize>
+    </graphicData>
+    <techLevel>Ultra</techLevel>
+    <weaponTags>
+      <li>SR_MAGI</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>12000</WorkToMake>
+      <Mass>2.3</Mass>
+      <MarketValue>1200</MarketValue>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>SR_PsychoKineticStringTheory</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>12</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>SR_WorkBench</li>
+      </recipeUsers>
+      <displayPriority>200</displayPriority>
+    </recipeMaker>
+    <costList>
+      <SR_Ceramium>30</SR_Ceramium>
+      <SR_Fiber>20</SR_Fiber>
+      <RawPosFlower_Dust>100</RawPosFlower_Dust>
+      <SR_Component>3</SR_Component>
+    </costList>
+    <equippedAngleOffset>-25</equippedAngleOffset>
+    <equippedStatOffsets>
+      <PsychicSensitivityOffset>0.50</PsychicSensitivityOffset>
+      <PsychicEntropyRecoveryRate>3</PsychicEntropyRecoveryRate>
+      <PsychicEntropyMax>100</PsychicEntropyMax>
+    </equippedStatOffsets>
+    <tools>
+      <li>
+        <label>handle</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>13</power>
+        <cooldownTime>2.6</cooldownTime>
+      </li>
+      <li>
+        <label>Top</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>SR_ArcPoke</li>
+        </capacities>
+        <power>12</power>
+        <armorPenetration>0.90</armorPenetration>
+        <cooldownTime>2.6</cooldownTime>
+      </li>
+    </tools>
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable"/>
+      <li Class="CompProperties_EquippableAbility">
+        <abilityDef>SR_ElectricArc</abilityDef>
+      </li>
+      <li Class="CompProperties_Styleable"/>
+      <li>
+        <compClass>CompQuality</compClass>
+      </li>
+      <li Class="CompProperties_Art">
+        <nameMaker>NamerArtWeaponMelee</nameMaker>
+        <descriptionMaker>ArtDescription_WeaponMelee</descriptionMaker>
+        <minQualityForArtistic>Excellent</minQualityForArtistic>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!--Gladius-->
+  <ThingDef ParentName="SR_Melee">
+    <defName>SR_Gladius</defName>
+    <label>Short Plasma Burning Sword</label>
+    <techLevel>Ultra</techLevel>
+    <description>Plasma short sword designed and manufactured by the Star Ring Corporation . There's nothing particularly advanced about it. The high-temperature plasma generated by the plasma torch circulates and adheres near the emission end, giving this weapon a strong penetrating capability. Sometimes, this sword is even used to start fires in the wild.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Melee/Gladius/SR_Gladius</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawOffset>(0,1,0)</drawOffset>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <weaponTags Inherit="False">
+      <li>SR_SpacerMelee</li>
+    </weaponTags>
+    <equippedStatOffsets>
+      <MoveSpeed>+0.3</MoveSpeed>
+    </equippedStatOffsets>
+    <statBases>
+      <WorkToMake>96000</WorkToMake>
+      <Mass>1.3</Mass>
+    </statBases>
+    <tools>
+      <li>
+        <label>handle</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>10</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+      <li>
+        <label>Edge</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>22</power>
+        <armorPenetration>0.75</armorPenetration>
+        <cooldownTime>1</cooldownTime>
+        <extraMeleeDamages>
+          <li>
+            <def>Flame</def>
+            <amount>15</amount>
+            <chance>0.7</chance>
+          </li>
+        </extraMeleeDamages>
+      </li>
+      <li>
+        <label>Top</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>25</power>
+        <armorPenetration>1</armorPenetration>
+        <cooldownTime>1</cooldownTime>
+        <extraMeleeDamages>
+          <li>
+            <def>Flame</def>
+            <amount>10</amount>
+            <chance>0.7</chance>
+          </li>
+        </extraMeleeDamages>
+      </li>
+    </tools>
+    <comps>
+      <li Class="SYS.CompProperties_Sheath">
+        <fullGraphicData>
+          <texPath>Things/Weapons/Melee/Gladius/SR_Gladius_Shealth</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>0.8</drawSize>
+        </fullGraphicData>
+        <drawPosition>Side</drawPosition>
+        <northOffset>
+          <position>(0.2,0,-0.2)</position>
+          <angle>0</angle>
+        </northOffset>
+        <southOffset>
+          <position>(-0.2,0,-0.2)</position>
+          <angle>0</angle>
+        </southOffset>
+        <eastOffset>
+          <position>(0,-0.3,-0.2)</position>
+          <angle>90</angle>
+        </eastOffset>
+        <westOffset>
+          <position>(0,0,-0.2)</position>
+          <angle>-90</angle>
+        </westOffset>
+      </li>
+    </comps>
+    <thingSetMakerTags>
+      <li>SR_QuestRewardWeapon</li>
+    </thingSetMakerTags>
+  </ThingDef>
+
+  <!--SR_Spindle-->
+  <ThingDef ParentName="SR_Melee">
+    <defName>SR_Spindle</defName>
+    <label>Spindle</label>
+    <description>The advanced plasma blade designed and manufactured by the Star Ring Corporation, named for its spindle-like appearance due to its two sharpened ends. This irregular weapon is predominantly white and features two sharpened ends, with the thicker end equipped with a single-molecule blade that can easily cleave enemies in close combat. Due to the weapon’s two hazardous ends, it is typically equipped on mechs.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Melee/SR_Spindle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.5</drawSize>
+    </graphicData>
+    <techLevel>Ultra</techLevel>
+    <tradeability>None</tradeability>
+    <weaponTags Inherit="False">
+      <li>SR_Mech_Melee</li>
+    </weaponTags>
+    <statBases>
+      <Mass>2.3</Mass>
+      <MarketValue>4000</MarketValue>
+    </statBases>
+    <equippedAngleOffset>-60</equippedAngleOffset>
+    <equippedStatOffsets>
+      <MoveSpeed>+0.3</MoveSpeed>
+    </equippedStatOffsets>
+    <tools>
+      <li>
+        <label>Upper Top</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>15</power>
+        <cooldownTime>1.5</cooldownTime>
+        <extraMeleeDamages>
+          <li>
+            <def>OverheatedChargeShot</def>
+            <amount>5</amount>
+            <chance>0.5</chance>
+          </li>
+        </extraMeleeDamages>
+      </li>
+      <li>
+        <label>Downer Top</label>
+        <capacities>
+          <li>Stab</li>
+        </capacities>
+        <power>15</power>
+        <armorPenetration>0.90</armorPenetration>
+        <cooldownTime>1.5</cooldownTime>
+        <extraMeleeDamages>
+          <li>
+            <def>OverheatedChargeShot</def>
+            <amount>5</amount>
+            <chance>0.5</chance>
+          </li>
+        </extraMeleeDamages>
+      </li>
+      <li>
+        <label>Edge</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>17</power>
+        <armorPenetration>0.5</armorPenetration>
+        <cooldownTime>1</cooldownTime>
+        <extraMeleeDamages>
+          <li>
+            <def>OverheatedChargeShot</def>
+            <amount>7</amount>
+            <chance>0.5</chance>
+          </li>
+        </extraMeleeDamages>
+      </li>
+    </tools>
+    <comps >
+    </comps>
+  </ThingDef>
+
+  <!--BreastPlate-->
+  <ThingDef ParentName="SR_MeleeMakable">
+    <defName>SR_BreastPlate</defName>
+    <label>BreastPlate</label>
+    <description>Yes,but why?</description>
+    <graphicData>
+      <texPath>Things/Weapons/Melee/BreastPlate</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.5</drawSize>
+    </graphicData>
+    <techLevel>Ultra</techLevel>
+    <weaponTags>
+      <li>SR_Creapy</li>
+    </weaponTags>
+    <statBases>
+      <WorkToMake>12000</WorkToMake>
+      <Mass>7.3</Mass>
+      <MarketValue>100</MarketValue>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>Smithing</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>4</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>Miho_TableMachining</li>
+      </recipeUsers>
+      <displayPriority>200</displayPriority>
+    </recipeMaker>
+    <costList>
+      <SR_Ceramium>10</SR_Ceramium>
+    </costList>
+    <equippedAngleOffset>-45</equippedAngleOffset>
+    <tools>
+      <li>
+        <label>Edge</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>13</power>
+        <cooldownTime>5</cooldownTime>
+      </li>
+      <li>
+        <label>Top</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2.6</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+
+  <!--Roit stick-->
+  <ThingDef ParentName="SR_Melee_Blunt">
+    <defName>SR_Stick</defName>
+    <label>Roit stick</label>
+    <techLevel>Industrial</techLevel>
+    <equippedAngleOffset>-45</equippedAngleOffset>
+    <description>A metal slinger with a window breaker is very painful when hitting people. There's nothing high-tech in it. The riot control employees of Star Ring often use this to suppress disobedient humans.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Melee/Stick/Stick</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <smeltable>false</smeltable>
+    <burnableByRecipe>false</burnableByRecipe>
+    <weaponTags>
+      <li>SR_Police</li>
+    </weaponTags>
+    <equippedStatOffsets>
+      <MoveSpeed>+0.4</MoveSpeed>
+      <MeleeDodgeChance>+0.5</MeleeDodgeChance>
+    </equippedStatOffsets>
+    <statBases>
+      <WorkToMake>96000</WorkToMake>
+      <Mass>1.3</Mass>
+      <MarketValue>200</MarketValue>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>Smithing</researchPrerequisite>
+      <skillRequirements>
+        <Crafting>4</Crafting>
+      </skillRequirements>
+      <recipeUsers Inherit="False">
+        <li>Miho_TableMachining</li>
+      </recipeUsers>
+      <displayPriority>200</displayPriority>
+    </recipeMaker>
+    <costList>
+      <SR_Ceramium>30</SR_Ceramium>
+      <SR_Eglin>10</SR_Eglin>
+    </costList>
+    <tools>
+      <li>
+        <label>handle</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>1</power>
+        <cooldownTime>2</cooldownTime>
+        <extraMeleeDamages>
+          <li>
+            <def>Stun</def>
+            <amount>3</amount>
+            <chance>0.5</chance>
+          </li>
+        </extraMeleeDamages>
+        <chanceFactor>10</chanceFactor>
+      </li>
+      <li>
+        <label>stick</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>4</power>
+        <cooldownTime>0.4</cooldownTime>
+        <extraMeleeDamages>
+          <li>
+            <def>SR_PainAccure</def>
+            <amount>5</amount>
+          </li>
+        </extraMeleeDamages>
+        <chanceFactor>10</chanceFactor>
+      </li>
+      <li>
+        <label>Top</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>3</power>
+        <cooldownTime>0.7</cooldownTime>
+        <extraMeleeDamages>
+          <li>
+            <def>SR_PainAccure</def>
+            <amount>5</amount>
+          </li>
+        </extraMeleeDamages>
+        <chanceFactor>10</chanceFactor>
+
+      </li>
+    </tools>
+    <comps>
+      <li Class="SYS.CompProperties_Sheath">
+        <fullGraphicData>
+          <texPath>Things/Weapons/Melee/Stick/Stick_Full</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>0.8</drawSize>
+        </fullGraphicData>
+        <drawPosition>Side</drawPosition>
+        <northOffset>
+          <position>(0.2,0,-0.2)</position>
+          <angle>0</angle>
+        </northOffset>
+        <southOffset>
+          <position>(-0.2,0,-0.2)</position>
+          <angle>0</angle>
+        </southOffset>
+        <eastOffset>
+          <position>(0,-0.3,-0.2)</position>
+          <angle>0</angle>
+        </eastOffset>
+        <westOffset>
+          <position>(0,0,-0.2)</position>
+          <angle>0</angle>
+        </westOffset>
+      </li>
+    </comps>
+  </ThingDef>
+
+</Defs>

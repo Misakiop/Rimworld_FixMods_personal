@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Power Beam Current -->
+  <PowerBeam.label>高能脉冲</PowerBeam.label>
+  <!-- EN: {0} has sublimated in the light. -->
+  <PowerBeam.deathMessage>{0}在光中升华了。</PowerBeam.deathMessage>
+  
+  <!-- EN: explosion -->
+  <SR_EXP_Heat.label>炸伤</SR_EXP_Heat.label>
+  <!-- EN: {0} was shattered by the pressure wave. -->
+  <SR_EXP_Heat.deathMessage>{0}被冲击波击碎了。</SR_EXP_Heat.deathMessage>
+  
+  <!-- EN: Explosion -->
+  <SR_EXP_Small.label>炸伤</SR_EXP_Small.label>
+  <!-- EN: {0} was shattered by the pressure wave. -->
+  <SR_EXP_Small.deathMessage>{0}被冲击波击碎了。</SR_EXP_Small.deathMessage>
+  
+  <!-- EN: Explosion -->
+  <SR_MissleExplosion.label>炸伤</SR_MissleExplosion.label>
+  <!-- EN: {0} was torn apart by the shockwave -->
+  <SR_MissleExplosion.deathMessage>{0}被爆炸撕碎了。</SR_MissleExplosion.deathMessage>
+  
+  <!-- EN: Napalm explosion -->
+  <SR_NapalmRocket.label>高温炸伤</SR_NapalmRocket.label>
+  <!-- EN: {0} was shattered by the pressure wave. -->
+  <SR_NapalmRocket.deathMessage>{0}变成了燃烧的凝胶史莱姆。</SR_NapalmRocket.deathMessage>
+  
+  <!-- EN: psychic -->
+  <SR_Psychic.label>心灵攻击</SR_Psychic.label>
+  <!-- EN: {0} has been killed by a psychic attack. -->
+  <SR_Psychic.deathMessage>{0}死于心灵攻击。</SR_Psychic.deathMessage>
+  
+  <!-- EN: Thermobaric explosion -->
+  <SR_RocketCrash.label>温压爆破</SR_RocketCrash.label>
+  <!-- EN: {0} was shattered by the pressure wave. -->
+  <SR_RocketCrash.deathMessage>{0}被冲击波击碎了。</SR_RocketCrash.deathMessage>
+  
+  <!-- EN: time turbulence -->
+  <SR_TimeTurbulence.label>时间紊流</SR_TimeTurbulence.label>
+  <!-- EN: {0} has lost life in the chaos of time. -->
+  <SR_TimeTurbulence.deathMessage>{0}被时间紊流吞噬了。</SR_TimeTurbulence.deathMessage>
+  
+  <!-- EN: time turbulence -->
+  <SR_TimeTurbulence_Collect.label>时间紊流</SR_TimeTurbulence_Collect.label>
+  <!-- EN: {0} has lost life in the chaos of time. -->
+  <SR_TimeTurbulence_Collect.deathMessage>{0}被时间紊流吞噬了。</SR_TimeTurbulence_Collect.deathMessage>
+  
+  <!-- EN: Fusion explosion -->
+  <SR_UrbanCrash.label>冷聚变炸伤</SR_UrbanCrash.label>
+  <!-- EN: {0} has been torn apart. -->
+  <SR_UrbanCrash.deathMessage>{0}在炼狱中化为齑粉。</SR_UrbanCrash.deathMessage>
+  
+</LanguageData>

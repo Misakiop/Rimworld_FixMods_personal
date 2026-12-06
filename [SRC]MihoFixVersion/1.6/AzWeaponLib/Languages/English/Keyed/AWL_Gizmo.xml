@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LanguageData>
+
+    <!--Ammo System-->
+    <AWL_AmmunitionGizmoLabel>Ammunition</AWL_AmmunitionGizmoLabel>
+    <AWL_AmmunitionGizmoTip>Current ammunition/magazine limit (available reserves)</AWL_AmmunitionGizmoTip>
+
+    <AWL_PawnTooltipReload>Left-click to reload now, right-click to toggle auto-reload</AWL_PawnTooltipReload>
+    <AWL_LowManipulation>Pawn is incapable of manipulation</AWL_LowManipulation>
+    <AWL_NoEnoughBackupAmmo>Insufficient ammunition reserves</AWL_NoEnoughBackupAmmo>
+    <AWL_DisposableWeapon>Disposable weapons cannot be loaded</AWL_DisposableWeapon>
+    <AWL_NoNeedToReload>Magazine is full</AWL_NoNeedToReload>
+
+    <AWL_StopForceTarget>Cancel Forced Attack (Turret)</AWL_StopForceTarget>
+    <AWL_StopForceTargetDesc>Remove the target locked by the turret</AWL_StopForceTargetDesc>
+
+    <!--MultiVerb-->
+    <AWL_SwitchToggle>Auto Switch</AWL_SwitchToggle>
+    <AWL_SwitchToggleDesc>Allow this weapon to switch modes automatically</AWL_SwitchToggleDesc>
+    <AWL_EnableAutoCast>Enable auto cast</AWL_EnableAutoCast>
+    <AWL_DisableAutoCast>Disable auto cast</AWL_DisableAutoCast>
+    <AWL_AbilityToggle_Tips>Right-click to toggle auto cast.</AWL_AbilityToggle_Tips>
+
+</LanguageData>

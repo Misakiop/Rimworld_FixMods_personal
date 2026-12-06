@@ -1,0 +1,483 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+
+
+
+  <!--
+
+    Milira Imperium plasma explosives — CE BulletCE + Miho/HEAT split (NOT ProjectileCE_Explosive: no direct-hit pen).
+
+    Pair with DamageDefs_CE.xml (Blunt armorCategory + defaultArmorPenetration).
+
+    Turret guns: Verb_ShootCE or Verb_ShootMortarCE (see TurretBuildings_ImperiumCE_Patch.xml).
+
+      · Direct hit: ~40% old splash damage + tier blunt AP (sharp=0)
+
+      · Splash: CompProperties_ExplosiveCE (no projectile explosionRadius)
+
+      · Fragments: CompProperties_Fragments (BulletCE shards, tier blunt AP, no shard explosion)
+
+      · Area explosion AP: comp damage × ~0.4 (CE distance falloff)
+
+    Blunt AP tiers (direct hit): Bomb 60 · Big 360 · Breacher 140+
+
+  -->
+
+
+
+  <ThingDef Name="MiliraImperiumPlasmaExplosiveCEBase" ParentName="BaseExplosiveBullet" Abstract="True">
+
+    <thingClass>CombatExtended.BulletCE</thingClass>
+
+    <graphicData>
+
+      <texPath>Milira/ProjectileNew/Bullet_PlasmaExplode</texPath>
+
+      <graphicClass>Graphic_Single</graphicClass>
+
+      <shaderType>TransparentPostLight</shaderType>
+
+    </graphicData>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <speed>200</speed>
+
+      <damageFalloff>false</damageFalloff>
+
+      <suppressionFactor>2</suppressionFactor>
+
+      <dangerFactor>1.5</dangerFactor>
+
+    </projectile>
+
+    <modExtensions>
+
+      <li Class="AncotLibrary.ExplosiveProjectileExtension">
+
+        <doTrail>true</doTrail>
+
+        <trailFleck>Milira_AirPuffGlow</trailFleck>
+
+        <trailFreauency>1</trailFreauency>
+
+        <trailColor>(0.4,0.8,1.0)</trailColor>
+
+      </li>
+
+    </modExtensions>
+
+  </ThingDef>
+
+
+
+  <!-- Small — Milira_PlasmaBomb -->
+
+  <ThingDef ParentName="MiliraImperiumPlasmaExplosiveCEBase">
+
+    <defName>MiliraBullet_PlasmaExplosive_Small</defName>
+
+    <label>CE: plasma blast (small)</label>
+
+    <description>CE small plasma explosion. damageDef: Milira_PlasmaBomb.</description>
+
+    <graphicData>
+
+      <drawSize>(0.9, 0.9)</drawSize>
+
+    </graphicData>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <damageDef>Milira_PlasmaBomb</damageDef>
+
+      <damageAmountBase>6</damageAmountBase>
+
+      <armorPenetrationSharp>0</armorPenetrationSharp>
+
+      <armorPenetrationBlunt>60</armorPenetrationBlunt>
+
+      <stoppingPower>0.8</stoppingPower>
+
+    </projectile>
+
+    <comps>
+
+      <li Class="CombatExtended.CompProperties_ExplosiveCE">
+
+        <damageAmountBase>12</damageAmountBase>
+
+        <explosiveDamageType>Milira_PlasmaBomb</explosiveDamageType>
+
+        <explosiveRadius>1.5</explosiveRadius>
+
+        <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+
+      </li>
+
+      <li Class="CombatExtended.CompProperties_Fragments">
+
+        <fragSpeedFactor>1.15</fragSpeedFactor>
+
+        <fragShadowChance>0</fragShadowChance>
+
+        <fragAngleRange>-90~90</fragAngleRange>
+
+        <fragXZAngleRange>0~360</fragXZAngleRange>
+
+        <fragments>
+
+          <Fragment_MiliraPlasmaShard_Small>20</Fragment_MiliraPlasmaShard_Small>
+
+        </fragments>
+
+      </li>
+
+    </comps>
+
+  </ThingDef>
+
+
+
+  <!-- Taran · normal cluster · Milira_PlasmaBombBig -->
+
+  <ThingDef ParentName="MiliraImperiumPlasmaExplosiveCEBase">
+
+    <defName>MiliraBullet_TaranPlasmaGun</defName>
+
+    <label>CE: plasma cluster</label>
+
+    <description>CE medium plasma cluster. damageDef: Milira_PlasmaBombBig. EMP secondary burst (Ancot trail).</description>
+
+    <graphicData>
+
+      <drawSize>(1.2, 1.2)</drawSize>
+
+    </graphicData>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <flyOverhead>true</flyOverhead>
+
+      <speed>0</speed>
+
+      <gravityFactor>120</gravityFactor>
+
+      <damageDef>Milira_PlasmaBombBig</damageDef>
+
+      <damageAmountBase>30</damageAmountBase>
+
+      <armorPenetrationSharp>0</armorPenetrationSharp>
+
+      <armorPenetrationBlunt>400</armorPenetrationBlunt>
+
+      <stoppingPower>1.5</stoppingPower>
+
+    </projectile>
+
+    <comps>
+
+      <li Class="CombatExtended.CompProperties_ExplosiveCE">
+
+        <damageAmountBase>546</damageAmountBase>
+
+        <explosiveDamageType>Milira_PlasmaBombBig</explosiveDamageType>
+
+        <explosiveRadius>2.5</explosiveRadius>
+
+        <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+
+      </li>
+
+      <li Class="CombatExtended.CompProperties_Fragments">
+
+        <fragSpeedFactor>1.2</fragSpeedFactor>
+
+        <fragShadowChance>0</fragShadowChance>
+
+        <fragAngleRange>-90~90</fragAngleRange>
+
+        <fragXZAngleRange>0~360</fragXZAngleRange>
+
+        <fragments>
+
+          <Fragment_MiliraPlasmaShard_Big>40</Fragment_MiliraPlasmaShard_Big>
+
+        </fragments>
+
+      </li>
+
+    </comps>
+
+    <modExtensions>
+
+      <li Class="AncotLibrary.ExplosiveProjectileExtension">
+
+        <doTrail>true</doTrail>
+
+        <trailFleck>Milira_AirPuffGlow</trailFleck>
+
+        <trailFreauency>1</trailFreauency>
+
+        <trailColor>(0.4,0.8,1.0)</trailColor>
+
+        <extraExplosionCount>1</extraExplosionCount>
+
+        <extraExplosionDamageType>EMP</extraExplosionDamageType>
+
+      </li>
+
+    </modExtensions>
+
+  </ThingDef>
+
+
+
+  <!-- Taran · charged breacher · Milira_PlasmaBombBig_Breacher -->
+
+  <ThingDef ParentName="MiliraImperiumPlasmaExplosiveCEBase">
+
+    <defName>MiliraBullet_TaranPlasmaGunCharged</defName>
+
+    <label>CE: plasma cluster (breacher)</label>
+
+    <description>CE breacher plasma cluster. damageDef: Milira_PlasmaBombBig_Breacher. EMP secondary burst.</description>
+
+    <graphicData>
+
+      <drawSize>(1.5, 1.5)</drawSize>
+
+    </graphicData>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <flyOverhead>true</flyOverhead>
+
+      <speed>0</speed>
+
+      <gravityFactor>120</gravityFactor>
+
+      <damageDef>Milira_PlasmaBombBig_Breacher</damageDef>
+
+      <damageAmountBase>16</damageAmountBase>
+
+      <armorPenetrationSharp>0</armorPenetrationSharp>
+
+      <armorPenetrationBlunt>200</armorPenetrationBlunt>
+
+      <stoppingPower>5</stoppingPower>
+
+    </projectile>
+
+    <comps>
+
+      <li Class="CombatExtended.CompProperties_ExplosiveCE">
+
+        <damageAmountBase>40</damageAmountBase>
+
+        <explosiveDamageType>Milira_PlasmaBombBig_Breacher</explosiveDamageType>
+
+        <explosiveRadius>3.5</explosiveRadius>
+
+        <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+
+      </li>
+
+      <li Class="CombatExtended.CompProperties_Fragments">
+
+        <fragSpeedFactor>1.2</fragSpeedFactor>
+
+        <fragShadowChance>0</fragShadowChance>
+
+        <fragAngleRange>-90~90</fragAngleRange>
+
+        <fragXZAngleRange>0~360</fragXZAngleRange>
+
+        <fragments>
+
+          <Fragment_MiliraPlasmaShard_Breacher>30</Fragment_MiliraPlasmaShard_Breacher>
+
+        </fragments>
+
+      </li>
+
+    </comps>
+
+    <modExtensions>
+
+      <li Class="AncotLibrary.ExplosiveProjectileExtension">
+
+        <doTrail>true</doTrail>
+
+        <trailFleck>Milira_AirPuffGlow</trailFleck>
+
+        <trailFreauency>1</trailFreauency>
+
+        <trailColor>(0.4,0.8,1.0)</trailColor>
+
+        <doExtraExplosion>true</doExtraExplosion>
+
+        <extraExplosionCount>1</extraExplosionCount>
+
+        <extraExplosionDamageType>EMP</extraExplosionDamageType>
+
+      </li>
+
+    </modExtensions>
+
+  </ThingDef>
+
+
+
+  <!-- Imperium turret · plasma cannon · Milira_PlasmaBombBig_Breacher (Verb_ShootCE required) -->
+
+  <ThingDef ParentName="MiliraImperiumPlasmaExplosiveCEBase">
+
+    <defName>MiliraBullet_PlasmaCannon</defName>
+
+    <label>CE: plasma charge (turret)</label>
+
+    <description>CE Imperium heavy plasma cannon projectile. Breacher direct hit + CompExplosiveCE splash.</description>
+
+    <graphicData>
+
+      <drawSize>(1.5, 1.5)</drawSize>
+
+      <shaderType>MoteGlow</shaderType>
+
+    </graphicData>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <flyOverhead>false</flyOverhead>
+
+      <speed>325</speed>
+
+      <damageDef>Milira_PlasmaBombBig_Breacher</damageDef>
+
+      <damageAmountBase>18</damageAmountBase>
+
+      <armorPenetrationSharp>0</armorPenetrationSharp>
+
+      <armorPenetrationBlunt>200</armorPenetrationBlunt>
+
+      <stoppingPower>8</stoppingPower>
+
+    </projectile>
+
+    <comps>
+
+      <li Class="CombatExtended.CompProperties_ExplosiveCE">
+
+        <damageAmountBase>45</damageAmountBase>
+
+        <explosiveDamageType>Milira_PlasmaBombBig_Breacher</explosiveDamageType>
+
+        <explosiveRadius>2.9</explosiveRadius>
+
+        <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+
+      </li>
+
+      <li Class="CombatExtended.CompProperties_Fragments">
+
+        <fragSpeedFactor>1.15</fragSpeedFactor>
+
+        <fragShadowChance>0</fragShadowChance>
+
+        <fragAngleRange>-90~90</fragAngleRange>
+
+        <fragXZAngleRange>0~360</fragXZAngleRange>
+
+        <fragments>
+
+          <Fragment_MiliraPlasmaShard_Breacher>30</Fragment_MiliraPlasmaShard_Breacher>
+
+        </fragments>
+
+      </li>
+
+    </comps>
+
+  </ThingDef>
+
+
+
+  <!-- Imperium turret · sunlight gathering tower · Milira_PlasmaBombBig (Verb_ShootMortarCE + CompProperties_Charges) -->
+
+  <ThingDef ParentName="MiliraImperiumPlasmaExplosiveCEBase">
+
+    <defName>MiliraBullet_SunLightGatheringTower</defName>
+
+    <label>CE: plasma charge (sunlight tower)</label>
+
+    <description>CE sunlight tower plasma strike. Milira_PlasmaBombBig splash.</description>
+
+    <graphicData>
+
+      <drawSize>(1.8, 1.8)</drawSize>
+
+      <shaderType>MoteGlow</shaderType>
+
+    </graphicData>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <flyOverhead>true</flyOverhead>
+
+      <speed>0</speed>
+
+      <gravityFactor>80</gravityFactor>
+
+      <damageDef>Milira_PlasmaBombBig</damageDef>
+
+      <damageAmountBase>29</damageAmountBase>
+
+      <armorPenetrationSharp>0</armorPenetrationSharp>
+
+      <armorPenetrationBlunt>360</armorPenetrationBlunt>
+
+      <stoppingPower>3</stoppingPower>
+
+    </projectile>
+
+    <comps>
+
+      <li Class="CombatExtended.CompProperties_ExplosiveCE">
+
+        <damageAmountBase>72</damageAmountBase>
+
+        <explosiveDamageType>Milira_PlasmaBombBig</explosiveDamageType>
+
+        <explosiveRadius>4.2</explosiveRadius>
+
+        <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+
+      </li>
+
+      <li Class="CombatExtended.CompProperties_Fragments">
+
+        <fragSpeedFactor>1.2</fragSpeedFactor>
+
+        <fragShadowChance>0</fragShadowChance>
+
+        <fragAngleRange>-90~90</fragAngleRange>
+
+        <fragXZAngleRange>0~360</fragXZAngleRange>
+
+        <fragments>
+
+          <Fragment_MiliraPlasmaShard_Big>40</Fragment_MiliraPlasmaShard_Big>
+
+        </fragments>
+
+      </li>
+
+    </comps>
+
+  </ThingDef>
+
+
+
+</Defs>

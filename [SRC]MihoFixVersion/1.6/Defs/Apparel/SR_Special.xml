@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <ThingCategoryDef>
+        <defName>SR_Special</defName>
+        <label>Star Ring Special</label>
+        <parent>Miho_Apparel</parent>
+    </ThingCategoryDef>
+    <StatDef ParentName="MechanitorStatBase">
+        <defName>RangeOffset</defName>
+        <label>RangeOffset</label>
+        <description>An offset on the maximum range at which a mechanitor can control a mechanoid.</description>
+        <showIfUndefined>false</showIfUndefined>
+    </StatDef>
+
+    <ApparelLayerDef>
+        <defName>SR_Miho_Neck</defName>
+        <label>neck ornament</label>
+        <drawOrder>200</drawOrder>
+      </ApparelLayerDef>
+
+    <!--CAPV2-->
+    <ThingDef ParentName="ApparelMakeableBase">
+        <defName>CAPV2_Helmet_OFF</defName>
+        <label>CAP Integrated System V2</label>
+        <description>The CAP Integrated System V2 is a mech-controlled pair of glasses that features two antennas, which significantly enhance the control range. Inside the glasses, an advanced computing unit and optimization algorithms amplify existing bandwidth and slightly increase the number of control groups. This combat assistance eyewear greatly reduces the cycle of the OODA loop and decentralizes control decision-making to the grassroots soldiers, enabling faster mechanical response in combat. Typically, only elite Meihu field mechanics are equipped with this eyewear, as the eye spacing is smaller and not suitable for other races. The glowing strips on the casing are not the work of an RGB enthusiast; they are an ethereal vision assistance device that directly projects the captured images into the wearer's brain through ethereal sensing.</description>
+        <possessionCount>1</possessionCount>
+        <graphicData>
+            <texPath>Apparel/HeadCAPGoggles/CAPV2</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>0.8</drawSize>
+        </graphicData>
+        <descriptionHyperlinks>
+            <HediffDef>SR_CAP</HediffDef>
+        </descriptionHyperlinks>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <WorkToMake>6000</WorkToMake>
+            <Mass>0.6</Mass>
+            <ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+            <Insulation_Cold>1.5</Insulation_Cold>
+        </statBases>
+        <equippedStatOffsets>
+            <MechControlGroups>+2</MechControlGroups>
+        </equippedStatOffsets>
+        <thingCategories>
+            <li>SR_Special</li>
+        </thingCategories>
+        <recipeMaker>
+            <researchPrerequisite>SR_ProjectCAP</researchPrerequisite>
+            <recipeUsers Inherit="False">
+                <li>TableMachining</li>
+            </recipeUsers>
+            <displayPriority>150</displayPriority>
+        </recipeMaker>
+        <costList>
+            <SR_Eglin>10</SR_Eglin>
+            <SR_Component>10</SR_Component>
+            <ComponentSpacer>2</ComponentSpacer>
+        </costList>
+        <apparel>
+            <countsAsClothingForNudity>true</countsAsClothingForNudity>
+            <developmentalStageFilter>Adult</developmentalStageFilter>
+            <immuneToToxGasExposure>false</immuneToToxGasExposure>
+            <bodyPartGroups>
+                <li>UpperHead</li>
+                <li>Eyes</li>
+            </bodyPartGroups>
+            <wornGraphicPath>Apparel/HeadCAPGoggles/CAPV2_Un</wornGraphicPath>
+            <renderSkipFlags>
+                <li>None</li>
+            </renderSkipFlags>
+            <drawData>
+                <dataNorth>
+                    <layer>100</layer>
+                </dataNorth>
+                <dataSouth>
+                    <layer>100</layer>
+                </dataSouth>
+                <dataEast>
+                    <layer>100</layer>
+                </dataEast>
+                <dataWest>
+                    <layer>100</layer>
+                </dataWest>
+            </drawData>
+            <layers>
+                <li>Overhead</li>
+            </layers>
+            <tags>
+                <li>SRHelmet_Mech</li>
+            </tags>
+        </apparel>
+        <tickerType>Normal</tickerType>
+        <comps Inherit="False">
+            <li Class="CompProperties_Styleable" />
+            <li Class="CompProperties_Forbiddable"/>
+            <li>
+              <compClass>CompColorable</compClass>
+            </li>
+            <li Class="SRM.CompProperties_DraftedWornGraphicChangable">
+                <draftedStyleDef>CAPV2_Helmet_ON</draftedStyleDef>
+            </li>
+            <li Class="CompProperties_CauseHediff_Apparel">
+                <hediff>SR_CAP</hediff>
+            </li>
+        </comps>
+    </ThingDef>
+
+    <!--scarf-->
+    <ThingDef ParentName="ApparelMakeableBase">
+        <defName>SR_Apparel_SpecialScarf</defName>
+        <label>miho Scarf</label>
+        <description>A soft and gentle hand-knitted scarf (though it might have been machine-made), warm and comfortable.</description>
+        <possessionCount>1</possessionCount>
+        <graphicData>
+            <texPath>Apparel/SpecialScarf/SpecialScarf</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>0.8</drawSize>
+        </graphicData>
+        <costStuffCount>75</costStuffCount>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <WorkToMake>6000</WorkToMake>
+            <Mass>0.6</Mass>
+            <StuffEffectMultiplierInsulation_Cold>2.00</StuffEffectMultiplierInsulation_Cold>
+            <StuffEffectMultiplierInsulation_Heat>0.00</StuffEffectMultiplierInsulation_Heat>
+            <StuffEffectMultiplierArmor>0.15</StuffEffectMultiplierArmor>
+            <Insulation_Cold>15</Insulation_Cold>
+        </statBases>
+        <stuffCategories>
+            <li>Fabric</li>
+        </stuffCategories>
+        <thingCategories>
+            <li>SR_Special</li>
+        </thingCategories>
+        <recipeMaker>
+            <researchPrerequisite>SR_SRCSimpleClothes</researchPrerequisite>
+            <recipeUsers Inherit="False">
+                <li>Miho_TableMachining</li>
+            </recipeUsers>
+            <displayPriority>150</displayPriority>
+        </recipeMaker>
+        <apparel>
+            <countsAsClothingForNudity>true</countsAsClothingForNudity>
+            <developmentalStageFilter>Child,Adult</developmentalStageFilter>
+            <bodyPartGroups>
+                <li>Neck</li>
+            </bodyPartGroups>
+            <wornGraphicPath>Apparel/SpecialScarf/SpecialScarf</wornGraphicPath>
+            <renderSkipFlags>
+                <li>None</li>
+            </renderSkipFlags>
+            <drawData>
+                <dataNorth>
+                    <layer>49</layer>
+                </dataNorth>
+                <dataSouth>
+                    <layer>49</layer>
+                </dataSouth>
+                <dataEast>
+                    <layer>49</layer>
+                </dataEast>
+                <dataWest>
+                    <layer>49</layer>
+                </dataWest>
+            </drawData>
+            <layers>
+                <li>SR_Miho_Neck</li>
+            </layers>
+        </apparel>
+        <thingSetMakerTags>
+            <li>SR_Apparel</li>
+        </thingSetMakerTags>
+    </ThingDef>
+</Defs>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Defs>
+  <SRM.Notice.UpdateNotificationDef>
+    <defName>SR_UpdataNotice</defName>
+    <notificationId>2026/07/22</notificationId>
+    <title>[SRC]Miho,Star Ring Corporation – Version 1.7 Update and Subsequent Operational Arrangements Notice</title>
+    <text>Dear Players,\n\nHello everyone.\n\nI am Liquid, leader of the mod’s development team. First and foremost, on behalf of the entire creative team, I would like to extend our sincerest gratitude to every player who has long supported and cherished us.\n\nDue to a personnel change involving our core developer AzzyH (major programmer) for some personal reasons, and after careful consideration of the underlying circumstances, we regret to inform you that starting from the official release date of RimWorld version 1.7, this mod will cease all version‑compatibility updates and will be permanently removed from the Steam Workshop simultaneously.\n\nTo ensure your save‑game experience and data security, we strongly recommend that you create a complete local backup of the mod files as soon as possible. The final officially supported game version for this mod is 1.6.4850. Any game environments beyond this version will no longer receive any technical guarantees or content maintenance, and no unofficial revival of the mod will be permitted.\n\nThis adjustment is necessitated by objective constraints on the team’s side. While it is an unfortunate decision, we must communicate it clearly and responsibly to the public. We deeply apologize for any inconvenience this may cause and sincerely ask for your understanding.\n\nAfter the release of version 1.7, we will carry out a content overhaul and adjustment,removing certain elements and adding more gameplay,after which we will release SRC2 to meet you all once again.\n\nFinally, thank you once more to every player for your companionship and encouragement throughout this journey. The time we have shared together will always be our most cherished memory.\n\nFor any follow‑up matters, we will provide additional information via in‑game letters. Should you have further questions, please feel free to ask in the group chat mentioned on the Workshop page.\n\nWishing you a good time.\n\nSincerely,\n\nLiquid\n\nJuly 22, 2026</text>
+    <order>100</order>
+  </SRM.Notice.UpdateNotificationDef>
+</Defs>

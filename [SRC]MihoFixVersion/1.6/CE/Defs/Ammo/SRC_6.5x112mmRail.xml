@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <!-- <ThingCategoryDef>
+        <defName>AmmoCategory65x112mmRail</defName>
+        <label>6.5x112mmRail</label>
+        <parent>AmmoAdvanced</parent>
+        <iconPath>UI/Icons/ThingCategories/CaliberRailgunHighCaliber</iconPath>
+    </ThingCategoryDef> -->
+
+    <!--==================== AmmoSet ========================== -->
+
+    <!-- <CombatExtended.AmmoSetDef>
+        <defName>AmmoSet_65x112mmRail</defName>
+        <label>6.5x112mmRail</label>
+        <ammoTypes>
+            <Ammo_65x112mmRail_AP>Bullet_65x112mmRail_AP</Ammo_65x112mmRail_AP>
+            <Ammo_65x112mmRail_APHC>Bullet_65x112mmRail_APHC</Ammo_65x112mmRail_APHC>
+        </ammoTypes>
+    </CombatExtended.AmmoSetDef> -->
+
+    <!-- ==================== Ammo ========================== -->
+
+    <!-- <ThingDef Class="CombatExtended.AmmoDef" Name="Ammo_65x112mmRail_Base" ParentName="SmallAmmoBase" Abstract="True">
+        <description>用于小型磁轨步枪的弹药。经由磁轨加速后能够轻松达到数倍音速。</description>
+        <tradeTags>
+            <li>CE_AutoEnableTrade</li>
+            <li>CE_AutoEnableCrafting</li>
+            <li>CE_AutoEnableCrafting_SR_WorkBench</li>
+        </tradeTags>
+        <statBases>
+            <MarketValue>0.08</MarketValue>
+            <Mass>0.02</Mass>
+            <Bulk>0.02</Bulk>
+        </statBases>
+        <thingCategories>
+            <li>AmmoCategory65x112mmRail</li>
+        </thingCategories>
+    </ThingDef>
+
+    <ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo_65x112mmRail_Base">
+        <defName>Ammo_65x112mmRail_AP</defName>
+        <label>6.5x112mm Rail (AP)</label>
+        <graphicData>
+            <texPath>Things/Items/Ammo/6.5x112mmRail/AP</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+        </graphicData>
+        <ammoClass>Ammo65x112mmRailAP</ammoClass>
+    </ThingDef>
+
+    <CombatExtended.AmmoCategoryDef>
+        <defName>Ammo65x112mmRailAP</defName>
+        <label>6.5x112mmRail (AP)</label>
+        <labelShort>AP</labelShort>
+        <description>用于小型磁轨步枪的弹药。经由磁轨加速后能够轻松达到数倍音速。</description>
+    </CombatExtended.AmmoCategoryDef>
+
+    <ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo_65x112mmRail_Base">
+        <defName>Ammo_65x112mmRail_APHC</defName>
+        <label>6.5x112mm Rail (APHC)</label>
+        <graphicData>
+            <texPath>Things/Items/Ammo/6.5x112mmRail/APHC</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+        </graphicData>
+        <ammoClass>Ammo65x112mmRailAPHC</ammoClass>
+    </ThingDef>
+
+    <CombatExtended.AmmoCategoryDef>
+        <defName>Ammo65x112mmRailAPHC</defName>
+        <label>6.5x112mmRail (APHC)</label>
+        <labelShort>APHC</labelShort>
+        <description>用于小型磁轨步枪的弹药。经由磁轨加速后能够轻松达到数倍音速。这个版本的弹芯由压缩合金构成，撞击后能够二次激发，大幅增加了装甲穿透能力。</description>
+    </CombatExtended.AmmoCategoryDef> -->
+
+    <!-- ================== Projectiles ================== -->
+
+    <!-- <ThingDef Name="Base65x112mmRailBullet" ParentName="BaseBulletCE" Abstract="true">
+        <graphicData>
+            <texPath>Things/Projectile/ChargeLanceShot</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageDef>Bullet</damageDef>
+            <speed>220</speed>
+            <dropsCasings>true</dropsCasings>
+        </projectile>
+    </ThingDef>
+
+    <ThingDef ParentName="Base65x112mmRailBullet">
+        <defName>Bullet_65x112mmRail_AP</defName>
+        <label>6.5x112mmRail (AP)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>22</damageAmountBase>
+            <armorPenetrationSharp>63</armorPenetrationSharp>
+            <armorPenetrationBlunt>310</armorPenetrationBlunt>
+        </projectile>
+        <thingClass>SRMCE.PiercingProjectileCE</thingClass>
+        <modExtensions>
+			<li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+				<penetratingPower>5</penetratingPower>
+				<penetratingPowerCostByShield>1</penetratingPowerCostByShield>
+			</li>
+		</modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="Base65x112mmRailBullet">
+        <defName>Bullet_65x112mmRail_APHC</defName>
+        <label>6.5x112mmRail (APHC)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>25</damageAmountBase>
+            <armorPenetrationSharp>90</armorPenetrationSharp>
+            <armorPenetrationBlunt>520</armorPenetrationBlunt>
+        </projectile>
+        <thingClass>SRMCE.PiercingProjectileCE</thingClass>
+        <modExtensions>
+			<li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+				<penetratingPower>8</penetratingPower>
+				<penetratingPowerCostByShield>1</penetratingPowerCostByShield>
+			</li>
+		</modExtensions>
+    </ThingDef> -->
+
+    <!-- ==================== Recipes ========================== -->
+
+    <!-- <RecipeDef ParentName="AmmoRecipeBase">
+        <defName>MakeAmmo_65x112mmRail_AP</defName>
+        <label>make 6.5x112mmRail(AP) x500</label>
+        <description>制造6.2*102mm磁轨弹(AP) x500.</description>
+        <jobString>正在制造6.2*102mm磁轨弹(AP).</jobString>
+        <workAmount>2100</workAmount>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Plasteel</li>
+                    </thingDefs>
+                </filter>
+                <count>22</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Steel</li>
+                    </thingDefs>
+                </filter>
+                <count>18</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>Steel</li>
+                <li>Plasteel</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <Ammo_65x112mmRail_AP>500</Ammo_65x112mmRail_AP>
+        </products>
+    </RecipeDef>
+
+    <RecipeDef ParentName="AmmoRecipeBase">
+        <defName>MakeAmmo_65x112mmRail_APHC</defName>
+        <label>make 6.5x112mmRail(APHC) x500</label>
+        <description>制造6.2*102mm磁轨弹(APHC) x500.</description>
+        <jobString>正在制造6.2*102mm磁轨弹(APHC).</jobString>
+        <workAmount>2100</workAmount>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Plasteel</li>
+                    </thingDefs>
+                </filter>
+                <count>30</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Uranium</li>
+                    </thingDefs>
+                </filter>
+                <count>15</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>ComponentIndustrial</li>
+                    </thingDefs>
+                </filter>
+                <count>2</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>Steel</li>
+                <li>Plasteel</li>
+                <li>ComponentIndustrial</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <Ammo_65x112mmRail_APHC>500</Ammo_65x112mmRail_APHC>
+        </products>
+    </RecipeDef> -->
+
+</Defs>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <TipSetDef>
+    <defName>StarRingTips</defName>
+    <tips>
+       <!--TKey逻辑不会执行-->
+      <li TKey="PiercingProjectile">Railgun can deal damage to all the enemy in a straight line, but ally also more easier to be attacked than normal bullet.</li>
+      <li TKey="Missle">Smart weapons ingnore shooter's shooting skill, means that anyone can use it with high acccuracy.</li>
+      <!-- <li TKey="Arc">TODO</li> -->
+      <li TKey="HeavyWeapon">Some weapons made by S.R.C is too heavy, your colonists need specific apparel to handle them.</li>
+      <li TKey="MultiVerb">Some weapons made by S.R.C has multi-mode system, means that they can dealing with complicated situation.</li>
+      
+      <li TKey="Book">Be tired to get those blueprints? Maybe you can buy some paper from S.R.C.</li>
+      <li TKey="Gas">The gases developed by S.R.C can be destroy via EMP explosion.</li>
+      <!-- <li TKey="Trade">TODO</li>
+      <li TKey="Mercenary">TODO</li>
+      <li TKey="Support">TODO</li> -->
+
+      <li TKey="HeatGas">Heat dust can kill all "breathing" creature in it's area. only toxic-immune and nonflammable creature can survive.</li>
+      <li TKey="EMPGas">Myth dust can disorder meches, but it also can occurs to colonists who have specific implants.</li>
+      <li TKey="JammerGas">Jammer dust will interfere explosive projectiles, make them unfunctional.</li>
+
+      <li TKey="MilitaryComponent">Military component's recipe is S.R.C's top secret, whoever has a demand for them should prepare some silver and contact S.R.C.</li>
+      <li TKey="SRC">Star Ring Corporation used set up some settlement on rimworld, but they disappare in a night. Maybe there're still some facility left.</li>
+    </tips>
+  </TipSetDef>
+
+</Defs>

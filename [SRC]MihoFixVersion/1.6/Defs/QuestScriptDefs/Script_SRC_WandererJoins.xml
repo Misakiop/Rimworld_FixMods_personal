@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <QuestScriptDef>
+    <defName>SR_StudentJoins</defName>
+    <autoAccept>true</autoAccept>
+    <defaultHidden>true</defaultHidden>
+    <isRootSpecial>true</isRootSpecial>
+    <successHistoryEvent MayRequire="Ludeon.RimWorld.Ideology">CharityFulfilled_WandererJoins</successHistoryEvent>
+    <failedOrExpiredHistoryEvent MayRequire="Ludeon.RimWorld.Ideology">CharityRefused_WandererJoins</failedOrExpiredHistoryEvent>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Student joins</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->Student joins</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <root Class="QuestNode_Sequence">
+      <nodes>
+        <li Class="QuestNode_RandomNode">
+          <nodes>
+            <li Class="SRM.QuestNode_SetKindDef_PawnGenerationRequest">
+              <pawnKindDef>SR_Corp_StudentA</pawnKindDef>
+            </li>
+            <li Class="SRM.QuestNode_SetKindDef_PawnGenerationRequest">
+              <pawnKindDef>SR_Corp_StudentB</pawnKindDef>
+            </li>
+          </nodes>
+        </li>
+        <li Class="SRM.QuestNode_Root_WandererJoin_WalkIn_Student" />
+      </nodes>
+    </root>
+  </QuestScriptDef>
+
+</Defs>

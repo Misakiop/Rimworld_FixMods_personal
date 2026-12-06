@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Hierarchical Armor -->
+  <Inertarmor.label>分層裝甲</Inertarmor.label>
+  
+  <!-- EN: "Plate Armor III"Heavy Explosive Reaction Armor -->
+  <InertarmorA.label>“平流層III”重型反應裝甲</InertarmorA.label>
+  
+  <!-- EN: MechArmor -->
+  <MechArmor.label>機械裝甲</MechArmor.label>
+  
+  <!-- EN: Ammo Rack -->
+  <SR_AmmoRack.label>彈藥架</SR_AmmoRack.label>
+  
+  <!-- EN: HeavyArmor -->
+  <SR_HeavyMechArmor.label>重型機械裝甲</SR_HeavyMechArmor.label>
+  
+</LanguageData>

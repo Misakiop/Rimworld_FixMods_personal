@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira Faction: Milira Imperium</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_HolySword"]/tools</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_HolySword"]</xpath>
+            <value>
+              <tools />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_HolySword"]/tools</xpath>
+          <value>
+            <tools Inherit="False">
+              <li Class="CombatExtended.ToolCE">
+                <label>顺劈</label>
+                <capacities>
+                  <li>Cut</li>
+                </capacities>
+                <surpriseAttack>
+                  <extraMeleeDamages />
+                </surpriseAttack>
+                <extraMeleeDamages />
+                <armorPenetrationBlunt>4.5</armorPenetrationBlunt>
+                <armorPenetrationSharp>27</armorPenetrationSharp>
+                <power>75</power>
+                <cooldownTime>1.25</cooldownTime>
+                <chanceFactor>60</chanceFactor>
+                <ensureLinkedBodyPartsGroupAlwaysUsable>True</ensureLinkedBodyPartsGroupAlwaysUsable>
+                <linkedBodyPartsGroup>Blade</linkedBodyPartsGroup>
+              </li>
+              <li Class="CombatExtended.ToolCE">
+                <label>下砸</label>
+                <capacities>
+                  <li>Blunt</li>
+                </capacities>
+                <surpriseAttack>
+                  <extraMeleeDamages />
+                </surpriseAttack>
+                <extraMeleeDamages />
+                <armorPenetrationBlunt>22</armorPenetrationBlunt>
+                <armorPenetrationSharp>20</armorPenetrationSharp>
+                <power>115</power>
+                <cooldownTime>2</cooldownTime>
+                <chanceFactor>40</chanceFactor>
+                <ensureLinkedBodyPartsGroupAlwaysUsable>True</ensureLinkedBodyPartsGroupAlwaysUsable>
+                <linkedBodyPartsGroup>Head</linkedBodyPartsGroup>
+              </li>
+            </tools>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_HolySword"]/equippedStatOffsets</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_HolySword"]</xpath>
+            <value>
+              <equippedStatOffsets />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_HolySword"]/equippedStatOffsets</xpath>
+          <value>
+            <equippedStatOffsets Inherit="False">
+              <MoveSpeed>-0.2</MoveSpeed>
+              <MeleeHitChance>10</MeleeHitChance>
+              <PsychicSensitivity>0.5</PsychicSensitivity>
+              <PsychicEntropyRecoveryRate>0.1</PsychicEntropyRecoveryRate>
+            </equippedStatOffsets>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_HolySword"]/comps</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_HolySword"]</xpath>
+            <value>
+              <comps />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_HolySword"]/statBases</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_HolySword"]</xpath>
+            <value>
+              <statBases />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_HolySword"]/statBases</xpath>
+          <value>
+            <statBases Inherit="False">
+              <MaxHitPoints>10000</MaxHitPoints>
+              <Flammability>0</Flammability>
+              <DeteriorationRate>2</DeteriorationRate>
+              <Beauty>65</Beauty>
+              <SellPriceFactor>0.2</SellPriceFactor>
+              <WorkToMake>84000</WorkToMake>
+              <Mass>2</Mass>
+              <Ancot_WeaponMaxCharge>100</Ancot_WeaponMaxCharge>
+              <Ancot_WeaponChargeTick>1800</Ancot_WeaponChargeTick>
+              <Ancot_EnergyWeaponCorrectionFactor>0.2</Ancot_EnergyWeaponCorrectionFactor>
+              <Bulk>10.03</Bulk>
+            </statBases>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_HolySword"]/weaponTags</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_HolySword"]</xpath>
+            <value>
+              <weaponTags />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_HolySword"]/weaponTags</xpath>
+          <value>
+            <weaponTags Inherit="False">
+              <li>Milira_ImperiumMelee</li>
+              <li>Milira_HolySword</li>
+            </weaponTags>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

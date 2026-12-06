@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: miho diplomat -->
+  <SR_Corp_Diplomat.label>美狐外交官</SR_Corp_Diplomat.label>
+  
+  <!-- EN: miho professor -->
+  <SR_Corp_Professor.label>美狐教授</SR_Corp_Professor.label>
+  
+  <!-- EN: miho student -->
+  <SR_Corp_StudentA.label>美狐学生</SR_Corp_StudentA.label>
+  
+  <!-- EN: miho student -->
+  <SR_Corp_StudentB.label>美狐学生</SR_Corp_StudentB.label>
+  
+</LanguageData>

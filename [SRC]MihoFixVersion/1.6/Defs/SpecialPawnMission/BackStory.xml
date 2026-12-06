@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <AlienRace.AlienBackstoryDef>
+        <defName>SR_Child_PawnSpecial</defName>
+        <title>miho black market bloodline</title>
+        <titleShort>black market bloodline</titleShort>
+        <baseDesc>[PAWN_nameDef]'s parents were once legends in the underground black market, controlling the most perilous illicit trades. To give their daughter an untainted childhood, they resolved to retire after one final deal.\n\nYet, when [PAWN_nameDef] turned eight, a former client resurfaced—he kidnapped her, forcing her parents back into the underworld. In their final stand, they traded their lives for her freedom.What remained was an avenger devoured by vengeance, condemned to writhe in darkness until the blood debt was repaid.</baseDesc>
+        <bodyTypeMale>Thin</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <slot>Childhood</slot>
+        <passions>
+            <Melee>2</Melee>
+            <Shooting>2</Shooting>
+            <Intellectual>1</Intellectual>
+        </passions>
+        <skillGains>
+            <Shooting>8</Shooting>
+            <Melee>4</Melee>
+            <Social>-6</Social>
+            <Intellectual>2</Intellectual>
+        </skillGains>
+        <spawnCategories>
+            <li>SR_SpecialPawn_Child</li>
+        </spawnCategories>
+    </AlienRace.AlienBackstoryDef>
+
+    <AlienRace.AlienBackstoryDef>
+        <defName>SR_Adult_PawnSpecial</defName>
+        <title>S.R.C RAIDER member</title>
+        <titleShort>RAIDER member</titleShort>
+        <baseDesc>Raider Squad is SRC's top-tier shadow unit, specializing in high-risk classified operations. The 22 year-old [PAWN_nameDef], the youngest commander in history, leads an elite 8-member team in executing high-threat eliminations, intelligence lockdowns, and other black ops. Her sister serves as deputy, providing tactical counterbalance—their coordination is flawless.\n\nThe squad adheres to SRC's principle of "no unprovoked aggression," yet [PAWN_nameDef] relentlessly pursues vengeance for her parents' murder. SRC tacitly allows this personal vendetta, and her sister gives full support—family is their last unbreakable line. This "black glove" unit operates in the shadows, yet strictly follows its final code.</baseDesc>
+        <bodyTypeMale>Thin</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <slot>Adulthood</slot>
+        <passions>
+            <Melee>2</Melee>
+            <Shooting>2</Shooting>
+            <Intellectual>1</Intellectual>
+        </passions>
+        <skillGains>
+            <Shooting>4</Shooting>
+            <Melee>8</Melee>
+            <Intellectual>5</Intellectual>
+        </skillGains>
+        <spawnCategories>
+            <li>SR_SpecialPawn</li>
+        </spawnCategories>
+    </AlienRace.AlienBackstoryDef>
+</Defs>

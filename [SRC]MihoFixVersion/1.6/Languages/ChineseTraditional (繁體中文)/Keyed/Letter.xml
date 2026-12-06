@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- 信件顯示 -->
+  <SR_MeltdownExplodeLabel>反應爐熔毀</SR_MeltdownExplodeLabel>
+  <SR_MeltdownExplodeDesc>一陣強烈的 EMP 脈衝席捲整個殖民地，所有電器設備均已損壞。</SR_MeltdownExplodeDesc>
+
+  <SR_AnnualSummary>資料重置</SR_AnnualSummary>
+  <SR_StampAndGrandTotalCleared>兩年已過，已重置 {0} 點印花與 {1} 白銀貿易額度。\n\n印花與貿易額度皆有時效限制，將每兩年重置一次。為避免不必要的損失，請及時使用。</SR_StampAndGrandTotalCleared>
+
+  <SR_UnacceptedGoods>貨品發生異常</SR_UnacceptedGoods>
+  <SR_UnacceptedGoodsDesc>星環公司通知：由於不可抗力因素干擾，我們的貨品運送地點出現偏差。我們可在限定時間內前往目標地點取回貨品。</SR_UnacceptedGoodsDesc>
+
+  <SR_Introduce_Label>星環介紹</SR_Introduce_Label>
+  <SR_Introduce_Text>星環武器命名規則：\n前綴 CSG：霰彈槍  A：磁軌槍（穿透）  D2A：火藥武器  D2N：模組化電荷武器（燃解）\n後綴 AR：步槍  MG：機槍  PDW/K：衝鋒槍</SR_Introduce_Text>
+
+  <SR_InteractionFailed_Label>任務失敗</SR_InteractionFailed_Label>
+  <SR_InteractionFailed_Text>很遺憾，該設施的終端設備在戰鬥中遭到徹底物理破壞，我們已無法透過任何已知方式恢復通訊。\n\n是時候撤離了。</SR_InteractionFailed_Text>
+
+  <SR_InteractionSucceeded_Label>行動成功？</SR_InteractionSucceeded_Label>
+  <SR_InteractionSucceeded_Text>在我們駭入訊號裝置後，設施停止運作。正當我們失望準備離開時，設施的解碼器突然發出奇異的嗡鳴聲，隨後揚聲器傳出我們能理解的語言。\n\n從對話中得知，這座設施隸屬於名為「星環公司」的巨型企業，數年前與主網失去聯繫，並遭機械巢穴控制。\n\n如今，我們可以聯絡星環公司進行進一步交流。</SR_InteractionSucceeded_Text>
+
+  <SR_InteractionSucceeded_Text_Stamp>\n\n作為首次接觸的禮物，他們贈送我們 {0} 枚名為「印花」的電子憑證。\n\n或許我們可以前往其線上商店查看可購買項目。根據網站提示，當貿易額達到一定門檻後，將解鎖更高階的商品。</SR_InteractionSucceeded_Text_Stamp>
+
+  <SR_WarningToClearLabel>印花與額度清空提醒</SR_WarningToClearLabel>
+  <SR_WarningToClearDesc>提醒您：印花與貿易額度將於 {0} 天後清空，請及時使用。</SR_WarningToClearDesc>
+
+  <SR_GoodsArrivedLabel>貨品送達</SR_GoodsArrivedLabel>
+  <SR_GoodsArrivedDesc>您於星環公司訂購的貨品已送達。</SR_GoodsArrivedDesc>
+
+  <SR_LetterLabelStudentJoins>流浪學生請求加入：{PAWN_nameDef}</SR_LetterLabelStudentJoins>
+  <SR_LetterStudentJoins>一位名為 {PAWN_nameDef} 的 {PAWN_title} 來到此地，希望加入殖民地。\n\n[PAWN_pronoun] 自稱來自普利薩德-10B 的學生，原計畫前往其他星球進行實地考察，卻因飛船失事而流落至此。{PAWN_objective} 希望以隨身攜帶的書籍交換殖民地的庇護。\n\n{PAWN_objective} 不會主動離開。您可以選擇拒絕並請 {PAWN_objective} 離開，但殖民者可能會因驅逐有需要之人而感到不安。</SR_LetterStudentJoins>
+
+  <SR_StoryEndReward_Pawn_Label>人員抵達</SR_StoryEndReward_Pawn_Label>
+  <SR_StoryEndReward_Pawn_Text>赤鴞的故事告一段落，她決定加入您的殖民地。\n\n現已解鎖赤鴞裝備的製作配方，可前往「通用快速成型站」進行製作。\n\n解鎖配方：\n- 時雨高頻振盪太刀\n- 朱鷺無人機\n- 赤鴞的禮服</SR_StoryEndReward_Pawn_Text>
+
+  <SR_StoryEndReward_Label>物品抵達</SR_StoryEndReward_Label>
+  <SR_StoryEndReward_Text>赤鴞的故事告一段落，她留下了一些禮物。\n\n現已解鎖赤鴞裝備的製作配方，可前往「通用快速成型站」進行製作。\n\n解鎖配方：\n- 時雨高頻振盪太刀\n- 朱鷺無人機\n- 赤鴞的禮服</SR_StoryEndReward_Text>
+
+  <!-- NEW -->
+
+  <SR_PromoCodeExpired_Label>啟用碼已過期</SR_PromoCodeExpired_Label>
+  <SR_PromoCodeExpired_Desc>啟用碼 {0} 已過期。\n啟用碼效果：{1}</SR_PromoCodeExpired_Desc>
+
+  <SR_PromoCodeUse_Label>啟用碼已使用</SR_PromoCodeUse_Label>
+  <SR_PromoCodeUse_Desc>殖民地在最近一次貿易中使用了啟用碼 {0}。\n啟用碼效果：{1}</SR_PromoCodeUse_Desc>
+
+  <SR_PromoCodeInBook_Label>書中的小紙條！</SR_PromoCodeInBook_Label>
+  <SR_PromoCodeInBook_Desc>在一本書中發現了一張小紙條，上面寫著「啟用碼」，後方印有一串神秘代碼：{0}。\n紙條底部標註著 {1}，似乎為某種截止日期。</SR_PromoCodeInBook_Desc>
+
+</LanguageData>

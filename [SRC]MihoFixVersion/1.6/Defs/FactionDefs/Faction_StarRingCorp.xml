@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <FactionDef ParentName="FactionBase">
+    <defName>SR_Faction_SRC</defName>
+    <label>miho mega enterprise complex</label>
+    <description>A giant enterprise regime formed by a branch of the mihos that originated from Plyusade -10b. The content of the service covers nearly all industries. Part of the cutting-edge technology they possess originated from the broken empire, and this part was attributed to a war several centuries ago.\n\nThis group of fluffy foxes do not dislike humans and they maintain a neutral relationship with most factions.</description>
+    <colorSpectrum>
+      <li>(1, 1, 1)</li>
+    </colorSpectrum>
+    <hidden>true</hidden>
+    <melaninRange>0~0.31</melaninRange>
+    <pawnSingular>Miho</pawnSingular>
+    <pawnsPlural>Mihos</pawnsPlural>
+    <categoryTag>SR_Faction</categoryTag>
+    <listOrderPriority>3000</listOrderPriority>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <leaderTitle>commander</leaderTitle>
+    <settlementGenerationWeight>0.5</settlementGenerationWeight>
+    <rescueesCanJoin>false</rescueesCanJoin>
+    <autoFlee>false</autoFlee>
+    <factionNameMaker>NamerFaction_SR_SRC</factionNameMaker>
+    <settlementNameMaker>NamerSettlement_Miho</settlementNameMaker>
+    <allowedCultures>
+      <li>MihoCultures</li>
+    </allowedCultures>
+    <requiredMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Miho_MihoicCodeofLaw</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Loyalist</li>
+
+    </requiredMemes>
+    <disallowedPrecepts>
+      <li MayRequire="Ludeon.RimWorld.Ideology">ApparelDesired_Strong_Subordinate</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">ApparelDesired_Soft_Subordinate</li>
+    </disallowedPrecepts>
+
+
+    <disallowedMemes>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Nudism</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Blindsight</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">MaleSupremacy</li>
+      <li MayRequire="Ludeon.RimWorld.Ideology">AnimalPersonhood</li>
+    </disallowedMemes>
+
+    <techLevel>Spacer</techLevel>
+    <!--<minSettlementTemperatureChanceCurve> 
+      <points>
+        <li>(-40.1,  0.00001)</li>
+        <li>(-40,    1)</li>
+        <li>(-20,    0.00001)</li>
+      </points>
+    </minSettlementTemperatureChanceCurve> -->
+    <naturalEnemy>false</naturalEnemy>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>SR_Corp</li>
+          <li>SR_Corp_Armed</li>
+          <li>SR_Corp_Ground</li>
+          <!-- <li>SR_Corp_Elite</li> -->
+        </categories>
+      </li>
+    </backstoryFilters>
+    <visitorTraderKinds>
+      <li>Visitor_Outlander_Standard</li>
+    </visitorTraderKinds>
+    <allowedArrivalTemperatureRange>-50~55</allowedArrivalTemperatureRange>
+    <apparelStuffFilter>
+      <thingDefs>
+        <li>Miho_Ebony_SilkCloth</li>
+        <li>Cloth</li>
+        <li>Miho_MilitaryGradeBalisticCeramics</li>
+        <li>Miho_Ceramics</li>
+        <li>WoolSheep</li>
+        <li>SR_Fiber</li>
+        <li>SR_Eglin</li>
+      </thingDefs>
+    </apparelStuffFilter>
+    <factionIconPath>Icons/Mod/111</factionIconPath>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <configurationListOrderPriority>31</configurationListOrderPriority>
+  </FactionDef>
+</Defs>

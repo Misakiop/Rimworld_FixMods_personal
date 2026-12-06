@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <WorkGiverDef ParentName="HaulToBase">
+    <defName>SR_HaulToNuclearPowerPlant</defName>
+    <label>haul core to nuclear power plant</label>
+    <giverClass>SRM.WorkGiver_HaulToNuclearPowerPlant</giverClass>
+  </WorkGiverDef>
+
+  <WorkGiverDef>
+    <defName>SR_StopNuclearPowerPlant</defName>
+    <label>stop nuclear power plant</label>
+    <giverClass>SRM.WorkGiver_StopNuclearPowerPlant</giverClass>
+    <workType>BasicWorker</workType>
+    <verb>flick switch on</verb>
+    <gerund>flicking switch on</gerund>
+    <canBeDoneWhileDrafted>true</canBeDoneWhileDrafted>
+    <priorityInType>500</priorityInType>
+  </WorkGiverDef>
+
+  <WorkGiverDef>
+    <defName>SR_ReloadMechInterceptor</defName>
+    <label>reload mech interceptor</label>
+    <giverClass>SRM.WorkGiver_ReloadMechInterceptor</giverClass>
+    <workType>Smithing</workType>
+    <verb>reload</verb>
+    <gerund>reloading</gerund>
+    <priorityInType>500</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <canBeDoneByMechs>false</canBeDoneByMechs>
+    <canBeDoneWhileDrafted>true</canBeDoneWhileDrafted>
+  </WorkGiverDef>
+
+  <WorkGiverDef>
+    <defName>SR_ReloadInterceptorViaMechContainer</defName>
+    <label>reload mech interceptor</label>
+    <giverClass>SRM.WorkGiver_ReloadInterceptorViaMechContainer</giverClass>
+    <workType>Hauling</workType>
+    <verb>reload</verb>
+    <gerund>reloading</gerund>
+    <priorityInType>250</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <canBeDoneByMechs>true</canBeDoneByMechs>
+    <canBeDoneWhileDrafted>true</canBeDoneWhileDrafted>
+  </WorkGiverDef>
+
+  <WorkGiverDef>
+    <defName>SR_WorkGiver_ReloadWeaponViaMechContainer</defName>
+    <label>reload mech weapon</label>
+    <giverClass>SRM.WorkGiver_ReloadWeaponViaMechContainer</giverClass>
+    <workType>Hauling</workType>
+    <verb>reload</verb>
+    <gerund>reloading</gerund>
+    <priorityInType>250</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <canBeDoneByMechs>true</canBeDoneByMechs>
+    <canBeDoneWhileDrafted>true</canBeDoneWhileDrafted>
+  </WorkGiverDef>
+
+  <WorkGiverDef>
+    <defName>SR_WorkGiver_UpgradeOperation</defName>
+    <label>attaching upgrade</label>
+    <giverClass>SRM.WorkGiver_UpgradeOperation</giverClass>
+    <workType>Smithing</workType>
+    <verb>upgrade</verb>
+    <gerund>upgrading</gerund>
+    <priorityInType>250</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <canBeDoneByMechs>true</canBeDoneByMechs>
+    <canBeDoneWhileDrafted>true</canBeDoneWhileDrafted>
+  </WorkGiverDef>
+
+  <WorkGiverDef>
+    <defName>HaulToGenePurifierPod</defName>
+    <label>carry to genepurifier pod</label>
+    <giverClass>SRM.WorkGiver_HaulToGenePurifierPod</giverClass>
+    <workType>Hauling</workType>
+    <verb>fill</verb>
+    <gerund>filling</gerund>
+    <priorityInType>109</priorityInType>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+</Defs>

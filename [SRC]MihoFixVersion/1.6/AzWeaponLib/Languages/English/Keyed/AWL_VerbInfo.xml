@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<LanguageData>
+
+    <AWL_BulletsPerShot>Shotgun pellets counts</AWL_BulletsPerShot>
+    <AWL_Stat_BulletsPerShot_Desc>The number of bullets fired by this weapon in each shot.</AWL_Stat_BulletsPerShot_Desc>
+
+    <AWL_ShotgunRetargetRange>Shotgun diffusion distance</AWL_ShotgunRetargetRange>
+    <AWL_Stat_ShotgunRetargetRange_Desc>The dispersion radius of the projectiles when the weapon is fired. The higher the value, the wider the selection range of the target that the projectile can hit. This value does not affect the hit rate against a single enemy.</AWL_Stat_ShotgunRetargetRange_Desc>
+
+    <AWL_MechineGun>Mechine gun</AWL_MechineGun>
+    <AWL_MechineGun_Desc>This weapon is capable of firing continuously.</AWL_MechineGun_Desc>
+
+    <AWL_Retarget>Shift target</AWL_Retarget>
+    <AWL_Stat_Retarget_Desc>This weapon is capable of shifting the enemy's radius of the target during the attack.</AWL_Stat_Retarget_Desc>
+
+</LanguageData>

@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: mythDust effects -->
+  <SR_MythStun_Mankind.label>秘灵尘侵入</SR_MythStun_Mankind.label>
+  <!-- EN: Nanomachine is disrupting this pawn. -->
+  <SR_MythStun_Mankind.description>经过编程的纳米机械正在攻击这个人的身体</SR_MythStun_Mankind.description>
+  <!-- EN: Initial -->
+  <SR_MythStun_Mankind.stages.Initial.label>轻微</SR_MythStun_Mankind.stages.Initial.label>
+  <!-- EN: Nausea -->
+  <SR_MythStun_Mankind.stages.Nausea.label>反胃</SR_MythStun_Mankind.stages.Nausea.label>
+  <!-- EN: Logical breakdown -->
+  <SR_MythStun_Mankind.stages.Logical_breakdown.label>休克</SR_MythStun_Mankind.stages.Logical_breakdown.label>
+  
+  <!-- EN: mythDust disturb -->
+  <SR_MythStun_Mech.label>秘灵尘干扰</SR_MythStun_Mech.label>
+  <!-- EN: Nanomachine is disrupting this pawn. -->
+  <SR_MythStun_Mech.description>经过编程的纳米机械正在攻击这个机械的机体</SR_MythStun_Mech.description>
+  <!-- EN: Initial -->
+  <SR_MythStun_Mech.stages.Initial.label>轻微</SR_MythStun_Mech.stages.Initial.label>
+  <!-- EN: Logical confusion -->
+  <SR_MythStun_Mech.stages.Logical_confusion.label>逻辑回路失调</SR_MythStun_Mech.stages.Logical_confusion.label>
+  <!-- EN: Incapacitated -->
+  <SR_MythStun_Mech.stages.Incapacitated.label>失能</SR_MythStun_Mech.stages.Incapacitated.label>
+  
+</LanguageData>

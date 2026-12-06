@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+    <!-- 信件显示 -->
+    <!-- EN: Reactor meltdown -->
+  <SR_MeltdownExplodeLabel>反应堆熔毁</SR_MeltdownExplodeLabel>
+    <!-- EN: A powerful EMP pulse swept across the colony, and all the electrical appliances in the colony were damaged. -->
+  <SR_MeltdownExplodeDesc>一阵强劲的EMP脉冲扫过殖民地，殖民地里所有的电器都损坏了。</SR_MeltdownExplodeDesc>
+
+    <!-- EN: Data reset -->
+  <SR_AnnualSummary>数据重置</SR_AnnualSummary>
+    <!-- EN: Two years have passed, and the {0} point stamp and {1} silver trade quota have been reset. The stamp and trade quota records are time-limited and will be reset every two years. To prevent unnecessary losses, please use it in time. -->
+  <SR_StampAndGrandTotalCleared>两年已过，重置了{0}点印花和{1}白银贸易额度。\n\n印花和贸易额度记录有时效，将每隔两年重置。为防止不必要的损失，请及时使用。</SR_StampAndGrandTotalCleared>
+
+    <!-- EN: Goods unaccepted -->
+  <SR_UnacceptedGoods>出现差错的货物</SR_UnacceptedGoods>
+    <!-- EN: Star Ring informed us that due to force majeure interference, the delivery location of our goods has deviated. We can reach the target point within a certain period of time to retrieve our things. -->
+  <SR_UnacceptedGoodsDesc>星环公司通知我们称：我们的货物由于不可抗力干扰，运送地点出现了偏差。我们可以在一段时间内到达目标点取回我们的东西。</SR_UnacceptedGoodsDesc>
+
+    <!-- EN: Star Ring introduce -->
+  <SR_Introduce_Label>星环介绍</SR_Introduce_Label>
+    <!-- EN: The naming rules of weapons in the Star Ring :\nPrefix CSG: Shotgun A: Magnetic Rail Gun (penetration) D2A: Gunpowder weapon D2UE: Universal Charge Weapon (Ignition) D2N: Modular Charge Weapon (pyrolytic decomposition)\nSuffix AR: Rifle MG: Machine Gun PDW/K: Submachine gun SG: Shotgun -->
+  <SR_Introduce_Text>星环的武器命名规律:\n前缀 CSG:霰弹枪  A:磁轨枪(穿透)  D2A:火药武器 D2N:模块化电荷武器(燃解)\n后缀 AR:步枪 MG:机枪 PDW/K:冲锋枪</SR_Introduce_Text>
+
+    <!-- EN: Misson failed -->
+  <SR_InteractionFailed_Label>任务失败</SR_InteractionFailed_Label>
+    <!-- EN: Unfortunately, the terminal equipment of the facility was completely destroyed physically during the battle, and we are no longer able to restore communication through any known methods.\n\nIt's time to evacuation. -->
+  <SR_InteractionFailed_Text>很不幸的是，设施的终端设备在战斗中从物理层面上彻底损毁了，我们已经无法通过任何已知的方法来回复通讯。\n\n愣着干啥，撤！</SR_InteractionFailed_Text>
+    <!-- EN: Misson successed? -->
+  <SR_InteractionSucceeded_Label>行动成功？</SR_InteractionSucceeded_Label>
+    <!-- EN: After we hacked into the messaging device, the facility stopped operating. Just as we were about to leave in great disappointment, the decoder of the facility made a strange buzzing sound and soon a language we could understand came from the speakers. It was learned from the conversation that this facility belongs to a giant enterprise called Star Ring, and it lost contact from the main network several years ago and was controlled by mechanical nests.\n\nNow, we can contact Star Ring for further communication. -->
+  <SR_InteractionSucceeded_Text>在我们骇入发信装置后，设施停止了运作。正在我们大失所望准备离开之时，设施的解码器发出了古怪的嗡鸣声并很快在扬声器中传出了我们能够理解的语言。从对话中得知，这所设施隶属于一个叫星环公司的巨型企业，而且早在数年前就从母网中失联并被机械巢穴控制。\n\n现在，我们可以联络星环公司来进行进一步交流了。</SR_InteractionSucceeded_Text>
+    <!-- EN: \n\nAs a gift for our first meeting, they presented us with {0} electronic vouchers known as "stamps".\n\nWe may go to their online store to see what can be purchased. According to the prompts on the website, when our trade volume reaches a certain level, new and more advanced products will be unlocked. -->
+  <SR_InteractionSucceeded_Text_Stamp>\n\n作为初次见面的礼物，他们向我们赠送了{0}枚被称为"印花"的电子凭证。\n\n我们也许可以去他们的线上商店看看有什么可以购买的，据网址上的提示称，当我们的贸易额到达一定程度后会解锁新的更高级的商品。</SR_InteractionSucceeded_Text_Stamp>
+
+    <!-- EN: Stamp Clearance Notice -->
+  <SR_WarningToClearLabel>印花额度清空提示</SR_WarningToClearLabel>
+    <!-- EN: This letter is to remind you that your stamps and grand will be cleared in {0} days. Please use them in time. -->
+  <SR_WarningToClearDesc>这封信是为了提醒你，印花与额度将在{0}天后清空，请及时使用。</SR_WarningToClearDesc>
+
+    <!-- EN: Goods Delivered -->
+  <SR_GoodsArrivedLabel>货物送达</SR_GoodsArrivedLabel>
+    <!-- EN: The goods you ordered from Star Ring Company have been delivered. -->
+  <SR_GoodsArrivedDesc>你在星环公司订购的货物已送达</SR_GoodsArrivedDesc>
+
+    <!-- EN: Student joins: {PAWN_nameDef} -->
+  <SR_LetterLabelStudentJoins>流浪学生请求加入：{PAWN_nameDef}</SR_LetterLabelStudentJoins>
+    <!-- EN: A {PAWN_title} named {PAWN_nameDef} has arrived and wants to join the colony.\n\n[PAWN_pronoun] claimed that he was a student from Prisad-10B, preparing to conduct field investigations on other planets, but the spaceship crashed here. {PAWN_pronoun} hopes to exchange the books carried with {PAWN_objective} for the protection of the colony. \n\nYou can choose to turn {PAWN_objective} down and send {PAWN_objective} away. However, your colonists will be disturbed at sending someone away in need. -->
+  <SR_LetterStudentJoins>一位名叫 {PAWN_nameDef} 的 {PAWN_title} 来到这里， 想要加入殖民地。\n\n[PAWN_pronoun]声称其是一名来自普利萨德-10b的学生，准备前往其他星球进行实地考察，飞船却坠毁于此。{PAWN_objective}希望用身上携带的书籍换取殖民地的庇护。\n\n{PAWN_objective}不会主动离开，你可以选择拒绝{PAWN_objective}，把{PAWN_objective}送走。然而，你的殖民者会对送走一个有需要的人感到不安。</SR_LetterStudentJoins>
+
+    <!-- EN: promo code expired -->
+  <SR_PromoCodeExpired_Label>激活码过期</SR_PromoCodeExpired_Label>
+    <!-- EN: promo code {0} has expired\npromo code effect: {1} -->
+  <SR_PromoCodeExpired_Desc>激活码{0}已过期\n激活码效果{1}</SR_PromoCodeExpired_Desc>
+    <!-- EN: promo code used -->
+  <SR_PromoCodeUse_Label>激活码使用</SR_PromoCodeUse_Label>
+    <!-- EN: The colony used promo code {0} in recent trade activities\npromo code effect: {1} -->
+  <SR_PromoCodeUse_Desc>殖民地在最近的贸易活动中使用了激活码{0}\n激活码效果：{1}</SR_PromoCodeUse_Desc>
+    <!-- EN: Note in a book! -->
+  <SR_PromoCodeInBook_Label>书中的小纸条！</SR_PromoCodeInBook_Label>
+    <!-- EN: A small note was found in a book, with "promo code" written on it, followed by a mysterious string of codes: {0}. At the bottom of the note is {1}, which seems to be some kind of deadline. -->
+  <SR_PromoCodeInBook_Desc>在一本书里发现了一张小纸条，上面写着“激活码”，在后面打印着一串神秘的代码：{0}。纸条的最底部写着{1}，似乎是某种截止时间。</SR_PromoCodeInBook_Desc>
+
+  <!-- UNUSED -->
+  <SR_StoryEndReward_Pawn_Label>人员到达</SR_StoryEndReward_Pawn_Label>
+  <SR_StoryEndReward_Pawn_Text>赤鸮的故事告一段落了，她也打算加入你的殖民地。现在，你解锁了赤鸮的装备的制作配方，你可以前往通用快速成型站进行制作。\n\n解锁的配方：\n-时雨高频振荡太刀\n-朱鹮无人机\n-赤鸮的礼服</SR_StoryEndReward_Pawn_Text>
+  <SR_StoryEndReward_Label>物品到达</SR_StoryEndReward_Label>
+  <SR_StoryEndReward_Text>赤鸮的故事告一段落了，她给你留下了点礼物。现在，你解锁了赤鸮的装备的制作配方，你可以前往通用快速成型站进行制作。\n\n解锁的配方：\n-时雨高频振荡太刀\n-朱鹮无人机\n-赤鸮的礼服</SR_StoryEndReward_Text>
+
+</LanguageData>

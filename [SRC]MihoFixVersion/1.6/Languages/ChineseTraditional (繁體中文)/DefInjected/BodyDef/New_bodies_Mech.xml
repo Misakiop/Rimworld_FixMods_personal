@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Hercules -->
+  <Hercules.label>"武仙座"步戰無人機</Hercules.label>
+  <!-- EN: main structure -->
+  <Hercules.corePart.customLabel>主體結構</Hercules.corePart.customLabel>
+  <!-- EN: neck power shaft -->
+  <Hercules.corePart.parts.neck_power_shaft.customLabel>頸部動力軸</Hercules.corePart.parts.neck_power_shaft.customLabel>
+  <!-- EN: head sensor frame -->
+  <Hercules.corePart.parts.neck_power_shaft.parts.head_sensor_frame.customLabel>傳感框架</Hercules.corePart.parts.neck_power_shaft.parts.head_sensor_frame.customLabel>
+  <!-- EN: high power computing core -->
+  <Hercules.corePart.parts.neck_power_shaft.parts.head_sensor_frame.parts.high_power_computing_core.customLabel>高功率計算中樞</Hercules.corePart.parts.neck_power_shaft.parts.head_sensor_frame.parts.high_power_computing_core.customLabel>
+  <!-- EN: left sight sensor -->
+  <Hercules.corePart.parts.neck_power_shaft.parts.head_sensor_frame.parts.left_sight_sensor-0.customLabel>左視覺傳感器</Hercules.corePart.parts.neck_power_shaft.parts.head_sensor_frame.parts.left_sight_sensor-0.customLabel>
+  <!-- EN: left sight sensor -->
+  <Hercules.corePart.parts.neck_power_shaft.parts.head_sensor_frame.parts.left_sight_sensor-1.customLabel>左視覺傳感器</Hercules.corePart.parts.neck_power_shaft.parts.head_sensor_frame.parts.left_sight_sensor-1.customLabel>
+  <!-- EN: right sight sensor -->
+  <Hercules.corePart.parts.neck_power_shaft.parts.head_sensor_frame.parts.right_sight_sensor-0.customLabel>右視覺傳感器</Hercules.corePart.parts.neck_power_shaft.parts.head_sensor_frame.parts.right_sight_sensor-0.customLabel>
+  <!-- EN: right sight sensor -->
+  <Hercules.corePart.parts.neck_power_shaft.parts.head_sensor_frame.parts.right_sight_sensor-1.customLabel>右視覺傳感器</Hercules.corePart.parts.neck_power_shaft.parts.head_sensor_frame.parts.right_sight_sensor-1.customLabel>
+  <!-- EN: left hearing sensor -->
+  <Hercules.corePart.parts.neck_power_shaft.parts.head_sensor_frame.parts.left_hearing_sensor.customLabel>左聽覺傳感器</Hercules.corePart.parts.neck_power_shaft.parts.head_sensor_frame.parts.left_hearing_sensor.customLabel>
+  <!-- EN: right hearing sensor -->
+  <Hercules.corePart.parts.neck_power_shaft.parts.head_sensor_frame.parts.right_hearing_sensor.customLabel>右聽覺傳感器</Hercules.corePart.parts.neck_power_shaft.parts.head_sensor_frame.parts.right_hearing_sensor.customLabel>
+  <!-- EN: gas component sensor -->
+  <Hercules.corePart.parts.neck_power_shaft.parts.head_sensor_frame.parts.gas_component_sensor.customLabel>氣氛傳感器</Hercules.corePart.parts.neck_power_shaft.parts.head_sensor_frame.parts.gas_component_sensor.customLabel>
+  <!-- EN: left mechanical shoulder -->
+  <Hercules.corePart.parts.left_mechanical_shoulder.customLabel>左肩</Hercules.corePart.parts.left_mechanical_shoulder.customLabel>
+  <!-- EN: left arm -->
+  <Hercules.corePart.parts.left_mechanical_shoulder.parts.left_arm.customLabel>左臂</Hercules.corePart.parts.left_mechanical_shoulder.parts.left_arm.customLabel>
+  <!-- EN: left hand -->
+  <Hercules.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.customLabel>左手</Hercules.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.customLabel>
+  <!-- EN: left pinky -->
+  <Hercules.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_pinky.customLabel>左尾指</Hercules.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_pinky.customLabel>
+  <!-- EN: left ring finger -->
+  <Hercules.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_ring_finger.customLabel>左無名指</Hercules.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_ring_finger.customLabel>
+  <!-- EN: left middle finger -->
+  <Hercules.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>左中指</Hercules.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_middle_finger.customLabel>
+  <!-- EN: left index finger -->
+  <Hercules.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>左食指</Hercules.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_index_finger.customLabel>
+  <!-- EN: left thumb -->
+  <Hercules.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>左拇指</Hercules.corePart.parts.left_mechanical_shoulder.parts.left_arm.parts.left_hand.parts.left_thumb.customLabel>
+  <!-- EN: right mechanical shoulder -->
+  <Hercules.corePart.parts.right_mechanical_shoulder.customLabel>右肩</Hercules.corePart.parts.right_mechanical_shoulder.customLabel>
+  <!-- EN: right arm -->
+  <Hercules.corePart.parts.right_mechanical_shoulder.parts.right_arm.customLabel>右臂</Hercules.corePart.parts.right_mechanical_shoulder.parts.right_arm.customLabel>
+  <!-- EN: right hand -->
+  <Hercules.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.customLabel>右手</Hercules.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.customLabel>
+  <!-- EN: right pinky -->
+  <Hercules.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_pinky.customLabel>右尾指</Hercules.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_pinky.customLabel>
+  <!-- EN: right ring finger -->
+  <Hercules.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_ring_finger.customLabel>右無名指</Hercules.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_ring_finger.customLabel>
+  <!-- EN: right middle finger -->
+  <Hercules.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>右中指</Hercules.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_middle_finger.customLabel>
+  <!-- EN: right index finger -->
+  <Hercules.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>右食指</Hercules.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_index_finger.customLabel>
+  <!-- EN: right thumb -->
+  <Hercules.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>右拇指</Hercules.corePart.parts.right_mechanical_shoulder.parts.right_arm.parts.right_hand.parts.right_thumb.customLabel>
+  <!-- EN: left leg -->
+  <Hercules.corePart.parts.left_leg.customLabel>左腿</Hercules.corePart.parts.left_leg.customLabel>
+  <!-- EN: left foot -->
+  <Hercules.corePart.parts.left_leg.parts.left_foot.customLabel>左足</Hercules.corePart.parts.left_leg.parts.left_foot.customLabel>
+  <!-- EN: right leg -->
+  <Hercules.corePart.parts.right_leg.customLabel>右腿</Hercules.corePart.parts.right_leg.customLabel>
+  <!-- EN: right foot -->
+  <Hercules.corePart.parts.right_leg.parts.right_foot.customLabel>右足</Hercules.corePart.parts.right_leg.parts.right_foot.customLabel>
+  <!-- EN: light battery pack -->
+  <Hercules.corePart.parts.light_battery_pack.customLabel>輕型動力包</Hercules.corePart.parts.light_battery_pack.customLabel>
+  <!-- EN: hydraulic pivot -->
+  <Hercules.corePart.parts.hydraulic_pivot.customLabel>液壓樞</Hercules.corePart.parts.hydraulic_pivot.customLabel>
+  <!-- EN: backup hydraulic pivot -->
+  <Hercules.corePart.parts.backup_hydraulic_pivot.customLabel>備用液壓樞</Hercules.corePart.parts.backup_hydraulic_pivot.customLabel>
+  
+  <!-- EN: Lyra -->
+  <Lyra.label>天琴座B級破襲無人機</Lyra.label>
+  <!-- EN: armored main structure -->
+  <Lyra.corePart.customLabel>覆甲主體結構</Lyra.corePart.customLabel>
+  <!-- EN: sensor bus -->
+  <Lyra.corePart.parts.sensor_bus.customLabel>傳感總線</Lyra.corePart.parts.sensor_bus.customLabel>
+  <!-- EN: sensor framework -->
+  <Lyra.corePart.parts.sensor_bus.parts.sensor_framework.customLabel>總傳感框架</Lyra.corePart.parts.sensor_bus.parts.sensor_framework.customLabel>
+  <!-- EN: high-power computing control -->
+  <Lyra.corePart.parts.sensor_bus.parts.sensor_framework.parts.highpower_computing_control.customLabel>高出力計控矩陣</Lyra.corePart.parts.sensor_bus.parts.sensor_framework.parts.highpower_computing_control.customLabel>
+  <!-- EN: advanced optical sensors -->
+  <Lyra.corePart.parts.sensor_bus.parts.sensor_framework.parts.advanced_optical_sensors-0.customLabel>左先進光學傳感器</Lyra.corePart.parts.sensor_bus.parts.sensor_framework.parts.advanced_optical_sensors-0.customLabel>
+  <!-- EN: advanced optical sensors -->
+  <Lyra.corePart.parts.sensor_bus.parts.sensor_framework.parts.advanced_optical_sensors-1.customLabel>右先進光學傳感器</Lyra.corePart.parts.sensor_bus.parts.sensor_framework.parts.advanced_optical_sensors-1.customLabel>
+  <!-- EN: acoustic vibration sensor -->
+  <Lyra.corePart.parts.sensor_bus.parts.sensor_framework.parts.acoustic_vibration_sensor.customLabel>協振式聲波傳感器</Lyra.corePart.parts.sensor_bus.parts.sensor_framework.parts.acoustic_vibration_sensor.customLabel>
+  <!-- EN: inductive sensor -->
+  <Lyra.corePart.parts.sensor_bus.parts.sensor_framework.parts.inductive_sensor.customLabel>電感式聽覺傳感器</Lyra.corePart.parts.sensor_bus.parts.sensor_framework.parts.inductive_sensor.customLabel>
+  <!-- EN: sensor computing core -->
+  <Lyra.corePart.parts.sensor_bus.parts.sensor_framework.parts.sensor_computing_core.customLabel>傳感計算核心</Lyra.corePart.parts.sensor_bus.parts.sensor_framework.parts.sensor_computing_core.customLabel>
+  <!-- EN: front left leg -->
+  <Lyra.corePart.parts.front_left_leg.customLabel>左前覆甲機械腿</Lyra.corePart.parts.front_left_leg.customLabel>
+  <!-- EN: front left foot -->
+  <Lyra.corePart.parts.front_left_leg.parts.front_left_foot.customLabel>左前足部穩定器</Lyra.corePart.parts.front_left_leg.parts.front_left_foot.customLabel>
+  <!-- EN: front right leg -->
+  <Lyra.corePart.parts.front_right_leg.customLabel>右前覆甲機械腿</Lyra.corePart.parts.front_right_leg.customLabel>
+  <!-- EN: front right foot -->
+  <Lyra.corePart.parts.front_right_leg.parts.front_right_foot.customLabel>右前足部穩定器</Lyra.corePart.parts.front_right_leg.parts.front_right_foot.customLabel>
+  <!-- EN: rear left leg -->
+  <Lyra.corePart.parts.rear_left_leg.customLabel>左后覆甲機械腿</Lyra.corePart.parts.rear_left_leg.customLabel>
+  <!-- EN: rear left foot -->
+  <Lyra.corePart.parts.rear_left_leg.parts.rear_left_foot.customLabel>左后足部穩定器</Lyra.corePart.parts.rear_left_leg.parts.rear_left_foot.customLabel>
+  <!-- EN: rear right leg -->
+  <Lyra.corePart.parts.rear_right_leg.customLabel>右后覆甲機械腿</Lyra.corePart.parts.rear_right_leg.customLabel>
+  <!-- EN: rear right foot -->
+  <Lyra.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>右后足部穩定器</Lyra.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>
+  <!-- EN: Heavy power battery -->
+  <Lyra.corePart.parts.Heavy_power_battery.customLabel>重型動力包</Lyra.corePart.parts.Heavy_power_battery.customLabel>
+  <!-- EN: Backup hydraulic system -->
+  <Lyra.corePart.parts.Backup_hydraulic_system.customLabel>備用液壓系統</Lyra.corePart.parts.Backup_hydraulic_system.customLabel>
+  <!-- EN: hydraulic system -->
+  <Lyra.corePart.parts.hydraulic_system.customLabel>液壓系統</Lyra.corePart.parts.hydraulic_system.customLabel>
+  
+  <!-- EN: Lyra_Heavy -->
+  <Lyra_Heavy.label>天琴座B級破襲無人機（重型）</Lyra_Heavy.label>
+  <!-- EN: armored main structure -->
+  <Lyra_Heavy.corePart.customLabel>覆甲主體結構</Lyra_Heavy.corePart.customLabel>
+  <!-- EN: sensor bus -->
+  <Lyra_Heavy.corePart.parts.sensor_bus.customLabel>傳感總線</Lyra_Heavy.corePart.parts.sensor_bus.customLabel>
+  <!-- EN: sensor framework -->
+  <Lyra_Heavy.corePart.parts.sensor_bus.parts.sensor_framework.customLabel>總傳感框架</Lyra_Heavy.corePart.parts.sensor_bus.parts.sensor_framework.customLabel>
+  <!-- EN: high-power computing control -->
+  <Lyra_Heavy.corePart.parts.sensor_bus.parts.sensor_framework.parts.highpower_computing_control.customLabel>高出力計控矩陣</Lyra_Heavy.corePart.parts.sensor_bus.parts.sensor_framework.parts.highpower_computing_control.customLabel>
+  <!-- EN: advanced optical sensors -->
+  <Lyra_Heavy.corePart.parts.sensor_bus.parts.sensor_framework.parts.advanced_optical_sensors-0.customLabel>左先進光學傳感器</Lyra_Heavy.corePart.parts.sensor_bus.parts.sensor_framework.parts.advanced_optical_sensors-0.customLabel>
+  <!-- EN: advanced optical sensors -->
+  <Lyra_Heavy.corePart.parts.sensor_bus.parts.sensor_framework.parts.advanced_optical_sensors-1.customLabel>右先進光學傳感器</Lyra_Heavy.corePart.parts.sensor_bus.parts.sensor_framework.parts.advanced_optical_sensors-1.customLabel>
+  <!-- EN: acoustic vibration sensor -->
+  <Lyra_Heavy.corePart.parts.sensor_bus.parts.sensor_framework.parts.acoustic_vibration_sensor.customLabel>協振式聲波傳感器</Lyra_Heavy.corePart.parts.sensor_bus.parts.sensor_framework.parts.acoustic_vibration_sensor.customLabel>
+  <!-- EN: inductive sensor -->
+  <Lyra_Heavy.corePart.parts.sensor_bus.parts.sensor_framework.parts.inductive_sensor.customLabel>電感式聽覺傳感器</Lyra_Heavy.corePart.parts.sensor_bus.parts.sensor_framework.parts.inductive_sensor.customLabel>
+  <!-- EN: sensor computing core -->
+  <Lyra_Heavy.corePart.parts.sensor_bus.parts.sensor_framework.parts.sensor_computing_core.customLabel>傳感計算核心</Lyra_Heavy.corePart.parts.sensor_bus.parts.sensor_framework.parts.sensor_computing_core.customLabel>
+  <!-- EN: front left leg -->
+  <Lyra_Heavy.corePart.parts.front_left_leg.customLabel>左前覆甲機械腿</Lyra_Heavy.corePart.parts.front_left_leg.customLabel>
+  <!-- EN: front left foot -->
+  <Lyra_Heavy.corePart.parts.front_left_leg.parts.front_left_foot.customLabel>左前足部穩定器</Lyra_Heavy.corePart.parts.front_left_leg.parts.front_left_foot.customLabel>
+  <!-- EN: front right leg -->
+  <Lyra_Heavy.corePart.parts.front_right_leg.customLabel>右前覆甲機械腿</Lyra_Heavy.corePart.parts.front_right_leg.customLabel>
+  <!-- EN: front right foot -->
+  <Lyra_Heavy.corePart.parts.front_right_leg.parts.front_right_foot.customLabel>右前足部穩定器</Lyra_Heavy.corePart.parts.front_right_leg.parts.front_right_foot.customLabel>
+  <!-- EN: rear left leg -->
+  <Lyra_Heavy.corePart.parts.rear_left_leg.customLabel>左后覆甲機械腿</Lyra_Heavy.corePart.parts.rear_left_leg.customLabel>
+  <!-- EN: rear left foot -->
+  <Lyra_Heavy.corePart.parts.rear_left_leg.parts.rear_left_foot.customLabel>右后足部穩定器</Lyra_Heavy.corePart.parts.rear_left_leg.parts.rear_left_foot.customLabel>
+  <!-- EN: rear right leg -->
+  <Lyra_Heavy.corePart.parts.rear_right_leg.customLabel>右后覆甲機械腿</Lyra_Heavy.corePart.parts.rear_right_leg.customLabel>
+  <!-- EN: rear right foot -->
+  <Lyra_Heavy.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>右后足部穩定器</Lyra_Heavy.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>
+  <Lyra_Heavy.corePart.parts.MechArmor.customLabel>重型裝甲護板</Lyra_Heavy.corePart.parts.MechArmor.customLabel>
+  <!-- EN: Heavy power battery -->
+  <Lyra_Heavy.corePart.parts.Heavy_power_battery.customLabel>重型動力包</Lyra_Heavy.corePart.parts.Heavy_power_battery.customLabel>
+  <!-- EN: Backup hydraulic system -->
+  <Lyra_Heavy.corePart.parts.Backup_hydraulic_system.customLabel>備用液壓系統</Lyra_Heavy.corePart.parts.Backup_hydraulic_system.customLabel>
+  <!-- EN: hydraulic system -->
+  <Lyra_Heavy.corePart.parts.hydraulic_system.customLabel>液壓系統</Lyra_Heavy.corePart.parts.hydraulic_system.customLabel>
+  
+  <!-- EN: Seginus -->
+  <Seginus.label>牧夫座γ級突襲無人機</Seginus.label>
+  <!-- EN: 覆甲機械軀干 -->
+  <Seginus.corePart.customLabel>復合胸甲</Seginus.corePart.customLabel>
+  <!-- EN: 軀干主裝甲 -->
+  <Seginus.corePart.parts.0.customLabel>軀干主裝甲</Seginus.corePart.parts.0.customLabel>
+  <!-- EN: 機械頭部支架 -->
+  <Seginus.corePart.parts.1.customLabel>機械頭部支架</Seginus.corePart.parts.1.customLabel>
+  <!-- EN: 傳感艙 -->
+  <Seginus.corePart.parts.1.parts.0.customLabel>傳感艙</Seginus.corePart.parts.1.parts.0.customLabel>
+  <!-- EN: 高功率計算中樞 -->
+  <Seginus.corePart.parts.1.parts.0.parts.0.customLabel>高功率計算中樞</Seginus.corePart.parts.1.parts.0.parts.0.customLabel>
+  <!-- EN: 先進光學傳感器 -->
+  <Seginus.corePart.parts.1.parts.0.parts.3.customLabel>先進光學傳感器</Seginus.corePart.parts.1.parts.0.parts.3.customLabel>
+  <!-- EN: 主聲學傳感器 -->
+  <Seginus.corePart.parts.1.parts.0.parts.4.customLabel>主聲學傳感器</Seginus.corePart.parts.1.parts.0.parts.4.customLabel>
+  <!-- EN: 副聲學傳感器 -->
+  <Seginus.corePart.parts.1.parts.0.parts.5.customLabel>副聲學傳感器</Seginus.corePart.parts.1.parts.0.parts.5.customLabel>
+  <!-- EN: 集成傳感器 -->
+  <Seginus.corePart.parts.1.parts.0.parts.6.customLabel>集成傳感器</Seginus.corePart.parts.1.parts.0.parts.6.customLabel>
+  <!-- EN: 左側機械支架 -->
+  <Seginus.corePart.parts.2.customLabel>左側機械支架</Seginus.corePart.parts.2.customLabel>
+  <!-- EN: 左側輕型肩甲 -->
+  <Seginus.corePart.parts.2.parts.0.customLabel>左側輕型肩甲</Seginus.corePart.parts.2.parts.0.customLabel>
+  <!-- EN: 先進機械臂 -->
+  <Seginus.corePart.parts.2.parts.1.customLabel>先進機械臂</Seginus.corePart.parts.2.parts.1.customLabel>
+  <!-- EN: 先進機械手 -->
+  <Seginus.corePart.parts.2.parts.1.parts.0.customLabel>先進機械手</Seginus.corePart.parts.2.parts.1.parts.0.customLabel>
+  <!-- EN: 先進機械指節 -->
+  <Seginus.corePart.parts.2.parts.1.parts.0.parts.0.customLabel>先進機械指節</Seginus.corePart.parts.2.parts.1.parts.0.parts.0.customLabel>
+  <!-- EN: 先進機械指節 -->
+  <Seginus.corePart.parts.2.parts.1.parts.0.parts.1.customLabel>先進機械指節</Seginus.corePart.parts.2.parts.1.parts.0.parts.1.customLabel>
+  <!-- EN: 先進機械指節 -->
+  <Seginus.corePart.parts.2.parts.1.parts.0.parts.2.customLabel>先進機械指節</Seginus.corePart.parts.2.parts.1.parts.0.parts.2.customLabel>
+  <!-- EN: 先進機械指節 -->
+  <Seginus.corePart.parts.2.parts.1.parts.0.parts.3.customLabel>先進機械指節</Seginus.corePart.parts.2.parts.1.parts.0.parts.3.customLabel>
+  <!-- EN: 右側機械支架 -->
+  <Seginus.corePart.parts.3.customLabel>右側機械支架</Seginus.corePart.parts.3.customLabel>
+  <!-- EN: 右側輕型肩甲 -->
+  <Seginus.corePart.parts.3.parts.0.customLabel>右側輕型肩甲</Seginus.corePart.parts.3.parts.0.customLabel>
+  <!-- EN: 先進機械臂 -->
+  <Seginus.corePart.parts.3.parts.1.customLabel>先進機械臂</Seginus.corePart.parts.3.parts.1.customLabel>
+  <!-- EN: 先進機械手 -->
+  <Seginus.corePart.parts.3.parts.1.parts.0.customLabel>先進機械手</Seginus.corePart.parts.3.parts.1.parts.0.customLabel>
+  <!-- EN: 先進機械指節 -->
+  <Seginus.corePart.parts.3.parts.1.parts.0.parts.0.customLabel>先進機械指節</Seginus.corePart.parts.3.parts.1.parts.0.parts.0.customLabel>
+  <!-- EN: 先進機械指節 -->
+  <Seginus.corePart.parts.3.parts.1.parts.0.parts.1.customLabel>先進機械指節</Seginus.corePart.parts.3.parts.1.parts.0.parts.1.customLabel>
+  <!-- EN: 先進機械指節 -->
+  <Seginus.corePart.parts.3.parts.1.parts.0.parts.2.customLabel>先進機械指節</Seginus.corePart.parts.3.parts.1.parts.0.parts.2.customLabel>
+  <!-- EN: 先進機械指節 -->
+  <Seginus.corePart.parts.3.parts.1.parts.0.parts.3.customLabel>先進機械指節</Seginus.corePart.parts.3.parts.1.parts.0.parts.3.customLabel>
+  <!-- EN: 左側動力腿 -->
+  <Seginus.corePart.parts.4.customLabel>左側動力腿</Seginus.corePart.parts.4.customLabel>
+  <!-- EN: 足部穩定器 -->
+  <Seginus.corePart.parts.4.parts.0.customLabel>足部穩定器</Seginus.corePart.parts.4.parts.0.customLabel>
+  <!-- EN: 右側動力腿 -->
+  <Seginus.corePart.parts.5.customLabel>右側動力腿</Seginus.corePart.parts.5.customLabel>
+  <!-- EN: 足部穩定器 -->
+  <Seginus.corePart.parts.5.parts.0.customLabel>足部穩定器</Seginus.corePart.parts.5.parts.0.customLabel>
+  <Seginus.corePart.parts.Inertarmor-1.customLabel>液壓系統</Seginus.corePart.parts.Inertarmor-1.customLabel>
+  <!-- EN: 液壓系統 -->
+  <Seginus.corePart.parts.11.customLabel>液壓系統</Seginus.corePart.parts.11.customLabel>
+  
+  <!-- EN: Seginus_Vanguard -->
+  <Seginus_Vanguard.label>牧夫座γ級突襲無人機（先鋒）</Seginus_Vanguard.label>
+  <!-- EN: 覆甲機械軀干 -->
+  <Seginus_Vanguard.corePart.customLabel>覆甲機械軀干</Seginus_Vanguard.corePart.customLabel>
+  <!-- EN: 軀干主裝甲 -->
+  <Seginus_Vanguard.corePart.parts.0.customLabel>軀干主裝甲</Seginus_Vanguard.corePart.parts.0.customLabel>
+  <!-- EN: 機械頭部支架 -->
+  <Seginus_Vanguard.corePart.parts.1.customLabel>機械頭部支架</Seginus_Vanguard.corePart.parts.1.customLabel>
+  <!-- EN: 機械頭部支架 -->
+  <Seginus_Vanguard.corePart.parts.1.parts.0.customLabel>機械頭部支架</Seginus_Vanguard.corePart.parts.1.parts.0.customLabel>
+  <!-- EN: 高功率計算中樞 -->
+  <Seginus_Vanguard.corePart.parts.1.parts.0.parts.0.customLabel>高功率計算中樞</Seginus_Vanguard.corePart.parts.1.parts.0.parts.0.customLabel>
+  <!-- EN: 先進光學傳感器 -->
+  <Seginus_Vanguard.corePart.parts.1.parts.0.parts.2.customLabel>先進光學傳感器</Seginus_Vanguard.corePart.parts.1.parts.0.parts.2.customLabel>
+  <!-- EN: 主聲學傳感器 -->
+  <Seginus_Vanguard.corePart.parts.1.parts.0.parts.3.customLabel>主聲學傳感器</Seginus_Vanguard.corePart.parts.1.parts.0.parts.3.customLabel>
+  <!-- EN: 副聲學傳感器 -->
+  <Seginus_Vanguard.corePart.parts.1.parts.0.parts.4.customLabel>副聲學傳感器</Seginus_Vanguard.corePart.parts.1.parts.0.parts.4.customLabel>
+  <!-- EN: 集成傳感器 -->
+  <Seginus_Vanguard.corePart.parts.1.parts.0.parts.5.customLabel>集成傳感器</Seginus_Vanguard.corePart.parts.1.parts.0.parts.5.customLabel>
+  <!-- EN: 左側機械支架 -->
+  <Seginus_Vanguard.corePart.parts.2.customLabel>左側機械支架</Seginus_Vanguard.corePart.parts.2.customLabel>
+  <!-- EN: 左側輕型肩甲 -->
+  <Seginus_Vanguard.corePart.parts.2.parts.0.customLabel>左側輕型肩甲</Seginus_Vanguard.corePart.parts.2.parts.0.customLabel>
+  <!-- EN: 先進機械臂 -->
+  <Seginus_Vanguard.corePart.parts.2.parts.1.customLabel>先進機械臂</Seginus_Vanguard.corePart.parts.2.parts.1.customLabel>
+  <!-- EN: 先進機械手 -->
+  <Seginus_Vanguard.corePart.parts.2.parts.1.parts.0.customLabel>先進機械手</Seginus_Vanguard.corePart.parts.2.parts.1.parts.0.customLabel>
+  <!-- EN: 先進機械指節 -->
+  <Seginus_Vanguard.corePart.parts.2.parts.1.parts.0.parts.0.customLabel>先進機械指節</Seginus_Vanguard.corePart.parts.2.parts.1.parts.0.parts.0.customLabel>
+  <!-- EN: 先進機械指節 -->
+  <Seginus_Vanguard.corePart.parts.2.parts.1.parts.0.parts.1.customLabel>先進機械指節</Seginus_Vanguard.corePart.parts.2.parts.1.parts.0.parts.1.customLabel>
+  <!-- EN: 先進機械指節 -->
+  <Seginus_Vanguard.corePart.parts.2.parts.1.parts.0.parts.2.customLabel>先進機械指節</Seginus_Vanguard.corePart.parts.2.parts.1.parts.0.parts.2.customLabel>
+  <!-- EN: 先進機械指節 -->
+  <Seginus_Vanguard.corePart.parts.2.parts.1.parts.0.parts.3.customLabel>先進機械指節</Seginus_Vanguard.corePart.parts.2.parts.1.parts.0.parts.3.customLabel>
+  <!-- EN: 右側機械支架 -->
+  <Seginus_Vanguard.corePart.parts.3.customLabel>右側機械支架</Seginus_Vanguard.corePart.parts.3.customLabel>
+  <!-- EN: 右側輕型肩甲 -->
+  <Seginus_Vanguard.corePart.parts.3.parts.0.customLabel>右側輕型肩甲</Seginus_Vanguard.corePart.parts.3.parts.0.customLabel>
+  <!-- EN: 先進機械臂 -->
+  <Seginus_Vanguard.corePart.parts.3.parts.1.customLabel>先進機械臂</Seginus_Vanguard.corePart.parts.3.parts.1.customLabel>
+  <!-- EN: 先進機械手 -->
+  <Seginus_Vanguard.corePart.parts.3.parts.1.parts.0.customLabel>先進機械手</Seginus_Vanguard.corePart.parts.3.parts.1.parts.0.customLabel>
+  <!-- EN: 先進機械指節 -->
+  <Seginus_Vanguard.corePart.parts.3.parts.1.parts.0.parts.0.customLabel>先進機械指節</Seginus_Vanguard.corePart.parts.3.parts.1.parts.0.parts.0.customLabel>
+  <!-- EN: 先進機械指節 -->
+  <Seginus_Vanguard.corePart.parts.3.parts.1.parts.0.parts.1.customLabel>先進機械指節</Seginus_Vanguard.corePart.parts.3.parts.1.parts.0.parts.1.customLabel>
+  <!-- EN: 先進機械指節 -->
+  <Seginus_Vanguard.corePart.parts.3.parts.1.parts.0.parts.2.customLabel>先進機械指節</Seginus_Vanguard.corePart.parts.3.parts.1.parts.0.parts.2.customLabel>
+  <!-- EN: 先進機械指節 -->
+  <Seginus_Vanguard.corePart.parts.3.parts.1.parts.0.parts.3.customLabel>先進機械指節</Seginus_Vanguard.corePart.parts.3.parts.1.parts.0.parts.3.customLabel>
+  <!-- EN: 左側動力腿 -->
+  <Seginus_Vanguard.corePart.parts.4.customLabel>左側動力腿</Seginus_Vanguard.corePart.parts.4.customLabel>
+  <!-- EN: 足部穩定器 -->
+  <Seginus_Vanguard.corePart.parts.4.parts.0.customLabel>足部穩定器</Seginus_Vanguard.corePart.parts.4.parts.0.customLabel>
+  <!-- EN: 右側動力腿 -->
+  <Seginus_Vanguard.corePart.parts.5.customLabel>右側動力腿</Seginus_Vanguard.corePart.parts.5.customLabel>
+  <!-- EN: 足部穩定器 -->
+  <Seginus_Vanguard.corePart.parts.5.parts.0.customLabel>足部穩定器</Seginus_Vanguard.corePart.parts.5.parts.0.customLabel>
+  <!-- EN: 重型瓷金盾牌 -->
+  <Seginus_Vanguard.corePart.parts.6.customLabel>重型瓷金盾牌</Seginus_Vanguard.corePart.parts.6.customLabel>
+  <!-- EN: 液壓系統 -->
+  <Seginus_Vanguard.corePart.parts.12.customLabel>液壓系統</Seginus_Vanguard.corePart.parts.12.customLabel>
+  
+  <!-- EN: Sirius -->
+  <Sirius.label>大犬座無人機</Sirius.label>
+  <!-- EN: heavy armored main structure -->
+  <Sirius.corePart.customLabel>重型覆甲主體結構</Sirius.corePart.customLabel>
+  <!-- EN: pivot processing bus -->
+  <Sirius.corePart.parts.pivot_processing_bus.customLabel>樞軸傳感總線</Sirius.corePart.parts.pivot_processing_bus.customLabel>
+  <!-- EN: sensor cabin -->
+  <Sirius.corePart.parts.pivot_processing_bus.parts.sensor_cabin.customLabel>傳感艙</Sirius.corePart.parts.pivot_processing_bus.parts.sensor_cabin.customLabel>
+  <!-- EN: control pivot -->
+  <Sirius.corePart.parts.pivot_processing_bus.parts.sensor_cabin.parts.control_pivot.customLabel>高功率控制樞</Sirius.corePart.parts.pivot_processing_bus.parts.sensor_cabin.parts.control_pivot.customLabel>
+  <!-- EN: sight sensor -->
+  <Sirius.corePart.parts.pivot_processing_bus.parts.sensor_cabin.parts.sight_sensor.customLabel>視覺傳感器</Sirius.corePart.parts.pivot_processing_bus.parts.sensor_cabin.parts.sight_sensor.customLabel>
+  <!-- EN: left hearing sensor -->
+  <Sirius.corePart.parts.pivot_processing_bus.parts.sensor_cabin.parts.left_hearing_sensor.customLabel>左側聲學傳感器</Sirius.corePart.parts.pivot_processing_bus.parts.sensor_cabin.parts.left_hearing_sensor.customLabel>
+  <!-- EN: right hearing sensor -->
+  <Sirius.corePart.parts.pivot_processing_bus.parts.sensor_cabin.parts.right_hearing_sensor.customLabel>右側聲學傳感器</Sirius.corePart.parts.pivot_processing_bus.parts.sensor_cabin.parts.right_hearing_sensor.customLabel>
+  <!-- EN: atmosphere senser -->
+  <Sirius.corePart.parts.pivot_processing_bus.parts.sensor_cabin.parts.atmosphere_senser.customLabel>氣氛傳感器</Sirius.corePart.parts.pivot_processing_bus.parts.sensor_cabin.parts.atmosphere_senser.customLabel>
+  <!-- EN: front left leg -->
+  <Sirius.corePart.parts.front_left_leg.customLabel>左前披甲動力腿</Sirius.corePart.parts.front_left_leg.customLabel>
+  <!-- EN: front left foot -->
+  <Sirius.corePart.parts.front_left_leg.parts.front_left_foot.customLabel>左前射擊地釘</Sirius.corePart.parts.front_left_leg.parts.front_left_foot.customLabel>
+  <!-- EN: front right leg -->
+  <Sirius.corePart.parts.front_right_leg.customLabel>右前披甲動力腿</Sirius.corePart.parts.front_right_leg.customLabel>
+  <!-- EN: front right foot -->
+  <Sirius.corePart.parts.front_right_leg.parts.front_right_foot.customLabel>右前射擊地釘</Sirius.corePart.parts.front_right_leg.parts.front_right_foot.customLabel>
+  <!-- EN: rear left leg -->
+  <Sirius.corePart.parts.rear_left_leg.customLabel>左后披甲動力腿</Sirius.corePart.parts.rear_left_leg.customLabel>
+  <!-- EN: rear left foot -->
+  <Sirius.corePart.parts.rear_left_leg.parts.rear_left_foot.customLabel>左后穩定足部支架</Sirius.corePart.parts.rear_left_leg.parts.rear_left_foot.customLabel>
+  <!-- EN: rear right leg -->
+  <Sirius.corePart.parts.rear_right_leg.customLabel>右后披甲動力腿</Sirius.corePart.parts.rear_right_leg.customLabel>
+  <!-- EN: rear right foot -->
+  <Sirius.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>右后穩定足部支架</Sirius.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>
+  <!-- EN: heavy power pack -->
+  <Sirius.corePart.parts.heavy_power_pack.customLabel>重型動力包</Sirius.corePart.parts.heavy_power_pack.customLabel>
+  <!-- EN: lubricating oil filter -->
+  <Sirius.corePart.parts.lubricating_oil_filter.customLabel>滑油濾清器</Sirius.corePart.parts.lubricating_oil_filter.customLabel>
+  <!-- EN: hydraulic core -->
+  <Sirius.corePart.parts.hydraulic_core.customLabel>液壓核</Sirius.corePart.parts.hydraulic_core.customLabel>
+  <!-- EN: backup hydraulic core -->
+  <Sirius.corePart.parts.backup_hydraulic_core.customLabel>備份液壓核</Sirius.corePart.parts.backup_hydraulic_core.customLabel>
+  <!-- EN: bulb turret -->
+  <Sirius.corePart.parts.bulb_turret.customLabel>武器站方向機</Sirius.corePart.parts.bulb_turret.customLabel>
+  
+</LanguageData>

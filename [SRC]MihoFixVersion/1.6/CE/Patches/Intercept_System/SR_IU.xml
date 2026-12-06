@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+    <!-- ==================== SR_IU ==================== -->
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/SRM.HediffDef_Interceptor[defName="SR_IU"]/hediffClass</xpath>
+        <value>
+            <hediffClass>SRMCE.Hediff_InterceptorCE</hediffClass>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Gun_Interceptor"]/verbs/li</xpath>
+        <value>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <defaultProjectile>Bullet_Intercept</defaultProjectile>
+                <warmupTime>0.0</warmupTime><!-- CE环境子弹射速都高，暂时取0测试可行性 -->
+                <range>30</range>
+                <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+                <burstShotCount>5</burstShotCount>
+                <soundCast>GunShotA</soundCast>
+                <soundCastTail>GunTail_Light</soundCastTail>
+                <muzzleFlashScale>9</muzzleFlashScale>
+            </li>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/SRM.InterceptorProjectileDef[defName="Bullet_Intercept"]/thingClass</xpath>
+        <value>
+            <thingClass>SRMCE.Intercept_ProjectileCE</thingClass>
+        </value>
+    </Operation>
+
+    <!-- <Operation Class="PatchOperationReplace">
+        <xpath>Defs/SRM.InterceptorProjectileDef[defName="Bullet_Intercept"]/projectile/speed</xpath>
+        <value>
+            <speed>400</speed>
+        </value>
+    </Operation> -->
+
+</Patch>

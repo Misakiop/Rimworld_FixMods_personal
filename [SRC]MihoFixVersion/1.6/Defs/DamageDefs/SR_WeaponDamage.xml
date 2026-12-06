@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <!--Vanilla beam damage def tweak-->
+  <DamageDef>
+    <defName>PowerBeam</defName>
+    <label>Power Beam Current</label>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <externalViolence>true</externalViolence>
+    <deathMessage>{0} has sublimated in the light.</deathMessage>
+    <hediff>BeamWound</hediff>
+    <harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+    <impactSoundType>Bullet</impactSoundType>
+    <armorCategory>Heat</armorCategory>
+    <overkillPctToDestroyPart>0~0.7</overkillPctToDestroyPart>
+    <isRanged>true</isRanged>
+    <makesAnimalsFlee>true</makesAnimalsFlee>
+    <defaultDamage>10</defaultDamage>
+    <defaultArmorPenetration>1</defaultArmorPenetration>
+    <buildingDamageFactorImpassable>2</buildingDamageFactorImpassable>
+    <buildingDamageFactorPassable>0.5</buildingDamageFactorPassable>
+  </DamageDef>
+  <!--big bomb-->
+  <DamageDef ParentName="Bomb">
+    <defName>SR_UrbanCrash</defName>
+    <label>Fusion explosion</label>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <externalViolence>true</externalViolence>
+    <isExplosive>true</isExplosive>
+    <deathMessage>{0} has been torn apart.</deathMessage>
+    <hediff>Shredded</hediff>
+    <hediffSolid>Crack</hediffSolid>
+    <harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+    <impactSoundType>Blunt</impactSoundType>
+    <armorCategory>Sharp</armorCategory>
+    <minDamageToFragment>1</minDamageToFragment>
+    <defaultDamage>25</defaultDamage>
+    <defaultStoppingPower>5</defaultStoppingPower>
+    <defaultArmorPenetration>1.9</defaultArmorPenetration>
+    <buildingDamageFactorImpassable>20</buildingDamageFactorImpassable>
+    <buildingDamageFactorPassable>2</buildingDamageFactorPassable>
+    <plantDamageFactor>10</plantDamageFactor>
+    <corpseDamageFactor>0.5</corpseDamageFactor>
+    <explosionAffectOutsidePartsOnly>false</explosionAffectOutsidePartsOnly>
+    <explosionHeatEnergyPerCell>5</explosionHeatEnergyPerCell>
+    <explosionCellFleck>BlastDry</explosionCellFleck>
+    <explosionColorCenter>(1, 0.5, 0.3)</explosionColorCenter>
+    <explosionColorEdge>(0.6, 0.5, 0.4)</explosionColorEdge>
+    <soundExplosion>Explosion_Bomb</soundExplosion>
+    <combatLogRules>Damage_Bomb</combatLogRules>
+  </DamageDef>
+  <!--SR_RocketCrash-->
+  <DamageDef ParentName="Bomb">
+    <defName>SR_RocketCrash</defName>
+    <label>Thermobaric explosion</label>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <externalViolence>true</externalViolence>
+    <isExplosive>true</isExplosive>
+    <deathMessage>{0} was shattered by the pressure wave.</deathMessage>
+    <hediff>Shredded</hediff>
+    <additionalHediffs>
+      <li>
+        <hediff>SR_PyrolyticDecomposition</hediff>
+        <severityPerDamageDealt>0.03</severityPerDamageDealt>
+        <victimSeverityScalingByInvBodySize>True</victimSeverityScalingByInvBodySize>
+      </li>
+    </additionalHediffs>
+    <hediffSolid>Crack</hediffSolid>
+    <harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+    <impactSoundType>Blunt</impactSoundType>
+    <armorCategory>Blunt</armorCategory>
+    <minDamageToFragment>5</minDamageToFragment>
+    <defaultDamage>30</defaultDamage>
+    <defaultStoppingPower>20</defaultStoppingPower>
+    <defaultArmorPenetration>0.5</defaultArmorPenetration>
+    <buildingDamageFactorImpassable>15</buildingDamageFactorImpassable>
+    <buildingDamageFactorPassable>4</buildingDamageFactorPassable>
+    <plantDamageFactor>4</plantDamageFactor>
+    <corpseDamageFactor>0.5</corpseDamageFactor>
+    <explosionAffectOutsidePartsOnly>false</explosionAffectOutsidePartsOnly>
+    <explosionHeatEnergyPerCell>5</explosionHeatEnergyPerCell>
+    <explosionCellFleck>BlastDry</explosionCellFleck>
+    <explosionColorCenter>(1, 0.5, 0.3)</explosionColorCenter>
+    <explosionColorEdge>(0.6, 0.5, 0.4)</explosionColorEdge>
+    <soundExplosion>Explosion_Bomb</soundExplosion>
+    <combatLogRules>Damage_Bomb</combatLogRules>
+  </DamageDef>
+  <!--SR_NapalmRocket-->
+  <DamageDef ParentName="Bomb">
+    <defName>SR_NapalmRocket</defName>
+    <label>Napalm explosion</label>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <externalViolence>true</externalViolence>
+    <isExplosive>true</isExplosive>
+    <deathMessage>{0} was shattered by the pressure wave.</deathMessage>
+    <hediff>Shredded</hediff>
+    <additionalHediffs>
+      <li>
+        <hediff>SR_CombinedGelStaining</hediff>
+        <victimSeverityScalingByInvBodySize>False</victimSeverityScalingByInvBodySize>
+      </li>
+    </additionalHediffs>
+    <hediffSolid>Crack</hediffSolid>
+    <harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+    <impactSoundType>Blunt</impactSoundType>
+    <armorCategory>Blunt</armorCategory>
+    <minDamageToFragment>5</minDamageToFragment>
+    <defaultDamage>30</defaultDamage>
+    <defaultStoppingPower>20</defaultStoppingPower>
+    <defaultArmorPenetration>0.5</defaultArmorPenetration>
+    <buildingDamageFactorImpassable>15</buildingDamageFactorImpassable>
+    <buildingDamageFactorPassable>4</buildingDamageFactorPassable>
+    <plantDamageFactor>4</plantDamageFactor>
+    <corpseDamageFactor>0.5</corpseDamageFactor>
+    <explosionAffectOutsidePartsOnly>false</explosionAffectOutsidePartsOnly>
+    <explosionHeatEnergyPerCell>5</explosionHeatEnergyPerCell>
+    <explosionCellFleck>BlastDry</explosionCellFleck>
+    <explosionColorCenter>(1, 0.5, 0.3)</explosionColorCenter>
+    <explosionColorEdge>(0.6, 0.5, 0.4)</explosionColorEdge>
+    <soundExplosion>Explosion_Bomb</soundExplosion>
+    <combatLogRules>Damage_Bomb</combatLogRules>
+  </DamageDef>
+  <!--SR_EXP_Heat-->
+  <DamageDef ParentName="SR_PassThroughBase">
+    <defName>SR_EXP_Heat</defName>
+    <label>explosion</label>
+    <externalViolence>true</externalViolence>
+    <isExplosive>true</isExplosive>
+    <deathMessage>{0} was shattered by the pressure wave.</deathMessage>
+    <hediff>Shredded</hediff>
+    <additionalHediffs>
+      <li>
+        <hediff>SR_PyrolyticDecomposition</hediff>
+        <severityPerDamageDealt>0.02</severityPerDamageDealt>
+        <victimSeverityScalingByInvBodySize>True</victimSeverityScalingByInvBodySize>
+      </li>
+    </additionalHediffs>
+    <hediffSolid>Crack</hediffSolid>
+    <harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+    <impactSoundType>Blunt</impactSoundType>
+    <armorCategory>Blunt</armorCategory>
+    <minDamageToFragment>5</minDamageToFragment>
+    <defaultDamage>30</defaultDamage>
+    <defaultStoppingPower>20</defaultStoppingPower>
+    <defaultArmorPenetration>0.5</defaultArmorPenetration>
+    <buildingDamageFactorImpassable>2</buildingDamageFactorImpassable>
+    <buildingDamageFactorPassable>2</buildingDamageFactorPassable>
+    <plantDamageFactor>2</plantDamageFactor>
+    <corpseDamageFactor>5</corpseDamageFactor>
+    <explosionAffectOutsidePartsOnly>false</explosionAffectOutsidePartsOnly>
+    <explosionHeatEnergyPerCell>5</explosionHeatEnergyPerCell>
+    <explosionCellFleck>BlastDry</explosionCellFleck>
+    <explosionColorCenter>(1, 0.5, 0.3)</explosionColorCenter>
+    <explosionColorEdge>(0.6, 0.5, 0.4)</explosionColorEdge>
+    <soundExplosion>Explosion_Bomb</soundExplosion>
+    <combatLogRules>Damage_Bomb</combatLogRules>
+  </DamageDef>
+  <!--120mm Missle explosion-->
+  <DamageDef ParentName="SR_PassThroughBase">
+    <defName>SR_MissleExplosion</defName>
+    <label>Explosion</label>
+    <externalViolence>true</externalViolence>
+    <isExplosive>true</isExplosive>
+    <deathMessage>{0} was torn apart by the shockwave</deathMessage>
+    <hediff>Shredded</hediff>
+    <hediffSolid>Crack</hediffSolid>
+    <harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+    <impactSoundType>Blunt</impactSoundType>
+    <armorCategory>Blunt</armorCategory>
+    <minDamageToFragment>20</minDamageToFragment>
+    <defaultDamage>150</defaultDamage>
+    <defaultStoppingPower>100</defaultStoppingPower>
+    <defaultArmorPenetration>1</defaultArmorPenetration>
+    <buildingDamageFactorImpassable>0.7</buildingDamageFactorImpassable>
+    <buildingDamageFactorPassable>0.5</buildingDamageFactorPassable>
+    <plantDamageFactor>4</plantDamageFactor>
+    <explosionAffectOutsidePartsOnly>false</explosionAffectOutsidePartsOnly>
+    <explosionHeatEnergyPerCell>5</explosionHeatEnergyPerCell>
+    <explosionCellFleck>BlastDry</explosionCellFleck>
+    <explosionColorCenter>(1, 0.5, 0.3)</explosionColorCenter>
+    <explosionColorEdge>(0.6, 0.5, 0.4)</explosionColorEdge>
+    <soundExplosion>Explosion_Bomb</soundExplosion>
+    <combatLogRules>Damage_Bomb</combatLogRules>
+  </DamageDef>
+
+  <!--SR_EXP_Small-->
+  <DamageDef ParentName="Bomb">
+    <defName>SR_EXP_Small</defName>
+    <label>Explosion</label>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <externalViolence>true</externalViolence>
+    <isExplosive>true</isExplosive>
+    <deathMessage>{0} was shattered by the pressure wave.</deathMessage>
+    <hediff>Shredded</hediff>
+    <additionalHediffs>
+      <li>
+        <hediff>SR_PyrolyticDecomposition</hediff>
+        <severityPerDamageDealt>0.02</severityPerDamageDealt>
+        <victimSeverityScalingByInvBodySize>True</victimSeverityScalingByInvBodySize>
+      </li>
+    </additionalHediffs>
+    <hediffSolid>Crack</hediffSolid>
+    <harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+    <impactSoundType>Blunt</impactSoundType>
+    <armorCategory>Blunt</armorCategory>
+    <minDamageToFragment>5</minDamageToFragment>
+    <defaultDamage>10</defaultDamage>
+    <defaultStoppingPower>20</defaultStoppingPower>
+    <defaultArmorPenetration>0.5</defaultArmorPenetration>
+    <buildingDamageFactorImpassable>0.1</buildingDamageFactorImpassable>
+    <buildingDamageFactorPassable>0.1</buildingDamageFactorPassable>
+    <plantDamageFactor>0.5</plantDamageFactor>
+    <corpseDamageFactor>0.5</corpseDamageFactor>
+    <explosionAffectOutsidePartsOnly>false</explosionAffectOutsidePartsOnly>
+    <explosionHeatEnergyPerCell>2</explosionHeatEnergyPerCell>
+    <explosionCellFleck>BlastDry</explosionCellFleck>
+    <explosionColorCenter>(1, 0.5, 0.3)</explosionColorCenter>
+    <explosionColorEdge>(0.6, 0.5, 0.4)</explosionColorEdge>
+    <soundExplosion>Explosion_Bomb</soundExplosion>
+    <combatLogRules>Damage_Bomb</combatLogRules>
+  </DamageDef>
+
+  <DamageDef Name="SR_TimeTurbulence">
+    <defName>SR_TimeTurbulence</defName>
+    <label>time turbulence</label>
+    <workerClass>SRM.DamageWorker_Time</workerClass>
+    <externalViolence>true</externalViolence>
+    <deathMessage>{0} has lost life in the chaos of time.</deathMessage>
+    <hediff>SR_TimeBurn</hediff>
+    <harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+    <impactSoundType>Electric</impactSoundType>
+    <armorCategory>Blunt</armorCategory>
+    <isRanged>true</isRanged>
+    <isExplosive>true</isExplosive>
+    <makesAnimalsFlee>true</makesAnimalsFlee>
+    <explosionCellFleck>BlastDry</explosionCellFleck>
+    <explosionColorCenter>(0.75, 1, 0)</explosionColorCenter>
+    <explosionColorEdge>(0.5, 0.75, 0)</explosionColorEdge>
+    <soundExplosion>Explosion_Bomb</soundExplosion>
+  </DamageDef>
+
+  <DamageDef ParentName="SR_TimeTurbulence">
+    <defName>SR_TimeTurbulence_Collect</defName>
+    <label>time turbulence</label>
+    <workerClass>SRM.DamageWorker_TimeCollect</workerClass>
+  </DamageDef>
+
+  <DamageDef>
+    <defName>SR_Psychic</defName>
+    <label>psychic</label>
+    <externalViolence>true</externalViolence>
+    <workerClass>DamageWorker_AddInjury</workerClass>
+    <deathMessage>{0} has been killed by a psychic attack.</deathMessage>
+    <hediff>SR_PsychicInjury</hediff>
+    <hediffSkin>SR_PsychicInjurySkin</hediffSkin>
+    <hediffSolid>SR_PsychicInjurySolid</hediffSolid>
+  </DamageDef>
+</Defs>

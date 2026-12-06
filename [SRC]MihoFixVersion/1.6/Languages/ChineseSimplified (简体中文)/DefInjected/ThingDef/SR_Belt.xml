@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: standard self-defense belt -->
+  <SR_Apparel_WeaponBelt.label>制式防身武装收备带</SR_Apparel_WeaponBelt.label>
+  <!-- EN: SRC's agents are equipped with a standard self-defense belt that allows employees to store their self-defense weapons on it. The product is in short supply among sorceress. -->
+  <SR_Apparel_WeaponBelt.description>星环公司旗下干员所配备的制式防身武装收备带，允许员工在其上面收纳他们的自卫武器。\n\n该产品在术师干员之中供不应求。</SR_Apparel_WeaponBelt.description>
+  
+</LanguageData>

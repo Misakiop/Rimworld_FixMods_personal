@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Milira Imperium special ranged — bow uses Verb_LaunchProjectileCE.
+  Shared prep: Ranged/Common/Ranged_Common.xml
+  Ammo: Ranged/Special/{AmmoSets,Projectiles,Recipes}.xml
+-->
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+
+        <!-- Skuld's Dragonslayer Greatbow · magazine(Excellent): 36 -->
+        <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+          <defName>Milira_DragonslayerGreatbow</defName>
+          <statBases>
+            <Bulk>10</Bulk>
+            <SightsEfficiency>3.4</SightsEfficiency>
+            <ShotSpread>0.01</ShotSpread>
+            <SwayFactor>0.1</SwayFactor>
+            <RangedWeapon_Cooldown>0.56</RangedWeapon_Cooldown>
+          </statBases>
+          <Properties>
+            <verbClass>CombatExtended.Verb_LaunchProjectileCE</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <recoilAmount>0.88</recoilAmount>
+            <defaultProjectile>MiliraBullet_DragonslayerGreatbow</defaultProjectile>
+            <warmupTime>1.4</warmupTime>
+            <range>104</range>
+            <burstShotCount>1</burstShotCount>
+            <soundCast>Milira_Shot_DragonslayerGreatbow</soundCast>
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+            <muzzleFlashScale>9</muzzleFlashScale>
+          </Properties>
+          <AmmoUser>
+            <magazineSize>36</magazineSize>
+            <reloadTime>2.8</reloadTime>
+            <ammoSet>AmmoSet_Milira_DragonslayerGreatbow</ammoSet>
+            <AmmoGenPerMagOverride>1000</AmmoGenPerMagOverride>
+          </AmmoUser>
+          <FireModes>
+            <aiAimMode>AimedShot</aiAimMode>
+            <aiUseBurstMode>false</aiUseBurstMode>
+          </FireModes>
+          <weaponTags>
+            <li>CE_Bow</li>
+          </weaponTags>
+        </li>
+
+        <li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+          <defName>Milira_DragonslayerGreatbow_II</defName>
+          <statBases>
+            <Bulk>10</Bulk>
+            <SightsEfficiency>1.4</SightsEfficiency>
+            <ShotSpread>0.2</ShotSpread>
+            <SwayFactor>1.1</SwayFactor>
+            <RangedWeapon_Cooldown>0.56</RangedWeapon_Cooldown>
+          </statBases>
+          <Properties>
+            <verbClass>CombatExtended.Verb_LaunchProjectileCE</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <recoilAmount>1</recoilAmount>
+            <defaultProjectile>MiliraBullet_DragonslayerGreatbow</defaultProjectile>
+            <warmupTime>1.9</warmupTime>
+            <range>104</range>
+            <burstShotCount>1</burstShotCount>
+            <soundCast>Milira_Shot_DragonslayerGreatbow</soundCast>
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+            <muzzleFlashScale>9</muzzleFlashScale>
+          </Properties>
+          <AmmoUser>
+            <magazineSize>6</magazineSize>
+            <reloadTime>2.8</reloadTime>
+            <ammoSet>AmmoSet_Milira_DragonslayerGreatbow</ammoSet>
+            <AmmoGenPerMagOverride>48</AmmoGenPerMagOverride>
+          </AmmoUser>
+          <FireModes>
+            <aiAimMode>AimedShot</aiAimMode>
+            <aiUseBurstMode>false</aiUseBurstMode>
+          </FireModes>
+          <weaponTags>
+            <li>CE_Bow</li>
+          </weaponTags>
+        </li>
+    </operations>
+  </Operation>
+</Patch>

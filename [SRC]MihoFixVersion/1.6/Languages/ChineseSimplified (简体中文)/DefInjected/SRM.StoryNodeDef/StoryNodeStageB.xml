@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: PMC Company? Feels like I’ve seen that somewhere before? Let’s connect and see. -->
+  <SR_StoryNode_Stage2_A.choices.0.choiceText>PMC 公司？总感觉好像在哪里见过？接通一下试试吧</SR_StoryNode_Stage2_A.choices.0.choiceText>
+  <!-- EN: What is this? PMC Company? Sales pitch? Forget it, hang up. -->
+  <SR_StoryNode_Stage2_A.choices.1.choiceText>这是什么？PMC公司？推销吗？还是挂了吧</SR_StoryNode_Stage2_A.choices.1.choiceText>
+  <!-- EN: The communication terminal suddenly lit up with a request-to-connect indicator. Parsing shows the signal source is from—hmm? At first, the system identified it as a standard frequency band of StarRing Technology, but after further verification, the data stream revealed the name PMC Company.\n\n  -->
+  <SR_StoryNode_Stage2_A.Text>通讯终端突然亮起请求接入的指示灯，解析显示讯号源来自——嗯？起初系统识别为星环科技的标准频段，但进一步校验后，数据流中浮现出PMC公司的字样\n\n  </SR_StoryNode_Stage2_A.Text>
+  
+  <!-- EN: ?! It’s you? No wonder the voice felt so familiar. But this isn’t your style at all—what’s going on? The sun rising in the west or something? -->
+  <SR_StoryNode_Stage2_AA.choices.0.choiceText>？！是你？我说怎么怎么熟悉，这不像你的风格啊，怎么回事，太阳从西边出来了？</SR_StoryNode_Stage2_AA.choices.0.choiceText>
+  <!-- EN: A vaguely familiar female voice came through the communicator, professional yet friendly in tone... but something feels off?\n\n“Hello, this is Akagō, regional agent in charge from PMC Company.”\n\n“Data shows the trade zone you’re in has recently seen significant growth in activity...”\n\n“Headquarters has instructed us to conduct satisfaction callbacks for key clients. Would it be convenient to take a few minutes of your time?” -->
+  <SR_StoryNode_Stage2_AA.Text>通讯器中响起一个似曾相识的女声，带着专业却不失亲和力的语调....但好像有些违和？\n\n「您好，这里是PMC公司区域代理负责人赤鸮。」\n\n「数据显示您所在的贸易区近期活跃度显著提升...」\n\n「总部特别指示需要对重点客户进行满意度回访，不知现在是否方便占用您几分钟时间？」</SR_StoryNode_Stage2_AA.Text>
+  
+  <!-- EN: Hey hey hey, don’t hang up so fast! Weren’t you supposed to do a callback? Is it really okay to just skip me like that? -->
+  <SR_StoryNode_Stage2_AAA.choices.0.choiceText>欸欸欸，别这么着急挂断啊，你不是要回访嘛？就这样跳过我真的好吗？</SR_StoryNode_Stage2_AAA.choices.0.choiceText>
+  <!-- EN: So what if you hang up? Your attitude last time was terrible, I’m filing a complaint! -->
+  <SR_StoryNode_Stage2_AAA.choices.1.choiceText>挂了就挂了，上次的态度那么差劲，我要投诉你！</SR_StoryNode_Stage2_AAA.choices.1.choiceText>
+  <!-- EN: “It’s you?!”\n\n“Sorry! This is obviously a system error!”\n“I’ll immediately re-check the callback list—”\n\n“Sorry for the disturbance! Goodbye——!” -->
+  <SR_StoryNode_Stage2_AAA.Text>「是你？！」\n\n「抱歉！这明显是系统失误！」\n「我会立即核查回访名单——」\n\n「打扰了！告辞————！」</SR_StoryNode_Stage2_AAA.Text>
+  
+  <!-- EN: Uh... yeah, last time was really my mistake, I triggered it accidentally. I apologize, it’s my fault—but even so, your attitude didn’t need to be that bad, right?! -->
+  <SR_StoryNode_Stage2_AAAA.choices.0.choiceText>额.....上次确实是我误触，我....道歉，是我的问题，但就算那样也不至于态度那么恶劣吧？！</SR_StoryNode_Stage2_AAAA.choices.0.choiceText>
+  <!-- EN: “It’s fine, I’ve got plenty of ways to deal with it. Worst case, I’ll lose a bit of performance bonus, so what?”\n\n“But you—why is this comm number yours, why?! Why?! I’m so mad!”\n\n“Last time you broke into a PMC-restricted encrypted channel, and that caused us tons of trouble afterward!”\n\n“If my sister hadn’t been right beside me, I would’ve flipped on you right there and then!” -->
+  <SR_StoryNode_Stage2_AAAA.Text>「无妨，我有的是办法，顶多扣我点绩效，能有什么？」\n\n「倒是你，为什么这个通讯号码是你啊，为什么啊？为什么啊？！我好气啊」\n\n「上次你私自闯入PCM管制的加密频道，为我们后续工作带来了很多麻烦！」\n\n「要不是姐姐一直在旁边，我早就跟你翻脸了！」</SR_StoryNode_Stage2_AAAA.Text>
+  
+  <!-- EN: Well... if there’s overtime pay, maybe, but if not then yeah, that’s rough... fine, my bad.\nAnyway, let’s drop that topic. Your sister isn’t here this time? -->
+  <SR_StoryNode_Stage2_AAAAA.choices.0.choiceText>啊这，加班有加班费还行，没有那就有点.....我的问题好吧\n不说这个了，这次你姐姐没在嘛？</SR_StoryNode_Stage2_AAAAA.choices.0.choiceText>
+  <!-- EN: “Hah! Easy for you to say. After that, we had to get Security involved to investigate the issue, and we had to work overtime too!”\n\n“Overtime! Overtime! Do you enjoy overtime?! Nobody likes it, right?!” -->
+  <SR_StoryNode_Stage2_AAAAA.Text>「吼！你还好意思说，之后我们还得找安全科排查问题，连着我们一起要加班的啊！」\n\n「加班啊！加班！你喜欢加班啊？！谁都不会喜欢吧？！」\n\n</SR_StoryNode_Stage2_AAAAA.Text>
+  
+  <!-- EN: Alright then, I’m all ears. -->
+  <SR_StoryNode_Stage2_AAAAAA.choices.0.choiceText>唔姆唔姆，洗耳恭听</SR_StoryNode_Stage2_AAAAAA.choices.0.choiceText>
+  <!-- EN: “She’s on a mission today. What’s that got to do with you?”\n\n“Forget it, since you’ve admitted fault... let’s get back on track. The callback questions...”\n\n“Hah... actually it’s pretty simple. Just a few questions, ask for feedback, see if there’s anything to improve...” -->
+  <SR_StoryNode_Stage2_AAAAAA.Text>「姐姐今天出任务了，这跟你有什么关系？」\n\n「算了，既然你都认错了.....我们还是言归正传吧，回访内容呢...」\n\n「哈....其实都还挺简单的，主要是几个问题，问问客户的反馈，还有没有改进的地方....」</SR_StoryNode_Stage2_AAAAAA.Text>
+  
+  <!-- EN: You? Hey, I’m the esteemed customer here. Don’t they say the customer is always right? How can you ask like that? -->
+  <SR_StoryNode_Stage2_AAAAAAA.choices.0.choiceText>你？我可是尊贵的客户，不是说客户就是上帝嘛，这怎么能行呢？</SR_StoryNode_Stage2_AAAAAAA.choices.0.choiceText>
+  <!-- EN: “Inhale~ exhale———”\n\n“First question: what do you think of the logistics system?” -->
+  <SR_StoryNode_Stage2_AAAAAAA.Text>「吸~呼———」\n\n「首先第一个问题，你觉得物流系统怎么样？」</SR_StoryNode_Stage2_AAAAAAA.Text>
+  
+  <!-- EN: That’s better. Hmm—logistics system? Well... it’s okay. -->
+  <SR_StoryNode_Stage2_AAAAAAAA.choices.0.choiceText>这还差不多，嗯—— 物流系统嘛，嗯....还可以</SR_StoryNode_Stage2_AAAAAAAA.choices.0.choiceText>
+  <!-- EN: That’s better. Hmm—\nAs for logistics? I don’t think it’s good. Can’t you make instant delivery? Having to wait half a day is annoying. -->
+  <SR_StoryNode_Stage2_AAAAAAAA.choices.1.choiceText>这还差不多，嗯——\n物流系统嘛，嗯....我觉得不行，能不能秒送啊，还得等半天</SR_StoryNode_Stage2_AAAAAAAA.choices.1.choiceText>
+  <!-- EN: “You—! *cough cough*... What do you think of the logistics system, sir? Does it... need improvement?” -->
+  <SR_StoryNode_Stage2_AAAAAAAA.Text>「你————！咳咳....您觉得物流系统怎么样？需..需要改进吗？」</SR_StoryNode_Stage2_AAAAAAAA.Text>
+  
+  <!-- EN: I think the variety is pretty good. And your attitude now isn’t bad either, see? You’re not so bad after all.\nAnd drop the formalities, that was just me joking around—we know each other already, right? -->
+  <SR_StoryNode_Stage2_AAAAAAAAA.choices.0.choiceText>商品种类我觉得还挺全的，现在态度挺好，这你不也挺好吗？\n敬称就算了，那是跟你开玩笑的，都认识了对吧。</SR_StoryNode_Stage2_AAAAAAAAA.choices.0.choiceText>
+  <!-- EN: “Hmm... understood, I’ll note that down.”\n\n“Second, what do you... uh, what do you think of the product range? Is it comprehensive and does it meet your expectations?” -->
+  <SR_StoryNode_Stage2_AAAAAAAAA.Text>「嗯.....明白了，这边会先记下的」\n\n「第二个，你...唔！您——觉得商品类型如何，是否齐全，符合您的期望嘛？」</SR_StoryNode_Stage2_AAAAAAAAA.Text>
+  
+  <!-- EN: Forget that. Earlier you mentioned your sister was on a mission.\nAren’t you guys only supposed to handle client communications? Why would she go on a mission? -->
+  <SR_StoryNode_Stage2_AAAAAAAAAA.choices.0.choiceText>不说这个了，刚才你说你的姐姐出任务去了\n你们不是只负责与客户交流吗，怎么还出任务？</SR_StoryNode_Stage2_AAAAAAAAAA.choices.0.choiceText>
+  <!-- EN: “You——! I knew it! Do you find it funny to mess with me?! Funny, huh?! I’m going to your colony to twist your head off——!” -->
+  <SR_StoryNode_Stage2_AAAAAAAAAA.Text>「你————！我就知道，拿我寻开心很好玩吗？！很好玩吗？！我要去你的殖民地拧掉你的头——！」</SR_StoryNode_Stage2_AAAAAAAAAA.Text>
+  
+  <!-- EN: Fine, I was just using this form as a way to kill time anyway. If you don’t want to talk, forget it. -->
+  <SR_StoryNode_Stage2_AAAAAAAAAAA.choices.0.choiceText>行吧，本来是打算当作在填表期间打发时间用的，既然不想说就算了</SR_StoryNode_Stage2_AAAAAAAAAAA.choices.0.choiceText>
+  <!-- EN: “That... that’s none of your business!”\n\n“Right now all you need to do is fill out this form. Everything else doesn’t concern you!” -->
+  <SR_StoryNode_Stage2_AAAAAAAAAAA.Text>「这个.....这个跟你无关！」\n\n「现在你只要把这个表填完就行了，其他的事与你无关！」</SR_StoryNode_Stage2_AAAAAAAAAAA.Text>
+  
+  <!-- EN: Sure, go ahead. -->
+  <SR_StoryNode_Stage2_AAAAAAAAAAAA.choices.0.choiceText>嗯，没事，去吧</SR_StoryNode_Stage2_AAAAAAAAAAAA.choices.0.choiceText>
+  <!-- EN: “Kill time...? Well, not impossible, actually...”\n\n*Beep beep beep*—a new communication alert sounded at the terminal.\n\n“Ah... Sis, you’re calling now? Nothing happened, right? ...Ah, good, that’s a relief.”\n\n“Ah... sorry, I’ll need to step away for a moment...” -->
+  <SR_StoryNode_Stage2_AAAAAAAAAAAA.Text>「打发时间嘛....？也不是不行，其实.....」\n\n嘀嘀嘀，通讯台那边有新的通讯提示声响起\n\n「啊...姐姐，现在打电话来是有什么事吗？没出事吧？....啊，没事就好，没事就好」\n\n「啊....不好意思我先回避一下...」</SR_StoryNode_Stage2_AAAAAAAAAAAA.Text>
+  
+  <!-- EN: What happened? Are you alright? -->
+  <SR_StoryNode_Stage2_AAAAAAAAAAAAA.choices.0.choiceText>发生了什么事，不要紧吧</SR_StoryNode_Stage2_AAAAAAAAAAAAA.choices.0.choiceText>
+  <!-- EN: The comm terminal fell into an eerie silence—too silent, unsettling. A sense of dread...\n\n“W-what?! New intel?!”\nAkasagi voice suddenly shot up in pitch, then quickly lowered as if realizing something.\n“Sorry...”\n\nFaint conversation drifted from the other end. From Akasagi broken replies, it was clear she was losing control. Her tone shifted between urgency, gloom, and occasional nervous giggles.\n\nThe atmosphere was strange. Too strange. Could something have happened?\n\n(After a burst of static, the comms reconnected)\n(Deep breath) “...If you’ve finished the form, send it over.”\n\nHer voice was calm again, yet taut like a drawn bowstring.\n\n“I have other work to handle.” -->
+  <SR_StoryNode_Stage2_AAAAAAAAAAAAA.Text>通讯台陷入诡异的寂静，静得令人不安，不好的预感....\n\n「什...什么？！有新消息？！」\n赤鸮突然拔高的声音打破了沉默，随即又像意识到什么似的立即压低\n「抱歉...」\n\n那边传来模糊的交谈声，只能从赤鸮时断时续的回应中听出她的情绪正在逐渐失控。语调时而急促，时而阴沉，间或夹杂着神经质的低笑。\n\n现在的氛围有些诡异，太诡异了，难道是发生了什么事吗？\n\n（一阵杂音后，通讯重新接通）\n（深呼吸）「...如果填完了就把表格发过来」\n\n她的声音突然恢复平静，却像是绷紧的弦\n\n「我还有其他工作要处理。」</SR_StoryNode_Stage2_AAAAAAAAAAAAA.Text>
+  
+  <!-- EN: Hey—! You haven’t—\nAh, cut off already... I can’t shake this bad feeling. -->
+  <SR_StoryNode_Stage2_AAAAAAAAAAAAAA.choices.0.choiceText>喂——！你还没——\n啊，切断了，总感觉有不好的预感...</SR_StoryNode_Stage2_AAAAAAAAAAAAAA.choices.0.choiceText>
+  <!-- EN: (The faint sound of papers rustling came through the comms)\n\n“Ah... no, nothing.”\nAkasagi tone suddenly shifted into a deliberately cheerful pitch, then snapped into her business voice.\n\n“Thank you so very much for your valuable feedback!”\n“If you have any trade needs, please remember to call the SRC-4-7-2-0 band~ A dedicated agent will handle it for you~ Wishing you a wonderful day~”\n\n“That’s all~” -->
+  <SR_StoryNode_Stage2_AAAAAAAAAAAAAA.Text>（通讯器传来一阵轻微的纸张抖动声）\n\n「啊...不，没什么」\n赤鸮的语调突然轻快得有些刻意，随即她又切到营业声线\n\n「非~常感谢您宝贵的意见反馈呢！」\n「如有任何贸易需求，请记得拨打SRC-4-7-2-0频段哦~会有专人处理相关问题~祝你生活愉快~」\n\n「以上~」</SR_StoryNode_Stage2_AAAAAAAAAAAAAA.Text>
+  
+  <!-- EN: Acceptable?! Hey, I clearly said it’s no good! I want instant delivery, and your record is wrong! -->
+  <SR_StoryNode_Stage2_AAAAAAAAB.choices.0.choiceText>还可以？！喂喂，我可是说的不行啊，我要的秒送，你这记录有问题啊！</SR_StoryNode_Stage2_AAAAAAAAB.choices.0.choiceText>
+  <!-- EN: “Um—! Uh... okay, I’ll just note it as ‘acceptable’...”\n\n“Then, second question: what do you... uh, what do you think of the product range? Is it comprehensive and does it meet your expectations?” -->
+  <SR_StoryNode_Stage2_AAAAAAAAB.Text>「唔——！额....好的，这边给您记下还可以...」\n\n「那么那么，第二个，你...唔！您——觉得商品类型如何，是否齐全，符合您的期望嘛？」</SR_StoryNode_Stage2_AAAAAAAAB.Text>
+  
+  <!-- EN: So why can’t you regional managers also double as warehouse keepers? -->
+  <SR_StoryNode_Stage2_AAAAAAAABA.choices.0.choiceText>难道就不能让你们这些区域负责人兼职仓库的职责吗？</SR_StoryNode_Stage2_AAAAAAAABA.choices.0.choiceText>
+  <!-- EN: “Does it really matter? These callback reports just get glanced at before being tossed anyway. Good or bad, no one cares.”\n\n“Plenty of customers already complain about delivery speed. But no matter what, logistics still has to ship from HQ to the relay station, then to the colony. It can’t be instant.” -->
+  <SR_StoryNode_Stage2_AAAAAAAABA.Text>「有什么关系嘛？！反正这些回访最后交给公司也就是简单看一眼扔了，好不好的没啥所谓啊」\n\n「这个已经有很多客户反馈了，但是，再怎么快物流也是要从本部运往中间站再送到殖民地手中啊」</SR_StoryNode_Stage2_AAAAAAAABA.Text>
+  
+  <!-- EN: Sounds like your situation is pretty tough. Fine. I think the product variety is good enough, quite decent. Any other questions? -->
+  <SR_StoryNode_Stage2_AAAAAAAABAA.choices.0.choiceText>你们的情况好像还挺窘迫，行吧。商品种类我觉得还挺全的，挺好，还有其他问题吗？</SR_StoryNode_Stage2_AAAAAAAABAA.choices.0.choiceText>
+  <!-- EN: “Becoming a warehouse isn’t really feasible. Even though we’re technically a PMC subsidiary, our location is just a single space station.”\n\n“And if we expand, it’s at our own expense.”\n\n“PMC only partners with StarRing. We use StarRing’s delivery and strike services while paying them service fees.”\n\n“With so many clients in this area, we don’t have enough storage for supplies, only some basic living goods.”\n\n“Large items take up tons of space, and we can only keep a few. But every client order seems to be large items—it’s tough for us too.” -->
+  <SR_StoryNode_Stage2_AAAAAAAABAA.Text>「成为仓库不太行，虽然我们说是PMC子公司，但位置也只是在一个空间站上」\n\n「而且要扩建的话我们是需要自费的」\n\n「PMC公司只是与星环公司合作，我们使用星环公司的运送和打击服务，同时向星环公司缴纳服务费用」\n\n「这块区域这么多客户，我们没有太多的库存位置存储物资，也只能存储点生活的基础用物」\n\n「大件物资又非常占地方，只有少量，但是每次客户交易都是大件，我们也很难办啊」</SR_StoryNode_Stage2_AAAAAAAABAA.Text>
+  
+  <!-- EN: See, your attitude now isn’t bad either. You’re not so bad after all.\nAnd drop the formalities, that was just me joking around—we know each other already, right? -->
+  <SR_StoryNode_Stage2_AAAAAAAABAAA.choices.0.choiceText>唔姆，现在态度挺好，这你不也挺好吗？\n敬称就算了，那是跟你开玩笑的，都认识了对吧。</SR_StoryNode_Stage2_AAAAAAAABAAA.choices.0.choiceText>
+  <!-- EN: “That’s about it for the major issues. The rest are small things.”\n\n“Like quality, after-sales service, and so on. Nothing critical. Later I’ll send you... uh, a file, just fill it out and send it back.”\n\n“Mm... alright then, please check your inbox. I’ll be waiting here—feel free to ask me anything.” -->
+  <SR_StoryNode_Stage2_AAAAAAAABAAA.Text>「主要的大问题就这些，剩下都是一些小的」\n\n「例如质量啊，售后服务啊啥的，这些都不太是非常重要的东西了，之后我会给你...唔！您一个文件填完发送过来就可以了」\n\n「嗯....好了，请注意查收，我会在这边等着，有任何事都可以问我」</SR_StoryNode_Stage2_AAAAAAAABAAA.Text>
+  
+</LanguageData>

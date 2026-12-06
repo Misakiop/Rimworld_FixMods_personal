@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <ThingDef ParentName="BaseWeapon">
+        <defName>SR_SpecialKatana</defName>
+        <label>Shigure High-Frequency Oscillation Katana</label>
+        <description>Designed and manufactured by the Star Ring Corporation.This scepter looks like a spear from the outside, and of course, it can be used like a spear as well. The psionic nerve located at the head can efficiently store and convert mental entropy. Meanwhile, the tip of the staff, encased in dense psionic energy, has no trouble facing thick armor. But what kind of damage can a little staff really do? Right?</description>
+        <graphicData>
+            <texPath>SpecialPawn/Things/Weapons/ShigureKatana_Akasagi</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1</drawSize>
+        </graphicData>
+        <techLevel>Ultra</techLevel>
+        <statBases>
+            <WorkToMake>12000</WorkToMake>
+            <Mass>3.2</Mass>
+            <MarketValue>1200</MarketValue>
+            <AWL_AmmoCapacity>500</AWL_AmmoCapacity>
+        </statBases>
+        <equippedAngleOffset>-25</equippedAngleOffset>
+        <techLevel>Ultra</techLevel>
+        <smeltable>false</smeltable>
+        <burnableByRecipe>true</burnableByRecipe>
+        <notifyMapRemoved>true</notifyMapRemoved>
+        <thingCategories>
+            <li>SR_Weapons_Melee</li>
+        </thingCategories>
+        <tradeTags>
+            <li>WeaponMelee</li>
+        </tradeTags>
+        <weaponClasses>
+            <li>Ultratech</li>
+        </weaponClasses>
+        <burnableByRecipe>true</burnableByRecipe>
+        <tools>
+            <li>
+                <label>handle</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>12</power>
+                <cooldownTime>1.6</cooldownTime>
+            </li>
+            <li>
+                <label>point</label>
+                <capacities>
+                    <li>SR_OscillationStab</li>
+                </capacities>
+                <power>25</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.9</armorPenetration>
+            </li>
+            <li>
+                <label>edge</label>
+                <capacities>
+                    <li>SR_OscillationCut</li>
+                </capacities>
+                <power>25</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.9</armorPenetration>
+            </li>
+            <li>
+                <label>back</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>25</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+        </tools>
+        <comps>
+            <li Class="SYS.CompProperties_Sheath">
+                <sheathOnlyGraphicData>
+                    <texPath>SpecialPawn/Things/Weapons/ShigureSheath_Akasagi</texPath>
+                    <graphicClass>Graphic_Multi</graphicClass>
+                    <shaderType>CutoutComplex</shaderType>
+                </sheathOnlyGraphicData>
+                <fullGraphicData>
+                    <texPath>SpecialPawn/Things/Weapons/NormalShigureKatana_Akasagi</texPath>
+                    <graphicClass>Graphic_Multi</graphicClass>
+                    <drawSize>1</drawSize>
+                </fullGraphicData>
+                <drawPosition>Back</drawPosition>
+                <northOffset>
+                    <position>(0,1,-0.12)</position>
+                    <angle>200</angle>
+                </northOffset>
+                <southOffset>
+                    <position>(0,-1,-0.11)</position>
+                    <angle>40</angle>
+                </southOffset>
+                <eastOffset>
+                    <position>(-0.25,0.5,-0.08)</position>
+                    <angle>20</angle>
+                </eastOffset>
+                <westOffset>
+                    <position>(0.25,0.5,-0.08)</position>
+                    <angle>-20</angle>
+                </westOffset>
+            </li>
+            <li Class="SRM.CompProperties_SPAmmo">
+                <gizmoLabel>durability of the enhancement drive</gizmoLabel>
+                <gizmoTip>When the durability of the enhancement drive is greater than 0, each strike will consume 10 points of durability. The durability is insufficient, and the attack will be disabled to protect the equipment.</gizmoTip>
+                <ammunitionDef>SR_RefinedNanoDust</ammunitionDef>
+                <ammoCountPerAmmunitionBox>100</ammoCountPerAmmunitionBox>
+            </li>
+            <li>
+                <compClass>CompQuality</compClass>
+            </li>
+        </comps>
+    </ThingDef>
+</Defs>

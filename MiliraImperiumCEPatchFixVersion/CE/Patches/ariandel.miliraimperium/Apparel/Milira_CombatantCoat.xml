@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira Faction: Milira Imperium</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_CombatantCoat"]/statBases</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_CombatantCoat"]</xpath>
+            <value>
+              <statBases />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_CombatantCoat"]/statBases</xpath>
+          <value>
+            <statBases Inherit="False">
+              <MaxHitPoints>1200</MaxHitPoints>
+              <Flammability>0</Flammability>
+              <DeteriorationRate>1</DeteriorationRate>
+              <Beauty>1</Beauty>
+              <Mass>0.1</Mass>
+              <EquipDelay>2.5</EquipDelay>
+              <Bulk>3</Bulk>
+              <WornBulk>1.5</WornBulk>
+              <WorkToMake>12000</WorkToMake>
+              <ArmorRating_Sharp>18</ArmorRating_Sharp>
+              <ArmorRating_Blunt>42.4</ArmorRating_Blunt>
+              <ArmorRating_Heat>0.3</ArmorRating_Heat>
+              <StuffEffectMultiplierArmor>6</StuffEffectMultiplierArmor>
+              <StuffEffectMultiplierInsulation_Cold>0.6</StuffEffectMultiplierInsulation_Cold>
+              <StuffEffectMultiplierInsulation_Heat>0.6</StuffEffectMultiplierInsulation_Heat>
+            </statBases>
+          </value>
+        </li>
+        <li Class="PatchOperationAddModExtension">
+          <xpath>Defs/ThingDef[defName="Milira_CombatantCoat"]</xpath>
+          <value>
+            <li Class="CombatExtended.PartialArmorExt">
+              <stats />
+            </li>
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_CombatantCoat"]/equippedStatOffsets</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_CombatantCoat"]</xpath>
+            <value>
+              <equippedStatOffsets />
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="Milira_CombatantCoat"]/equippedStatOffsets</xpath>
+          <value>
+            <equippedStatOffsets Inherit="False" />
+          </value>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/ThingDef[defName="Milira_CombatantCoat"]/apparel</xpath>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Milira_CombatantCoat"]</xpath>
+            <value>
+              <apparel />
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

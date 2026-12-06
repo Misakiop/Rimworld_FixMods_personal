@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+          <li Class="PatchOperationTest">
+              <xpath>Defs/ThingDef[defName="Human"]/comps</xpath>
+              <success>Invert</success>
+          </li>
+          <li Class="PatchOperationAdd">
+              <xpath>Defs/ThingDef[defName="Human"]</xpath>
+              <value>
+                  <comps />
+              </value>
+          </li>
+      </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+        <li Class="PatchOperationTest">
+            <xpath>Defs/ThingDef[defName="Mechanoid"]/comps</xpath>
+            <success>Invert</success>
+        </li>
+        <li Class="PatchOperationAdd">
+            <xpath>Defs/ThingDef[defName="Mechanoid"]</xpath>
+            <value>
+                <comps />
+            </value>
+        </li>
+    </operations>
+</Operation>
+<Operation Class="PatchOperationAdd">
+  <xpath>Defs/ThingDef[defName="Human"]/comps</xpath>
+  <order>Append</order>
+  <value>
+    <li Class="SRM.CompProperties_PawnEquipmentGizmo"></li>
+  </value>
+</Operation>
+
+<!-- [race/intelligence="Humanlike"] -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/AlienRace.ThingDef_AlienRace</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationSequence">
+            <success>Always</success>
+            <operations>
+                <li Class="PatchOperationTest">
+                    <xpath>Defs/AlienRace.ThingDef_AlienRace[race/intelligence="Humanlike"]/comps</xpath>
+                    <success>Invert</success>
+                </li>
+                <li Class="PatchOperationAdd">
+                    <xpath>Defs/AlienRace.ThingDef_AlienRace[race/intelligence="Humanlike"]</xpath>
+                    <value>
+                        <comps />
+                    </value>
+                </li>
+            </operations>
+        </li>
+        
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/AlienRace.ThingDef_AlienRace[race/intelligence="Humanlike"]/comps</xpath>
+          <value>
+            <li Class="SRM.CompProperties_PawnEquipmentGizmo"></li>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+ <!-- byd就这两个种族要指名道姓 -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Ratkin"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Ratkin"]/comps</xpath>
+      <nomatch Class="PatchOperationSequence">
+        <operations>
+          <li Class="PatchOperationSequence">
+              <success>Always</success>
+              <operations>
+                  <li Class="PatchOperationTest">
+                      <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Ratkin"]/comps/li[Class="SRM.CompProperties_PawnEquipmentGizmo"]</xpath>
+                      <success>Invert</success>
+                  </li>
+                  <li Class="PatchOperationAdd">
+                      <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Ratkin"]</xpath>
+                      <value>
+                          <comps />
+                      </value>
+                  </li>
+              </operations>
+          </li>
+          <li Class="PatchOperationAdd">
+            <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Ratkin"]/comps</xpath>
+            <value>
+              <li Class="SRM.CompProperties_PawnEquipmentGizmo"></li>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Rabbie"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Rabbie"]/comps</xpath>
+      <nomatch Class="PatchOperationSequence">
+        <operations>
+          <li Class="PatchOperationSequence">
+              <success>Always</success>
+              <operations>
+                  <li Class="PatchOperationTest">
+                      <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Rabbie"]/comps/li[Class="SRM.CompProperties_PawnEquipmentGizmo"]</xpath>
+                      <success>Invert</success>
+                  </li>
+                  <li Class="PatchOperationAdd">
+                      <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Rabbie"]</xpath>
+                      <value>
+                          <comps />
+                      </value>
+                  </li>
+              </operations>
+          </li>
+          <li Class="PatchOperationAdd">
+            <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Rabbie"]/comps</xpath>
+            <value>
+              <li Class="SRM.CompProperties_PawnEquipmentGizmo"></li>
+            </value>
+          </li>
+        </operations>
+      </nomatch>
+    </match>
+  </Operation>
+</Patch>

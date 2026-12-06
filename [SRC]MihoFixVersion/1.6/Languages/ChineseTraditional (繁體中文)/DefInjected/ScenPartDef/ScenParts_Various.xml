@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <SR_DisableHARReroll.label>禁用HAR的隨機設置</SR_DisableHARReroll.label>
+
+  <SR_SendLetter.label>信件</SR_SendLetter.label>
+
+  <SR_FirstConnection.label>SRC已接觸</SR_FirstConnection.label>
+
+  <SR_Goods.label>SRC額外貨物</SR_Goods.label>
+
+  <SR_Mercenary.label>SRC額外傭兵</SR_Mercenary.label>
+
+</LanguageData>

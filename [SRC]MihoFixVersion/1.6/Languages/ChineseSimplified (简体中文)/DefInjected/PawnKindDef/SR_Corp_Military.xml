@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: miho infantry -->
+  <SR_Corp_Infantry.label>美狐步兵</SR_Corp_Infantry.label>
+  
+  <!-- EN: miho infantry -->
+  <SR_Corp_Recon.label>美狐步兵</SR_Corp_Recon.label>
+  
+  <!-- EN: "Asclepius" -->
+  <SR_Corp_ROA.label>打击者</SR_Corp_ROA.label>
+  
+  <!-- EN: "Pheromone" -->
+  <SR_Corp_TAC.label>追猎者</SR_Corp_TAC.label>
+  
+</LanguageData>

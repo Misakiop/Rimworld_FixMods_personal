@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+
+  Katia Warspite — uses Milira CE Patch rifle ion cells (Ammo_MiliraPlasmaRifle).
+
+  Requires: pntfvur.RimPatches.Milira.CE (MiliraCE chargable verb/comp).
+
+-->
+
+<Defs>
+
+
+
+  <!-- Rifle mode -->
+
+  <CombatExtended.AmmoSetDef>
+
+    <defName>AmmoSet_MiliraImperium_KatiaPlasma</defName>
+
+    <label>Milira rifle ion cell (Katia)</label>
+
+    <ammoTypes>
+
+      <Ammo_MiliraPlasmaRifle>Bullet_MiliraImperium_KatiaPlasmaRifle</Ammo_MiliraPlasmaRifle>
+
+    </ammoTypes>
+
+  </CombatExtended.AmmoSetDef>
+
+
+
+  <CombatExtended.AmmoSetDef>
+
+    <defName>AmmoSet_MiliraImperium_KatiaPlasmaCharged</defName>
+
+    <label>Milira rifle ion cell (Katia, charged)</label>
+
+    <ammoTypes>
+
+      <Ammo_MiliraPlasmaRifle>Bullet_MiliraImperium_KatiaPlasmaRifleCharged</Ammo_MiliraPlasmaRifle>
+
+    </ammoTypes>
+
+  </CombatExtended.AmmoSetDef>
+
+
+
+  <!-- Cannon mode (underbarrel) -->
+
+  <CombatExtended.AmmoSetDef>
+
+    <defName>AmmoSet_MiliraImperium_KatiaPlasmaCannon</defName>
+
+    <label>Milira rifle ion cell (Katia cannon)</label>
+
+    <ammoTypes>
+
+      <Ammo_MiliraPlasmaRifle>Bullet_MiliraImperium_KatiaPlasmaCannon</Ammo_MiliraPlasmaRifle>
+
+    </ammoTypes>
+
+  </CombatExtended.AmmoSetDef>
+
+
+
+  <CombatExtended.AmmoSetDef>
+
+    <defName>AmmoSet_MiliraImperium_KatiaPlasmaCannonCharged</defName>
+
+    <label>Milira rifle ion cell (Katia cannon, charged)</label>
+
+    <ammoTypes>
+
+      <Ammo_MiliraPlasmaRifle>Bullet_MiliraImperium_KatiaPlasmaCannonCharged</Ammo_MiliraPlasmaRifle>
+
+    </ammoTypes>
+
+  </CombatExtended.AmmoSetDef>
+
+
+
+</Defs>
+

@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+
+  Sariel "Apocalypse" marksman rifle — thermal 14.5mm gauss bolts (unique projectiles).
+
+  Ammo item: Ammo_Milira_Gauss_145x114mm (Kinetic/AmmoSets.xml).
+
+  Sniper: PLAMiliraSariel_RailGunBullet (meltdown hediff from Imperium mod).
+
+-->
+
+<Defs>
+
+
+
+  <ThingDef Name="MiliraImperiumSarielBoltBase" ParentName="BaseBulletCE" Abstract="True">
+
+    <thingClass>CombatExtended.BulletCE</thingClass>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <damageDef>Bullet</damageDef>
+
+      <speed>325</speed>
+
+    </projectile>
+
+    <modExtensions>
+
+      <li Class="AncotLibrary.Projectile_Custom_Extension">
+
+        <impactEffecter>Milira_PlasmaChargeFire_Backward_Big</impactEffecter>
+
+      </li>
+
+    </modExtensions>
+
+  </ThingDef>
+
+
+
+  <!-- Semi · uncharged -->
+
+  <ThingDef ParentName="MiliraImperiumSarielBoltBase">
+
+    <defName>Bullet_MiliraImperium_SarielSemi</defName>
+
+    <label>Sariel thermal gauss round (semi)</label>
+
+    <graphicData>
+
+      <texPath>MiliraImperium/Effect/Bullet</texPath>
+
+      <graphicClass>Graphic_Single</graphicClass>
+
+      <shaderType>TransparentPostLight</shaderType>
+
+      <drawSize>1.0</drawSize>
+
+    </graphicData>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <damageAmountBase>72</damageAmountBase>
+
+      <armorPenetrationSharp>78</armorPenetrationSharp>
+
+      <armorPenetrationBlunt>60</armorPenetrationBlunt>
+
+      <stoppingPower>0.8</stoppingPower>
+
+      <secondaryDamage>
+
+        <li><def>Flame</def><amount>40</amount></li>
+
+        <li><def>MI_Energy_Ray</def><amount>18</amount></li>
+
+        <li><def>EMP</def><amount>12</amount></li>
+
+      </secondaryDamage>
+
+    </projectile>
+
+  </ThingDef>
+
+
+
+  <!-- Semi · charged -->
+
+  <ThingDef ParentName="MiliraImperiumSarielBoltBase">
+
+    <defName>Bullet_MiliraImperium_SarielSemiCharged</defName>
+
+    <label>Sariel thermal gauss round (semi, charged)</label>
+
+    <graphicData>
+
+      <texPath>Milira/ProjectileNew/Bullet_PlasmaCharged</texPath>
+
+      <graphicClass>Graphic_Single</graphicClass>
+
+      <shaderType>TransparentPostLight</shaderType>
+
+      <drawSize>1.0</drawSize>
+
+    </graphicData>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <damageAmountBase>105</damageAmountBase>
+
+      <armorPenetrationSharp>84</armorPenetrationSharp>
+
+      <armorPenetrationBlunt>68</armorPenetrationBlunt>
+
+      <stoppingPower>1.0</stoppingPower>
+
+      <secondaryDamage>
+
+        <li><def>Flame</def><amount>120</amount></li>
+
+        <li><def>MI_Energy_Ray</def><amount>38</amount></li>
+
+        <li><def>EMP</def><amount>12</amount></li>
+
+      </secondaryDamage>
+
+    </projectile>
+
+  </ThingDef>
+
+
+
+  <!-- Sniper · uncharged -->
+
+  <ThingDef ParentName="MiliraImperiumSarielBoltBase">
+
+    <defName>Bullet_MiliraImperium_SarielSniper</defName>
+
+    <label>Sariel thermal gauss round (sniper)</label>
+
+    <graphicData>
+
+      <texPath>Milira/ProjectileNew/Bullet_RailGun</texPath>
+
+      <graphicClass>Graphic_Single</graphicClass>
+
+      <shaderType>MoteGlow</shaderType>
+
+      <drawSize>(0.7, 0.85)</drawSize>
+
+    </graphicData>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <damageDef>PLAMiliraSariel_RailGunBullet</damageDef>
+
+      <damageAmountBase>185</damageAmountBase>
+
+      <armorPenetrationSharp>90</armorPenetrationSharp>
+
+      <armorPenetrationBlunt>90</armorPenetrationBlunt>
+
+      <stoppingPower>1.2</stoppingPower>
+
+      <secondaryDamage>
+
+        <li><def>Flame</def><amount>120</amount></li>
+
+        <li><def>MI_Energy_Ray</def><amount>28</amount></li>
+
+        <li><def>EMP</def><amount>12</amount></li>
+
+      </secondaryDamage>
+
+    </projectile>
+
+  </ThingDef>
+
+
+
+  <!-- Sniper · charged -->
+
+  <ThingDef ParentName="MiliraImperiumSarielBoltBase">
+
+    <defName>Bullet_MiliraImperium_SarielSniperCharged</defName>
+
+    <label>Sariel thermal gauss round (sniper, charged)</label>
+
+    <graphicData>
+
+      <texPath>Milira/ProjectileNew/Bullet_RailGun</texPath>
+
+      <graphicClass>Graphic_Single</graphicClass>
+
+      <shaderType>MoteGlow</shaderType>
+
+      <drawSize>(0.85, 1.0)</drawSize>
+
+    </graphicData>
+
+    <projectile Class="CombatExtended.ProjectilePropertiesCE">
+
+      <damageDef>PLAMiliraSariel_RailGunBullet</damageDef>
+
+      <damageAmountBase>250</damageAmountBase>
+
+      <armorPenetrationSharp>96</armorPenetrationSharp>
+
+      <armorPenetrationBlunt>105</armorPenetrationBlunt>
+
+      <stoppingPower>1.5</stoppingPower>
+
+      <secondaryDamage>
+
+        <li><def>Flame</def><amount>132</amount></li>
+
+        <li><def>MI_Energy_Ray</def><amount>56</amount></li>
+
+        <li><def>EMP</def><amount>12</amount></li>
+
+      </secondaryDamage>
+
+    </projectile>
+
+  </ThingDef>
+
+
+
+</Defs>

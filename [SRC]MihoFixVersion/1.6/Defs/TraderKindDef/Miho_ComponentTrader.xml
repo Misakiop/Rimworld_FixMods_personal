@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <TraderKindDef>
+        <defName>SR_ComponentTrader</defName>
+        <label>component trader</label>
+        <commonality>1</commonality>
+        <stockGenerators>
+            <li Class="StockGenerator_SingleDef">
+                <thingDef>Silver</thingDef>
+                <countRange>2000~4000</countRange>
+            </li>
+            <li Class="StockGenerator_SingleDef">
+                <thingDef>Miho_HeavyMechCore</thingDef>
+                <countRange>1~2</countRange>
+            </li>
+            <li Class="StockGenerator_SingleDef">
+                <thingDef>SR_Component</thingDef>
+                <countRange>6~6</countRange>
+            </li>
+            <li Class="StockGenerator_SingleDef">
+                <thingDef>Miho_MilitaryGradeBalisticCeramics</thingDef>
+                <countRange>50~200</countRange>
+            </li>
+            <li Class="StockGenerator_SingleDef">
+                <thingDef>RawPosFlower_Dust</thingDef>
+                <totalPriceRange>500~1000</totalPriceRange>
+            </li>
+            <li Class="StockGenerator_SingleDef">
+                <thingDef>ComponentIndustrial</thingDef>
+                <countRange>20~70</countRange>
+            </li>
+            <li Class="StockGenerator_SingleDef">
+                <thingDef>ComponentSpacer</thingDef>
+                <countRange>3~6</countRange>
+            </li>
+            <li Class="StockGenerator_SingleDef">
+                <thingDef>Neutroamine</thingDef>
+                <countRange>-100~200</countRange>
+            </li>
+            <li Class="StockGenerator_SingleDef">
+                <thingDef>Chocolate</thingDef>
+                <countRange>-30~70</countRange>
+            </li>
+            <li Class="StockGenerator_SingleDef">
+                <thingDef>MedicineIndustrial</thingDef>
+                <countRange>-50~15</countRange>
+            </li>
+            <li Class="StockGenerator_ReinforcedBarrels">
+                <countRange>-4~1</countRange>
+            </li>
+            <li Class="StockGenerator_Category">
+                <categoryDef>Books</categoryDef>
+                <excludedThingDefs>
+                    <li MayRequire="Ludeon.RimWorld.Anomaly">Tome</li>
+                </excludedThingDefs>
+                <thingDefCountRange>3</thingDefCountRange>
+                <countRange>-2~2</countRange>
+            </li>
+            <li Class="StockGenerator_BuyExpensiveSimple" />
+            <li Class="StockGenerator_BuyTradeTag">
+                <tag>Art</tag>
+            </li>
+            <li Class="StockGenerator_BuyTradeTag">
+                <tag>ImplantEmpireCommon</tag>
+            </li>
+            <li Class="StockGenerator_BuyTradeTag">
+                <tag>ImplantEmpireRoyal</tag>
+            </li>
+            <li Class="StockGenerator_BuyTradeTag">
+                <tag>MusicalInstrument</tag>
+            </li>
+            <li Class="StockGenerator_BuyTradeTag">
+                <tag>UtilitySpecial</tag>
+            </li>
+            <li Class="StockGenerator_BuySingleDef" MayRequire="Ludeon.RimWorld.Anomaly">
+                <thingDef>Shell_Deadlife</thingDef>
+            </li>
+            <li Class="StockGenerator_BuySingleDef" MayRequire="Ludeon.RimWorld.Anomaly">
+                <thingDef>VoidSculpture</thingDef>
+            </li>
+            <li Class="StockGenerator_BuySingleDef" MayRequire="Ludeon.RimWorld.Anomaly">
+                <thingDef>Shard</thingDef>
+            </li>
+            <li Class="StockGenerator_BuySingleDef" MayRequire="Ludeon.RimWorld.Anomaly">
+                <thingDef>Bioferrite</thingDef>
+            </li>
+            <li Class="StockGenerator_BuySingleDef" MayRequire="Ludeon.RimWorld.Anomaly">
+                <thingDef>RevenantSpine</thingDef>
+            </li>           
+        </stockGenerators>
+    </TraderKindDef>
+</Defs>

@@ -1,0 +1,190 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>questDescription -> [playerColonist_nameDef] received a strange broadcast: an unknown faction is transmitting an unencrypted distress signal at a steady frequency, but it ignores replies from [playerColonist_nameDef]. Attempt to establish communication?</li>
+  -->
+  <SR_Misson.questDescriptionRules.rulesStrings>
+    <li>questDescription -> [playerColonist_nameDef]收到了一条奇怪的广播，有一个未知的派系在以固定的频率向外发射未加密的求救信号。但却对[playerColonist_nameDef]的回复充耳不闻，要继续尝试建立通信吗？</li>
+  </SR_Misson.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName -> Visitors from Beyond</li>
+    <li>questName -> Falling Star</li>
+  -->
+  <SR_Misson.questNameRules.rulesStrings>
+    <li>questName -> 天外来客</li>
+    <li>questName -> 陨落星辰</li>
+  </SR_Misson.questNameRules.rulesStrings>
+  <!-- EN: "This is [playerColonist_factionName], can you hear us?" -->
+  <SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-0.options.0.label>“这里是[playerColonist_factionName]，能听到吗？”</SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-0.options.0.label>
+  <!-- EN: Static... static...\n[playerColonist_nameDef] adjusted the frequency, searching through the noisy background for a long time and finally caught a faint response.\n"...Thank goodness... finally... a reply..."\nThe signal is extremely unstable and appears to be heavily jammed.\n                 -->
+  <SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-0.text.slateRef>沙沙……沙沙……\n[playerColonist_nameDef]调整着波段，在嘈杂的背景音中搜索了许久，终于捕捉到了微弱的反馈。\n“……谢天谢地……终于……回应……”\n信号极其不稳定，听起来对方正处于严重干扰中。</SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-0.text.slateRef>
+  <!-- EN: Mysterious Faction Transmission -->
+  <SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-0.title.slateRef>神秘阵营的通信</SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-0.title.slateRef>
+  <!-- EN: Focus and attempt to match the psychic frequency provided. -->
+  <SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-1.options.0.label>集中精神，尝试呼应对方提供的灵能频段。</SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-1.options.0.label>
+  <!-- EN: (Miho) "...the transmitter was... switched... to a psychic frequency... code garbled... focus... chant... re-identify..." -->
+  <SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-1.text.slateRef>（美狐语）“……慟讯器被……了……切换……灵能频導……识徶码恃xxx……集中精神……默念……重……识别……xxx”</SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-1.text.slateRef>
+  <!-- EN: Miho Communication -->
+  <SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-1.title.slateRef>神秘阵营的通信</SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-1.title.slateRef>
+  <!-- EN: "We happen to have some spare components. Send the coordinates and we'll deliver them." -->
+  <SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-2.options.0.label>“正好有些备用的零件。把坐标发过来，我们会尽快送达。”</SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-2.options.0.label>
+  <!-- EN: "Sorry, we don't have any spare stock right now..." -->
+  <SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-2.options.1.label>“遗憾的是，我们手头也没有多余的储备……”</SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-2.options.1.label>
+  <!-- EN: [playerColonist_nameDef] held their breath as a clear voice suddenly exploded into their mind.\n"I didn't expect the psychic channel to still work on this barren frontier!" the voice began with a flash of excitement that quickly vanished, replaced by cold pragmatism. "Since the connection is established, let's be direct—we need a batch of military components."\n"Not a large quantity: ten units. Fulfill this and we'll pay accordingly." -->
+  <SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-2.text.slateRef>[playerColonist_nameDef]屏息凝神，一段清晰的声音突兀地在脑海中炸响。\n“没想到在这片荒芜的边缘世界，灵能频道竟然还能正常使用！”对方的声音最初透着一丝难以掩饰的激动，但那股情绪转瞬即逝，取而代之的是一种近乎冷酷的理智，“既然连接已经建立，那就开门见山吧——我们需要采购一批军用零部件。”\n“需求量不大，10个单位。只要能满足后续的整备需求，我们会支付相应的报酬。”</SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-2.text.slateRef>
+  <!-- EN: Miho Communication -->
+  <SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-2.title.slateRef>神秘阵营的通信</SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-2.title.slateRef>
+  <!-- EN: How rude... -->
+  <SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-3.options.0.label>真是无礼……</SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-3.options.0.label>
+  <!-- EN: "Coordinates will be sent shortly. Prepare the goods."\nThe intrusive psychic connection vanished as suddenly as it had come, leaving only cold silence. -->
+  <SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-3.text.slateRef>“坐标随后下发。准备好货物。”\n那股强行侵入脑海的连接瞬间消失，只剩下冰冷的死寂。</SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-3.text.slateRef>
+  <!-- EN: Miho Communication -->
+  <SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-3.title.slateRef>神秘阵营的通信</SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-3.title.slateRef>
+  <!-- EN: How rude... -->
+  <SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-4.options.0.label>真是无礼……</SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-4.options.0.label>
+  <!-- EN: There was no further response; the psychic connection cut off the moment it received a refusal. -->
+  <SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-4.text.slateRef>没有多余的回应，那股灵能连接在得到否定答案的瞬间便直接切断了。</SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-4.text.slateRef>
+  <!-- EN: Miho Communication -->
+  <SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-4.title.slateRef>神秘阵营的通信</SR_Misson.root.nodes.If.elseNode.nodes.ChoiceWindow-4.title.slateRef>
+  <!-- EN: "This is [playerColonist_factionName], can you hear us?" -->
+  <SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-0.options.0.label>“这里是[playerColonist_factionName]，能听到吗？”</SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-0.options.0.label>
+  <!-- EN: Static... static...\n[playerColonist_nameDef] tweaked the frequency, searching through the noisy background for a long time, and finally caught a faint response.\n"...Thank goodness... finally... a reply..."\nThe signal is extremely unstable and seems to be heavily jammed.\n                 -->
+  <SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-0.text.slateRef>沙沙……沙沙……\n[playerColonist_nameDef]调整着波段，在嘈杂的背景音中搜索了许久，终于捕捉到了微弱的反馈。\n“……谢天谢地……终于……回应……”\n信号极其不稳定，听起来对方正处于严重干扰中。</SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-0.text.slateRef>
+  <!-- EN: Mysterious Faction Transmission -->
+  <SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-0.title.slateRef>神秘阵营的通信</SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-0.title.slateRef>
+  <!-- EN: Focus and attempt to match the psychic frequency provided. -->
+  <SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-1.options.0.label>集中精神，尝试呼应对方提供的灵能频段。</SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-1.options.0.label>
+  <!-- EN: (Miho language) "...the transmitter was... switched... to a psychic frequency... code garbled... focus... chant... re-identify..." -->
+  <SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-1.text.slateRef>（美狐语）“……慟讯器被……了……切换……灵能频導……识徶码恃xxx……集中精神……默念……重……识别……xxx”</SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-1.text.slateRef>
+  <!-- EN: Mysterious Faction Transmission -->
+  <SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-1.title.slateRef>神秘阵营的通信</SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-1.title.slateRef>
+  <!-- EN: "We have some spare components. Send the coordinates and we'll deliver them." -->
+  <SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-2.options.0.label>“正好有些备用的零件。把坐标发过来，我们会尽快送达。”</SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-2.options.0.label>
+  <!-- EN: "Unfortunately, we don't have enough of those parts right now..." -->
+  <SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-2.options.1.label>“遗憾的是，我们手头也没有这么多这种东西……”</SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-2.options.1.label>
+  <!-- EN: [playerColonist_nameDef] held their breath as a clear voice suddenly burst into their mind.\n"I didn't expect the psychic channel to still work on this frontier world!" the voice said, barely containing excitement, "This fluctuation... you're of the same kind, right?"\n"We are from Prissade. During our voyage we were attacked by an unknown force and forced to make an emergency landing. Our escape equipment was badly damaged; we urgently need about ten military components to fortify our camp... but! In exchange, we will provide generous payment!" -->
+  <SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-2.text.slateRef>[playerColonist_nameDef]屏息凝神，一段清晰的声音突兀地在脑海中炸响。\n“没想到在这片边缘世界，灵能频道竟然还能正常使用！”对方的声音透着掩饰不住的激动，“这股波动……你们也是同族，对吧？”\n“我们来自普利萨德。在航行途中遭遇了不明单位的袭击，被迫紧急着陆。由于逃生设备损毁严重，我们急需大约10个左右的军用零部件来加固营地……不过！作为交换，我们会提供丰厚的报酬！”</SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-2.text.slateRef>
+  <!-- EN: Miho Communication -->
+  <SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-2.title.slateRef>美狐族的通信</SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-2.title.slateRef>
+  <!-- EN: Communication cut off -->
+  <SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-3.options.0.label>通信被挂断了</SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-3.options.0.label>
+  <!-- EN: "Great! I knew you wouldn't leave us to die. The coordinates have been sent—looking forward to your arrival!" -->
+  <SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-3.text.slateRef>“太好了！我就知道你们不会见死不救。位置坐标已经发给你了，期待你们的到来！”</SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-3.text.slateRef>
+  <!-- EN: Miho Communication -->
+  <SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-3.title.slateRef>美狐族的通信</SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-3.title.slateRef>
+  <!-- EN: "No problem, we'll prepare housing for you. Come over." -->
+  <SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-4.options.0.label>“没问题，我们会为你们准备好住处，过来吧。”</SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-4.options.0.label>
+  <!-- EN: "Sorry, we're not taking in more people right now." -->
+  <SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-4.options.1.label>“抱歉，我们不打算接纳更多人口。”</SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-4.options.1.label>
+  <!-- EN: "I see..." there was a long silence on the other end.\n"In that case... could you take us in? We're down to just a few people and we won't be any trouble... please believe us!" -->
+  <SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-4.text.slateRef>“这样啊……”通讯那头陷入了长时间的沉默。\n“既然如此……能收留我们吗？我们就剩下这几个人了，绝不会给你们添麻烦……请相信我们！”</SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-4.text.slateRef>
+  <!-- EN: Miho Communication -->
+  <SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-4.title.slateRef>美狐族的通信</SR_Misson.root.nodes.If.node.nodes.ChoiceWindow-4.title.slateRef>
+  
+  <!-- EN: Miho Arrival -->
+  <SR_Util_RefugeeWillJoin.root.nodes.PawnsArrive.customLetterLabel.slateRef>美狐族到达</SR_Util_RefugeeWillJoin.root.nodes.PawnsArrive.customLetterLabel.slateRef>
+  <!-- EN: The Miho you contacted earlier have arrived near the colony. You may choose which ones to shelter; any not accepted within $visitTime will leave on their own. -->
+  <SR_Util_RefugeeWillJoin.root.nodes.PawnsArrive.customLetterText.slateRef>前段时间联系过你们的美狐族已经到达了殖民地周边，你可以自由选择需要收留的美狐族，在$visitTime后未被收留的美狐族将会自寻出路。</SR_Util_RefugeeWillJoin.root.nodes.PawnsArrive.customLetterText.slateRef>
+  
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <SR_Util_TradeComponent.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>任务[resolvedQuestName]已失效</SR_Util_TradeComponent.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+  <!-- EN: The channel went silent and no new signals were received anymore. The quest [resolvedQuestName] has expired. -->
+  <SR_Util_TradeComponent.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>那个神秘的频道销声匿迹了，再也没能收到新的信号。任务[resolvedQuestName]已失效。</SR_Util_TradeComponent.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <!-- EN: Trading Caravan Missing -->
+  <SR_Util_TradeComponent.root.nodes.If.elseNode.nodes.Letter.label.slateRef>远行队失踪</SR_Util_TradeComponent.root.nodes.If.elseNode.nodes.Letter.label.slateRef>
+  <!-- EN: The trading caravan you sent has suddenly lost contact. -->
+  <SR_Util_TradeComponent.root.nodes.If.elseNode.nodes.Letter.text.slateRef>你派去交易的远行队突然失去了联系。</SR_Util_TradeComponent.root.nodes.If.elseNode.nodes.Letter.text.slateRef>
+  <!-- EN: Signal Restored -->
+  <SR_Util_TradeComponent.root.nodes.If.elseNode.nodes.Delay.node.nodes.Letter.label.slateRef>失联信号恢复</SR_Util_TradeComponent.root.nodes.If.elseNode.nodes.Delay.node.nodes.Letter.label.slateRef>
+  <!-- EN: The caravan that briefly lost contact has successfully reconnected to the comms frequency and is requesting to report to headquarters. -->
+  <SR_Util_TradeComponent.root.nodes.If.elseNode.nodes.Delay.node.nodes.Letter.text.slateRef>曾一度中断信号的远行队成功重新接入了通讯频率，正向总部请求汇报。</SR_Util_TradeComponent.root.nodes.If.elseNode.nodes.Delay.node.nodes.Letter.text.slateRef>
+  <!-- EN: Acknowledged. Personnel safety is paramount—bring the supplies back. -->
+  <SR_Util_TradeComponent.root.nodes.If.elseNode.nodes.Delay.node.nodes.ChoiceWindow.options.0.label>确认收到。人员安全高于一切，将物资带回。</SR_Util_TradeComponent.root.nodes.If.elseNode.nodes.Delay.node.nodes.ChoiceWindow.options.0.label>
+  <!-- EN: Headquarters, this is the expedition. We've reached the target coordinates, but at contact we experienced a strong psychic shock. After regaining our senses we found a batch of compensation supplies and an apology statement. The sender admits their ship was actually shot down and made a forced landing, and they mistakenly identified our arrival as a follow-up pursuit by the attacker. After confirming the friendly-fire incident, they expressed a wish to maintain friendly relations and left a comms frequency. Based on residual energy signatures and biological traces at the site, the other party is very likely the Miho group. -->
+  <SR_Util_TradeComponent.root.nodes.If.elseNode.nodes.Delay.node.nodes.ChoiceWindow.text.slateRef>总部，这里是远行队。我们已抵达目标坐标，但在接触瞬间遭遇了高强度的心理冲击。当我们意识回正后，发现身边多出了一批补偿物资，并留有一份致歉声明。对方在信中承认，由于飞船实为被击坠而迫降，对方误将我方的出现判定为击坠者的后续追击。在确认误伤后，对方表达了维持友好关系的愿望并留下了通讯频段。根据现场残留的能量特征与生物痕迹判断，对方极有可能是美狐族群。</SR_Util_TradeComponent.root.nodes.If.elseNode.nodes.Delay.node.nodes.ChoiceWindow.text.slateRef>
+  <!-- EN: Expedition -->
+  <SR_Util_TradeComponent.root.nodes.If.elseNode.nodes.Delay.node.nodes.ChoiceWindow.title.slateRef>远行队</SR_Util_TradeComponent.root.nodes.If.elseNode.nodes.Delay.node.nodes.ChoiceWindow.title.slateRef>
+  <!-- EN: Don't thank me yet. First let me see where your promised "generous reward" actually is. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-0.options.0.label>别急着谢。先让我看看，你们许诺的“丰厚报酬”到底在哪。</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-0.options.0.label>
+  <!-- EN: Thank you so much! Our "little helper" was smashed during the emergency landing; the mechanical parts from the Star Ring have no matching replacements here, and none of us recognize the local plants... Luckily we met our kin, so we no longer have to worry about going hungry. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-0.text.slateRef>真是太感谢了！我们的“小帮手”在迫降时撞得稀碎，星环那边产的机械零件在这里根本找不到配对的，偏偏我们这儿又没谁认得那些野草野果……还好遇到了同族，这下终于不用担心饿肚子了。</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-0.text.slateRef>
+  <!-- EN: [asker_nameFull] -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-0.title.slateRef>[asker_nameFull]</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-0.title.slateRef>
+  <!-- EN: No profit, no interest. I'm not interested in deals with no return. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-1.options.0.label>无利不起早。没回报的买卖，我可没兴趣。</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-1.options.0.label>
+  <!-- EN: Empty promises mean nothing. How can I be sure you won't take the goods and run? -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-1.options.1.label>这种空头支票没意义。我怎么确定你们拿了东西不会直接开溜？</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-1.options.1.label>
+  <!-- EN: (Turning away a little awkwardly) As you can see... aside from a few lucky companions who weren't thrown clear, we have almost nothing left. We're all Miho—could you show some leniency? Once we're back on our feet we'll repay you double! -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-1.text.slateRef>（有些局促地转过头）正如你看到的……除了几个命大没被甩出舱外的同僚，我们真没剩什么家当了。大家都是美狐族，通融一下呗？等我们缓过这口气，一定加倍报答！</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-1.text.slateRef>
+  <!-- EN: [asker_nameFull] -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-1.title.slateRef>[asker_nameFull]</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-1.title.slateRef>
+  <!-- EN: This thing's not bad; it looks worth more than that pile of parts. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-2.options.0.label>这玩意不赖，看起来比这堆零件值钱多了。</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-2.options.0.label>
+  <!-- EN: This item looks suspicious and odd; we're not interested. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-2.options.1.label>这玩意儿来路不明，看着就古怪，我们没兴趣。</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-2.options.1.label>
+  <!-- EN: Hey, hey, don't go! If you leave us here we'll be left to die out in the wilderness! Wait! (After hesitating, unstraps a pistol from the belt) Fine, this treasure is yours. I begged Huxi for ages before she allowed me to privately make a defense pistol. Take it in exchange—deal? -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-2.text.slateRef>哎哎别走啊！你们走了我们真要曝尸荒野了！等会儿！（犹豫再三，从腰带上解下手枪）行吧，这宝贝给你们。我当初求了弧曦好久，她才准我私造一把防身。拿它交换，总成吧？</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-2.text.slateRef>
+  <!-- EN: [asker_nameFull] -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-2.title.slateRef>[asker_nameFull]</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-2.title.slateRef>
+  <!-- EN: Now that you mention it, I'm less keen on it. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-3.options.0.label>听你这么一说，我反而没那么想要了。</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-3.options.0.label>
+  <!-- EN: Deal, it's settled. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-3.options.1.label>成交，就这么定了。</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-3.options.1.label>
+  <!-- EN: I knew you appreciate quality. Take it quickly before I change my mind. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-3.text.slateRef>我就知道你们识货。快收好，趁我还没反悔，赶紧拿走。</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-3.text.slateRef>
+  <!-- EN: [asker_nameFull] -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-3.title.slateRef>[asker_nameFull]</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-3.title.slateRef>
+  <!-- EN: Alright, I'll check the pod for anything that can cover the debt. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-4.options.0.label>行吧，我进舱里看看有什么能抵债的。</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-4.options.0.label>
+  <!-- EN: Hey, you don't appreciate quality! This is a prototype still in testing—the prototype's cost could buy you a lifetime of Ring Coffee! Fine, rummage through the survival pod yourselves and take whatever you want... but no underwear or food! I've heard there are perverts on this planet who collect Miho underwear... I don't want to run into that. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-4.text.slateRef>嘿，真不识货！这可是还在试验阶段的原型武器，样机的成本够你喝一辈子的环星咖啡了！！！算了，你们自己进求生仓翻吧，相中啥就拿啥……但先说好，内衣和食物不许碰！听说这星球上有变态在收集美狐族内衣……我可不想遇上那种事！</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-4.text.slateRef>
+  <!-- EN: [asker_nameFull] -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-4.title.slateRef>[asker_nameFull]</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-4.title.slateRef>
+  <!-- EN: These blueprints... are you sure you can read them? -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-5.options.0.label>这些蓝图……你们确定自己看得懂？</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-5.options.0.label>
+  <!-- EN: These weapon schematics are solid; they look potent. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-5.options.1.label>这些武器工艺挺扎实，看起来很有劲。</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-5.options.1.label>
+  <!-- EN: This armor looks reliable; its defensive performance should be decent. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-5.options.2.label>这护甲看起来挺可靠，防御性能应该不错。</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-5.options.2.label>
+  <!-- EN: The pod smelled of burning. A half-dismantled mech lay in the middle, scrap parts scattered everywhere. A few salvaged blueprints were piled at a desk corner next to a weapons crate. In the corner, a Miho in heavy power armor was dozing. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-5.text.slateRef>舱内满是烧焦的味道，一个拆了一半的机械体丢在中间，废弃零件散落一地。几张抢救出来的蓝图压在桌角，旁边是武器箱。角落里，一名穿着厚重动力甲的美狐族正倚在那儿打盹。</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-5.text.slateRef>
+  <!-- EN: Inside the Survival Pod -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-5.title.slateRef>求生仓内</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-5.title.slateRef>
+  <!-- EN: Very valuable—we're short on this kind of technical data. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-6.options.0.label>很有价值，我们正缺这种技术资料。</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-6.options.0.label>
+  <!-- EN: Put it aside for now, I'll check the rest. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-6.options.1.label>先放着，我再看看别的。</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-6.options.1.label>
+  <!-- EN: Need I say more? Don't be fooled by my current state—I used to be a senior researcher. I personally drew all these blueprints. So, interested? -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-6.text.slateRef>那还用说？别看我现在这副狼狈样，我以前好歹也是高级研究员！这些蓝图全是我亲手画的。怎么，想要？</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-6.text.slateRef>
+  <!-- EN: [asker_nameFull] -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-6.title.slateRef>[asker_nameFull]</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-6.title.slateRef>
+  <!-- EN: With this gear, our base's defensive burden will be much lighter. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-7.options.0.label>有了这些装备，基地的防卫压力能减轻不少。</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-7.options.0.label>
+  <!-- EN: Put it aside for now, I'll check the rest. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-7.options.1.label>先放着，我再看看别的。</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-7.options.1.label>
+  <!-- EN: These weapons were handpicked by me; after the accident we relied on them to survive. Every single one is high-quality and a real bargain! -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-7.text.slateRef>这里的武器都是我精挑细选的，出事后全指望它们保命了，每一把都是硬货，绝对超值！</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-7.text.slateRef>
+  <!-- EN: [asker_nameFull] -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-7.title.slateRef>[asker_nameFull]</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-7.title.slateRef>
+  <!-- EN: Don't worry, we'll ensure it performs as intended on the battlefield. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-8.options.0.label>放心，我们会确保它在战场上发挥应有的价值。</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-8.options.0.label>
+  <!-- EN: Put it aside for now, I'll check the rest. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-8.options.1.label>先放着，我再看看别的。</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-8.options.1.label>
+  <!-- EN: "This armor was paid for by me!" After [asker_nameDef] spent some time reassuring her, the guard calmed down. She muttered as she handed it over: "Alright... but you must promise to take good care of it." -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-8.text.slateRef>“这护甲可是我自费的！”在[asker_nameDef]好一阵安抚下，那名护卫才算消停。她嘟囔着递过来：“行吧……但你们得答应，一定要好好待它。”</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-8.text.slateRef>
+  <!-- EN: [asker_nameFull] -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-8.title.slateRef>[asker_nameFull]</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-8.title.slateRef>
+  <!-- EN: Auxiliary computation...? That could shorten research time, not bad. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-9.options.0.label>辅助运算吗……能缩短科研周期倒也不错。</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-9.options.0.label>
+  <!-- EN: I don't need those cores. I'll check the pod to see if there's something more substantial. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-9.options.1.label>我不需要这些核心。这样吧，我进舱里看看有没有更实在的报酬。</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-9.options.1.label>
+  <!-- EN: Alright, judging by your gear, your colony's tech level seems modest. We have an auxiliary computation core here—take it as payment, how about that? -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-9.text.slateRef>这样吧，瞧你们这行头，殖民地的科技水平估计也就那样。我们这儿有个辅助运算核心，拿它抵“工资”，怎么样？</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-9.text.slateRef>
+  <!-- EN: [asker_nameFull] -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-9.title.slateRef>[asker_nameFull]</SR_Util_TradeComponent.root.nodes.If.node.nodes.ChoiceWindow-9.title.slateRef>
+  <!-- EN: Tip: In the outposts, the caravan will receive unlimited food supply and can also apply for transportation services.\n\nSome special outposts also offer additional services. -->
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.Letter.text.slateRef>在据点内，远行队将获得无限的食物供应，并且还可以申请运输服务。当远行队离开时，未带走的物品将会代为保管，随时可以取回。\n\n一些特殊的据点还提供额外的服务。</SR_Util_TradeComponent.root.nodes.If.node.nodes.Letter.text.slateRef>
+  <SR_Util_TradeComponent.root.nodes.If.node.nodes.Letter.label.slateRef>据点提示</SR_Util_TradeComponent.root.nodes.If.node.nodes.Letter.label.slateRef>
+  
+</LanguageData>

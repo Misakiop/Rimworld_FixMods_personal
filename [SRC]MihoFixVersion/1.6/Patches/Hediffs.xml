@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/HediffDef[defName='Miho_Plasma_Hediff']/comps/li[@Class="HediffCompProperties_SeverityPerDay"]</xpath>
+        <value>
+          <compClass>SRM.HediffComp_SeverityPerDayGas</compClass>        
+        </value>
+    </Operation>
+</Patch>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+
+  PLAMiliraSariel_Gun — 14.5x114 gauss cells (Ammo_Milira_Gauss_145x114mm), Sariel-only projectiles.
+
+  Requires: Milira CE Patch (pntfvur) for MiliraCE chargable verb/comp.
+
+-->
+
+<Defs>
+
+
+
+  <!-- Semi-automatic mode -->
+
+  <CombatExtended.AmmoSetDef>
+
+    <defName>AmmoSet_MiliraImperium_SarielSemi</defName>
+
+    <label>Milira 14.5x114 gauss (Sariel semi)</label>
+
+    <ammoTypes>
+
+      <Ammo_Milira_Gauss_145x114mm>Bullet_MiliraImperium_SarielSemi</Ammo_Milira_Gauss_145x114mm>
+
+    </ammoTypes>
+
+  </CombatExtended.AmmoSetDef>
+
+
+
+  <CombatExtended.AmmoSetDef>
+
+    <defName>AmmoSet_MiliraImperium_SarielSemiCharged</defName>
+
+    <label>Milira 14.5x114 gauss (Sariel semi, charged)</label>
+
+    <ammoTypes>
+
+      <Ammo_Milira_Gauss_145x114mm>Bullet_MiliraImperium_SarielSemiCharged</Ammo_Milira_Gauss_145x114mm>
+
+    </ammoTypes>
+
+  </CombatExtended.AmmoSetDef>
+
+
+
+  <!-- Sniper mode (underbarrel) -->
+
+  <CombatExtended.AmmoSetDef>
+
+    <defName>AmmoSet_MiliraImperium_SarielSniper</defName>
+
+    <label>Milira 14.5x114 gauss (Sariel sniper)</label>
+
+    <ammoTypes>
+
+      <Ammo_Milira_Gauss_145x114mm>Bullet_MiliraImperium_SarielSniper</Ammo_Milira_Gauss_145x114mm>
+
+    </ammoTypes>
+
+  </CombatExtended.AmmoSetDef>
+
+
+
+  <CombatExtended.AmmoSetDef>
+
+    <defName>AmmoSet_MiliraImperium_SarielSniperCharged</defName>
+
+    <label>Milira 14.5x114 gauss (Sariel sniper, charged)</label>
+
+    <ammoTypes>
+
+      <Ammo_Milira_Gauss_145x114mm>Bullet_MiliraImperium_SarielSniperCharged</Ammo_Milira_Gauss_145x114mm>
+
+    </ammoTypes>
+
+  </CombatExtended.AmmoSetDef>
+
+
+
+</Defs>
+

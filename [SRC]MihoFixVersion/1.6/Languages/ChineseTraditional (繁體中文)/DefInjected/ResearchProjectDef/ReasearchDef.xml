@@ -1,0 +1,510 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: advanced combat drones -->
+  <SR_AdvancedCombatDrones.label>高等戰斗無人機</SR_AdvancedCombatDrones.label>
+  <!-- EN: The Sirius, which ran through the entire "Twenty-One War", was undoubtedly one of the greatest supports for the mihos forces in their battles against the imperial scouts. After the war, the upgrade and transformation of the Sirius was almost immediately put on the agenda and gradually evolved into the combat mechanoid that we see today, which is the most produced and has the most modifications by Star Ring. -->
+  <SR_AdvancedCombatDrones.description>貫穿了整個“二十一戰爭”的大犬座無人機無疑是美狐部隊與帝國斥候作戰的最大依仗之一。戰爭結束后，大犬座無人機的升級改造幾乎是在第一時間排上日程，并逐漸演變為我們如今看到的，星環公司產量最大，改型最多的戰斗機械體。</SR_AdvancedCombatDrones.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_AdvancedCombatDrones.generalRules.rulesStrings>
+    <li>subject->機群論</li>
+    <li>subject->超重型機械體</li>
+    <li>subject_story->大型機械體伴侶法</li>
+    <li>subject_story->戰爭機器</li>
+    <li>subject_story->自律機械</li>
+    <li>subject_story->高效作戰</li>
+    <li>subject_story->組建重型自律旅</li>
+    <li>subject_story->大犬座爺爺用電荷機炮擊落帝國穿梭機</li>
+    <li>subject_story->填寫C-01表格</li>
+    <li>subject_gerund->高等戰斗無人機的低成本化</li>
+  </SR_AdvancedCombatDrones.generalRules.rulesStrings>
+  
+  <!-- EN: advanced constraint device -->
+  <SR_AdvancedConstraintDevice.label>先進約束器</SR_AdvancedConstraintDevice.label>
+  <!-- EN: Delve deeper into more efficient and economical particle confinement devices. -->
+  <SR_AdvancedConstraintDevice.description>深入研究更加高效和經濟的粒子約束裝置。解鎖冷聚變反應堆及其衍生產物的制作方式。用這個大家伙來點燃你殖民地的工業之魂！</SR_AdvancedConstraintDevice.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_AdvancedConstraintDevice.generalRules.rulesStrings>
+    <li>subject->光控約束</li>
+    <li>subject_story->試圖將反應堆的能量用來點燃耀陽煙</li>
+    <li>subject_story->在黑市中高價出售約束器</li>
+    <li>subject_story->在寒冬中將反應堆的能量用于取暖</li>
+    <li>subject_gerund->粒子約束裝置的制造</li>
+  </SR_AdvancedConstraintDevice.generalRules.rulesStrings>
+  
+  <!-- EN: advanced infantry coordinated tactics -->
+  <SR_AdvancedInfantryCoordinatedTactics.label>先進步兵協同理論</SR_AdvancedInfantryCoordinatedTactics.label>
+  <!-- EN: The 21st day of Hell on Plyusade -10b undoubtedly promoted the development of Star Ring's drone combat theory. With the support of the new theory and the new technology received by the company, the new generation of drone program has come into the public eye. -->
+  <SR_AdvancedInfantryCoordinatedTactics.description>“在普利薩德-10b的地獄21日無疑是推動了星環的無人機作戰理論發展，在新的理論和公司所收取的新的技術的加持下，新一代無人機計劃步入了大眾視野中。”</SR_AdvancedInfantryCoordinatedTactics.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_AdvancedInfantryCoordinatedTactics.generalRules.rulesStrings>
+    <li>subject->步坦協同</li>
+    <li>subject_gerund->新一代無人機設計</li>
+  </SR_AdvancedInfantryCoordinatedTactics.generalRules.rulesStrings>
+  
+  <!-- EN: alloy casting -->
+  <SR_AlloyCasting.label>合金鑄造</SR_AlloyCasting.label>
+  <!-- EN: Unlock the manufacturing methods of reinforced Eglin alloy and its subordinate materials, which are strong and not easily damaged, making them the ideal choice for military products. \n\n "It's just that it's quite tiring and boring to make. I almost fell asleep." - - - - [Star Ring Employee Teasing Record] 229 p. 29 -->
+  <SR_AlloyCasting.description>解鎖強化型埃格林合金及其下屬材料的制作方式，這些材料結實且不易損壞，是軍工產品的不二選擇  \n\n“就是做起來相當累且無聊，我甚至差點睡過去。”“----【星環員工吐槽錄】229期29頁</SR_AlloyCasting.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_AlloyCasting.generalRules.rulesStrings>
+    <li>subject->合金鑄造</li>
+    <li>subject_story->在學校食堂里融化原料</li>
+    <li>subject_story->在黑市里收購廢棄金屬</li>
+    <li>subject_story->在寢室里煉金</li>
+    <li>subject_gerund->合金配方研發</li>
+  </SR_AlloyCasting.generalRules.rulesStrings>
+  
+  <!-- EN: automatic analysis -->
+  <SR_AutomaticAnalysis.label>自動分析</SR_AutomaticAnalysis.label>
+  <!-- EN: Research the automatic analysis system and unlock intelligent weapons that can automatically aim, lock and track enemies. -->
+  <SR_AutomaticAnalysis.description>研究自動分析系統，解鎖能夠自動瞄準鎖定追蹤敵人的智能武器。</SR_AutomaticAnalysis.description>
+  
+  <!-- EN: ceramic process optimization -->
+  <SR_CeramicProcessOptimization.label>陶瓷工藝優化</SR_CeramicProcessOptimization.label>
+  <!-- EN: Unlock the production method of Ceramium. This material is extremely hard and has a wide range of uses. -->
+  <SR_CeramicProcessOptimization.description>解鎖瓷金的制作方式 這種材料極端堅硬，用途廣泛。</SR_CeramicProcessOptimization.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_CeramicProcessOptimization.generalRules.rulesStrings>
+    <li>subject->陶瓷工藝優化</li>
+    <li>subject_story->想獲得諾埃爾獎</li>
+    <li>subject_story->將家里的陶瓷雕塑融化</li>
+    <li>subject_story->駭入軍方數據庫查看配方</li>
+    <li>subject_gerund->研發新的配方</li>
+  </SR_CeramicProcessOptimization.generalRules.rulesStrings>
+  
+  <!-- EN: circular energy supply optimization -->
+  <SR_CircularEnergySupplyOptimization.label>供能循環優化</SR_CircularEnergySupplyOptimization.label>
+  <!-- EN: Unlock a series of optimized components that can significantly improve energy utilization efficiency. -->
+  <SR_CircularEnergySupplyOptimization.description>解鎖一系列優化組件，它們能夠顯著提高能源利用效率。</SR_CircularEnergySupplyOptimization.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_CircularEnergySupplyOptimization.generalRules.rulesStrings>
+    <li>subject->供能循環優化</li>
+    <li>subject_story->學習燒鍋爐</li>
+    <li>subject_story->寫工程熱學的習題</li>
+    <li>subject_story->被工熱老師罵</li>
+    <li>subject_gerund->供能的優化</li>
+  </SR_CircularEnergySupplyOptimization.generalRules.rulesStrings>
+  
+  <!-- EN: cold fusion cycle -->
+  <SR_ColdFusionCycle.label>冷聚變循環</SR_ColdFusionCycle.label>
+  <!-- EN: Research on the Fundamental Principles of the Cold Fusion Cycle. -->
+  <SR_ColdFusionCycle.description>研究基礎的冷聚變循環原理。解鎖冷聚變反應堆核心及星環公司制式武器的制作方式。\n“用星環公司的制式武器打爆敵人的腦袋”</SR_ColdFusionCycle.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_ColdFusionCycle.generalRules.rulesStrings>
+    <li>subject->低溫聚變理論</li>
+    <li>subject_gerund->冷聚變反應堆核心的新構型</li>
+  </SR_ColdFusionCycle.generalRules.rulesStrings>
+  
+  <!-- EN: dynamic mass balance -->
+  <SR_DynamicMassBalance.label>動質量平衡</SR_DynamicMassBalance.label>
+  <!-- EN: Study the dynamic mass balance and apply it to weapons and equipment. -->
+  <SR_DynamicMassBalance.description>研究動態質量平衡，并將其應用到武器裝備上。解鎖一批星環公司老式武器的生產方式 這些武器見證了星環公司的壯大，直至今日仍堪一用 \n\n “雖名為老式，但這些東西仍然與我們的科技水平拉開了一個代差”一名外來者科學家評論道</SR_DynamicMassBalance.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_DynamicMassBalance.generalRules.rulesStrings>
+    <li>subject->動質量平衡理論</li>
+    <li>subject_story->如何騎著獨輪車開槍</li>
+    <li>subject_gerund->高性能槍械的設計</li>
+  </SR_DynamicMassBalance.generalRules.rulesStrings>
+  
+  <!-- EN: electric fusion balance -->
+  <SR_ElectricFusionBalance.label>電融合平衡</SR_ElectricFusionBalance.label>
+  <!-- EN: Delve deeper into how to efficiently use ammunition and equipment containing charge-coated or charge-exciting substances. -->
+  <SR_ElectricFusionBalance.description>深入研究如何高效使用包含電荷涂層或電荷激發物的彈藥和設備。</SR_ElectricFusionBalance.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_ElectricFusionBalance.generalRules.rulesStrings>
+    <li>subject->電融合平衡理論</li>
+    <li>subject_story->電荷武器的固定是用電工膠帶還是布基膠帶</li>
+    <li>subject_story->高效電荷激發器</li>
+    <li>subject_story->電融合鞘</li>
+    <li>subject_story->電荷守恒定律</li>
+    <li>subject_gerund->電荷槍械的設計</li>
+  </SR_ElectricFusionBalance.generalRules.rulesStrings>
+  
+  <!-- EN: explosives casting -->
+  <SR_ExplosivesCasting.label>炸藥熔鑄</SR_ExplosivesCasting.label>
+  <!-- EN: Unlock the production formula of C6-1 Advanced explosive. Remember to keep them properly -->
+  <SR_ExplosivesCasting.description>解鎖C6-1高級炸藥的制作公式。記得妥善保存他們.</SR_ExplosivesCasting.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_ExplosivesCasting.generalRules.rulesStrings>
+    <li>subject->C6-1</li>
+    <li>subject->高級鈍化炸藥</li>
+    <li>subject_story->最糟糕的兒童節禮物</li>
+    <li>subject_story->粉紅色神秘物質</li>
+    <li>subject_gerund->爆破武器的研發</li>
+  </SR_ExplosivesCasting.generalRules.rulesStrings>
+  
+  <!-- EN: field suppression theory -->
+  <SR_FieldSuppressionTheory.label>場抑制理論</SR_FieldSuppressionTheory.label>
+  <!-- EN: Research on how to use field effects to manipulate matter -->
+  <SR_FieldSuppressionTheory.description>研究如何使用場效應來操縱物質。這一研究后來被廣泛運用在冷聚變及其相關事物上。</SR_FieldSuppressionTheory.description>
+  <!-- EN: You now have the technology to create universal rapid prototyping Station - but it also requires some military components to get started. You can collect military components several ways:\n\n  -SR's trade system sells military components. Build a comms console to buy some.\n  -Some quests are rewarded with military components.\n -Use the SR's support system to get a package of components. -->
+  <SR_FieldSuppressionTheory.discoveredLetterText>現在你可以建造通用快速成型站了，但是還缺乏一些軍用零部件，你可以通過以下幾種方式得到：\n\n-星環的交易系統有軍用零部件出售，你可以右鍵打開通訊臺，選擇與星環公司聯系，在交易界面購買一些。軍用零部件作為二級貨物，會在貿易額到達一定值時開放購買，并概率出現在可購買清單上。\n\n-一些任務會給予軍用零部件作為獎勵。\n\n-稀有品貿易商可能會少量出售。\n\n-對于運氣太差的人，星環在支援菜單提供了零部件大禮包，但可能需要先在星環的交易界面處多花點錢來獲取印花。</SR_FieldSuppressionTheory.discoveredLetterText>
+  <!-- EN: About: Getting military components -->
+  <SR_FieldSuppressionTheory.discoveredLetterTitle>關于：獲取軍用零部件</SR_FieldSuppressionTheory.discoveredLetterTitle>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_FieldSuppressionTheory.generalRules.rulesStrings>
+    <li>subject->場效應</li>
+    <li>subject_gerund->冷聚變反應堆的構型</li>
+  </SR_FieldSuppressionTheory.generalRules.rulesStrings>
+  
+  <!-- EN: heavy equipment -->
+  <SR_HeavyEquipment.label>重型裝備</SR_HeavyEquipment.label>
+  <!-- EN: TODO -->
+  <SR_HeavyEquipment.description>研究需要額外穿戴設備才能使用的重型裝備，這類重型單兵武器能夠有效在戰場上提供支援。</SR_HeavyEquipment.description>
+  <!-- EN: TODO -->
+  <SR_HeavyEquipment.discoveredLetterText>你解鎖了星環公司的重型裝備，這類武器通常需要額外穿戴外置設備才能裝備，而且需要消耗物資來射擊。\n\n你可以在詳情頁面獲取更多信息。</SR_HeavyEquipment.discoveredLetterText>
+  <!-- EN: TODO -->
+  <SR_HeavyEquipment.discoveredLetterTitle>重型裝備</SR_HeavyEquipment.discoveredLetterTitle>
+  
+  <!-- EN: high-performance combustion agent -->
+  <SR_HighPerformanceCombustionAgent.label>高性能燃燒劑</SR_HighPerformanceCombustionAgent.label>
+  <!-- EN: Unlock a series of high-performance combustion agent derivatives. Make the fire burn more vigorously and for a longer time. \n\nRemember, don't let the arsonist get them. -->
+  <SR_HighPerformanceCombustionAgent.description>解鎖一系列高性能燃燒劑衍生物品。讓火燒的更旺，燃的更久 \n\n切記，不要讓縱火狂拿到它們。</SR_HighPerformanceCombustionAgent.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_HighPerformanceCombustionAgent.generalRules.rulesStrings>
+    <li>subject->新型燃燒劑</li>
+    <li>subject_gerund->反蟻族武器的研究</li>
+  </SR_HighPerformanceCombustionAgent.generalRules.rulesStrings>
+  
+  <!-- EN: high-speed energy release device -->
+  <SR_HighSpeedEnergyReleaseDevice.label>高速釋能裝置</SR_HighSpeedEnergyReleaseDevice.label>
+  <!-- EN: Optimize and transform the existing rail weapons based on advanced theories. -->
+  <SR_HighSpeedEnergyReleaseDevice.description>根據先進理論對已有磁軌武器進行優化改造。</SR_HighSpeedEnergyReleaseDevice.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_HighSpeedEnergyReleaseDevice.generalRules.rulesStrings>
+    <li>subject->高能電容</li>
+    <li>subject_gerund->磁軌武器優化</li>
+  </SR_HighSpeedEnergyReleaseDevice.generalRules.rulesStrings>
+  
+  <!-- EN: human-machine symbiotic technology -->
+  <SR_HumanMachineSymbioticTechnology.label>人機協同戰術</SR_HumanMachineSymbioticTechnology.label>
+  <!-- EN: This type of unmanned aerial vehicle was modified after the war by drawing on experience and often works in coordination with orbital commando teams. -->
+  <SR_HumanMachineSymbioticTechnology.description>這類無人機在戰爭后吸取經驗進行了改造，常同軌道突擊隊協同作戰。</SR_HumanMachineSymbioticTechnology.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_HumanMachineSymbioticTechnology.generalRules.rulesStrings>
+    <li>subject->人機協同戰術</li>
+    <li>subject_gerund->人形機械設計理念</li>
+  </SR_HumanMachineSymbioticTechnology.generalRules.rulesStrings>
+  
+  <!-- EN: nanotechnology process optimization -->
+  <SR_NanotechnologyProcessOptimization.label>奈米工藝優化</SR_NanotechnologyProcessOptimization.label>
+  <!-- EN: Unlock the production method of Fiber -21. This kind of material is rare and hard to come by. It's troublesome and laborious to manufacture them. \n\n "Now you can export it back to Star Ring to get your money back!" A blueprint middleman told his customers that the middleman has now been arrested. -->
+  <SR_NanotechnologyProcessOptimization.description>解鎖纖維-21的制作方式。這種材料稀有難得，制造它們費事又費力   \n\n ”現在你可以反出口星環公司以拿回被坑的錢了！“---一名藍圖二道販子對他的顧客說到，該販子目前已被逮捕。</SR_NanotechnologyProcessOptimization.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_NanotechnologyProcessOptimization.generalRules.rulesStrings>
+    <li>subject->奈米工藝</li>
+    <li>subject_gerund->纖維-21制作</li>
+  </SR_NanotechnologyProcessOptimization.generalRules.rulesStrings>
+  
+  <!-- EN: overheat fusion -->
+  <SR_OverheatFusion.label>高熱嵌合</SR_OverheatFusion.label>
+  <!-- EN: Research on how to isolate fusion substances to enable their safe activation. -->
+  <SR_OverheatFusion.description>研究如何隔離融合物質使其能夠安全激發。解鎖星環公司的制式太空武器。殖民地當然不是空間站，但它們仍然致命且高效。</SR_OverheatFusion.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_OverheatFusion.generalRules.rulesStrings>
+    <li>subject->預激發填料</li>
+    <li>subject->等離子體操控</li>
+    <li>subject_gerund->高溫武器研發</li>
+  </SR_OverheatFusion.generalRules.rulesStrings>
+  
+  <!-- EN: precision core etching -->
+  <SR_PrecisionCoreEtching.label>精密核心蝕刻</SR_PrecisionCoreEtching.label>
+  <!-- EN: Delve deeper into the etching production process of the shield core device. -->
+  <SR_PrecisionCoreEtching.description>深入研究護盾核心裝置的蝕刻生產工藝。\n當基礎理論被破解，曾經千金難求的事物也將流入平常人家。</SR_PrecisionCoreEtching.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_PrecisionCoreEtching.generalRules.rulesStrings>
+    <li>subject->無塵蝕刻</li>
+    <li>subject_gerund->護盾核心制造</li>
+  </SR_PrecisionCoreEtching.generalRules.rulesStrings>
+  
+  <!-- EN: programmable nanomachine -->
+  <SR_ProgrammableNanomachine.label>可編程奈米機械</SR_ProgrammableNanomachine.label>
+  <!-- EN: Unlock the production method of the GL-XXI launcher. This weapon is often used for battlefield assistance. \n\n "Myth dust! Little fox!" An employee held it and said to an prosthetic miho. -->
+  <SR_ProgrammableNanomachine.description>解鎖GL-XXI發射器的生產方式，這把武器常用于戰場輔助 \n\n “秘靈粉塵！小狐貍！”一名員工拿著它朝著一位義體美狐說到。</SR_ProgrammableNanomachine.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_ProgrammableNanomachine.generalRules.rulesStrings>
+    <li>subject->奈米機械編程</li>
+    <li>subject->奈米機械武器</li>
+    <li>subject->分子靈能蝕刻</li>
+    <li>subject_gerund->可編程奈米機械制造</li>
+  </SR_ProgrammableNanomachine.generalRules.rulesStrings>
+  
+  <!-- EN: project C.A.P -->
+  <SR_ProjectCAP.label>C.A.P計劃</SR_ProjectCAP.label>
+  <!-- EN: Before the war, the Turing Design Bureau of Star Ring simultaneously initiated research in several different directions, aiming to enhance the control of mechanoid by the mechanics of the mihos through efficient bandwidth processing.\n\nIn the later publicly available archives, it was code-named the C.A.P Project. -->
+  <SR_ProjectCAP.description>戰前，星環公司的圖靈設計局同時開啟了數個不同方向的研究，旨在通過高效的帶寬處理提升美狐機械師對于機械體的控制。\n\n在后來公開的檔案中，其命名代號為C.A.P計劃。</SR_ProjectCAP.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_ProjectCAP.generalRules.rulesStrings>
+    <li>subject->C.A.P</li>
+    <li>subject_gerund->機械鏈接</li>
+  </SR_ProjectCAP.generalRules.rulesStrings>
+  
+  <!-- EN: psycho-kinetic string theory -->
+  <SR_PsychoKineticStringTheory.label>靈能弦論</SR_PsychoKineticStringTheory.label>
+  <!-- EN: The research of Star Ring Company indicates that the connection of psychic energy is continuous and linear. Each invisible psychic energy beam unit is arranged in a string shape, forming the interface of psychic energy capabilities that can perform work externally on a macroscopic scale. This process strictly adheres to the law of conservation of energy. -->
+  <SR_PsychoKineticStringTheory.description>星環公司的研究指出，靈能的鏈接是連續的線性的，每個肉眼不可見的靈能束單元以弦狀排列，構成宏觀上能夠對外做功的靈能能力的接口。這一過程嚴格遵守能量守恒定律。</SR_PsychoKineticStringTheory.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_PsychoKineticStringTheory.generalRules.rulesStrings>
+    <li>subject->靈弦論</li>
+    <li>subject->高效摸魚</li>
+    <li>subject_gerund->高出力法杖設計</li>
+    <li>subject_gerund->涓流靈能釋放</li>
+  </SR_PsychoKineticStringTheory.generalRules.rulesStrings>
+  
+  <![CDATA[ 
+  <!-- EN: pulse frequency spike -->
+  <SR_PulseFrequencySpike.label>脈頻躍升</SR_PulseFrequencySpike.label>
+  <!-- EN: Exploring the realization methods of high-speed variable-frequency electromagnetic pulses, on the battlefield, electromagnetic pulses are always a powerful weapon against mechanoid. -->
+  <SR_PulseFrequencySpike.description>探究高速變頻的電磁脈沖實現方式，在戰場上，電磁脈沖永遠是對抗機械體的有利武器。</SR_PulseFrequencySpike.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_PulseFrequencySpike.generalRules.rulesStrings>
+    <li>subject->光子編程</li>
+    <li>subject->全頻段壓制</li>
+    <li>subject_gerund->電磁脈沖操縱</li>
+  </SR_PulseFrequencySpike.generalRules.rulesStrings>
+  ]]>
+  <!-- EN: repulsion field effect theory -->
+  <SR_RepulsionFieldEffectTheory.label>斥力場效應論</SR_RepulsionFieldEffectTheory.label>
+  <!-- EN: This is an extended exploration of the field suppression theory, whose aim is to use the field suppression theory to relatively "safely" repel objects. The core of the shield is a successful application of its theory. Nowadays, the shield system installed on the drones of Star Ring is the greatest achievement it has made after overcoming this theory. According to this theory, we can mass-produce shield generators, enabling all soldiers who descend to our ground combat bases to use shield products, making them tens of thousands of times stronger than those of our imperial enemies. "- - - - Star Ring diplomat, at a press conference in Jugust in 5493. -->
+  <SR_RepulsionFieldEffectTheory.description>這是一種場抑制理論的拓展探索，其目的在于利用場抑制理論來相對“安全地”排斥物體。護盾核心便是其理論的一種成功應用。而如今星環公司旗下無人機上列裝的護盾系統，便是其在攻克這一理論后所制造出的最大成果。\n\n “根據這種理論，我們可以批量生產護盾發生器，讓下至我們地面作戰基地的戰士們都能用上護盾制品，讓她們的比起我們的帝國敵人強上萬倍。“----星環公司外交官，于5493年赫象的發布會上說道。</SR_RepulsionFieldEffectTheory.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_RepulsionFieldEffectTheory.generalRules.rulesStrings>
+    <li>subject->泡利不相容理論</li>
+    <li>subject_gerund->防護立場設計</li>
+  </SR_RepulsionFieldEffectTheory.generalRules.rulesStrings>
+  
+  <!-- EN: Star Ring clothes -->
+  <SR_SRCClothes.label>星環公司衣物</SR_SRCClothes.label>
+  <!-- EN: Research the relevant uniforms of Star Ring and unlock the creation of clothing with the characteristics of Star Ring. -->
+  <SR_SRCClothes.description>研究星環公司的相關制服，解鎖制作具有星環公司特征的服裝。</SR_SRCClothes.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_SRCClothes.generalRules.rulesStrings>
+    <li>subject->星環公司衣物</li>
+    <li>subject_story->是美狐原味衣物狂熱愛好者</li>
+    <li>subject_story->在服裝廠打工</li>
+    <li>subject_story->吃拼好飯中毒后的幻覺中看到衣物圖紙</li>
+    <li>subject_gerund->相關制服的圖紙</li>
+  </SR_SRCClothes.generalRules.rulesStrings>
+  
+  <!-- EN: Star Ring combat clothes -->
+  <SR_SRCCombatClothes.label>星環公司戰斗服裝</SR_SRCCombatClothes.label>
+  <!-- EN: Research the combat costumes of Star Ring Company and unlock the production of combat costumes with different functional enhancements. -->
+  <SR_SRCCombatClothes.description>研究星環公司的戰斗服裝，解鎖制作擁有不同功能增益的作戰用服裝。</SR_SRCCombatClothes.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_SRCCombatClothes.generalRules.rulesStrings>
+    <li>subject->戰斗服裝</li>
+    <li>subject_gerund->戰斗服裝的圖紙</li>
+  </SR_SRCCombatClothes.generalRules.rulesStrings>
+  
+  <!-- EN: Star Ring advanced combat clothes -->
+  <SR_SRCCombatClothesAdvanced.label>星環公司高等戰斗服裝</SR_SRCCombatClothesAdvanced.label>
+  <!-- EN: TODO -->
+  <SR_SRCCombatClothesAdvanced.description>研究星環公司的戰斗服裝，解鎖制作更高階的作戰用服裝。</SR_SRCCombatClothesAdvanced.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_SRCCombatClothesAdvanced.generalRules.rulesStrings>TODO</SR_SRCCombatClothesAdvanced.generalRules.rulesStrings>
+  
+  <!-- EN: simple clothes -->
+  <SR_SRCSimpleClothes.label>簡單服裝</SR_SRCSimpleClothes.label>
+  <!-- EN: Research and unlock relatively simple Star Ring Company clothing. -->
+  <SR_SRCSimpleClothes.description>研究解鎖較為簡單的星環公司服飾。</SR_SRCSimpleClothes.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_SRCSimpleClothes.generalRules.rulesStrings>
+    <li>subject->簡單服裝</li>
+    <li>subject_gerund->簡單服裝的圖紙</li>
+  </SR_SRCSimpleClothes.generalRules.rulesStrings>
+  
+  <!-- EN: universal upgrade -->
+  <SR_UniversalUpgrade.label>通用升級</SR_UniversalUpgrade.label>
+  <!-- EN: Unlock a series of upgrades for the drones under Star Ring, which can significantly enhance the combat capabilities of the drones. -->
+  <SR_UniversalUpgrade.description>解鎖星環公司旗下無人機的一系列升級，它們能顯著提高無人機的作戰能力。</SR_UniversalUpgrade.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_UniversalUpgrade.generalRules.rulesStrings>
+    <li>subject->通用模塊化理念</li>
+    <li>subject->標準件</li>
+    <li>subject->標準化原則</li>
+    <li>subject_gerund->機械體模塊設計</li>
+    <li>subject_gerund->精加工</li>
+  </SR_UniversalUpgrade.generalRules.rulesStrings>
+  
+  <!-- EN: urban combat drones -->
+  <SR_UrbanCombatDrones.label>城市戰無人機</SR_UrbanCombatDrones.label>
+  <!-- EN: This type of drones was modified after the war by drawing on experience. Their humanoid bodies enable them to move nimbly in urban areas and execute combat orders excellently. -->
+  <SR_UrbanCombatDrones.description>這類無人機在戰爭后吸取經驗進行了改造，類人形的身軀讓他們能在市區矯捷行動，得以優異執行作戰命令。</SR_UrbanCombatDrones.description>
+  <!-- EN:
+    <li>subject->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_story->TODO</li>
+    <li>subject_gerund->TODO</li>
+  -->
+  <SR_UrbanCombatDrones.generalRules.rulesStrings>
+    <li>subject->二十一日巷戰</li>
+    <li>subject->狹窄空間作戰</li>
+    <li>subject_gerund->護盾小型化</li>
+    <li>subject_gerund->類人機械研究</li>
+  </SR_UrbanCombatDrones.generalRules.rulesStrings>
+  
+</LanguageData>

@@ -1,0 +1,747 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <QuestScriptDef>
+    <root Class="QuestNode_Sequence">
+      <nodes>
+        <li Class="QuestNode_QuestUnique">
+          <tag>SR_Misson</tag>
+          <storeProcessedTagAs>12461231</storeProcessedTagAs>
+          <selectionWeight>1</selectionWeight>
+        </li>
+        <li Class="QuestNode_GetMap">
+          <canBeSpace>true</canBeSpace>
+        </li>
+        <!-- <li Class="QuestNode_GetPlayerFaction">
+          <storeAs>playerFaction</storeAs>
+        </li> -->
+        <!-- <li Class="SRMisson.QuestNodes.QuestNode_IsFactionBelongsTo">
+          <storeAs>playerIsMiho</storeAs>
+          <faction>$playerFaction</faction>
+          <trueFactionDefs>
+            <li>Miho_PlayerColony</li>
+            <li>Miho_PlayerColonyNonMagic</li>
+          </trueFactionDefs>
+        </li> -->
+
+        <li Class="SRMisson.QuestNodes.QuestNode_GenerateTemporaryFaction">
+          <storeAs>faction</storeAs>
+          <factionDef>SR_Faction_SRC_Researcher</factionDef>
+          <hidden>false</hidden>
+        </li>
+
+        <li Class="SRMisson.QuestNodes.QuestNode_GetPlayerFreeColonist">
+          <preferRace>Alien_Miho</preferRace>
+          <storeAs>playerColonist</storeAs>
+        </li>
+        <li Class="SRMisson.QuestNodes.QuestNode_IsPawnRace">
+          <pawn>$playerColonist</pawn>
+          <race>Alien_Miho</race>
+          <storeAs>playerIsMiho</storeAs>
+        </li>
+
+        <li Class="SRMisson.QuestNodes.QuestNode_GetFactionLeader">
+          <storeAs>asker</storeAs>
+          <faction>$faction</faction>
+          <skipFactionTest>true</skipFactionTest>
+        </li>
+
+        <li Class="QuestNode_Set">
+          <name>siteDistRange</name>
+          <value>5~13</value>
+        </li>
+        <li Class="QuestNode_GetSiteTile">
+          <storeAs>tile</storeAs>
+          <preferCloserTiles>true</preferCloserTiles>
+          <selectLandmarkChance>0.5</selectLandmarkChance>
+          <allowedLandmarks>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Oasis</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Lake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LakeWithIslands</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Pond</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">DryLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">ToxicLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Wetland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">HotSprings</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Archipelago</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">CoastalIsland</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Peninsula</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Bay</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Valley</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cavern</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Chasm</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Cliffs</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Hollow</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">TerraformingScar</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">LavaLake</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">Dunes</li>
+            <li MayRequire="Ludeon.RimWorld.Odyssey">AncientHeatVent</li>
+          </allowedLandmarks>
+          <allowCaravans>true</allowCaravans>
+        </li>
+        <li Class="QuestNode_GenerateWorldObject">
+          <def>SR_NewSettlement</def>
+          <tile>$tile</tile>
+          <faction>$faction</faction>
+          <storeAs>settlement</storeAs>
+        </li>
+
+
+
+        <li Class="SRMisson.QuestNodes.QuestNode_If">
+          <value>$playerIsMiho</value>
+          <node Class="QuestNode_Sequence">
+            <nodes>
+              <li Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                <title>Mysterious Faction Transmission</title>
+                <text>Static... static...\n[playerColonist_nameDef] tweaked the frequency, searching through the noisy background for a long time, and finally caught a faint response.\n"...Thank goodness... finally... a reply..."\nThe signal is extremely unstable and seems to be heavily jammed.
+                </text>
+                <options>
+                  <li>
+                    <label>"This is [playerColonist_factionName], can you hear us?"</label>
+                    <outSignal>intro</outSignal>
+                  </li>
+                </options>
+              </li>
+              <li Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                <inSignal>intro</inSignal>
+                <title>Mysterious Faction Transmission</title>
+                <text>(Miho language) "...the transmitter was... switched... to a psychic frequency... code garbled... focus... chant... re-identify..."</text>
+                <options>
+                  <li>
+                    <label>Focus and attempt to match the psychic frequency provided.</label>
+                    <outSignal>switchToPsychic</outSignal>
+                  </li>
+                </options>
+              </li>
+              <li Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                <inSignal>switchToPsychic</inSignal>
+                <title>Miho Communication</title>
+                <text>[playerColonist_nameDef] held their breath as a clear voice suddenly burst into their mind.\n"I didn't expect the psychic channel to still work on this frontier world!" the voice said, barely containing excitement, "This fluctuation... you're of the same kind, right?"\n"We are from Prissade. During our voyage we were attacked by an unknown force and forced to make an emergency landing. Our escape equipment was badly damaged; we urgently need about ten military components to fortify our camp... but! In exchange, we will provide generous payment!"</text>
+                <options>
+                  <li>
+                    <label>"We have some spare components. Send the coordinates and we'll deliver them."</label>
+                    <outSignal>willToProvideComponent</outSignal>
+                  </li>
+                  <li>
+                    <label>"Unfortunately, we don't have enough of those parts right now..."</label>
+                    <outSignal>noWillToProvideComponent</outSignal>
+                  </li>
+                </options>
+              </li>
+              <li Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                <inSignal>willToProvideComponent</inSignal>
+                <title>Miho Communication</title>
+                <text>"Great! I knew you wouldn't leave us to die. The coordinates have been sent—looking forward to your arrival!"</text>
+                <options>
+                  <li>
+                    <label>Communication cut off</label>
+                  </li>
+                </options>
+              </li>
+              <li Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                <inSignal>noWillToProvideComponent</inSignal>
+                <title>Miho Communication</title>
+                <text>"I see..." there was a long silence on the other end.\n"In that case... could you take us in? We're down to just a few people and we won't be any trouble... please believe us!"</text>
+                <options>
+                  <li>
+                    <label>"No problem, we'll prepare housing for you. Come over."</label>
+                    <outSignal>willToAcceptRefugee</outSignal>
+                  </li>
+                  <li>
+                    <label>"Sorry, we're not taking in more people right now."</label>
+                    <outSignal>questEndA</outSignal>
+                  </li>
+                </options>
+              </li>
+            </nodes>
+          </node>
+          <elseNode Class="QuestNode_Sequence">
+            <nodes>
+              <li Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                <title>Mysterious Faction Transmission</title>
+                <text>Static... static...\n[playerColonist_nameDef] adjusted the frequency, searching through the noisy background for a long time and finally caught a faint response.\n"...Thank goodness... finally... a reply..."\nThe signal is extremely unstable and appears to be heavily jammed.
+                </text>
+                <options>
+                  <li>
+                    <label>"This is [playerColonist_factionName], can you hear us?"</label>
+                    <outSignal>intro</outSignal>
+                  </li>
+                </options>
+              </li>
+              <li Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                <inSignal>intro</inSignal>
+                <title>Miho Communication</title>
+                <text>(Miho) "...the transmitter was... switched... to a psychic frequency... code garbled... focus... chant... re-identify..."</text>
+                <options>
+                  <li>
+                    <label>Focus and attempt to match the psychic frequency provided.</label>
+                    <outSignal>switchToPsychic</outSignal>
+                  </li>
+                </options>
+              </li>
+              <li Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                <inSignal>switchToPsychic</inSignal>
+                <title>Miho Communication</title>
+                <text>[playerColonist_nameDef] held their breath as a clear voice suddenly exploded into their mind.\n"I didn't expect the psychic channel to still work on this barren frontier!" the voice began with a flash of excitement that quickly vanished, replaced by cold pragmatism. "Since the connection is established, let's be direct—we need a batch of military components."\n"Not a large quantity: ten units. Fulfill this and we'll pay accordingly."</text>
+                <options>
+                  <li>
+                    <label>"We happen to have some spare components. Send the coordinates and we'll deliver them."</label>
+                    <outSignal>willToProvideComponent</outSignal>
+                  </li>
+                  <li>
+                    <label>"Sorry, we don't have any spare stock right now..."</label>
+                    <outSignal>noWillToProvideComponent</outSignal>
+                  </li>
+                </options>
+              </li>
+              <li Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                <inSignal>willToProvideComponent</inSignal>
+                <title>Miho Communication</title>
+                <text>"Coordinates will be sent shortly. Prepare the goods."\nThe intrusive psychic connection vanished as suddenly as it had come, leaving only cold silence.</text>
+                <options>
+                  <li>
+                    <label>How rude...</label>
+                  </li>
+                </options>
+              </li>
+              <li Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                <inSignal>noWillToProvideComponent</inSignal>
+                <title>Miho Communication</title>
+                <text>There was no further response; the psychic connection cut off the moment it received a refusal.</text>
+                <options>
+                  <li>
+                    <label>How rude...</label>
+                    <outSignal>questEndA</outSignal>
+                  </li>
+                </options>
+              </li>
+            </nodes>
+          </elseNode>
+        </li>
+
+
+        <li Class="QuestNode_End">
+          <inSignal>questEndA</inSignal>
+          <outcome>Unknown</outcome>
+        </li>
+
+        <li Class="QuestNode_Signal">
+          <inSignal>willToAcceptRefugee</inSignal>
+          <node Class="QuestNode_Sequence">
+            <nodes>
+              <!-- 这段仍然在生成期决定 pawnCount -->
+              <li Class="QuestNode_Chance">
+                <chance>0.3</chance>
+                <node Class="QuestNode_Sequence">
+                  <nodes>
+                    <li Class="QuestNode_Set">
+                      <name>pawnCount</name>
+                      <value>3</value>
+                    </li>
+                  </nodes>
+                </node>
+                <elseNode Class="QuestNode_Sequence">
+                  <nodes>
+                    <li Class="QuestNode_Set">
+                      <name>pawnCount</name>
+                      <value>1</value>
+                    </li>
+                  </nodes>
+                </elseNode>
+              </li>
+
+              <!-- 用 Delay.node 承载“延时后执行”的子树 -->
+              <li Class="QuestNode_Delay">
+                <delayTicksRange>60000~180000</delayTicksRange>
+                <node Class="QuestNode_Sequence">
+                  <nodes>
+                    <li Class="QuestNode_Set">
+                      <name>visitTime</name>
+                      <value>60000</value>
+                    </li>
+                    <li Class="QuestNode_SubScript">
+                      <def>SR_Util_RefugeeWillJoin</def>
+                    </li>
+                    <li Class="QuestNode_End">
+                      <inSignal>refugeeExitDelayCompleted</inSignal>
+                      <outcome>Success</outcome>
+                      <sendStandardLetter>true</sendStandardLetter>
+                    </li>
+                  </nodes>
+                </node>
+              </li>
+            </nodes>
+          </node>
+        </li>
+
+        <li Class="QuestNode_Signal">
+          <inSignal>willToProvideComponent</inSignal>
+          <node Class="QuestNode_Sequence">
+            <nodes>
+              <li Class="QuestNode_SpawnWorldObjects">
+                <worldObjects>$settlement</worldObjects>
+                <tile>$tile</tile>
+              </li>
+              <li Class="QuestNode_SubScript">
+                <def>SR_Util_TradeComponent</def>
+              </li>
+              <li Class="SRMisson.QuestNodes.QuestNode_SetFieldValue">
+                <inSignal>SR_Component.Trade</inSignal>
+                <obj>$settlement</obj>
+                <fieldPath>GetComponent&lt;SRMisson.WorldObjects.CaravanStoreComp&gt;().playerControlable</fieldPath>
+                <value>true</value>
+                <valueType>System.Boolean</valueType>
+              </li>
+            </nodes>
+          </node>
+        </li>
+
+        <li Class="SRMisson.QuestNodes.QuestNode_SubquestGenerator_General">
+          <inSignal>SR_Component.Trade</inSignal>
+          <subquestDefs>
+            <li>SR_OutpostBuild_SolarSailLaunchStation</li>
+            <li>SR_OutpostBuild_Military</li>
+            <li>SR_OutpostBuild_Mining</li>
+            <li>SR_OutpostBuild_CentralKitchen</li>
+            <li>SR_OutpostBuild_Farming</li>
+            <li>SR_OutpostBuild_Ranch</li>
+            <li>SR_OutpostBuild_Factory</li>
+            <li>SR_OutpostBuild_TVStation</li>
+            <li>SR_OutpostBuild_Hospital</li>
+            <li>SR_OutpostBuild_Gathering</li>
+            <li>SR_OutpostBuild_Diplomacy</li>
+            <li>SR_OutpostBuild_ResearchInstitute</li>
+          </subquestDefs>
+        </li>
+
+      </nodes>
+    </root>
+    <rootSelectionWeight>0</rootSelectionWeight>
+    <randomlySelectable>false</randomlySelectable>
+    <rootMinPoints>0</rootMinPoints>
+    <rootMinProgressScore>0</rootMinProgressScore>
+    <rootEarliestDay>0</rootEarliestDay>
+    <rootIncreasesPopulation>False</rootIncreasesPopulation>
+    <minRefireDays>0</minRefireDays>
+    <decreeSelectionWeight>0</decreeSelectionWeight>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription -> [playerColonist_nameDef] received a strange broadcast: an unknown faction is transmitting an unencrypted distress signal at a steady frequency, but it ignores replies from [playerColonist_nameDef]. Attempt to establish communication?</li>
+      </rulesStrings>
+      <rulesFiles />
+      <rulesRaw IsNull="True" />
+      <include IsNull="True" />
+    </questDescriptionRules>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName -> Visitors from Beyond</li>
+        <li>questName -> Falling Star</li>
+      </rulesStrings>
+      <rulesFiles />
+      <rulesRaw IsNull="True" />
+      <include IsNull="True" />
+    </questNameRules>
+    <autoAccept>False</autoAccept>
+    <hideOnCleanup>False</hideOnCleanup>
+    <expireDaysRange>
+      <min>-1</min>
+      <max>-1</max>
+    </expireDaysRange>
+    <nameMustBeUnique>False</nameMustBeUnique>
+    <defaultChallengeRating>4</defaultChallengeRating>
+    <defaultHidden>False</defaultHidden>
+    <isRootSpecial>True</isRootSpecial>
+    <canGiveRoyalFavor>False</canGiveRoyalFavor>
+    <questAvailableLetterTextIsDescription>False</questAvailableLetterTextIsDescription>
+    <hideInvolvedFactionsInfo>False</hideInvolvedFactionsInfo>
+    <affectedByPopulation>False</affectedByPopulation>
+    <affectedByPoints>True</affectedByPoints>
+    <defaultCharity>False</defaultCharity>
+    <sendAvailableLetter>True</sendAvailableLetter>
+    <epic>True</epic>
+    <endOnColonyMove>True</endOnColonyMove>
+    <everAcceptableInSpace>False</everAcceptableInSpace>
+    <neverPossibleInSpace>False</neverPossibleInSpace>
+    <givenBy />
+    <canOccurOnAllPlanetLayers>False</canOccurOnAllPlanetLayers>
+    <defName>SR_Misson</defName>
+    <ignoreConfigErrors>False</ignoreConfigErrors>
+    <ignoreIllegalLabelCharacterConfigError>False</ignoreIllegalLabelCharacterConfigError>
+  </QuestScriptDef>
+
+
+  <QuestScriptDef>
+    <defName>SR_Util_RefugeeWillJoin</defName>
+    <root Class="QuestNode_Sequence">
+      <nodes>
+        <li Class="QuestNode_LoopCount">
+          <loopCount>$pawnCount</loopCount>
+          <node Class="QuestNode_GeneratePawn">
+            <kindDef>Miho_Refugee</kindDef>
+            <faction>$faction</faction>
+            <addToList>refugee</addToList>
+            <allowAddictions>false</allowAddictions>
+            <biocodeWeaponChance>0</biocodeWeaponChance>
+            <biocodeApparelChance>0</biocodeApparelChance>
+            <allowPregnant>false</allowPregnant>
+          </node>
+        </li>
+        <li Class="QuestNode_PawnsArrive">
+          <pawns>$refugee</pawns>
+          <joinPlayer>false</joinPlayer>
+          <customLetterLabel>Miho Arrival</customLetterLabel>
+          <customLetterText>The Miho you contacted earlier have arrived near the colony. You may choose which ones to shelter; any not accepted within $visitTime will leave on their own.</customLetterText>
+          <isSingleReward>false</isSingleReward>
+        </li>
+        <li Class="QuestNode_VisitColony">
+          <pawns>$refugee</pawns>
+          <durationTicks>$visitTime</durationTicks>
+        </li>
+        <li Class="QuestNode_Delay">
+          <delayTicks>$visitTime</delayTicks>
+          <outSignalComplete>refugeeExitDelayCompleted</outSignalComplete>
+        </li>
+        <li Class="SRMisson.QuestNodes.QuestNode_SetPawnsWillToJoinPlayer">
+          <pawns>$refugee</pawns>
+        </li>
+        <!-- <li Class="QuestNode_Delay">
+          <delayTicks>60</delayTicks>
+          <node Class="SRMisson.QuestNodes.QuestNode_SetPawnsWillToJoinPlayer">
+            <pawns>$refugee</pawns>
+          </node>
+        </li> -->
+
+        <!-- <li Class="QuestNode_Signal">
+          <inSignal>refugeeExitDelayCompleted</inSignal>
+          <node Class="QuestNode_Sequence">
+            <nodes>
+              <li Class="SRMisson.QuestNodes.QuestNode_GetNumFactionOf">
+                <storeAs>acceptRefugeeNum</storeAs>
+                <faction>$playerFaction</faction>
+                <things>$refugee</things>
+              </li>
+              <li Class="QuestNode_IsZero">
+                <value>$acceptRefugeeNum</value>
+                <node Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                  <title>Refugees</title>
+                    <text>Are you toying with us? Doesn't your conscience bother you?</text>
+                    <options>
+                      <li>
+                        <label>Drive off</label>
+                      </li>
+                    </options>
+                </node>
+              </li>
+              <li Class="SRMisson.QuestNodes.QuestNode_SelectOfFaction">
+                <storeAs>refusedRefugee</storeAs>
+                <faction>$faction</faction>
+                <things>$refugee</things>
+              </li>
+            </nodes>
+          </node>
+        </li> -->
+      </nodes>
+    </root>
+  </QuestScriptDef>
+
+  <QuestScriptDef>
+    <defName>SR_Util_TradeComponent</defName>
+    <root Class="QuestNode_Sequence">
+      <nodes>
+        <li Class="QuestNode_Set">
+          <name>tradeTime</name>
+          <value>600000</value>
+        </li>
+        <li Class="SRMisson.QuestNodes.QuestNode_TradeRequest_Initiate_NonSettlement">
+          <worldObject>$settlement</worldObject>
+          <requestedThingDef>SR_Component</requestedThingDef>
+          <requestedThingCount>10</requestedThingCount>
+          <duration>$tradeTime</duration>
+          <outSignal>SR_Component.Trade</outSignal>
+        </li>
+        <li Class="QuestNode_WorldObjectTimeout">
+          <worldObject>$settlement</worldObject>
+          <isQuestTimeout>true</isQuestTimeout>
+          <delayTicks>$tradeTime</delayTicks>
+          <inSignalDisable>SR_Component.Trade</inSignalDisable>
+          <destroyOnCleanup>false</destroyOnCleanup>
+          <node Class="QuestNode_Sequence">
+            <nodes>
+              <li Class="QuestNode_Letter">
+                <label>Quest expired: [resolvedQuestName]</label>
+                <text>The channel went silent and no new signals were received anymore. The quest [resolvedQuestName] has expired.</text>
+              </li>
+              <li Class="QuestNode_DestroyWorldObject">
+                <worldObject>$settlement</worldObject>
+              </li>
+              <li Class="QuestNode_End">
+                <outcome>Fail</outcome>
+              </li>
+            </nodes>
+          </node>
+        </li>
+        <li Class="SRMisson.QuestNodes.QuestNode_If">
+          <value>$playerIsMiho</value>
+          <node Class="QuestNode_Sequence">
+            <nodes>
+              <li Class="SRMisson.QuestNodes.QuestNode_CaravanStoreCompEnter">
+                <inSignal>SR_Component.Trade</inSignal>
+                <worldObject>$settlement</worldObject>
+              </li>
+              <li Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                <inSignal>SR_Component.Trade</inSignal>
+                <title>[asker_nameFull]</title>
+                <text>Thank you so much! Our "little helper" was smashed during the emergency landing; the mechanical parts from the Star Ring have no matching replacements here, and none of us recognize the local plants... Luckily we met our kin, so we no longer have to worry about going hungry.</text>
+                <options>
+                  <li>
+                    <label>Don't thank me yet. First let me see where your promised "generous reward" actually is.</label>
+                    <outSignal>talkA</outSignal>
+                  </li>
+                </options>
+              </li>
+              <li Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                <inSignal>talkA</inSignal>
+                <title>[asker_nameFull]</title>
+                <text>(Turning away a little awkwardly) As you can see... aside from a few lucky companions who weren't thrown clear, we have almost nothing left. We're all Miho—could you show some leniency? Once we're back on our feet we'll repay you double!</text>
+                <options>
+                  <li>
+                    <label>No profit, no interest. I'm not interested in deals with no return.</label>
+                    <outSignal>talkBA</outSignal>
+                  </li>
+                  <li>
+                    <label>Empty promises mean nothing. How can I be sure you won't take the goods and run?</label>
+                    <outSignal>talkBB</outSignal>
+                  </li>
+                </options>
+              </li>
+              <li Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                <inSignal>talkBA</inSignal>
+                <title>[asker_nameFull]</title>
+                <text>Hey, hey, don't go! If you leave us here we'll be left to die out in the wilderness! Wait! (After hesitating, unstraps a pistol from the belt) Fine, this treasure is yours. I begged Huxi for ages before she allowed me to privately make a defense pistol. Take it in exchange—deal?</text>
+                <options>
+                  <li>
+                    <label>This thing's not bad; it looks worth more than that pile of parts.</label>
+                    <outSignal>talkCA</outSignal>
+                  </li>
+                  <li>
+                    <label>This item looks suspicious and odd; we're not interested.</label>
+                    <outSignal>talkCB</outSignal>
+                  </li>
+                </options>
+              </li>
+              <li Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                <inSignal>talkCA</inSignal>
+                <title>[asker_nameFull]</title>
+                <text>I knew you appreciate quality. Take it quickly before I change my mind.</text>
+                <options>
+                  <li>
+                    <label>Now that you mention it, I'm less keen on it.</label>
+                    <outSignal>talkCB</outSignal>
+                  </li>
+                  <li>
+                    <label>Deal, it's settled.</label>
+                    <outSignal>getTT2</outSignal>
+                  </li>
+                </options>
+              </li>
+              <li Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                <inSignal>talkCB</inSignal>
+                <title>[asker_nameFull]</title>
+                <text>Hey, you don't appreciate quality! This is a prototype still in testing—the prototype's cost could buy you a lifetime of Ring Coffee! Fine, rummage through the survival pod yourselves and take whatever you want... but no underwear or food! I've heard there are perverts on this planet who collect Miho underwear... I don't want to run into that.</text>
+                <options>
+                  <li>
+                    <label>Alright, I'll check the pod for anything that can cover the debt.</label>
+                    <outSignal>talkDA</outSignal>
+                  </li>
+                </options>
+              </li>
+              <li Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                <inSignal>talkDA</inSignal>
+                <title>Inside the Survival Pod</title>
+                <text>The pod smelled of burning. A half-dismantled mech lay in the middle, scrap parts scattered everywhere. A few salvaged blueprints were piled at a desk corner next to a weapons crate. In the corner, a Miho in heavy power armor was dozing.</text>
+                <options>
+                  <li>
+                    <label>These blueprints... are you sure you can read them?</label>
+                    <outSignal>talkEA</outSignal>
+                  </li>
+                  <li>
+                    <label>These weapon schematics are solid; they look potent.</label>
+                    <outSignal>talkEB</outSignal>
+                  </li>
+                  <li>
+                    <label>This armor looks reliable; its defensive performance should be decent.</label>
+                    <outSignal>talkEC</outSignal>
+                  </li>
+                </options>
+              </li>
+              <li Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                <inSignal>talkEA</inSignal>
+                <title>[asker_nameFull]</title>
+                <text>Need I say more? Don't be fooled by my current state—I used to be a senior researcher. I personally drew all these blueprints. So, interested?</text>
+                <options>
+                  <li>
+                    <label>Very valuable—we're short on this kind of technical data.</label>
+                    <outSignal>getTechprint</outSignal>
+                  </li>
+                  <li>
+                    <label>Put it aside for now, I'll check the rest.</label>
+                    <outSignal>talkDA</outSignal>
+                  </li>
+                </options>
+              </li>
+              <li Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                <inSignal>talkEB</inSignal>
+                <title>[asker_nameFull]</title>
+                <text>These weapons were handpicked by me; after the accident we relied on them to survive. Every single one is high-quality and a real bargain!</text>
+                <options>
+                  <li>
+                    <label>With this gear, our base's defensive burden will be much lighter.</label>
+                    <outSignal>getWeapon</outSignal>
+                  </li>
+                  <li>
+                    <label>Put it aside for now, I'll check the rest.</label>
+                    <outSignal>talkDA</outSignal>
+                  </li>
+                </options>
+              </li>
+              <li Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                <inSignal>talkEC</inSignal>
+                <title>[asker_nameFull]</title>
+                <text>"This armor was paid for by me!" After [asker_nameDef] spent some time reassuring her, the guard calmed down. She muttered as she handed it over: "Alright... but you must promise to take good care of it."</text>
+                <options>
+                  <li>
+                    <label>Don't worry, we'll ensure it performs as intended on the battlefield.</label>
+                    <outSignal>getArmor</outSignal>
+                  </li>
+                  <li>
+                    <label>Put it aside for now, I'll check the rest.</label>
+                    <outSignal>talkDA</outSignal>
+                  </li>
+                </options>
+              </li>
+              <li Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                <inSignal>talkBB</inSignal>
+                <title>[asker_nameFull]</title>
+                <text>Alright, judging by your gear, your colony's tech level seems modest. We have an auxiliary computation core here—take it as payment, how about that?</text>
+                <options>
+                  <li>
+                    <label>Auxiliary computation...? That could shorten research time, not bad.</label>
+                    <outSignal>getTechCore</outSignal>
+                  </li>
+                  <li>
+                    <label>I don't need those cores. I'll check the pod to see if there's something more substantial.</label>
+                    <outSignal>talkDA</outSignal>
+                  </li>
+                </options>
+              </li>
+              <li Class="QuestNode_Letter">
+                <inSignal>SR_Component.Trade</inSignal>
+                <label>Outpost Tips</label>
+                <text>In the outposts, the caravan will receive unlimited food supply and can also apply for transportation services.When the carava departs, the uncollected items will be kept and can be retrieved at any time.\n\nSome special outposts also offer additional services.</text>
+              </li>
+            </nodes>
+          </node>
+          <elseNode Class="QuestNode_Sequence">
+            <nodes>
+              <li Class="SRMisson.QuestNodes.QuestNode_CaravanStoreCompEnter">
+                <inSignal>SR_Component.Trade</inSignal>
+                <worldObject>$settlement</worldObject>
+              </li>
+              <li Class="QuestNode_Letter">
+                <inSignal>SR_Component.Trade</inSignal>
+                <label>Trading Caravan Missing</label>
+                <text>The trading caravan you sent has suddenly lost contact.</text>
+              </li>
+              <li Class="QuestNode_Delay">
+                <delayTicks>60000</delayTicks>
+                <inSignalEnable>SR_Component.Trade</inSignalEnable>
+                <node Class="QuestNode_Sequence">
+                  <nodes>
+                    <li Class="QuestNode_Letter">
+                        <label>Signal Restored</label>
+                        <text>The caravan that briefly lost contact has successfully reconnected to the comms frequency and is requesting to report to headquarters.</text>
+                    </li>
+                    <li Class="SRMisson.QuestNodes.QuestNode_ChoiceWindow">
+                      <title>Expedition</title>
+                      <text>Headquarters, this is the expedition. We've reached the target coordinates, but at contact we experienced a strong psychic shock. After regaining our senses we found a batch of compensation supplies and an apology statement. The sender admits their ship was actually shot down and made a forced landing, and they mistakenly identified our arrival as a follow-up pursuit by the attacker. After confirming the friendly-fire incident, they expressed a wish to maintain friendly relations and left a comms frequency. Based on residual energy signatures and biological traces at the site, the other party is very likely the Miho group.</text>
+                      <options>
+                        <li>
+                          <label>Acknowledged. Personnel safety is paramount—bring the supplies back.</label>
+                        </li>
+                      </options>
+                    </li>
+                    <li Class="SRMisson.QuestNodes.QuestNode_GenerateThingsForCaravanStoreComp">
+                      <worldObject>$settlement</worldObject>
+                      <rewards>
+                        <SR_TT2Pistol>
+                          <quality>Normal</quality>
+                        </SR_TT2Pistol>
+                        <Silver>
+                          <count>500</count>
+                        </Silver>
+                      </rewards>
+                    </li>
+                    <li Class="SRMisson.QuestNodes.QuestNode_CaravanStoreCompOut">
+                      <inSignal>SR_Component.Trade</inSignal>
+                      <worldObject>$settlement</worldObject>
+                    </li>
+                  </nodes>
+                </node>
+              </li>
+            </nodes>
+          </elseNode>
+        </li>
+        <li Class="SRMisson.QuestNodes.QuestNode_PutTechprintIntoCaravanStoreComp">
+          <makingFaction>$faction</makingFaction>
+          <count>2</count>
+          <inSignal>getTechprint</inSignal>
+          <worldObject>$settlement</worldObject>
+        </li>
+        <li Class="SRMisson.QuestNodes.QuestNode_GenerateThingsForCaravanStoreComp">
+          <inSignal>getTT2</inSignal>
+          <worldObject>$settlement</worldObject>
+          <rewards>
+            <SR_TT2Pistol>
+              <count>1</count>
+              <quality>Excellent</quality>
+            </SR_TT2Pistol>
+          </rewards>
+        </li>
+        <li Class="SRMisson.QuestNodes.QuestNode_GenerateThingsForCaravanStoreComp">
+          <inSignal>getWeapon</inSignal>
+          <worldObject>$settlement</worldObject>
+          <rewards>
+            <SR_A17LSW>
+              <count>1</count>
+              <quality>Excellent</quality>
+            </SR_A17LSW>
+          </rewards>
+        </li>
+        <li Class="SRMisson.QuestNodes.QuestNode_GenerateThingsForCaravanStoreComp">
+          <inSignal>getArmor</inSignal>
+          <worldObject>$settlement</worldObject>
+          <rewards>
+            <SR_Apparel_MissleArmor_DMG>
+              <count>1</count>
+              <quality>Good</quality>
+            </SR_Apparel_MissleArmor_DMG>
+            <SR_Appareal_PoweredHelmet>
+              <count>1</count>
+              <quality>Good</quality>
+            </SR_Appareal_PoweredHelmet>
+          </rewards>
+        </li>
+        <li Class="SRMisson.QuestNodes.QuestNode_GenerateThingsForCaravanStoreComp">
+          <inSignal>getTechCore</inSignal>
+          <worldObject>$settlement</worldObject>
+          <rewards>
+            <TechprofSubpersonaCore>
+              <count>3</count>
+            </TechprofSubpersonaCore>
+          </rewards>
+        </li>
+      </nodes>
+    </root>
+  </QuestScriptDef>
+</Defs>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingCategoryDef>
+    <defName>AmmoMiliraImperiumLaser</defName>
+    <label>Milira Imperium laser charge</label>
+    <parent>AmmoMiliraImperium</parent>
+    <iconPath>UI/Icons/ThingCategories/CaliberCharge</iconPath>
+  </ThingCategoryDef>
+
+  <RecipeDef Name="MI_AmmoRecipeLaserEnergy" ParentName="MI_AmmoRecipeBenchBase" Abstract="True">
+    <researchPrerequisite>Milira_ImperiumEnergyMilitaryEquipment</researchPrerequisite>
+    <skillRequirements>
+      <Crafting>8</Crafting>
+      <Intellectual>7</Intellectual>
+    </skillRequirements>
+  </RecipeDef>
+
+</Defs>

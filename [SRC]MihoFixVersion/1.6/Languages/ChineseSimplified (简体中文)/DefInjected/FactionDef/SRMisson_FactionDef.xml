@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: StarRing Research Team -->
+  <SR_Faction_SRC_Researcher.label>星环科研队</SR_Faction_SRC_Researcher.label>
+  <!-- EN: A research team from Plyusade-10b has recently arrived at this frontier world; their true purpose is shrouded in a mysterious mission.\n\nGiven their friendly demeanor, assisting them with certain objectives could yield advanced technology gifts and long-term benefits. -->
+  <SR_Faction_SRC_Researcher.description>一支来自普利萨德-10b 的科研团队刚刚抵达这个边缘世界，他们的真实目的被掩盖在一项神秘任务之下。\n\n鉴于对方展现出的友好态度，若我们协助他们达成某些目标，这将是换取先进技术馈赠与长期回报的稳健契机。</SR_Faction_SRC_Researcher.description>
+  <!-- EN: commander -->
+  <SR_Faction_SRC_Researcher.leaderTitle>星环科研队队长</SR_Faction_SRC_Researcher.leaderTitle>
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <SR_Faction_SRC_Researcher.messageDefendersAttacking>从 {1} 来的 {0} 正在攻击你的 {2}。</SR_Faction_SRC_Researcher.messageDefendersAttacking>
+  <!-- EN: Miho -->
+  <SR_Faction_SRC_Researcher.pawnSingular>美狐族</SR_Faction_SRC_Researcher.pawnSingular>
+  <!-- EN: Mihos -->
+  <SR_Faction_SRC_Researcher.pawnsPlural>美狐族</SR_Faction_SRC_Researcher.pawnsPlural>
+  
+</LanguageData>

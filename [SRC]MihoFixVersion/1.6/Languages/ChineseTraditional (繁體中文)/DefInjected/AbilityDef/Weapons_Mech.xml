@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: ATGM Launch. -->
+  <SR_120MMRocketLaunch.label>發射一枚反坦克飛彈</SR_120MMRocketLaunch.label>
+  <!-- EN: Launch a missle. -->
+  <SR_120MMRocketLaunch.description>發射一枚能夠自主追蹤敵人的反坦克飛彈。</SR_120MMRocketLaunch.description>
+  
+  <!-- EN: Launch rocket. -->
+  <SR_HERocketLaunch.label>發射一枚火箭</SR_HERocketLaunch.label>
+  <!-- EN: Launch a 40mm rocket. -->
+  <SR_HERocketLaunch.description>發射一枚小口徑高爆破片火箭彈。</SR_HERocketLaunch.description>
+  
+  <!-- EN: jammer dust release -->
+  <SR_JammerDustLaunch.label>攔截塵釋放</SR_JammerDustLaunch.label>
+  <!-- EN: Launch a jammer dust grenade -->
+  <SR_JammerDustLaunch.description>發射一枚攔截塵榴彈</SR_JammerDustLaunch.description>
+  
+</LanguageData>

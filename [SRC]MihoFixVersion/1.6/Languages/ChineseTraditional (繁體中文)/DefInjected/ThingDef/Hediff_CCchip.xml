@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: CC chip -->
+  <SR_CCchip.label>CC驗證芯片</SR_CCchip.label>
+  <!-- EN: TODO -->
+  <SR_CCchip.description>一種外置式的腦機接口（腦插），是 CAP 系統計劃初期並行研究的項目之一。它能增強使用者（特別是機械師）的能力。對於擁有機控中樞的人來說，能夠大幅度提升頻寬。此外，有極少數受試者報告稱，他們的單側虹膜變成了紅色。</SR_CCchip.description>
+  <!-- EN: Implant {0_label} -->
+  <SR_CCchip.comps.CompUsableImplant.useLabel>植入 {0_label}</SR_CCchip.comps.CompUsableImplant.useLabel>
+  
+</LanguageData>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LanguageData>
+    <AWL_Mod>Azzy的武器庫</AWL_Mod>
+    
+    <AWL_EnableAmmoSystem>使用彈藥系統</AWL_EnableAmmoSystem>
+    <AWL_EnableTheAmmoSystem>當勾選時，啟用彈藥系統。</AWL_EnableTheAmmoSystem>
+
+    <AWL_EnableBackupAmmoSystemLabel>使用備用彈藥系統</AWL_EnableBackupAmmoSystemLabel>
+    <AWL_EnableBackupAmmoSystemDesc>當勾選時，部分武器將會需要裝填。</AWL_EnableBackupAmmoSystemDesc>
+
+    <AWL_BackupAmmoMultipilerLabel>備用彈藥上限全局乘數</AWL_BackupAmmoMultipilerLabel>
+    <AWL_BackupAmmoMultipilerDesc>所有使用備用彈藥系統的武器的備彈上限均會乘以這個值。</AWL_BackupAmmoMultipilerDesc>
+
+    <AWL_OnlyShowAmmoGizmoWhenSelectedOneThingLabel>僅在選擇一個殖民者時顯示彈藥數據</AWL_OnlyShowAmmoGizmoWhenSelectedOneThingLabel>
+    <AWL_OnlyShowAmmoGizmoWhenSelectedOneThingDesc>僅在選擇一個殖民者時顯示彈藥數據。</AWL_OnlyShowAmmoGizmoWhenSelectedOneThingDesc>
+
+    <AWL_RandomWeaponModeForNonPlayerPawnLabel>非玩家單位隨機切換武器模式</AWL_RandomWeaponModeForNonPlayerPawnLabel>
+    <AWL_RandomWeaponModeForNonPlayerPawnDesc>啟用后，如果非玩家單位裝備了具有多個模式的武器，將會自動切換至其中一種模式。\n\n關閉則僅使用默認模式。</AWL_RandomWeaponModeForNonPlayerPawnDesc>
+
+</LanguageData>

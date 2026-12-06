@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <ThingStyleDef>
+        <defName>CAPV2_Helmet_ON</defName>
+        <overrideLabel>CAP Integrated System V2</overrideLabel>
+        <wornGraphicPath>Apparel/HeadCAPGoggles/CAPV2</wornGraphicPath>
+        <graphicData>
+            <texPath>Apparel/HeadCAPGoggles/CAPV2</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>CutoutComplex</shaderType>
+        </graphicData>
+    </ThingStyleDef>
+    <!--TODO：这里拼写错了，记得1.7修改-->
+    <ThingStyleDef>
+        <defName>SR_Appareal_PoliceHelmet_MaskDown</defName>
+        <overrideLabel>Riot helmet</overrideLabel>
+        <wornGraphicPath>Apparel/HeadPoliceHelmet/HeadPoliceHelmet_Drafted</wornGraphicPath>
+        <graphicData>
+            <texPath>Apparel/HeadPoliceHelmet/HeadPoliceHelmet_Drafted</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>CutoutComplex</shaderType>
+        </graphicData>
+    </ThingStyleDef>
+    <ThingStyleDef>
+        <defName>SR_Weapon_PsychicPistol_B</defName>
+        <overrideLabel>TODO</overrideLabel>
+        <graphicData>
+            <texPath>Things/Weapons/Player_Special/PsychicPistol_B</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+    </ThingStyleDef>
+</Defs>

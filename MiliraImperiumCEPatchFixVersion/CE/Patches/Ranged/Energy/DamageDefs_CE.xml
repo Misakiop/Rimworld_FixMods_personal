@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  CE_Laser / Burn tuning for carry laser bolts (Defs/Ranged/Energy/Projectiles.xml).
+  CE_Laser may be absent if no laser damage-def provider is loaded — skip gracefully.
+-->
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/DamageDef[defName="CE_Laser"]</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              <li Class="PatchOperationConditional">
+                <xpath>Defs/DamageDef[defName="CE_Laser"]/armorCategory</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>Defs/DamageDef[defName="CE_Laser"]/armorCategory</xpath>
+                  <value><armorCategory>Heat</armorCategory></value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>Defs/DamageDef[defName="CE_Laser"]</xpath>
+                  <value><armorCategory>Heat</armorCategory></value>
+                </nomatch>
+              </li>
+              <li Class="PatchOperationConditional">
+                <xpath>Defs/DamageDef[defName="CE_Laser"]/defaultArmorPenetration</xpath>
+                <match Class="PatchOperationReplace">
+                  <xpath>Defs/DamageDef[defName="CE_Laser"]/defaultArmorPenetration</xpath>
+                  <value><defaultArmorPenetration>0</defaultArmorPenetration></value>
+                </match>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>Defs/DamageDef[defName="CE_Laser"]</xpath>
+                  <value><defaultArmorPenetration>0</defaultArmorPenetration></value>
+                </nomatch>
+              </li>
+            </operations>
+          </match>
+        </li>
+
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/DamageDef[defName="Burn"]/armorCategory</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/DamageDef[defName="Burn"]/armorCategory</xpath>
+            <value><armorCategory>Heat</armorCategory></value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/DamageDef[defName="Burn"]</xpath>
+            <value><armorCategory>Heat</armorCategory></value>
+          </nomatch>
+        </li>
+
+    </operations>
+  </Operation>
+</Patch>

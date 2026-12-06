@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: CAP -->
+  <SR_CAP.label>CAP</SR_CAP.label>
+  <!-- EN: CAP now is working -->
+  <SR_CAP.description>CAP正常工作中</SR_CAP.description>
+  <!-- EN: ON -->
+  <SR_CAP.stages.ON.label>开启</SR_CAP.stages.ON.label>
+  
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<LanguageData>
+
+    <!-- 警報顯示 -->
+    <SR_Alert_UnstablePowerPlant>反應堆過載</SR_Alert_UnstablePowerPlant>
+    <SR_Alert_UnstablePowerPlantDesc>殖民地有一個或者多個反應堆不穩定，如果不加處理最終會融毀。</SR_Alert_UnstablePowerPlantDesc>
+
+    <SR_Alert_OrbitStrikeComingLabel>軌道打擊到達于：{0} 秒</SR_Alert_OrbitStrikeComingLabel>
+    <SR_Alert_OrbitStrikeComingDesc>軌道打擊即將到達，請撤離附近人員以防意料之外的損害。</SR_Alert_OrbitStrikeComingDesc>
+</LanguageData>

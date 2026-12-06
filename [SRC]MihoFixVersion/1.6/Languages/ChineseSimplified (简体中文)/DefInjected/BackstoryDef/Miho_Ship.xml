@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: [PAWN_nameDef] is a citizen living in the fleet of Star Ring. The often raised tail proves that {PAWN_objective} is very proud of this identity. -->
+  <SR_Citizen_Ship.description>[PAWN_nameDef]是一位生活在星环公司舰队中的公民，时常高翘的尾巴证明{PAWN_pronoun}对这个身份很自豪。</SR_Citizen_Ship.description>
+  <!-- EN: citizen of miho fleet -->
+  <SR_Citizen_Ship.title>美狐族舰队公民</SR_Citizen_Ship.title>
+  <!-- EN: citizen -->
+  <SR_Citizen_Ship.titleShort>舰队公民</SR_Citizen_Ship.titleShort>
+  
+  <!-- EN: After the original security company it belonged to went bankrupt, [PAWN_nameDef] joined a cargo ship as an armed guard. Knowing what kind of foxes were on the ship, {PAWN_pronoun} could only trust himself and the gun in his hand all along. -->
+  <SR_Escort.description>在原来隶属的安保公司倒闭以后，[PAWN_nameDef]加入了一艘货船作为武装护卫。由于知道船上的狐狸都是什么货色，{PAWN_pronoun}能相信的一直只有自己和自己手中的枪。</SR_Escort.description>
+  <!-- EN: miho cargo ship escort -->
+  <SR_Escort.title>美狐族货船护卫</SR_Escort.title>
+  <!-- EN: cargo ship escort -->
+  <SR_Escort.titleShort>货船护卫</SR_Escort.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] is a fighter pilot in the fleet. On ordinary days, {PAWN_pronoun} is required to form teams for training regularly to maintain their driving skills. When not operating the fighter jet, {PAWN_pronoun} chooses to do a tail care or simply stay in his dormitory to play RIMWORLD. -->
+  <SR_FPilot.description>[PAWN_nameDef]是舰队中的一位战斗机驾驶员。平日里，{PAWN_pronoun}被要求定时集队训练以维持驾驶水平。而在不开战斗机的时候，{PAWN_pronoun}选择去做个尾巴护理或者干脆窝在自己的宿舍里玩RIMWORLD。</SR_FPilot.description>
+  <!-- EN: fighter jet pilot of S.R.C -->
+  <SR_FPilot.title>星环战斗机驾驶员</SR_FPilot.title>
+  <!-- EN: fighter jet pilot -->
+  <SR_FPilot.titleShort>战斗机驾驶员</SR_FPilot.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] joined the Orbital Commando with excellent grades after reaching adulthood and has been serving S.R.C ever since. -->
+  <SR_Marine.description>[PAWN_nameDef]在成年后以优异的成绩加入了轨道突击队，并一直服务于星环公司。</SR_Marine.description>
+  <!-- EN: miho orbital assault corp -->
+  <SR_Marine.title>美狐族轨道突击队员</SR_Marine.title>
+  <!-- EN: miho marine -->
+  <SR_Marine.titleShort>突击队成员</SR_Marine.titleShort>
+  
+  <!-- EN: Although a member of the orbital commando team, [PAWN_nameDef] showed unreasonable cowardice in a raid. {PAWN_pronoun} was thus removed from the implant and became an ordinary logistics staff member. -->
+  <SR_Marine_Coward.description>[PAWN_nameDef]虽然是轨道突击队的一员，但是在一次突袭中表现出了不合常理的怯懦。{PAWN_pronoun}也因此被拆除植入体变成了一位普普通通的后勤。</SR_Marine_Coward.description>
+  <!-- EN: coward in miho fleet -->
+  <SR_Marine_Coward.title>美狐族舰队胆小鬼</SR_Marine_Coward.title>
+  <!-- EN: miho coward -->
+  <SR_Marine_Coward.titleShort>胆小鬼</SR_Marine_Coward.titleShort>
+  
+  <!-- EN: Since childhood, [PAWN_nameDef] have been determined to join the orbital Commando of Star Ring. When he grew up, {PAWN_pronoun} got what he wanted and won countless victories with his own actions. When some young miho asked how many times {PAWN_pronoun} had killed, {PAWN_pronoun} always smiled slightly and then avoided talking. -->
+  <SR_Marine_Elite.description>[PAWN_nameDef]从小立志加入星环公司的轨道突击队。而长大后{PAWN_pronoun}如愿以偿，并用自己的行动夺取了不计其数的胜利。当有些幼小的美狐族问及{PAWN_pronoun}杀过多少人时，{PAWN_pronoun}总是微微一笑然后避之不谈。</SR_Marine_Elite.description>
+  <!-- EN: miho elite of orbital commando team -->
+  <SR_Marine_Elite.title>美狐族轨道突击队精锐</SR_Marine_Elite.title>
+  <!-- EN: elite commando -->
+  <SR_Marine_Elite.titleShort>突击队精锐</SR_Marine_Elite.titleShort>
+  
+  <!-- EN: When grew up, [PAWN_nameDef] didn't have anything outstanding. Mediocrity made {PAWN_objective} an ordinary logistics officer in the fleet. Every day, he was either moving boxes or on his way to do it. -->
+  <SR_RearService.description>长大后[PAWN_nameDef]并没有什么过人之处。平庸使{PAWN_pronoun}成为了舰队的一名普普通通的后勤，每天不是在搬箱子就是在搬箱子的路上。</SR_RearService.description>
+  <!-- EN: miho normal rear-service personnel -->
+  <SR_RearService.title>美狐族舰队普通后勤</SR_RearService.title>
+  <!-- EN: rear-service personnel -->
+  <SR_RearService.titleShort>舰队后勤</SR_RearService.titleShort>
+  
+  <!-- EN: After being in a huge debt, [PAWN_nameDef] chose to become a sailor on an interstellar cargo ship. {PAWN_possessive} duty on the ship is to check whether the containers are in good condition and whether there are any "little mice" hidden in them. Although sailing in the starry sea is very boring, it is still better than being chased by debt collectors. -->
+  <SR_Sailor.description>在欠了一屁股债之后，[PAWN_nameDef]选择成为了一名星际货船水手。{PAWN_pronoun}在船上的职责是检查集装箱是否完好与是否有“小老鼠”藏在集装箱里，尽管在星海中航行非常无聊，但也好过被讨债者追杀。</SR_Sailor.description>
+  <!-- EN: miho cargo ship sailor -->
+  <SR_Sailor.title>美狐族货船水手</SR_Sailor.title>
+  <!-- EN: cargo ship sailor -->
+  <SR_Sailor.titleShort>货船水手</SR_Sailor.titleShort>
+  
+  <!-- EN: After a rigorous selection process, [PAWN_nameDef] became a sailor on a battle ship affiliated with Star Ring. However, due to the long-term peace and stability, {PAWN_pronoun} could only sit in an ergonomic chair every day, hold his tail and tap the screen to take a rest. -->
+  <SR_StarshipSailor.description>经过严格的选拔后，[PAWN_nameDef]成为了一名星环公司下属战斗舰的水手。但是由于长久以来的和平稳定，{PAWN_pronoun}每天只能坐在人体工程学椅上抱着自己的尾巴然后点点屏幕摸鱼。</SR_StarshipSailor.description>
+  <!-- EN: miho starship sailor -->
+  <SR_StarshipSailor.title>美狐族星舰水手</SR_StarshipSailor.title>
+  <!-- EN: starship sailor -->
+  <SR_StarshipSailor.titleShort>星舰水手</SR_StarshipSailor.titleShort>
+  
+  <!-- EN: [PAWN_nameDef] is a transport aircraft pilot in the fleet, specializing in driving heavy transport aircraft to transport goods back and forth. During the long transportation journey, {PAWN_pronoun} likes to turn on the autopilot and then rest his feet on the console. -->
+  <SR_TPPilot.description>[PAWN_nameDef]是舰队中的一位运输机驾驶员，专职于驾驶重型运输机把货物运来运去。在漫长的运输途中，{PAWN_pronoun}喜欢打开自动驾驶然后把脚搁在控制台上摸鱼。</SR_TPPilot.description>
+  <!-- EN: transport aircraft pilot of S.R.C -->
+  <SR_TPPilot.title>星环运输机驾驶员</SR_TPPilot.title>
+  <!-- EN: transport aircraft pilot -->
+  <SR_TPPilot.titleShort>运输机驾驶员</SR_TPPilot.titleShort>
+  
+  <!-- EN: As a weapons tester of Star Ring, {PAWN_possessive} job is as simple as test-firing weapons. Every day, [PAWN_nameDef] has to put on a specially made explosion-proof suit and squander all kinds of strangely shaped weapons on the test field until his shoulders ache. -->
+  <SR_WeaponTester.description>作为星环公司的武器测试员，[PAWN_nameDef]的工作就只有试射武器那么简单。每天，{PAWN_pronoun}都要穿上特制的防爆服，拿着各种奇形怪状的武器在测试场上尽情挥霍到肩膀酸痛。</SR_WeaponTester.description>
+  <!-- EN: weapon tester of S.R.C -->
+  <SR_WeaponTester.title>星环武器测试员</SR_WeaponTester.title>
+  <!-- EN: weapon tester -->
+  <SR_WeaponTester.titleShort>武器测试员</SR_WeaponTester.titleShort>
+  
+</LanguageData>

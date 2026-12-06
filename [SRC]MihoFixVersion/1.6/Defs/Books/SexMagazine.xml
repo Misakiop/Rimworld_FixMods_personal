@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="BookBase">
+    <thingClass>Book</thingClass>
+    <defName>SR_SexMagazine</defName>
+    <label>sex magazine</label>
+    <description>A photobook dedicated to the exploration of sexuality and the human body. Featuring an array of visually stunning and artistic nude or semi-nude photographs, it offers a safe space for readers to explore their own sexuality and appreciate the beauty of the human form.</description>
+    <graphicData>
+      <texPath>Things/Items/Book/SexMagazine/SexMagazine</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>0.8</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Items/Book/SexMagazine/SexMagazine</uiIconPath>
+    <statBases>
+      <MarketValue>500</MarketValue>
+    </statBases>
+    <tradeability>Sellable</tradeability>
+    <comps>
+      <li Class="CompProperties_Book">
+        <nameMaker>Namer_SexMagazine</nameMaker>
+        <descriptionMaker>Description_SexMagazine</descriptionMaker>
+        <ageYearsRange>1~10</ageYearsRange>
+        <openGraphic>
+          <texPath>Things/Items/Book/SexMagazine/SexMagazine_Open</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>0.7</drawSize>
+        </openGraphic>
+        <verticalGraphic>
+          <texPath>Things/Items/Book/SexMagazine/SexMagazine_Vertical</texPath>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <addTopAltitudeBias>true</addTopAltitudeBias>
+        </verticalGraphic>
+        <doers>
+          <li Class="BookOutcomeProperties_GainSkillExp">
+            <skills>
+              <Social />
+            </skills>
+          </li>
+          <li Class="BookOutcomeProperties_JoyFactorModifier" />
+          <li Class="SRM.BookOutcomeProperties_Hediff">
+            <chancePerHourRange>0.1~0.4</chancePerHourRange>
+            <minDaysPassed>1</minDaysPassed>
+            <hediffs>
+              <Social>SR_LovinBoost</Social>
+            </hediffs>
+          </li>
+        </doers>
+      </li>
+    </comps>
+    <thingSetMakerTags Inherit="False" />
+  </ThingDef>
+
+</Defs>

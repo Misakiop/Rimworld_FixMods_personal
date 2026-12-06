@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Flammable gel adhesion -->
+  <SR_CombinedGelStaining.label>可燃凝胶附着</SR_CombinedGelStaining.label>
+  <!-- EN: flammable gel on this pawn. -->
+  <SR_CombinedGelStaining.description>可燃的凝胶状化合物正附着在这个个体身上，其可燃性会大大提高，并在接触到火焰后迅速化为一个火球。</SR_CombinedGelStaining.description>
+  
+</LanguageData>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LanguageData>
+    <SR_MaxMassRangedLabel>The maximum mass of range weapons</SR_MaxMassRangedLabel>
+    <SR_MaxMassRangedText>The maximum mass of range weapons that can be accommodated.</SR_MaxMassRangedText>
+    <SR_MaxRangeRangedLabel>The maximum range of range weapons</SR_MaxRangeRangedLabel>
+    <SR_MaxRangeRangedText>The maximum mass of range weapons that can be accommodated.</SR_MaxRangeRangedText>
+
+    <SR_MaxMassMeleeLabel>The maximum mass of melee weapons</SR_MaxMassMeleeLabel>
+    <SR_MaxMassMeleeText>The maximum mass of melee weapons that can be accommodated.</SR_MaxMassMeleeText>
+    <SR_MaxDpsMeleeLabel>The maximum dps of melee weapons</SR_MaxDpsMeleeLabel>
+    <SR_MaxDpsMeleeText>The maximum dps of melee weapons that can be accommodated.(No stuff multipiler)</SR_MaxDpsMeleeText>
+    
+    <SR_TakeWeaponFromBelt>Take {0} out of the belt</SR_TakeWeaponFromBelt>
+    <SR_CannotTakeOutWeapon>Unable to take out the weapon: {0}</SR_CannotTakeOutWeapon>
+    <SR_PutWeaponInBelt>Put {0} into the belt</SR_PutWeaponInBelt>
+    <SR_NoWeapon>No weapon</SR_NoWeapon>
+    <SR_WeaponWasBiocoded>{0} biocoded</SR_WeaponWasBiocoded>
+    <SR_WeaponWasLinked>{0} is already bonded</SR_WeaponWasLinked>
+    <SR_WeaponTooHeavy>{0} is too heavy</SR_WeaponTooHeavy>
+    <SR_WeaponTooLong>The barrel of {0} is too long</SR_WeaponTooLong>
+    <SR_WeaponTooSharp>{0} is too sharp</SR_WeaponTooSharp>
+</LanguageData>

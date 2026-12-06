@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: etched BroadshieldCore -->
+  <SR_BroadshieldCore_recipe.label>蚀刻护盾核心</SR_BroadshieldCore_recipe.label>
+  <!-- EN: etched BroadshieldCore -->
+  <SR_BroadshieldCore_recipe.description>蚀刻护盾核心。</SR_BroadshieldCore_recipe.description>
+  <!-- EN: etched BroadshieldCore -->
+  <SR_BroadshieldCore_recipe.jobString>蚀刻护盾核心中。</SR_BroadshieldCore_recipe.jobString>
+  
+  <!-- EN: manufacturing heavy cold fusion core. -->
+  <SR_HCFC_recipe.label>制造重型冷聚变单元核心</SR_HCFC_recipe.label>
+  <!-- EN: manufacturing heavy cold fusion core. -->
+  <SR_HCFC_recipe.description>制造重型冷聚变单元核心。</SR_HCFC_recipe.description>
+  <!-- EN: manufacturing heavy cold fusion core. -->
+  <SR_HCFC_recipe.jobString>制造重型冷聚变单元核心中。</SR_HCFC_recipe.jobString>
+  
+  <!-- EN: manufacturing light cold fusion core. -->
+  <SR_LCFC_recipe.label>制造轻型冷聚变单元核心</SR_LCFC_recipe.label>
+  <!-- EN: manufacturing light cold fusion core. -->
+  <SR_LCFC_recipe.description>制造轻型冷聚变单元核心。</SR_LCFC_recipe.description>
+  <!-- EN: manufacturing light cold fusion core. -->
+  <SR_LCFC_recipe.jobString>制造轻型冷聚变单元核心中。</SR_LCFC_recipe.jobString>
+  
+</LanguageData>

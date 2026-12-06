@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: vitrified glass floor -->
+  <SR_GlassTrailFloor.label>鋼化玻璃地板</SR_GlassTrailFloor.label>
+  <!-- EN: The ground has been vitrified by orbital beam heat. It can be removed like ordinary flooring. -->
+  <SR_GlassTrailFloor.description>地面已透過軌道束熱進行玻璃化處理，可像普通地板一樣拆除。</SR_GlassTrailFloor.description>
+  
+</LanguageData>

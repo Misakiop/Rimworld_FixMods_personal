@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: reload "Volcano" -->
+  <SR_Volcano_Reload_recipe.label>重新裝填“火山”機槍</SR_Volcano_Reload_recipe.label>
+  <!-- EN: Reload the "Volcano" machine gun. -->
+  <SR_Volcano_Reload_recipe.description>重新裝填“火山”機槍。</SR_Volcano_Reload_recipe.description>
+  <!-- EN: Reloading the "Volcano" machine gun. -->
+  <SR_Volcano_Reload_recipe.jobString>重新裝填“火山”機槍中。</SR_Volcano_Reload_recipe.jobString>
+  
+</LanguageData>

@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Milira Faction: Milira Imperium</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        
+        <!-- ==================== 1. Milira_Odachi ==================== -->
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi"]</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              
+              <!-- 替换 tools 为 CE 格式 -->
+              <li Class="PatchOperationReplace">
+                <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi"]/tools</xpath>
+                <value>
+                  <tools Inherit="False">
+                    <li Class="CombatExtended.ToolCE">
+                      <label>cleave</label>
+                      <capacities>
+                        <li>Cut</li>
+                      </capacities>
+                      <armorPenetrationBlunt>4.5</armorPenetrationBlunt>
+                      <armorPenetrationSharp>27</armorPenetrationSharp>
+                      <power>68</power>
+                      <cooldownTime>0.64</cooldownTime>
+                      <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
+                    </li>
+                    <li Class="CombatExtended.ToolCE">
+                      <label>slam</label>
+                      <capacities>
+                        <li>Cut</li>
+                      </capacities>
+                      <armorPenetrationBlunt>5.5</armorPenetrationBlunt>
+                      <armorPenetrationSharp>38</armorPenetrationSharp>
+                      <power>84</power>
+                      <cooldownTime>1.2</cooldownTime>
+                      <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
+                    </li>
+                  </tools>
+                </value>
+              </li>
+              
+              <!-- 修改能量上限和恢复速度 -->
+              <li Class="PatchOperationReplace">
+                <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi"]/statBases/Ancot_WeaponMaxCharge</xpath>
+                <value>
+                  <Ancot_WeaponMaxCharge>150</Ancot_WeaponMaxCharge>
+                </value>
+              </li>
+              
+              <li Class="PatchOperationReplace">
+                <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi"]/statBases/Ancot_WeaponChargeTick</xpath>
+                <value>
+                  <Ancot_WeaponChargeTick>60</Ancot_WeaponChargeTick>
+                </value>
+              </li>
+              
+              <!-- 添加 Bulk 属性 -->
+              <li Class="PatchOperationAdd">
+                <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi"]/statBases</xpath>
+                <value>
+                  <Bulk>9.5</Bulk>
+                </value>
+              </li>
+              
+            </operations>
+          </match>
+        </li>
+        
+        <!-- ==================== 2. Milira_Odachi_Kai ==================== -->
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Kai"]</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              
+              <!-- 添加 tools -->
+              <li Class="PatchOperationConditional">
+                <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Kai"]/tools</xpath>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Kai"]</xpath>
+                  <value>
+                    <tools />
+                  </value>
+                </nomatch>
+              </li>
+              
+              <li Class="PatchOperationReplace">
+                <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Kai"]/tools</xpath>
+                <value>
+                  <tools Inherit="False">
+                    <li Class="CombatExtended.ToolCE">
+                      <label>cleave</label>
+                      <capacities>
+                        <li>Cut</li>
+                      </capacities>
+                      <armorPenetrationBlunt>4.5</armorPenetrationBlunt>
+                      <armorPenetrationSharp>27</armorPenetrationSharp>
+                      <power>68</power>
+                      <cooldownTime>0.5</cooldownTime>
+                      <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
+                    </li>
+                    <li Class="CombatExtended.ToolCE">
+                      <label>slam</label>
+                      <capacities>
+                        <li>Cut</li>
+                      </capacities>
+                      <armorPenetrationBlunt>5.5</armorPenetrationBlunt>
+                      <armorPenetrationSharp>38</armorPenetrationSharp>
+                      <power>84</power>
+                      <cooldownTime>1</cooldownTime>
+                      <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
+                    </li>
+                  </tools>
+                </value>
+              </li>
+              
+              <!-- Kai inherits statBases from parent — no direct node until we add one -->
+              <li Class="PatchOperationConditional">
+                <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Kai"]/statBases</xpath>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Kai"]</xpath>
+                  <value><statBases /></value>
+                </nomatch>
+              </li>
+              <li Class="PatchOperationAdd">
+                <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Kai"]/statBases</xpath>
+                <value>
+                  <Ancot_WeaponMaxCharge>150</Ancot_WeaponMaxCharge>
+                  <Ancot_WeaponChargeTick>60</Ancot_WeaponChargeTick>
+                  <Bulk>10.03</Bulk>
+                </value>
+              </li>
+              
+            </operations>
+          </match>
+        </li>
+        
+        <!-- ==================== 3. Milira_Odachi_Scenario (羽切) ==================== -->
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Scenario"]</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              
+              <li Class="PatchOperationConditional">
+                <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Scenario"]/tools</xpath>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Scenario"]</xpath>
+                  <value>
+                    <tools />
+                  </value>
+                </nomatch>
+              </li>
+              
+              <li Class="PatchOperationReplace">
+                <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Scenario"]/tools</xpath>
+                <value>
+                  <tools Inherit="False">
+                    <li Class="CombatExtended.ToolCE">
+                      <label>cleave</label>
+                      <capacities>
+                        <li>Cut</li>
+                      </capacities>
+                      <armorPenetrationBlunt>5</armorPenetrationBlunt>
+                      <armorPenetrationSharp>32</armorPenetrationSharp>
+                      <power>75</power>
+                      <cooldownTime>0.64</cooldownTime>
+                      <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
+                    </li>
+                    <li Class="CombatExtended.ToolCE">
+                      <label>slam</label>
+                      <capacities>
+                        <li>Cut</li>
+                      </capacities>
+                      <armorPenetrationBlunt>6.5</armorPenetrationBlunt>
+                      <armorPenetrationSharp>46</armorPenetrationSharp>
+                      <power>92</power>
+                      <cooldownTime>1.2</cooldownTime>
+                      <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
+                    </li>
+                  </tools>
+                </value>
+              </li>
+              
+              <li Class="PatchOperationConditional">
+                <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Scenario"]/statBases</xpath>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Scenario"]</xpath>
+                  <value><statBases /></value>
+                </nomatch>
+              </li>
+              <li Class="PatchOperationAdd">
+                <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Scenario"]/statBases</xpath>
+                <value>
+                  <Ancot_WeaponMaxCharge>150</Ancot_WeaponMaxCharge>
+                  <Ancot_WeaponChargeTick>60</Ancot_WeaponChargeTick>
+                  <Bulk>10.5</Bulk>
+                </value>
+              </li>
+              
+              <li Class="PatchOperationAdd">
+                <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Scenario"]/weaponTags</xpath>
+                <value>
+                  <li>Milira_ImperiumMelee</li>
+                </value>
+              </li>
+              
+            </operations>
+          </match>
+        </li>
+        
+        <!-- ==================== 4. Milira_Odachi_Scenario_Kai ==================== -->
+        <li Class="PatchOperationConditional">
+          <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Scenario_Kai"]</xpath>
+          <match Class="PatchOperationSequence">
+            <operations>
+              
+              <li Class="PatchOperationConditional">
+                <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Scenario_Kai"]/tools</xpath>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Scenario_Kai"]</xpath>
+                  <value>
+                    <tools />
+                  </value>
+                </nomatch>
+              </li>
+              
+              <li Class="PatchOperationReplace">
+                <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Scenario_Kai"]/tools</xpath>
+                <value>
+                  <tools Inherit="False">
+                    <li Class="CombatExtended.ToolCE">
+                      <label>cleave</label>
+                      <capacities>
+                        <li>Cut</li>
+                      </capacities>
+                      <armorPenetrationBlunt>5</armorPenetrationBlunt>
+                      <armorPenetrationSharp>32</armorPenetrationSharp>
+                      <power>75</power>
+                      <cooldownTime>0.44</cooldownTime>
+                      <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
+                    </li>
+                    <li Class="CombatExtended.ToolCE">
+                      <label>slam</label>
+                      <capacities>
+                        <li>Cut</li>
+                      </capacities>
+                      <armorPenetrationBlunt>6.5</armorPenetrationBlunt>
+                      <armorPenetrationSharp>46</armorPenetrationSharp>
+                      <power>92</power>
+                      <cooldownTime>0.9</cooldownTime>
+                      <linkedBodyPartsGroup>Edge</linkedBodyPartsGroup>
+                    </li>
+                  </tools>
+                </value>
+              </li>
+              
+              <li Class="PatchOperationConditional">
+                <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Scenario_Kai"]/statBases</xpath>
+                <nomatch Class="PatchOperationAdd">
+                  <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Scenario_Kai"]</xpath>
+                  <value><statBases /></value>
+                </nomatch>
+              </li>
+              <li Class="PatchOperationAdd">
+                <xpath>Defs/MiliraImperium.ThingDef_Custom[defName="Milira_Odachi_Scenario_Kai"]/statBases</xpath>
+                <value>
+                  <Ancot_WeaponMaxCharge>150</Ancot_WeaponMaxCharge>
+                  <Ancot_WeaponChargeTick>60</Ancot_WeaponChargeTick>
+                  <Bulk>11.0</Bulk>
+                </value>
+              </li>
+              
+            </operations>
+          </match>
+        </li>
+        
+      </operations>
+    </match>
+  </Operation>
+</Patch>

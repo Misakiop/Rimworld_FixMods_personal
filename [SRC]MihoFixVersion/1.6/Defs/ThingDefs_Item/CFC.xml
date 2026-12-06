@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <!--LCFC-->
+    <ThingDef ParentName="ResourceBase">
+        <defName>SR_LCFC</defName>
+        <label>light cold fusion core</label>
+        <description>A highly integrated fuel cell filled with a polymer substance that provides all the energy needed for a single activation. In most applications, it is disposable.</description>
+        <graphicData>
+            <texPath>Things/Items/SRLCFC</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+            <drawSize>0.9</drawSize>
+        </graphicData>
+        <comps>
+            <li Class="CompProperties_Explosive">
+                <explosiveRadius>5</explosiveRadius>
+                <explosiveDamageType>Bomb</explosiveDamageType>
+                <explosiveExpandPerStackcount>3</explosiveExpandPerStackcount>
+                <startWickHitPointsPercent>0.7</startWickHitPointsPercent>
+                <wickTicks>
+                    <min>30</min>
+                    <max>60</max>
+                </wickTicks>
+            </li>
+        </comps>
+        <soundInteract>Metal_Drop</soundInteract>
+        <soundDrop>Standard_Drop</soundDrop>
+        <tickerType>Normal</tickerType>
+        <stackLimit>24</stackLimit>
+        <!-- <projectileWhenLoaded>SR_OverHeatedPlasma</projectileWhenLoaded> -->
+        <statBases>
+            <WorkToMake>750</WorkToMake>
+            <MaxHitPoints>45</MaxHitPoints>
+            <MarketValue>350</MarketValue>
+            <Mass>0.3</Mass>
+            <Flammability>1.0</Flammability>
+            <DeteriorationRate>1</DeteriorationRate>
+        </statBases>
+        <thingCategories>
+            <li>Manufactured</li>
+        </thingCategories>
+        <tradeTags>
+            <li>AdvancedShell</li>
+        </tradeTags>
+    </ThingDef>
+    <!--HCFC-->
+    <ThingDef ParentName="ResourceBase">
+        <defName>SR_HCFC</defName>
+        <label>heavy cold fusion Core</label>
+        <description>A cold fusion cell core capable of releasing more energy, it is almost a smaller version of a large power battery, but requires more advanced technology. This type of battery is commonly used for starting cold fusion reactors or powering large weapons.\n\n\nExplodes when critically damaged.</description>
+        <graphicData>
+            <texPath>Things/Items/SRHCFC</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+            <drawSize>0.9</drawSize>
+        </graphicData>
+        <comps>
+            <li Class="CompProperties_Explosive">
+                <explosiveRadius>10</explosiveRadius>
+                <explosiveDamageType>Vaporize</explosiveDamageType>
+                <explosiveExpandPerStackcount>3</explosiveExpandPerStackcount>
+                <startWickHitPointsPercent>0.7</startWickHitPointsPercent>
+                <wickTicks>
+                    <min>30</min>
+                    <max>40</max>
+                </wickTicks>
+            </li>
+        </comps>
+        <soundInteract>Metal_Drop</soundInteract>
+        <soundDrop>Standard_Drop</soundDrop>
+        <tickerType>Normal</tickerType>
+        <stackLimit>12</stackLimit>
+        <!-- <projectileWhenLoaded>SR_OverHeatedPlasma</projectileWhenLoaded> -->
+        <statBases>
+            <WorkToMake>750</WorkToMake>
+            <MaxHitPoints>60</MaxHitPoints>
+            <MarketValue>1750</MarketValue>
+            <Mass>0.3</Mass>
+            <Flammability>0.3</Flammability>
+            <DeteriorationRate>1</DeteriorationRate>
+        </statBases>
+        <thingCategories>
+            <li>Manufactured</li>
+        </thingCategories>
+        <tradeTags>
+            <li>AdvancedShell</li>
+        </tradeTags>
+    </ThingDef>
+</Defs>

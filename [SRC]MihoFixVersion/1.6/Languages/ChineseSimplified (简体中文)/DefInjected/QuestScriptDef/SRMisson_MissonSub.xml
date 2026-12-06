@@ -1,0 +1,160 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>questDescription->"Everyone is fed up with field rations; we need a standardized kitchen. If your colony has an available cook, send them to take over here — Prissade's nutritional recipes aren't easy to learn elsewhere."</li>
+  -->
+  <SR_OutpostBuild_CentralKitchen.questDescriptionRules.rulesStrings>
+    <li>questDescription->“大家对野战口粮的忍耐已经到极限了，我们需要一座标准化厨房。要是你们殖民地正好有闲着的厨师，可以派来接管这里，毕竟普利萨德的营养学配方可不是在哪都能学到的。”</li>
+  </SR_OutpostBuild_CentralKitchen.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->Central Kitchen Construction</li>
+  -->
+  <SR_OutpostBuild_CentralKitchen.questNameRules.rulesStrings>
+    <li>questName->中央厨房建设</li>
+  </SR_OutpostBuild_CentralKitchen.questNameRules.rulesStrings>
+  
+  <!-- EN:
+    <li>questDescription->"We're planning to establish a UN-like organization where factions can negotiate diplomatic affairs. Would you like to join?"</li>
+  -->
+  <SR_OutpostBuild_Diplomacy.questDescriptionRules.rulesStrings>
+    <li>questDescription->“我们打算搞一个类似联合国的组织，所有派系的外交事务都可以在这里商量。你们想加入吗？”</li>
+  </SR_OutpostBuild_Diplomacy.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->Diplomacy Outpost Construction</li>
+  -->
+  <SR_OutpostBuild_Diplomacy.questNameRules.rulesStrings>
+    <li>questName->外交所建设</li>
+  </SR_OutpostBuild_Diplomacy.questNameRules.rulesStrings>
+  
+  <!-- EN:
+    <li>questDescription->"The StarRing blueprints' dimensions don't match ours at all! Could you come help build the factory? We'll share some of the products with you. Just don't tell HQ."</li>
+  -->
+  <SR_OutpostBuild_Factory.questDescriptionRules.rulesStrings>
+    <li>questDescription->“怎么星环图纸的尺寸和这边的完全不通用！你们能过来帮忙建设工厂吗？产品可以分给你们一些。别告诉上面就行。”</li>
+  </SR_OutpostBuild_Factory.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->Factory Construction</li>
+  -->
+  <SR_OutpostBuild_Factory.questNameRules.rulesStrings>
+    <li>questName->工厂建设</li>
+  </SR_OutpostBuild_Factory.questNameRules.rulesStrings>
+  
+  <!-- EN:
+    <li>questDescription->"Our Helianto petal reserves are depleted. Can you help us construct a farm? We'll provide technical guidance; if you want to send people to tend it, the harvest will be partially shared with you."</li>
+  -->
+  <SR_OutpostBuild_Farming.questDescriptionRules.rulesStrings>
+    <li>questDescription->“我们的秘灵花瓣储备见底了，能来帮我们建设一个农场吗？我们会提供技术指导。如果你们想派人来照料也行，收获的作物会分你们些。”</li>
+  </SR_OutpostBuild_Farming.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->Farming Construction</li>
+  -->
+  <SR_OutpostBuild_Farming.questNameRules.rulesStrings>
+    <li>questName->农场建设</li>
+  </SR_OutpostBuild_Farming.questNameRules.rulesStrings>
+  
+  <!-- EN:
+    <li>questDescription->"We're planning to invite all factions for a large gathering. If you have goods to sell, bring them and trade with us."</li>
+  -->
+  <SR_OutpostBuild_Gathering.questDescriptionRules.rulesStrings>
+    <li>questDescription->“我们打算把所有派系都叫过来开个大集会。你们有需要卖的物资可以过来卖。”</li>
+  </SR_OutpostBuild_Gathering.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->Gathering Construction</li>
+  -->
+  <SR_OutpostBuild_Gathering.questNameRules.rulesStrings>
+    <li>questName->集会建设</li>
+  </SR_OutpostBuild_Gathering.questNameRules.rulesStrings>
+  
+  <!-- EN:
+    <li>questDescription->"We've been here long enough—it's time for a hospital. Do you have skilled doctors to send? We'll provide free medical care in return."</li>
+  -->
+  <SR_OutpostBuild_Hospital.questDescriptionRules.rulesStrings>
+    <li>questDescription->“在这里这么久了，也该有一个医院了。你们有熟练的医生可以派过来吗？我们可以帮你们无偿治疗病人。”</li>
+  </SR_OutpostBuild_Hospital.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->Hospital Construction</li>
+  -->
+  <SR_OutpostBuild_Hospital.questNameRules.rulesStrings>
+    <li>questName->医院建设</li>
+  </SR_OutpostBuild_Hospital.questNameRules.rulesStrings>
+  
+  <!-- EN:
+    <li>questDescription->"We need to build a military force to protect our ground facilities. Is anyone interested in becoming a contracted instructor? Payment will be in stamps."</li>
+  -->
+  <SR_OutpostBuild_Military.questDescriptionRules.rulesStrings>
+    <li>questDescription->“我们需要建设一支军事力量来保护我们的地面设施。你们有人有兴趣成为我们的聘用教官吗，工资按印花算。”</li>
+  </SR_OutpostBuild_Military.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->Military Outpost Construction</li>
+  -->
+  <SR_OutpostBuild_Military.questNameRules.rulesStrings>
+    <li>questName->军事前哨建设</li>
+  </SR_OutpostBuild_Military.questNameRules.rulesStrings>
+  
+  <!-- EN:
+    <li>questDescription->"We need the mineral resources in this area for construction. Help us build a mining outpost. We will provide technical assistance, and if you have skilled miners to send, that's fine — we'll share a portion of the mining yields with you."</li>
+  -->
+  <SR_OutpostBuild_Mining.questDescriptionRules.rulesStrings>
+    <li>questDescription->“我们需要这片区域的矿产来进行建设，协助我们落成一座采矿场吧。我们会提供相关技术援助，如果有熟练的矿工，派他们过来帮忙也行，产出的矿脉收益也会给你们一部分分成。”</li>
+  </SR_OutpostBuild_Mining.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->Mining Outpost Construction</li>
+  -->
+  <SR_OutpostBuild_Mining.questNameRules.rulesStrings>
+    <li>questName->采矿前哨建设</li>
+  </SR_OutpostBuild_Mining.questNameRules.rulesStrings>
+  
+  <!-- EN:
+    <li>questDescription->"The Miho people must have meat!!! We plan to build a ranch to raise animals, but lack enough shamans. Do you have people who don't mind working with animals? Skins and other products can be given entirely to you; and of course, meat too."</li>
+  -->
+  <SR_OutpostBuild_Ranch.questDescriptionRules.rulesStrings>
+    <li>questDescription->“美狐族一定要有肉吃！！！我们打算建一个牧场养些动物，但唤灵师人手不够。你们有不排斥和动物的人手吗？皮和其他产品都可以全部给你们。当然，要肉也行。”</li>
+  </SR_OutpostBuild_Ranch.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->Ranch Construction</li>
+  -->
+  <SR_OutpostBuild_Ranch.questNameRules.rulesStrings>
+    <li>questName->牧场建设</li>
+  </SR_OutpostBuild_Ranch.questNameRules.rulesStrings>
+  
+  <!-- EN:
+    <li>questDescription->"The original blueprints don't suit this planet's environment... Do you have clever minds to help us? We'll share some technology with you."</li>
+  -->
+  <SR_OutpostBuild_ResearchInstitute.questDescriptionRules.rulesStrings>
+    <li>questDescription->“原先的蓝图在这个星球的环境并不好用……你们有头脑灵活的人吗，过来帮个忙呗。我们也能跟你们分享一些科技啦。”</li>
+  </SR_OutpostBuild_ResearchInstitute.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->Research Institute Construction</li>
+  -->
+  <SR_OutpostBuild_ResearchInstitute.questNameRules.rulesStrings>
+    <li>questName->研究院建设</li>
+  </SR_OutpostBuild_ResearchInstitute.questNameRules.rulesStrings>
+  
+  <!-- EN:
+    <li>questDescription->"Have you ever thought that if we could harvest our local star's energy, we wouldn't have to worry about power?"\n\n"No — this is not fantasy. The star of Prissade is already enclosed by a Dyson shell. We intend to undertake a similar project here."</li>
+  -->
+  <SR_OutpostBuild_SolarSailLaunchStation.questDescriptionRules.rulesStrings>
+    <li>questDescription->“你们有没有想过，如果能把本地恒星的能量收集起来，那我们就不需要为能量发愁了。”\n\n“不不不，这并不是天方夜谭，普利萨德的恒星就已经被戴森壳包住了。我们打算在这里也做出这样的工程。”</li>
+  </SR_OutpostBuild_SolarSailLaunchStation.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->Solar Sail Launch Station Construction</li>
+  -->
+  <SR_OutpostBuild_SolarSailLaunchStation.questNameRules.rulesStrings>
+    <li>questName->太阳帆发射台建设</li>
+  </SR_OutpostBuild_SolarSailLaunchStation.questNameRules.rulesStrings>
+  
+  <!-- EN:
+    <li>questDescription->"We really miss having entertainment—there's no broadcast signal here. Any artists among you? Come help us write scripts; we'll waive TV fees once the signal is restored."</li>
+  -->
+  <SR_OutpostBuild_TVStation.questDescriptionRules.rulesStrings>
+    <li>questDescription->“好想有色……娱乐节目可以看啊，这里根本接收不到普利萨德的信号。你们有懂艺术的吗？过来指导我们写剧本吧，不收你们之后接受信号的电视费。”</li>
+  </SR_OutpostBuild_TVStation.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->TV Station Construction</li>
+  -->
+  <SR_OutpostBuild_TVStation.questNameRules.rulesStrings>
+    <li>questName->电视台建设</li>
+  </SR_OutpostBuild_TVStation.questNameRules.rulesStrings>
+  
+</LanguageData>

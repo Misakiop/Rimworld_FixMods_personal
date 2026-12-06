@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: ammo gizmo disp -->
+  <AWL_AmmoGizmoDisp.label>显示弹药</AWL_AmmoGizmoDisp.label>
+  <!-- EN: Ammo Gizmo Disp. -->
+  <AWL_AmmoGizmoDisp.description>用于显示弹药界面。</AWL_AmmoGizmoDisp.description>
+  
+  <!-- EN: multi verb select -->
+  <AWL_MultiVerbSelect.label>显示武器模式切换</AWL_MultiVerbSelect.label>
+  <!-- EN: Multi Verb Select. -->
+  <AWL_MultiVerbSelect.description>用于显示武器模式切换界面。</AWL_MultiVerbSelect.description>
+
+  <AWL_AbilityTurret.label>技能索敌</AWL_AbilityTurret.label>
+  <AWL_AbilityTurret.description>用于控制技能索敌。</AWL_AbilityTurret.description>
+  
+</LanguageData>

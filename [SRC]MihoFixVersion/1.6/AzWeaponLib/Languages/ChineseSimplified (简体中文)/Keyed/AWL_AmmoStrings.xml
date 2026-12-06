@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Disposable -->
+  <AWL_Disposable>一次性武器</AWL_Disposable>
+
+    <!-- EN: single reload -->
+  <AWL_SingleShotLoadingLabel>单发装填</AWL_SingleShotLoadingLabel>
+    <!-- EN: This weapon is a single-reload weapon. -->
+  <AWL_SingleShotLoadingText>该武器采用单发装填。</AWL_SingleShotLoadingText>
+
+    <!-- EN: ammunition cost -->
+  <AWL_AmmunitionCostLabel>装填消耗物品</AWL_AmmunitionCostLabel>
+    <!-- EN: The amount of ammunition provided by each item. -->
+  <AWL_AmmunitionCostText>每一个物品提供的弹药数。</AWL_AmmunitionCostText>
+    
+    <!-- EN: Ammunition can be stored in the barrel -->
+  <AWL_CanLoadExtra>枪膛可存弹药</AWL_CanLoadExtra>
+
+    <!-- EN: shooting skill multipiler -->
+  <AWL_ShootingSkillMultipiler>射击技能乘数</AWL_ShootingSkillMultipiler>
+    <!-- EN: The calculation formula for the shooting skill multiplier is 28/(20+ the shooting skill level of the current unit) -->
+  <AWL_ShootingSkillMultipiler_Tips>射击技能乘数的计算公式为28/(20+当前单位的射击技能等级)</AWL_ShootingSkillMultipiler_Tips>
+    <!-- EN: manipulation capability multiplier -->
+  <AWL_ManipulationMultipiler>操作能力乘数</AWL_ManipulationMultipiler>
+    <!-- EN: The calculation formula for the operational capability multiplier is 150%/(50%+ operational capability (up to 200%)). -->
+  <AWL_ManipulationMultipiler_Tips>操作能力乘数的计算公式为150%/(50%+操作能力(最高200%))</AWL_ManipulationMultipiler_Tips>
+    <!-- EN: reload multipiler -->
+  <AWL_ReloadingTimeFactor>装填时间</AWL_ReloadingTimeFactor>
+    <!-- EN: The reload multipiler of this pawn. -->
+  <AWL_ReloadingTimeFactor_Tips>该单位的装填时间。</AWL_ReloadingTimeFactor_Tips>
+
+    <!-- EN: mobile reload -->
+  <AWL_MoveReloadLabel>移动装填</AWL_MoveReloadLabel>
+    <!-- EN: This weapon can be reloaded while moving. -->
+  <AWL_MoveReloadText>该武器可以在移动中装填。</AWL_MoveReloadText>
+
+</LanguageData>

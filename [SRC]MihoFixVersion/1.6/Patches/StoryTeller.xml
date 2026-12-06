@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+    <Operation Class="PatchOperationSequence">
+    <success>Always</success>
+    <operations>
+      <li Class="PatchOperationAdd">
+        <xpath>Defs/StorytellerDef[@Name="BaseStoryteller"]/comps</xpath>
+        <value>
+          <!--
+            <li Class="SRM.StorytellerCompProperties_FirstConnection">
+                <incident>SR_GiveQuest_Interaction_SignalTower</incident>
+                <mtbDays>60</mtbDays>
+                <minSpacingDays>60</minSpacingDays>
+                <allowedTargetTags>
+                  <li>Map_PlayerHome</li>
+                </allowedTargetTags>
+              </li> -->
+              <li Class="SRM.StorytellerCompProperties_FirstConnection">
+                <fireAfterDaysPassed>13</fireAfterDaysPassed>
+                <incident>SR_GiveQuest_Interaction_SignalTower</incident>
+                <allowedTargetTags>
+                  <li>World</li>
+                </allowedTargetTags>
+              </li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

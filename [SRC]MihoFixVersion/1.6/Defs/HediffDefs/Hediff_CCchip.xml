@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <ThingDef ParentName="MechanitorImplantCraftableBase">
+        <defName>SR_CCchip</defName>
+        <label>CC chip</label>
+        <description>An external brain implant.This is one of the parallel research projects in the early stages of the CAP system plan. Can enhance the abilities of users, especially mechanics. For people with a mechlink, it can significantly increase bandwidth. In addition, a very small number of subjects reported that their unilateral iris turned red.</description>
+        <descriptionHyperlinks>
+            <HediffDef>SR_CCchip</HediffDef>
+        </descriptionHyperlinks>
+        <costList>
+            <NanostructuringChip>1</NanostructuringChip>
+            <SR_Component>10</SR_Component>
+        </costList>
+        <recipeMaker>
+            <researchPrerequisite>SR_ProjectCAP</researchPrerequisite>
+        </recipeMaker>
+        <statBases>
+            <MaxInstallCount>3</MaxInstallCount>
+        </statBases>
+        <comps>
+            <li Class="CompProperties_Usable">
+                <compClass>CompUsableImplant</compClass>
+                <useJob>UseItem</useJob>
+                <useLabel>Implant {0_label}</useLabel>
+                <userMustHaveHediff>MechlinkImplant</userMustHaveHediff>
+            </li>
+            <li Class="CompProperties_UseEffectInstallImplant">
+                <hediffDef>SR_CCchip</hediffDef>
+                <bodyPart>Brain</bodyPart>
+                <canUpgrade>false</canUpgrade>
+            </li>
+        </comps>
+    </ThingDef>
+    <HediffDef ParentName="ImplantHediffBase">
+        <defName>SR_CCchip</defName>
+        <label>CC chip</label>
+        <description>CC chip in brain</description>
+        <hediffClass>HediffWithComps</hediffClass>
+        <duplicationAllowed>false</duplicationAllowed>
+        <maxSeverity>1.0</maxSeverity>
+        <keepOnBodyPartRestoration>true</keepOnBodyPartRestoration>
+        <isBad>false</isBad>
+        <stages>
+            <li>
+                <statOffsets>
+                    <GlobalLearningFactor>0.1</GlobalLearningFactor>
+                    <MechBandwidth>40</MechBandwidth>
+                    <MechControlGroups>2</MechControlGroups>
+                    <RangeOffset>25</RangeOffset>
+                </statOffsets>
+                <statFactors>
+                    <MechBandwidth>1.1</MechBandwidth>
+                </statFactors>
+            </li>
+        </stages>
+    </HediffDef>
+</Defs>

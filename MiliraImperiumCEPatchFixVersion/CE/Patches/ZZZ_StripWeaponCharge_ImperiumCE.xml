@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+
+  MiliraCE.Patch_CombatExtended_StatWorker_Caliber_GetExplanationUnfinalized crashes when
+
+  CompProperties_WeaponCharge remains but projectileCharged is null (e.g. Dragonslayer bow).
+
+  Ranged_Common.xml strips these — this ZZZ file re-runs after category Weapons.xml as a safety net.
+
+-->
+
+<Patch>
+
+  <Operation Class="PatchOperationSequence">
+
+    <operations>
+
+
+
+      <li Class="PatchOperationConditional">
+
+        <xpath>Defs/ThingDef[
+
+          defName="Milira_MarksmanGaussrifle" or
+
+          defName="Milira_GaussAutorifle" or
+
+          defName="Milira_GaussMachinegun" or
+
+          defName="Milira_RailShotgun" or
+
+          defName="Milira_AntiMaterielRailgun" or
+
+          defName="Milira_AstesiaAutoCannon" or
+
+          defName="Milira_LeverRailgun" or
+
+          defName="Milira_CiGaussAutorifle" or
+
+          defName="Milira_GaussRevolver" or
+
+          defName="Milira_DBSIIShotgun" or
+
+          defName="Milira_TaranPlasmaGun" or
+
+          defName="Milira_HAVOCRifle" or defName="Milira_HAVOCRifle_II" or
+
+          defName="Milira_DevotionLMG" or defName="Milira_DevotionLMG_II" or
+
+          defName="Milira_VoltSMG" or defName="Milira_VoltSMG_II" or
+
+          defName="Milira_ChargeRifle" or defName="Milira_ChargeRifle_II" or
+
+          defName="Milira_PrinterGun" or
+
+          defName="Milira_DragonslayerGreatbow" or
+
+          defName="Milira_DragonslayerGreatbow_II"
+
+        ]/comps/li[@Class="AncotLibrary.CompProperties_WeaponCharge"]</xpath>
+
+        <match Class="PatchOperationRemove">
+
+          <xpath>Defs/ThingDef[
+
+            defName="Milira_MarksmanGaussrifle" or
+
+            defName="Milira_GaussAutorifle" or
+
+            defName="Milira_GaussMachinegun" or
+
+            defName="Milira_RailShotgun" or
+
+            defName="Milira_AntiMaterielRailgun" or
+
+            defName="Milira_AstesiaAutoCannon" or
+
+            defName="Milira_LeverRailgun" or
+
+            defName="Milira_CiGaussAutorifle" or
+
+            defName="Milira_GaussRevolver" or
+
+            defName="Milira_DBSIIShotgun" or
+
+            defName="Milira_TaranPlasmaGun" or
+
+            defName="Milira_HAVOCRifle" or defName="Milira_HAVOCRifle_II" or
+
+            defName="Milira_DevotionLMG" or defName="Milira_DevotionLMG_II" or
+
+            defName="Milira_VoltSMG" or defName="Milira_VoltSMG_II" or
+
+            defName="Milira_ChargeRifle" or defName="Milira_ChargeRifle_II" or
+
+            defName="Milira_PrinterGun" or
+
+            defName="Milira_DragonslayerGreatbow" or
+
+            defName="Milira_DragonslayerGreatbow_II"
+
+          ]/comps/li[@Class="AncotLibrary.CompProperties_WeaponCharge"]</xpath>
+
+        </match>
+
+      </li>
+
+
+
+      <li Class="PatchOperationConditional">
+
+        <xpath>Defs/ThingDef[
+
+          defName="Milira_MarksmanGaussrifle" or
+
+          defName="Milira_GaussAutorifle" or
+
+          defName="Milira_GaussMachinegun" or
+
+          defName="Milira_RailShotgun" or
+
+          defName="Milira_AntiMaterielRailgun" or
+
+          defName="Milira_AstesiaAutoCannon" or
+
+          defName="Milira_LeverRailgun" or
+
+          defName="Milira_CiGaussAutorifle" or
+
+          defName="Milira_GaussRevolver" or
+
+          defName="Milira_DBSIIShotgun" or
+
+          defName="Milira_TaranPlasmaGun" or
+
+          defName="Milira_HAVOCRifle" or defName="Milira_HAVOCRifle_II" or
+
+          defName="Milira_DevotionLMG" or defName="Milira_DevotionLMG_II" or
+
+          defName="Milira_VoltSMG" or defName="Milira_VoltSMG_II" or
+
+          defName="Milira_ChargeRifle" or defName="Milira_ChargeRifle_II" or
+
+          defName="Milira_PrinterGun" or
+
+          defName="Milira_DragonslayerGreatbow" or
+
+          defName="Milira_DragonslayerGreatbow_II"
+
+        ]/comps/li[@Class="AncotLibrary.CompProperties_SustainedShoot"]</xpath>
+
+        <match Class="PatchOperationRemove">
+
+          <xpath>Defs/ThingDef[
+
+            defName="Milira_MarksmanGaussrifle" or
+
+            defName="Milira_GaussAutorifle" or
+
+            defName="Milira_GaussMachinegun" or
+
+            defName="Milira_RailShotgun" or
+
+            defName="Milira_AntiMaterielRailgun" or
+
+            defName="Milira_AstesiaAutoCannon" or
+
+            defName="Milira_LeverRailgun" or
+
+            defName="Milira_CiGaussAutorifle" or
+
+            defName="Milira_GaussRevolver" or
+
+            defName="Milira_DBSIIShotgun" or
+
+            defName="Milira_TaranPlasmaGun" or
+
+            defName="Milira_HAVOCRifle" or defName="Milira_HAVOCRifle_II" or
+
+            defName="Milira_DevotionLMG" or defName="Milira_DevotionLMG_II" or
+
+            defName="Milira_VoltSMG" or defName="Milira_VoltSMG_II" or
+
+            defName="Milira_ChargeRifle" or defName="Milira_ChargeRifle_II" or
+
+            defName="Milira_PrinterGun" or
+
+            defName="Milira_DragonslayerGreatbow" or
+
+            defName="Milira_DragonslayerGreatbow_II"
+
+          ]/comps/li[@Class="AncotLibrary.CompProperties_SustainedShoot"]</xpath>
+
+        </match>
+
+      </li>
+
+
+
+    </operations>
+
+  </Operation>
+
+</Patch>
+

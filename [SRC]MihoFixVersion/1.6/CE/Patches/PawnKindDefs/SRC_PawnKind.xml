@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+    <!-- ========== hunter ========== -->
+
+    <Operation Class="PatchOperationAddModExtension">
+        <xpath>Defs/PawnKindDef[
+            defName="SR_Hunter_Grenadier" or 
+            defName="SR_Hunter_Infantry" or 
+            defName="SR_Hunter_Sniper" or 
+            defName="SR_Hunter_WallBreaker"
+            ]</xpath>
+        <value>
+            <li Class="CombatExtended.LoadoutPropertiesExtension">
+                <primaryMagazineCount>
+                    <min>2</min>
+                    <max>4</max>
+                </primaryMagazineCount>
+            </li>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAddModExtension">
+        <xpath>Defs/PawnKindDef[defName="SR_Hunter_InfantryElite"]</xpath>
+        <value>
+            <li Class="CombatExtended.LoadoutPropertiesExtension">
+                <primaryMagazineCount>
+                    <min>5</min>
+                    <max>8</max>
+                </primaryMagazineCount>
+            </li>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAddModExtension">
+        <xpath>Defs/PawnKindDef[defName="SR_Hunter_Leader"]</xpath>
+        <value>
+            <li Class="CombatExtended.LoadoutPropertiesExtension">
+                <primaryMagazineCount>
+                    <min>5</min>
+                    <max>5</max>
+                </primaryMagazineCount>
+            </li>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+		<xpath>Defs/PawnKindDef[@Name="SR_HunterMilBase"]</xpath>
+		<value>
+            <apparelRequired>
+                <li>CE_Apparel_Backpack</li>
+            </apparelRequired>
+		</value>
+	</Operation>
+
+    <!-- ========== Corp ========== -->
+
+    <Operation Class="PatchOperationAddModExtension">
+        <xpath>Defs/PawnKindDef[
+            defName="SR_Corp_ROA" or 
+            defName="SR_Corp_TAC"
+            ]</xpath>
+        <value>
+            <li Class="CombatExtended.LoadoutPropertiesExtension">
+                <primaryMagazineCount>
+                    <min>5</min>
+                    <max>8</max>
+                </primaryMagazineCount>
+            </li>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+		<xpath>Defs/PawnKindDef[@Name="SR_CorpMilBase"]</xpath>
+		<value>
+            <apparelRequired>
+                <li>CE_Apparel_Backpack</li>
+            </apparelRequired>
+		</value>
+	</Operation>
+
+</Patch>

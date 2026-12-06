@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: missle launch -->
+  <SR_MissleLaunch_DMG.label>发射导弹</SR_MissleLaunch_DMG.label>
+  <!-- EN: A large number of missiles will be fired towards the area, and each missile will be independently guided. -->
+  <SR_MissleLaunch_DMG.description>朝着区域射出大量导弹，每一发导弹都会独立制导。</SR_MissleLaunch_DMG.description>
+  
+  <!-- EN: missle launch(EA) -->
+  <SR_MissleLaunch_EA.label>发射导弹（电弧）</SR_MissleLaunch_EA.label>
+  <!-- EN: A small number of electric arc missiles will be fired towards the area, and each missile will be independently guided. -->
+  <SR_MissleLaunch_EA.description>朝着区域射出少量电弧导弹，每一发导弹都会独立制导。</SR_MissleLaunch_EA.description>
+  
+  <!-- EN: missle launch(PD) -->
+  <SR_MissleLaunch_PD.label>发射导弹（燃解）</SR_MissleLaunch_PD.label>
+  <!-- EN: A small number of pyrolytic decomposition missiles will be fired towards the area, and each missile will be independently guided. -->
+  <SR_MissleLaunch_PD.description>朝着区域射出少量燃解导弹，每一发导弹都会独立制导。</SR_MissleLaunch_PD.description>
+  
+</LanguageData>

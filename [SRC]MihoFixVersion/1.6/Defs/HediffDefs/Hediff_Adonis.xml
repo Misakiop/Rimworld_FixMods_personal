@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <NeedDef ParentName="DrugAddictionNeedBase">
+    <defName>SR_Chemical_Adonis</defName>
+    <needClass>Need_Chemical</needClass>
+    <label>adonis</label>
+    <description>This person's body is enhanced by adonis mechanites.\n\nWithout regular doses of preprogrammed nanodust, the mechanites will lose efficacy.</description>
+    <fallPerDay>0.016</fallPerDay>
+    <listPriority>45</listPriority>
+  </NeedDef>
+
+  <ChemicalDef>
+    <defName>SR_Adonis</defName>
+    <label>adonis</label>
+    <addictionHediff>SR_AdonisAddiction</addictionHediff>
+    <canBinge>false</canBinge>
+    <generateAddictionGenes>false</generateAddictionGenes>
+    <canBeAddicted>false</canBeAddicted>
+  </ChemicalDef>
+
+  <HediffDef>
+    <defName>SR_AdonisHigh</defName>
+    <label>adonis</label>
+    <description>Adonis nanomachine is repairing the body and protecting this person from death.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <preventsDeath>true</preventsDeath>
+    <maxSeverity>1.0</maxSeverity>
+    <stages>
+      <li>
+        <regeneration>5</regeneration>
+        <showRegenerationStat>true</showRegenerationStat>
+      </li>
+    </stages>
+    <comps>
+      <li Class="SRM.HediffCompProperties_Need">
+        <needDef>SR_Chemical_Adonis</needDef>
+      </li>
+      <li Class="SRM.HediffCompProperties_Adonis">
+        <damageAbsorbCostPerLethalDamageThreshold>0.1</damageAbsorbCostPerLethalDamageThreshold><!--承伤需求衰减量-->
+        <resistanceFactor>0.1</resistanceFactor><!--减伤公式-->
+      </li>
+    </comps>
+  </HediffDef>
+
+  <HediffDef ParentName="AddictionBase">
+    <defName>SR_AdonisAddiction</defName>
+    <label>adonis need</label>
+    <description>Adonis nanomachine in the body. Adonis mechanites decohere over time; only regular doses of preprogrammed nanodust can prevent this process.
+\nWithout preprogrammed nanodust, the mechanite decoherence will reach a critical state, causing irretrievable failure.</description>
+    <hediffClass>SRM.Hediff_AdonisAddiction</hediffClass>
+    <chemicalNeed>SR_Chemical_Adonis</chemicalNeed>
+    <everCurableByItem>false</everCurableByItem>
+  </HediffDef>
+
+  <ThingDef ParentName="DrugBase">
+    <defName>SR_SerumAdonis</defName>
+    <label>serum adonis</label>
+    <description>The life-supporting auxiliary serum monopolized by StarRing is a modified product derived from reverse research on luciferium. It not only possesses more stable regeneration assistance, strong impact absorption capacity and life-sustaining capabilities, but also successfully avoids the side effects caused by the inactivation of nanomachines, making it the best protection for workers in dangerous environments. Despite it can even use preprogrammed nanodust to maintain the nanomachines, the excessively high cost and maintenance fees of this product have prevented its widespread use, and the lack of preprogrammed nanodust may even cause it to deactivate. \n\n- The above reads "The elderly, children, and those allergic to this product are prohibited from using it."</description>
+    <graphicData>
+      <texPath>Things/Item/Special/MechSerumHealer</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <stackLimit>10</stackLimit>
+    <statBases>
+      <MarketValue>4000</MarketValue>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Mass>0.1</Mass>
+    </statBases>
+    <tradeability>Sellable</tradeability>
+    <ingestible>
+      <foodType>Processed</foodType>
+      <preferability>NeverForNutrition</preferability>
+      <maxNumToIngestAtOnce>1</maxNumToIngestAtOnce>
+      <defaultNumToIngestAtOnce>1</defaultNumToIngestAtOnce>
+      <chairSearchRadius>0</chairSearchRadius>
+      <drugCategory>Medical</drugCategory>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>SR_AdonisAddiction</hediffDef>
+          <severity>1.00</severity>
+          <doToGeneratedPawnIfAddicted>false</doToGeneratedPawnIfAddicted>
+        </li>
+        <li Class="IngestionOutcomeDoer_GiveHediff">
+          <hediffDef>SR_AdonisHigh</hediffDef>
+          <severity>1.00</severity>
+          <doToGeneratedPawnIfAddicted>false</doToGeneratedPawnIfAddicted>
+        </li>
+        <li Class="IngestionOutcomeDoer_OffsetNeed">
+          <need>SR_Chemical_Adonis</need>
+          <offset>+1.0</offset>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <listOrder>1010</listOrder>
+      </li>
+    </comps>
+    <thingSetMakerTags>
+      <li>RewardStandardLowFreq</li>
+    </thingSetMakerTags>
+  </ThingDef>
+</Defs>

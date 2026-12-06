@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: drone interceptor unit -->
+  <SR_Hediff_DroneLaser.label>无人机拦截单元</SR_Hediff_DroneLaser.label>
+  <!-- EN: interceptor unit. -->
+  <SR_Hediff_DroneLaser.description>无人机激光拦截单元</SR_Hediff_DroneLaser.description>
+  
+</LanguageData>

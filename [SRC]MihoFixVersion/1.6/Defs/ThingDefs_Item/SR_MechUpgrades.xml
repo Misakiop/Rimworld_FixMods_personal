@@ -1,0 +1,764 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <ThingCategoryDef>
+        <defName>SR_Upgrades</defName>
+        <label>SRC upgrades</label>
+        <parent>Manufactured</parent>
+        <iconPath>Icons/ThingCategories/SR_Upgrades</iconPath>
+    </ThingCategoryDef>
+
+    <ThingDef ParentName="ResourceBase" Name="SR_MechUpgradeBase" Abstract="True">
+        <thingClass>ThingWithComps</thingClass>
+        <resourceReadoutPriority>Middle</resourceReadoutPriority>
+        <useHitPoints>true</useHitPoints>
+        <recipeMaker>
+            <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+            <workSkill>Crafting</workSkill>
+            <effectWorking>Smith</effectWorking>
+            <soundWorking>Recipe_Machining</soundWorking>
+            <unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+        </recipeMaker>
+        <statBases>
+            <WorkToMake>4000</WorkToMake>
+            <MaxHitPoints>80</MaxHitPoints>
+            <Mass>0.2</Mass>
+            <DeteriorationRate>2.0</DeteriorationRate>
+            <Flammability>0</Flammability>
+        </statBases>
+        <thingCategories>
+            <li>SR_Upgrades</li>
+        </thingCategories>
+        <techLevel>Ultra</techLevel>
+    </ThingDef>
+
+    <!--Explosive Reactive Armor-->
+    <ThingDef ParentName="SR_MechUpgradeBase">
+        <defName>SR_Upgrade_ERA</defName>
+        <label>explosive reactive armor</label>
+        <description>The additional anti-explosion device suitable for the Sirius, model "Plate Armor III". This kind of explosive reactive armor can fully resist certain explosion damage and needs to be reinstalled after damage.</description>
+        <graphicData>
+            <texPath>Things/Items/SR_Upgrades/ERA</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <stackLimit>10</stackLimit>
+        <statBases>
+            <MaxHitPoints>100</MaxHitPoints>
+            <Mass>5.6</Mass>
+        </statBases>
+        <recipeMaker>
+            <researchPrerequisite>SR_UniversalUpgrade</researchPrerequisite>
+            <recipeUsers Inherit="False">
+                <li>SR_WorkBench</li>
+            </recipeUsers>
+            <displayPriority>200</displayPriority>
+        </recipeMaker>
+        <costList>
+            <SR_RefinedNanoDust>3</SR_RefinedNanoDust>
+            <SR_Ceramium>25</SR_Ceramium>
+            <Plasteel>25</Plasteel>
+        </costList>
+        <descriptionHyperlinks>
+            <ThingDef>SR_Sirius_MB</ThingDef>
+            <ThingDef>SR_Sirius_FB</ThingDef>
+            <ThingDef>SR_Sirius_TD</ThingDef>
+            <ThingDef>SR_Sirius_SF</ThingDef>
+            <ThingDef>SR_Sirius_AC</ThingDef>
+        </descriptionHyperlinks>
+        <tradeability>Sellable</tradeability>
+        <comps>
+            <li Class="SRM.CompProperties_SelectInstall">
+                <addsHediff>SR_ERA</addsHediff>
+                <effecterDef>ConstructMetal</effecterDef>
+                <singleInstall>false</singleInstall>
+                <targetBodyPart>
+                    <li>MechanicalThoraxCanManipulate</li>
+                </targetBodyPart>
+                <canUninstalled>false</canUninstalled>
+                <allowedPawn>
+                    <li>SR_Sirius_MB</li>
+                    <li>SR_Sirius_FB</li>
+                    <li>SR_Sirius_TD</li>
+                    <li>SR_Sirius_SF</li>
+                    <li>SR_Sirius_AC</li>
+                </allowedPawn>
+                <canNotInstallWith>
+                    <li>SR_AE</li>
+                    <li>SR_AC</li>
+                </canNotInstallWith>
+            </li>
+        </comps>
+    </ThingDef>
+    <!--Eglin Armor-->
+    <ThingDef ParentName="SR_MechUpgradeBase">
+        <defName>SR_Upgrade_EglinArmor</defName>
+        <label>eglin armor</label>
+        <description>The temporary armor made of eglin alloy, which is suitable for the Sirius, is solid and heavy, and can effectively resist various explosions and light weapon fires. This kind of armor can significantly reduce the explosion damage and bullet damage received. It needs to be reinstalled after damage.</description>
+        <graphicData>
+            <texPath>Things/Items/SR_Upgrades/ArmorEglin</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <stackLimit>5</stackLimit>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <Mass>18.2</Mass>
+        </statBases>
+        <recipeMaker>
+            <researchPrerequisite>SR_UniversalUpgrade</researchPrerequisite>
+            <recipeUsers Inherit="False">
+                <li>SR_WorkBench</li>
+
+            </recipeUsers>
+            <displayPriority>200</displayPriority>
+        </recipeMaker>
+        <costList>
+            <SR_Eglin>150</SR_Eglin>
+            <SR_Ceramium>20</SR_Ceramium>
+            <Plasteel>25</Plasteel>
+        </costList>
+        <descriptionHyperlinks>
+            <ThingDef>SR_Sirius_MB</ThingDef>
+            <ThingDef>SR_Sirius_FB</ThingDef>
+            <ThingDef>SR_Sirius_TD</ThingDef>
+            <ThingDef>SR_Sirius_SF</ThingDef>
+            <ThingDef>SR_Sirius_AC</ThingDef>
+        </descriptionHyperlinks>
+        <tradeability>Sellable</tradeability>
+        <comps>
+            <li Class="SRM.CompProperties_SelectInstall">
+                <addsHediff>SR_AE</addsHediff>
+                <effecterDef>ConstructMetal</effecterDef>
+                <singleInstall>false</singleInstall>
+                <targetBodyPart>
+                    <li>MechanicalThoraxCanManipulate</li>
+                </targetBodyPart>
+                <canUninstalled>false</canUninstalled>
+                <allowedPawn>
+                    <li>SR_Sirius_MB</li>
+                    <li>SR_Sirius_FB</li>
+                    <li>SR_Sirius_TD</li>
+                    <li>SR_Sirius_SF</li>
+                    <li>SR_Sirius_AC</li>
+                </allowedPawn>
+                <canNotInstallWith>
+                    <li>SR_ERA</li>
+                    <li>SR_AC</li>
+                </canNotInstallWith>
+            </li>
+        </comps>
+    </ThingDef>
+    <!--Cera Armor-->
+    <ThingDef ParentName="SR_MechUpgradeBase">
+        <defName>SR_Upgrade_CeramiumArmor</defName>
+        <label>ceramium armor</label>
+        <description>The temporary armor made of ceramium suitable for various types of drones can effectively resist all kinds of explosions and light weapon fires. This kind of armor can reduce the explosion damage and bullet damage received. It needs to be reinstalled after damage.</description>
+        <graphicData>
+            <texPath>Things/Items/SR_Upgrades/ArmorCera</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <stackLimit>5</stackLimit>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <Mass>18.2</Mass>
+        </statBases>
+        <recipeMaker>
+            <researchPrerequisite>SR_UniversalUpgrade</researchPrerequisite>
+            <recipeUsers Inherit="False">
+                <li>SR_WorkBench</li>
+
+            </recipeUsers>
+            <displayPriority>200</displayPriority>
+        </recipeMaker>
+        <costList>
+            <SR_Eglin>10</SR_Eglin>
+            <SR_Ceramium>200</SR_Ceramium>
+            <Plasteel>25</Plasteel>
+        </costList>
+        <descriptionHyperlinks>
+            <ThingDef>SR_Sirius_MB</ThingDef>
+            <ThingDef>SR_Sirius_FB</ThingDef>
+            <ThingDef>SR_Sirius_TD</ThingDef>
+            <ThingDef>SR_Sirius_SF</ThingDef>
+            <ThingDef>SR_Sirius_AC</ThingDef>
+            <ThingDef>SR_Lyra_Luminance</ThingDef>
+            <ThingDef>SR_Lyra_Polarday</ThingDef>
+            <ThingDef>SR_Lyra_StarFire</ThingDef>
+            <ThingDef>SR_Hercules</ThingDef>
+        </descriptionHyperlinks>
+        <tradeability>Sellable</tradeability>
+        <comps>
+            <li Class="SRM.CompProperties_SelectInstall">
+                <addsHediff>SR_AC</addsHediff>
+                <effecterDef>ConstructMetal</effecterDef>
+                <singleInstall>false</singleInstall>
+                <targetBodyPart>
+                    <li>MechanicalThoraxCanManipulate</li>
+                </targetBodyPart>
+                <canUninstalled>false</canUninstalled>
+                <allowedPawn>
+                    <li>SR_Sirius_MB</li>
+                    <li>SR_Sirius_FB</li>
+                    <li>SR_Sirius_TD</li>
+                    <li>SR_Sirius_SF</li>
+                    <li>SR_Sirius_AC</li>
+                    <li>SR_Lyra_Luminance</li>
+                    <li>SR_Lyra_Polarday</li>
+                    <li>SR_Lyra_StarFire</li>
+                    <li>SR_Hercules</li>
+                </allowedPawn>
+                <canNotInstallWith>
+                    <li>SR_ERA</li>
+                    <li>SR_AE</li>
+                </canNotInstallWith>
+            </li>
+        </comps>
+    </ThingDef>
+    <!--SuperCharger-->
+    <ThingDef ParentName="SR_MechUpgradeBase">
+        <defName>SR_Upgrade_SuperCharger</defName>
+        <label>reactor super-charger</label>
+        <description>An energy supply enhancer suitable for the Sirius, which enhances mobility and carrying capacity in all directions at the cost of greater energy consumption.</description>
+        <graphicData>
+            <texPath>Things/Items/SR_Upgrades/SuperCharger</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <stackLimit>5</stackLimit>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <Mass>6.3</Mass>
+        </statBases>
+        <recipeMaker>
+            <researchPrerequisite>SR_UniversalUpgrade</researchPrerequisite>
+            <recipeUsers Inherit="False">
+                <li>SR_WorkBench</li>
+
+            </recipeUsers>
+            <displayPriority>200</displayPriority>
+        </recipeMaker>
+        <costList>
+            <SR_Component>5</SR_Component>
+            <SR_Ceramium>20</SR_Ceramium>
+            <ComponentSpacer>1</ComponentSpacer>
+        </costList>
+        <descriptionHyperlinks>
+            <ThingDef>SR_Sirius_MB</ThingDef>
+            <ThingDef>SR_Sirius_FB</ThingDef>
+            <ThingDef>SR_Sirius_TD</ThingDef>
+            <ThingDef>SR_Sirius_SF</ThingDef>
+            <ThingDef>SR_Sirius_AC</ThingDef>
+            <ThingDef>SR_Lyra_Luminance</ThingDef>
+            <ThingDef>SR_Lyra_Polarday</ThingDef>
+            <ThingDef>SR_Lyra_StarFire</ThingDef>
+        </descriptionHyperlinks>
+        <tradeability>Sellable</tradeability>
+        <comps>
+            <li Class="SRM.CompProperties_SelectInstall">
+                <addsHediff>SR_SC</addsHediff>
+                <effecterDef>ConstructMetal</effecterDef>
+                <singleInstall>true</singleInstall>
+                <targetBodyPart>
+                    <li>Reactor</li>
+                </targetBodyPart>
+                <allowedPawn>
+                    <li>SR_Sirius_MB</li>
+                    <li>SR_Sirius_FB</li>
+                    <li>SR_Sirius_TD</li>
+                    <li>SR_Sirius_SF</li>
+                    <li>SR_Sirius_AC</li>
+                    <li>SR_Lyra_Luminance</li>
+                    <li>SR_Lyra_Polarday</li>
+                    <li>SR_Lyra_StarFire</li>
+                </allowedPawn>
+                <canNotInstallWith>
+                </canNotInstallWith>
+            </li>
+        </comps>
+    </ThingDef>
+    <!--Fire Control System-->
+    <ThingDef ParentName="SR_MechUpgradeBase">
+        <defName>SR_Upgrade_FCS</defName>
+        <label>fire control system</label>
+        <description>The upgrade of the aiming assistance system suitable for Sirius has significantly increased the aiming speed of the mechanical body at the cost of greater energy consumption.</description>
+        <graphicData>
+            <texPath>Things/Items/SR_Upgrades/FCS</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <stackLimit>5</stackLimit>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <Mass>6.3</Mass>
+        </statBases>
+        <recipeMaker>
+            <researchPrerequisite>SR_UniversalUpgrade</researchPrerequisite>
+            <recipeUsers Inherit="False">
+                <li>SR_WorkBench</li>
+
+            </recipeUsers>
+            <displayPriority>200</displayPriority>
+        </recipeMaker>
+        <costList>
+            <SR_Component>3</SR_Component>
+            <Plasteel>20</Plasteel>
+            <ComponentSpacer>2</ComponentSpacer>
+        </costList>
+        <descriptionHyperlinks>
+            <ThingDef>SR_Sirius_MB</ThingDef>
+            <ThingDef>SR_Sirius_FB</ThingDef>
+            <ThingDef>SR_Sirius_TD</ThingDef>
+            <ThingDef>SR_Sirius_SF</ThingDef>
+            <ThingDef>SR_Sirius_AC</ThingDef>
+            <ThingDef>SR_Lyra_Luminance</ThingDef>
+            <ThingDef>SR_Lyra_Polarday</ThingDef>
+            <ThingDef>SR_Lyra_StarFire</ThingDef>
+        </descriptionHyperlinks>
+        <tradeability>Sellable</tradeability>
+        <comps>
+            <li Class="SRM.CompProperties_SelectInstall">
+                <addsHediff>SR_FCS</addsHediff>
+                <effecterDef>ConstructMetal</effecterDef>
+                <singleInstall>true</singleInstall>
+                <targetBodyPart>
+                    <li>ArtificialBrain</li>
+                </targetBodyPart>
+                <allowedPawn>
+                    <li>SR_Sirius_MB</li>
+                    <li>SR_Sirius_FB</li>
+                    <li>SR_Sirius_TD</li>
+                    <li>SR_Sirius_SF</li>
+                    <li>SR_Sirius_AC</li>
+                    <li>SR_Lyra_Luminance</li>
+                    <li>SR_Lyra_Polarday</li>
+                    <li>SR_Lyra_StarFire</li>
+                </allowedPawn>
+                <canNotInstallWith>
+                </canNotInstallWith>
+            </li>
+        </comps>
+    </ThingDef>
+    <!--Ground Nail-->
+    <ThingDef ParentName="SR_MechUpgradeBase">
+        <defName>SR_Upgrade_GN</defName>
+        <label>ground nail</label>
+        <description>The foot hydraulically driven ground studs adapted for the Lyra will expand and penetrate the ground when the mechanical body is in static shooting to reduce the recoil force caused by shooting. Its side effect is the penalty in terms of movement speed.</description>
+        <graphicData>
+            <texPath>Things/Items/SR_Upgrades/GroundNail</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <stackLimit>5</stackLimit>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <Mass>6.3</Mass>
+        </statBases>
+        <recipeMaker>
+            <researchPrerequisite>SR_UniversalUpgrade</researchPrerequisite>
+            <recipeUsers Inherit="False">
+                <li>SR_WorkBench</li>
+
+            </recipeUsers>
+            <displayPriority>200</displayPriority>
+        </recipeMaker>
+        <costList>
+            <SR_Ceramium>15</SR_Ceramium>
+            <Plasteel>20</Plasteel>
+            <ComponentIndustrial>2</ComponentIndustrial>
+        </costList>
+        <descriptionHyperlinks>
+            <ThingDef>SR_Lyra_Luminance</ThingDef>
+            <ThingDef>SR_Lyra_Polarday</ThingDef>
+            <ThingDef>SR_Lyra_StarFire</ThingDef>
+        </descriptionHyperlinks>
+        <tradeability>Sellable</tradeability>
+        <comps>
+            <li Class="SRM.CompProperties_SelectInstall">
+                <addsHediff>SR_GN</addsHediff>
+                <effecterDef>ConstructMetal</effecterDef>
+                <singleInstall>true</singleInstall>
+                <targetBodyPart />
+                <allowedPawn>
+                    <li>SR_Lyra_Luminance</li>
+                    <li>SR_Lyra_Polarday</li>
+                    <li>SR_Lyra_StarFire</li>
+                </allowedPawn>
+                <canNotInstallWith>
+                </canNotInstallWith>
+            </li>
+        </comps>
+    </ThingDef>
+    <!--HydraulicSkeleton-->
+    <ThingDef ParentName="SR_MechUpgradeBase">
+        <defName>SR_Upgrade_HS</defName>
+        <label>hydraulic skeleton</label>
+        <description>A heavy-duty hydraulic device suitable for the Sirius enhances mobility and carrying capacity at the cost of greater energy consumption.</description>
+        <graphicData>
+            <texPath>Things/Items/SR_Upgrades/HydraulicSkeleton</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <stackLimit>5</stackLimit>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <Mass>6.3</Mass>
+        </statBases>
+        <recipeMaker>
+            <researchPrerequisite>SR_UniversalUpgrade</researchPrerequisite>
+            <recipeUsers Inherit="False">
+                <li>SR_WorkBench</li>
+
+            </recipeUsers>
+            <displayPriority>200</displayPriority>
+        </recipeMaker>
+        <costList>
+            <SR_Ceramium>15</SR_Ceramium>
+            <Plasteel>20</Plasteel>
+            <ComponentIndustrial>5</ComponentIndustrial>
+        </costList>
+        <descriptionHyperlinks>
+            <ThingDef>SR_Sirius_MB</ThingDef>
+            <ThingDef>SR_Sirius_FB</ThingDef>
+            <ThingDef>SR_Sirius_TD</ThingDef>
+            <ThingDef>SR_Sirius_SF</ThingDef>
+            <ThingDef>SR_Sirius_AC</ThingDef>
+        </descriptionHyperlinks>
+        <tradeability>Sellable</tradeability>
+        <comps>
+            <li Class="SRM.CompProperties_SelectInstall">
+                <addsHediff>SR_HS</addsHediff>
+                <effecterDef>ConstructMetal</effecterDef>
+                <singleInstall>true</singleInstall>
+                <targetBodyPart>
+                    <li>MechanicalThoraxCanManipulate</li>
+                </targetBodyPart>
+                <allowedPawn>
+                    <li>SR_Sirius_MB</li>
+                    <li>SR_Sirius_FB</li>
+                    <li>SR_Sirius_TD</li>
+                    <li>SR_Sirius_SF</li>
+                    <li>SR_Sirius_AC</li>
+                </allowedPawn>
+                <canNotInstallWith>
+                </canNotInstallWith>
+            </li>
+        </comps>
+    </ThingDef>
+    <!--APS-->
+    <ThingDef ParentName="SR_MechUpgradeBase">
+        <defName>SR_Upgrade_APS</defName>
+        <label>active protection systems</label>
+        <description>A complete set of active defense systems usually installed on heavy and even super-heavy combat drone, with probes that can be actively switched on and off, will attempt to launch interceptor projectiles to destroy the projectiles when there are high-speed approaching projectiles nearby. Increase energy consumption when activated. This upgrade is regarded as part of the ammunition rack.\n\nIt is good at intercepting a large number of low-speed heavy projectiles. ex: triple rocket</description>
+        <graphicData>
+            <texPath>Things/Items/SR_Upgrades/ControlLink</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <stackLimit>1</stackLimit>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <Mass>6.3</Mass>
+        </statBases>
+        <recipeMaker>
+            <researchPrerequisite>SR_UniversalUpgrade</researchPrerequisite>
+            <recipeUsers Inherit="False">
+                <li>SR_WorkBench</li>
+
+            </recipeUsers>
+            <displayPriority>200</displayPriority>
+        </recipeMaker>
+        <costList>
+            <SR_Component>10</SR_Component>
+            <SR_Ceramium>20</SR_Ceramium>
+            <Plasteel>25</Plasteel>
+        </costList>
+        <descriptionHyperlinks>
+            <ThingDef>SR_Sirius_MB</ThingDef>
+            <ThingDef>SR_Sirius_FB</ThingDef>
+            <ThingDef>SR_Sirius_TD</ThingDef>
+            <ThingDef>SR_Lyra_Polarday</ThingDef>
+        </descriptionHyperlinks>
+        <tradeability>Sellable</tradeability>
+        <comps>
+            <li Class="SRM.CompProperties_SelectInstall">
+                <addsHediff>SR_IU</addsHediff>
+                <effecterDef>ConstructMetal</effecterDef>
+                <singleInstall>true</singleInstall>
+                <targetBodyPart>
+                    <li>SR_AmmoRack</li>
+                </targetBodyPart>
+                <allowedPawn>
+                    <li>SR_Sirius_MB</li>
+                    <li>SR_Sirius_FB</li>
+                    <li>SR_Sirius_TD</li>
+                    <li>SR_Lyra_Polarday</li>
+                </allowedPawn>
+                <canNotInstallWith>
+                    <li>SR_IUL</li>
+                </canNotInstallWith>
+            </li>
+        </comps>
+    </ThingDef>
+    <!--APS_Laser-->
+    <ThingDef ParentName="SR_MechUpgradeBase">
+        <defName>SR_Upgrade_APS_Laser</defName>
+        <label>active protection systems(laser)</label>
+        <description>A complete set of laser active defense systems usually installed on heavy and even super-heavy combat drone, with probes that can be actively switched on and off, will attempt to continuously focus on interceptor projectiles to destroy the projectiles when there are high-speed approaching projectiles nearby, and consume a large amount of energy. Increase energy consumption when activated. This upgrade is regarded as part of the ammunition rack. \n\nIt is good at intercepting high-speed projectiles. ex: Tank-Destroyer's railgun</description>
+        <graphicData>
+            <texPath>Things/Items/SR_Upgrades/APSL</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <stackLimit>1</stackLimit>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <Mass>6.3</Mass>
+        </statBases>
+        <recipeMaker>
+            <researchPrerequisite>SR_UniversalUpgrade</researchPrerequisite>
+            <recipeUsers Inherit="False">
+                <li>SR_WorkBench</li>
+
+            </recipeUsers>
+            <displayPriority>200</displayPriority>
+        </recipeMaker>
+        <costList>
+            <ComponentSpacer>1</ComponentSpacer>
+            <SR_Component>10</SR_Component>
+            <SR_Ceramium>20</SR_Ceramium>
+            <Plasteel>25</Plasteel>
+        </costList>
+        <descriptionHyperlinks>
+            <ThingDef>SR_Sirius_MB</ThingDef>
+            <ThingDef>SR_Sirius_FB</ThingDef>
+            <ThingDef>SR_Sirius_TD</ThingDef>
+        </descriptionHyperlinks>
+        <tradeability>Sellable</tradeability>
+        <comps>
+            <li Class="SRM.CompProperties_SelectInstall">
+                <addsHediff>SR_IUL</addsHediff>
+                <effecterDef>ConstructMetal</effecterDef>
+                <singleInstall>true</singleInstall>
+                <targetBodyPart>
+                    <li>SR_AmmoRack</li>
+                </targetBodyPart>
+                <allowedPawn>
+                    <li>SR_Sirius_MB</li>
+                    <li>SR_Sirius_FB</li>
+                    <li>SR_Sirius_TD</li>
+                </allowedPawn>
+                <canNotInstallWith>
+                    <li>SR_IU</li>
+                </canNotInstallWith>
+            </li>
+        </comps>
+    </ThingDef>
+    <!--APS_GL-->
+    <ThingDef ParentName="SR_MechUpgradeBase">
+        <defName>SR_Upgrade_APS_GL</defName>
+        <label>active protection systems(grenade)</label>
+        <description>A complete set of active defense systems usually installed on heavy and even super-heavy combat drone, with probes that can be actively switched on and off, will attempt to fire interceptor grenades to destroy the projectiles when there are high-speed approaching projectiles nearby. Intercepting grenades can detonate target projectiles, posing a potential risk of accidental injury to nearby units. Increase energy consumption when activated. This upgrade is regarded as part of the ammunition rack.\n\nIt is good at precisely intercepting high-threat projectiles. ex: hellsphere cannon</description>
+        <graphicData>
+            <texPath>Things/Items/SR_Upgrades/APS</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <stackLimit>1</stackLimit>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <Mass>6.3</Mass>
+        </statBases>
+        <recipeMaker>
+            <researchPrerequisite>SR_UniversalUpgrade</researchPrerequisite>
+            <recipeUsers Inherit="False">
+                <li>SR_WorkBench</li>
+
+            </recipeUsers>
+            <displayPriority>200</displayPriority>
+        </recipeMaker>
+        <costList>
+            <SR_Component>8</SR_Component>
+            <SR_Ceramium>20</SR_Ceramium>
+            <Plasteel>25</Plasteel>
+        </costList>
+        <descriptionHyperlinks>
+            <ThingDef>SR_Sirius_MB</ThingDef>
+            <ThingDef>SR_Sirius_FB</ThingDef>
+            <ThingDef>SR_Sirius_TD</ThingDef>
+        </descriptionHyperlinks>
+        <tradeability>Sellable</tradeability>
+        <comps>
+            <li Class="SRM.CompProperties_SelectInstall">
+                <addsHediff>SR_IUG</addsHediff>
+                <effecterDef>ConstructMetal</effecterDef>
+                <singleInstall>true</singleInstall>
+                <targetBodyPart>
+                    <li>SR_AmmoRack</li>
+                </targetBodyPart>
+                <allowedPawn>
+                    <li>SR_Sirius_MB</li>
+                    <li>SR_Sirius_FB</li>
+                    <li>SR_Sirius_TD</li>
+                </allowedPawn>
+                <canNotInstallWith>
+                    <li>SR_IUL</li>
+                    <li>SR_IU</li>
+                </canNotInstallWith>
+            </li>
+        </comps>
+    </ThingDef>
+    <![CDATA[
+    <!--Compartment-->
+    <ThingDef ParentName="SR_MechUpgradeBase">
+        <defName>SR_Upgrade_Compartment</defName>
+        <label>explosion proof compartment</label>
+        <description>A set of enhanced ammunition storage devices, with ammunition stored in Eglin alloy-reinforced compartments, can effectively reduce the risk of ammunition rack marmarization and damage, but significantly increase the weight of the machine.</description>
+        <graphicData>
+            <texPath>Things/Items/SR_Upgrades/Compartment</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <stackLimit>1</stackLimit>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <Mass>6.3</Mass>
+        </statBases>
+        <recipeMaker>
+            <researchPrerequisite>SR_UniversalUpgrade</researchPrerequisite>
+            <recipeUsers Inherit="False">
+                <li>SR_WorkBench</li>
+
+            </recipeUsers>
+            <displayPriority>200</displayPriority>
+        </recipeMaker>
+        <costList>
+            <SR_Component>1</SR_Component>
+            <SR_Eglin>150</SR_Eglin>
+            <Plasteel>50</Plasteel>
+        </costList>
+        <descriptionHyperlinks>
+            <ThingDef>SR_Sirius_MB</ThingDef>
+            <ThingDef>SR_Sirius_FB</ThingDef>
+            <ThingDef>SR_Sirius_TD</ThingDef>
+        </descriptionHyperlinks>
+        <tradeability>Sellable</tradeability>
+        <comps>
+            <li Class="SRM.CompProperties_SelectInstall">
+                <addsHediff>SR_EPC</addsHediff>
+                <effecterDef>ConstructMetal</effecterDef>
+                <singleInstall>true</singleInstall>
+                <targetBodyPart>
+                    <li>SR_AmmoRack</li>
+                </targetBodyPart>
+                <allowedPawn>
+                    <li>SR_Sirius_MB</li>
+                    <li>SR_Sirius_FB</li>
+                    <li>SR_Sirius_TD</li>
+                </allowedPawn>
+                <canNotInstallWith>
+                </canNotInstallWith>
+            </li>
+        </comps>
+    </ThingDef>
+    <!--Active explosion suppression system-->
+    <ThingDef ParentName="SR_MechUpgradeBase">
+        <defName>SR_Upgrade_Extinguisher</defName>
+        <label>active explosion suppression system</label>
+        <description>A set of solid thermoplastic foam spray device will be automatically triggered when the ammunition rack catches fire or malfunctions, reducing the risk of the ammunition rack exploding as a martyr.</description>
+        <graphicData>
+            <texPath>Things/Items/SR_Upgrades/Extinguisher</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <stackLimit>1</stackLimit>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <Mass>6.3</Mass>
+        </statBases>
+        <recipeMaker>
+            <researchPrerequisite>SR_UniversalUpgrade</researchPrerequisite>
+            <recipeUsers Inherit="False">
+                <li>SR_WorkBench</li>
+
+            </recipeUsers>
+            <displayPriority>200</displayPriority>
+        </recipeMaker>
+        <costList>
+            <SR_Component>2</SR_Component>
+            <Plasteel>30</Plasteel>
+            <ComponentIndustrial>15</ComponentIndustrial>
+        </costList>
+        <descriptionHyperlinks>
+            <ThingDef>SR_Sirius_MB</ThingDef>
+            <ThingDef>SR_Sirius_FB</ThingDef>
+            <ThingDef>SR_Sirius_TD</ThingDef>
+            <ThingDef>SR_Sirius_SF</ThingDef>
+            <ThingDef>SR_Sirius_AC</ThingDef>
+        </descriptionHyperlinks>
+        <tradeability>Sellable</tradeability>
+        <comps>
+            <li Class="SRM.CompProperties_SelectInstall">
+                <addsHediff>SR_AESS</addsHediff>
+                <effecterDef>ConstructMetal</effecterDef>
+                <singleInstall>true</singleInstall>
+                <targetBodyPart>
+                    <li>SR_AmmoRack</li>
+                </targetBodyPart>
+                <allowedPawn>
+                    <li>SR_Sirius_MB</li>
+                    <li>SR_Sirius_FB</li>
+                    <li>SR_Sirius_TD</li>
+                    <li>SR_Sirius_SF</li>
+                    <li>SR_Sirius_AC</li>
+                </allowedPawn>
+                <canNotInstallWith>
+                </canNotInstallWith>
+            </li>
+        </comps>
+    </ThingDef> 
+    ]]>
+    <!--Loader-->
+    <ThingDef ParentName="SR_MechUpgradeBase">
+        <defName>SR_Upgrade_Loader</defName>
+        <label>loader</label>
+        <description>It is suitable for auxiliary loading devices with automatic loading machines and can significantly accelerate the loading speed without the need for additional energy supply.</description>
+        <graphicData>
+            <texPath>Things/Items/SR_Upgrades/Loader</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <stackLimit>1</stackLimit>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <Mass>6.3</Mass>
+        </statBases>
+        <recipeMaker>
+            <researchPrerequisite>SR_UniversalUpgrade</researchPrerequisite>
+            <recipeUsers Inherit="False">
+                <li>SR_WorkBench</li>
+
+            </recipeUsers>
+            <displayPriority>200</displayPriority>
+        </recipeMaker>
+        <costList>
+            <SR_Component>2</SR_Component>
+            <Plasteel>30</Plasteel>
+            <ComponentIndustrial>15</ComponentIndustrial>
+        </costList>
+        <descriptionHyperlinks>
+            <ThingDef>SR_Sirius_MB</ThingDef>
+            <ThingDef>SR_Sirius_FB</ThingDef>
+            <ThingDef>SR_Sirius_TD</ThingDef>
+            <ThingDef>SR_Sirius_SF</ThingDef>
+            <ThingDef>SR_Sirius_AC</ThingDef>
+        </descriptionHyperlinks>
+        <tradeability>Sellable</tradeability>
+        <comps>
+            <li Class="SRM.CompProperties_SelectInstall">
+                <addsHediff>SR_Loader</addsHediff>
+                <effecterDef>ConstructMetal</effecterDef>
+                <singleInstall>true</singleInstall>
+                <targetBodyPart>
+                    <li>SR_AmmoRack</li>
+                </targetBodyPart>
+                <allowedPawn>
+                    <li>SR_Sirius_MB</li>
+                    <li>SR_Sirius_FB</li>
+                    <li>SR_Sirius_TD</li>
+                    <li>SR_Sirius_SF</li>
+                    <li>SR_Sirius_AC</li>
+                </allowedPawn>
+                <canNotInstallWith>
+                </canNotInstallWith>
+            </li>
+        </comps>
+    </ThingDef>
+</Defs>

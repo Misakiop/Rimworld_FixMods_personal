@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AbilityDef>
+    <defName>SR_ElectricArc</defName>
+    <label>electric arc</label>
+    <description>Activate the psychic connection of the handle of the staff, release all the charges stored on the tip of the staff, and launch a powerful lightning strike to attack enemies within a certain range.\n\nIt will have greater power in special weather conditions or when hitting mechanoid.</description>
+    <iconPath>Icons/Ability/Weapons/Spark</iconPath>
+    <cooldownTicksRange>300</cooldownTicksRange>
+    <displayOrder>200</displayOrder>
+    <aiCanUse>true</aiCanUse>
+    <warmupSound>PsycastCastLoop</warmupSound>
+    <abilityClass>MihoLib.MihoPsycast</abilityClass>
+    <category>Psychic</category>
+    <level>2</level>
+    <statBases>
+      <Ability_EntropyGain>120</Ability_EntropyGain>
+      <Ability_PsyfocusCost>0.02</Ability_PsyfocusCost>
+    </statBases>
+    <verbProperties>
+      <verbClass>MihoLib.Verb_MihoCastPsycast</verbClass>
+      <range>23.9</range>
+      <warmupTime>1.5</warmupTime>
+      <soundCast>Explosion_EMP</soundCast>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityLaunchProjectile">
+        <projectileDef>SR_PsychicElectricArc</projectileDef>
+        <compClass>SRM.CompAbilityEffect_LaunchProjectileWithPreview</compClass>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="AzWeaponLib.HediffTurret.TurretAbility">
+        <priority>150</priority>
+        <hediffDef IsNull="true" />
+      </li>
+    </modExtensions>
+  </AbilityDef>
+
+  <ThingDef ParentName="BaseBullet" Name="SR_ElectricArcBase">
+    <defName>SR_ElectricArc</defName>
+    <label>Electric Arc</label>
+    <graphicData>
+      <texPath>Things/NullDraw</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+      <damageDef>Burn</damageDef>
+      <speed>200</speed>
+      <damageAmountBase>45</damageAmountBase>
+      <armorPenetrationBase>1</armorPenetrationBase>
+      <extraDamages>
+        <li>
+          <def>EMP</def>
+          <amount>15</amount>
+        </li>
+        <li>
+          <def>Stun</def>
+          <amount>15</amount>
+          <chance>0.3</chance>
+        </li>
+      </extraDamages>
+    </projectile>
+    <thingClass>AzWeaponLib.SpecialProjectile.ElectricArc</thingClass>
+    <modExtensions>
+      <li Class="AzWeaponLib.SpecialProjectile.ElectricArcDef">
+        <noDeviation>true</noDeviation>        <!-- 无偏 -->
+        <conductChance>0.75</conductChance>        <!-- 基础传导几率 -->
+        <conductRange>2.9</conductRange>        <!-- 基础传导距离 -->
+        <conductChanceExtra>1.0</conductChanceExtra>        <!-- 特殊情况下传导几率 -->
+        <conductRangeExtra>6.9</conductRangeExtra>        <!-- 特殊情况下传导几率 -->
+        <damageMultiplierExtra>2.0</damageMultiplierExtra>        <!-- 特殊情况下伤害乘数 -->
+        <penetrationMultiplierExtra>2.0</penetrationMultiplierExtra>        <!-- 特殊情况下穿甲乘数 -->
+        <damageMultiplierPerConduct>0.8</damageMultiplierPerConduct>        <!-- 每次传导衰减至 -->
+        <conductTicks>6</conductTicks>        <!-- 传导时间 -->
+        <fleckDef>LineEMP</fleckDef>        <!-- 传导特效 -->
+        <hediffDefsToExtra>          <!-- 特殊情况 -->
+          <li>WaterInEyes</li>
+        </hediffDefsToExtra>
+        <weatherDefsToExtra>          <!-- 特殊情况 -->
+          <li>Rain</li>
+          <li>RainyThunderstorm</li>
+          <li>FoggyRain</li>
+          <li MayRequire="Ludeon.RimWorld.Anomaly">BloodRain</li>
+        </weatherDefsToExtra>        <!-- 特殊情况 -->
+        <gameConditionDefsToExtra>
+          <li>Flashstorm</li>
+        </gameConditionDefsToExtra>
+      </li>
+    </modExtensions>
+  </ThingDef>
+
+  <ThingDef ParentName="SR_ElectricArcBase">
+    <defName>SR_PsychicElectricArc</defName>
+    <label>Electric Arc</label>
+    <thingClass>SRM.PsychicElectricArc</thingClass>
+    <projectile Inherit="False">
+      <damageDef>Burn</damageDef>
+      <speed>200</speed>
+      <damageAmountBase>30</damageAmountBase>
+      <armorPenetrationBase>1</armorPenetrationBase>
+      <extraDamages>
+        <li>
+          <def>EMP</def>
+          <amount>15</amount>
+        </li>
+        <li>
+          <def>Stun</def>
+          <amount>15</amount>
+          <chance>0.3</chance>
+        </li>
+      </extraDamages>
+    </projectile>
+  </ThingDef>
+</Defs>

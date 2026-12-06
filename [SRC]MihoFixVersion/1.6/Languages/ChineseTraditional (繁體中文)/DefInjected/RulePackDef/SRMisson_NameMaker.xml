@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>r_name->"The Star Architect"</li>
+  -->
+  <NamerFaction_SR_SRC_Researcher.rulePack.rulesStrings>
+    <li>r_name->“星造”</li>
+  </NamerFaction_SR_SRC_Researcher.rulePack.rulesStrings>
+  
+</LanguageData>

@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN:
+    <li>questDescription-></li>
+  -->
+  <SR_StudentJoins.questDescriptionRules.rulesStrings><li>questDescription->学生加入</li></SR_StudentJoins.questDescriptionRules.rulesStrings>
+  <!-- EN:
+    <li>questName->Student joins</li>
+  -->
+  <SR_StudentJoins.questNameRules.rulesStrings><li>questName->学生加入</li></SR_StudentJoins.questNameRules.rulesStrings>
+
+  
+</LanguageData>

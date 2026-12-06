@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AlienRace.AlienBackstoryDef Name="SR_BaseBackstory_Military" Abstract="True">
+    <disallowedTraitsChance>
+      <li>
+        <defName Degree="-1">Beauty</defName>
+      </li>
+      <li>
+        <defName Degree="-2">Beauty</defName>
+      </li>
+    </disallowedTraitsChance>
+    <forcedHediffs>
+      <li MayRequire="mihotattoo.outremer">Miho_TattooPrepare</li>
+    </forcedHediffs>
+    <bodyTypeMale>Thin</bodyTypeMale>
+    <bodyTypeFemale>Female</bodyTypeFemale>
+    <slot>Adulthood</slot>
+    <spawnCategories>
+      <li>SR_Corp_Ground</li>
+      <li>SR_Corp_Armed</li>
+    </spawnCategories>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Infantry-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Military">
+    <defName>SR_Infantry</defName>
+    <title>miho ground force infantry</title>
+    <titleShort>ordinary infantry</titleShort>
+    <description>Belonging to the First Ground Unit of S.R.C, [PAWN_nameDef] is just an ordinary soldier. On those marches without transport planes, the only pleasure left was fiddling with the antennas on top of the accompanying mechanoids.</description>
+    
+    <skillGains>
+      <Shooting>5</Shooting>
+      <Melee>5</Melee>
+      <Intellectual>1</Intellectual>
+      <Cooking>3</Cooking>
+      <Medicine>2</Medicine>
+    </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Sniper-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Military">
+    <defName>SR_Sniper</defName>
+    <title>miho ground force sniper</title>
+    <titleShort>sniper</titleShort>
+    <description>Belonging to the First Ground Unit of S.R.C, [PAWN_nameDef] became a sniper through his own hard work. Long-term training has made {PAWN_pronoun} realize that killing enemies is not as simple as aiming and shooting.</description>
+    
+    <forcedTraits>
+      <ShootingAccuracy>1</ShootingAccuracy>
+    </forcedTraits>
+    <skillGains>
+      <Shooting>8</Shooting>
+      <Intellectual>2</Intellectual>
+      <Cooking>1</Cooking>
+    </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Gunner-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Military">
+    <defName>SR_Gunner</defName>
+    <title>miho ground force gunner</title>
+    <titleShort>gunner</titleShort>
+    <description>[PAWN_nameDef] has been serving as a gunner for the troops until the S.R.C's artillery drones were delivered to the ground. Although affiliated with the military, {PAWN_pronoun} is quite laid-back most of the time. After the artillery unmanned aircraft arrived at the base, {PAWN_pronoun} was left with nothing but transporting the shells.</description>
+    
+    <skillGains>
+      <Shooting>4</Shooting>
+      <Intellectual>1</Intellectual>
+      <Cooking>1</Cooking>
+    </skillGains>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Elite-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Military">
+    <defName>SR_Elite</defName>
+    <title>miho ground force elite</title>
+    <titleShort>elite</titleShort>
+    <description>[PAWN_nameDef] has participated in dozens of battles, big and small, and survived all of them with his own will and skills. Usually, {PAWN_pronoun} likes to listen to pop music with one ear and clear the scorched soil that has been plowed by artillery drones over and over again through thermal imaging.</description>
+    
+    <forcedTraits>
+      <Tough />
+    </forcedTraits>
+    <skillGains>
+      <Shooting>8</Shooting>
+      <Melee>5</Melee>
+      <Intellectual>2</Intellectual>
+      <Cooking>3</Cooking>
+      <Medicine>5</Medicine>
+    </skillGains>
+    <spawnCategories>
+      <li>SR_Corp_Elite</li>
+    </spawnCategories>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Commander-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Military">
+  <defName>SR_Commander</defName>
+  <title>frontline commander of S.R.C</title>
+  <titleShort>failed commander</titleShort>
+  <description>If it weren't for a mistake, [PAWN_nameDef] wouldn't have been demoted to the position of frontline commander, commanding every day at the risk of being blown up by artillery fire or drones. {PAWN_pronoun} regrets what he has done all the time, but this also makes {PAWN_objective} even less articulate.</description>
+  
+  <forcedTraits>
+    <Abrasive />
+  </forcedTraits>
+  <skillGains>
+    <Shooting>3</Shooting>
+    <Melee>3</Melee>
+    <Intellectual>4</Intellectual>
+    <Medicine>1</Medicine>
+    <Social>-3</Social>
+  </skillGains>
+  <spawnCategories>
+    <li>SR_Corp_Elite</li>
+  </spawnCategories>
+  </AlienRace.AlienBackstoryDef>
+
+  <!--SR_Maintenancer-->
+  <AlienRace.AlienBackstoryDef ParentName="SR_BaseBackstory_Military">
+    <defName>SR_Maintenancer</defName>
+    <title>miho maintenancer</title>
+    <titleShort>maintenancer</titleShort>
+    <description>[PAWN_nameDef] has always been very much looking forward to the military and the battlefield since childhood. However, due to his poor health since childhood, {PAWN_pronoun} could only be responsible for logistics and maintenance in the military. But despite this, {PAWN_pronoun} has never given up training himself, only hoping that one day he could pick up weapons and rush to the front line with his comrades.</description>
+    
+    <forcedTraits>
+      <Immunity>-1</Immunity>
+      <Nerves>1</Nerves>
+    </forcedTraits>
+    <skillGains>
+      <Shooting>2</Shooting>
+      <Melee>2</Melee>
+      <Medicine>4</Medicine>
+	  </skillGains>
+  </AlienRace.AlienBackstoryDef>
+</Defs>

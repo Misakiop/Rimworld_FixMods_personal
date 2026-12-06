@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <!--预处理-->
+    <Operation Class="PatchOperationConditional">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Miho"]/alienRace/generalSettings/alienPartGenerator/bodyAddons/li[ path="Miho/Addon/HairBack/HairBack"]/conditions</xpath>
+        <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Miho"]/alienRace/generalSettings/alienPartGenerator/bodyAddons/li[ path="Miho/Addon/HairBack/HairBack"]</xpath>
+            <value>
+                <conditions />
+            </value>
+        </nomatch>
+    </Operation>
+    <Operation Class="PatchOperationConditional">
+        <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Miho"]/alienRace/generalSettings/alienPartGenerator/bodyAddons/li[ path="Miho/Addon/Hair/Hair"]/conditions</xpath>
+        <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/AlienRace.ThingDef_AlienRace[defName="Alien_Miho"]/alienRace/generalSettings/alienPartGenerator/bodyAddons/li[ path="Miho/Addon/Hair/Hair"]</xpath>
+            <value>
+                <conditions />
+            </value>
+        </nomatch>
+    </Operation>
+
+    <!--根据背景变尾巴-->
+    <Operation Class="PatchOperationInsert">
+        <xpath>/Defs/AlienRace.ThingDef_AlienRace[defName='Alien_Miho']/alienRace/generalSettings/alienPartGenerator/bodyAddons/li[1]/extendedGraphics/Gene[1]</xpath>
+        <value>
+            <Backstory For="SR_Adult_PawnSpecial">SpecialPawn/Pawn/Tail/Tail_Akasagi</Backstory>
+        </value>
+    </Operation>
+
+    <!--征兆时的尾巴-->
+    <Operation Class="PatchOperationInsert">
+        <xpath>/Defs/AlienRace.ThingDef_AlienRace[defName='Alien_Miho']/alienRace/generalSettings/alienPartGenerator/bodyAddons/li[2]/extendedGraphics/Gene[1]</xpath>
+        <value>
+            <Backstory For="SR_Adult_PawnSpecial">SpecialPawn/Pawn/TailMoving/Tail_Akasagi_Battle</Backstory>
+        </value>
+    </Operation>
+
+    <!-- 头发-->
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/AlienRace.ThingDef_AlienRace[defName='Alien_Miho']/alienRace/generalSettings/alienPartGenerator/bodyAddons/li[3]/conditions</xpath>
+        <value>
+            <Not>
+                <Backstory>
+                    <backstory>SR_Adult_PawnSpecial</backstory>
+                </Backstory>
+            </Not>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/AlienRace.ThingDef_AlienRace[defName='Alien_Miho']/alienRace/generalSettings/alienPartGenerator/bodyAddons/li[4]/conditions</xpath>
+        <value>
+            <Not>
+                <Backstory>
+                    <backstory>SR_Adult_PawnSpecial</backstory>
+                </Backstory>
+            </Not>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/AlienRace.ThingDef_AlienRace[defName='Alien_Miho']/alienRace/generalSettings/alienPartGenerator/bodyAddons/li[5]/conditions</xpath>
+        <value>
+            <Not>
+                <Backstory>
+                    <backstory>SR_Adult_PawnSpecial</backstory>
+                </Backstory>
+            </Not>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationAdd">
+        <xpath>/Defs/AlienRace.ThingDef_AlienRace[defName='Alien_Miho']/alienRace/generalSettings/alienPartGenerator/bodyAddons/li[6]/conditions</xpath>
+        <value>
+            <Not>
+                <Backstory>
+                    <backstory>SR_Adult_PawnSpecial</backstory>
+                </Backstory>
+            </Not>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationInsert">
+        <xpath>/Defs/AlienRace.ThingDef_AlienRace[defName='Alien_Miho']/alienRace/generalSettings/alienPartGenerator/bodyAddons/li[7]</xpath>
+        <value>
+            <li>
+                <path>SpecialPawn/Pawn/Hair/Hair_Akasagi</path>
+                <inFrontOfBody>false</inFrontOfBody>
+                <layerInvert>false</layerInvert>
+                <colorChannel>hair</colorChannel>
+                <scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
+                <shaderType>Cutout</shaderType>
+                <alignWithHead>true</alignWithHead>
+                <angle>0</angle>
+                <offsets>
+                    <north>
+                        <layerOffset>-0.326</layerOffset>
+                        <bodyTypes>
+                            <Thin>(0,0)</Thin>
+                            <Female>(0,0)</Female>
+                            <Male>(0,0)</Male>
+
+                            <Child>(0,0.065)</Child>
+                            <Baby>(0,0.065)</Baby>
+                        </bodyTypes>
+                        <offset>(0,0)</offset>
+                    </north>
+                    <south>
+                        <layerOffset>-0.326</layerOffset>
+                        <bodyTypes>
+                            <Thin>(0,0)</Thin>
+                            <Female>(0,0)</Female>
+                            <Male>(0,0)</Male>
+                            <Child>(0,0.065)</Child>
+                            <Baby>(0,0.065)</Baby>
+                        </bodyTypes>
+                        <offset>(0,0)</offset>
+                    </south>
+                    <east>
+                        <layerOffset>-0.326</layerOffset>
+                        <bodyTypes>
+                            <Thin>(0,-0.001)</Thin>
+                            <Female>(0,-0.001)</Female>
+                            <Male>(0,-0.001)</Male>
+
+                            <Child>(0.03,0.041)</Child>
+                            <Baby>(0.03,0.041)</Baby>
+                        </bodyTypes>
+                        <offset>(0,0)</offset>
+                    </east>
+                </offsets>
+                <conditions>
+                    <Backstory>
+                        <backstory>SR_Adult_PawnSpecial</backstory>
+                    </Backstory>
+                </conditions>
+            </li>
+        </value>
+    </Operation>
+    <!--耳朵-->
+    <Operation Class="PatchOperationInsert">
+        <xpath>/Defs/AlienRace.ThingDef_AlienRace[defName='Alien_Miho']/alienRace/generalSettings/alienPartGenerator/bodyAddons/li[8]/extendedGraphics/Gene[1]</xpath>
+        <value>
+            <Backstory For="SR_Adult_PawnSpecial">SpecialPawn/Pawn/Ear/R/Ear_Akasagi_right</Backstory>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationInsert">
+        <xpath>/Defs/AlienRace.ThingDef_AlienRace[defName='Alien_Miho']/alienRace/generalSettings/alienPartGenerator/bodyAddons/li[9]/extendedGraphics/Gene[1]</xpath>
+        <value>
+            <Backstory For="SR_Adult_PawnSpecial">SpecialPawn/Pawn/Ear/R/Ear_Akasagi_right</Backstory>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationInsert">
+        <xpath>/Defs/AlienRace.ThingDef_AlienRace[defName='Alien_Miho']/alienRace/generalSettings/alienPartGenerator/bodyAddons/li[10]/extendedGraphics/Gene[1]</xpath>
+        <value>
+            <Backstory For="SR_Adult_PawnSpecial">SpecialPawn/Pawn/Ear/L/Ear_Akasagi_left</Backstory>
+        </value>
+    </Operation>
+    <Operation Class="PatchOperationInsert">
+        <xpath>/Defs/AlienRace.ThingDef_AlienRace[defName='Alien_Miho']/alienRace/generalSettings/alienPartGenerator/bodyAddons/li[11]/extendedGraphics/Gene[1]</xpath>
+        <value>
+            <Backstory For="SR_Adult_PawnSpecial">SpecialPawn/Pawn/Ear/L/Ear_Akasagi_left</Backstory>
+        </value>
+    </Operation>
+</Patch>

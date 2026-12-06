@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ThingDef ParentName="BuildingBase" Name="PowerPlant">
+    <defName>SR_Reactor_Large</defName>
+    <label>power plant</label>
+    <description>The simple Isaac configuration cold fusion reactor is a lightweight version of the reactor for ships. Buried under the reinforced eglin alloy shell are highly reactive substances maintained by the force field, which require a reactor beam stabilizer to stabilize and increase the reactor reaction rate. At most one reactor beam stabilizer can be connected in each orientation of the reactor, and each stabilizer will provide an additional output power of 10,000 W for the reactor. The stabilizer cannot be shared with other reactors.\n\nBefore use, a heavy cold fusion Core is first filled to provide start-up energy. Subsequently, the reactor will continuously consume reactive substances to generate electricity. If no fuel is filled, the core needs to be refilled to start up after the reaction substances are exhausted.\n\nThe reactor has a safety performance index. More well-powered stabilizers can increase this point. A reactor or stabilizer with too low durability will reduce this point. When the reaction activity exceeds the safety performance index, the reactor will be damaged and melt down after complete damage. Of course, meltdown can also be avoided by forcibly releasing all the reactive fuel in the buffer compartment.\n\nUnlike other reactors, this type of reactor generates very little waste heat and radiation pollution.</description>
+    <thingClass>Building</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <graphicData>
+      <texPath>Things/Buildings/SRReactor/Reactor</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(10,10)</drawSize>
+      <shadowData>
+        <volume>(1.93,1,1.69)</volume>
+        <offset>(-0.03,0,-0.1)</offset>
+      </shadowData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.9</fillPercent>
+    <pathCost>50</pathCost>
+    <rotatable>false</rotatable>
+    <blockWind>true</blockWind>
+    <statBases>
+      <MaxHitPoints>300</MaxHitPoints>
+      <WorkToBuild>2500</WorkToBuild>
+      <Flammability>0.3</Flammability>
+      <Beauty>5</Beauty>
+    </statBases>
+    <tickerType>Normal</tickerType>
+    <canOverlapZones>false</canOverlapZones>
+    <size>(5,5)</size>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Medium</destroySound>
+    </building>
+    <costList>
+      <SR_Eglin>500</SR_Eglin>
+      <SR_Fiber>100</SR_Fiber>
+      <SR_Component>15</SR_Component>
+      <ComponentSpacer>15</ComponentSpacer>
+      <ComponentIndustrial>30</ComponentIndustrial>
+    </costList>
+    <placeWorkers>
+      <li>SRM.PlaceWorker_Reactor</li>
+    </placeWorkers>
+    <comps>
+      <li Class="SRM.CompProperties_NuclearPowerPlant">        <!-- 继承的是CompProperties_Power -->
+        <basePowerConsumption>-1000</basePowerConsumption>        <!-- 必须为负，否则放置时有供电不足标识 -->
+        <transmitsPower>true</transmitsPower>
+        <soundAmbientProducingPower>ChemfuelFiredGenerator_Ambience</soundAmbientProducingPower>
+
+        <baseSafePoints>1000</baseSafePoints>        <!-- 基础稳定系数 -->
+        <powerPerReactivity>12.5</powerPerReactivity>        <!-- 电/反应活性转换比例 -->
+        <damageAmountPerSafePointInsufficient>0.0001</damageAmountPerSafePointInsufficient>        <!-- 反应活性超过安全系数对反应堆的伤害系数，单位为/tick -->
+        <reactivityWithLowFuel>(0.5, 1000)</reactivityWithLowFuel>        <!-- 反应活性曲线左端坐标 -->
+        <reactivityWithHighFuel>(1, 8000)</reactivityWithHighFuel>        <!-- 反应活性曲线右端坐标 -->
+        <reactivityControlPoint>1000</reactivityControlPoint>        <!-- 反应活性曲线控制点，低为凹函数，高为凸函数，（reactivityWithLowFuel.y + reactivityWithHighFuel.y）/ 2 时为直线 -->
+        <fuelConsumptionRatePerReactivity>0.00007</fuelConsumptionRatePerReactivity>        <!-- 燃料消耗/反应活性转换比例 -->
+        <increments>10</increments>        <!-- 燃料装填量gizmo最小分辨率，单位为% -->
+        <activateCostList>          <!-- 启动所需材料，不填会报错 -->
+          <SR_HCFC>1</SR_HCFC>
+        </activateCostList>
+      </li>
+      <li>
+        <compClass>SRM.CompMeltdown</compClass>        <!-- 熔毁事件 -->
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Refuelable">
+        <compClass>SRM.CompRefuelableNoRefund</compClass>
+        <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+        <fuelConsumptionRate>0</fuelConsumptionRate>
+        <fuelCapacity>100.0</fuelCapacity>
+        <fuelFilter>
+          <thingDefs>
+            <li>SR_LCFC</li>
+          </thingDefs>
+        </fuelFilter>
+        <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(80,112,180,0)</glowColor>
+      </li>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>6</heatPerSecond>
+      </li>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Explosive">
+        <wickTicks>0</wickTicks>
+        <explosiveRadius>30.9</explosiveRadius>
+        <explodeOnKilled>true</explodeOnKilled>
+        <explosiveDamageType>MechBandShockwave</explosiveDamageType>
+        <propagationSpeed>0.5</propagationSpeed>
+        <chanceNeverExplodeFromDamage>1</chanceNeverExplodeFromDamage>
+        <extraInspectStringKey>MechStunPulseWarning</extraInspectStringKey>
+      </li>
+      <li Class="CompProperties_Stunnable">
+        <useLargeEMPEffecter>true</useLargeEMPEffecter>
+        <affectedDamageDefs>
+          <li>EMP</li>
+        </affectedDamageDefs>
+      </li>
+      <li Class="CompProperties_AffectedByFacilities">        <!-- 与主机连接 -->
+        <linkableFacilities>
+          <li>SR_AutoControlFacility</li>
+        </linkableFacilities>
+      </li>
+    </comps>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <designationCategory>MihoBuilding</designationCategory>
+    <uiOrder>2100</uiOrder>
+    <designationHotKey>Misc4</designationHotKey>
+    <constructEffect>ConstructMetal</constructEffect>
+    <researchPrerequisites>
+      <li>SR_AdvancedConstraintDevice</li>
+    </researchPrerequisites>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+  </ThingDef>
+
+  <!--   <ThingDef ParentName="PowerPlant">
+    <defName>PowerPlant4x</defName>
+    <label>PowerPlant4x</label>
+    <size>(4,4)</size>
+  </ThingDef>
+  <ThingDef ParentName="PowerPlant">
+    <defName>PowerPlant5x</defName>
+    <label>PowerPlant5x</label>
+    <size>(5,5)</size>
+  </ThingDef> -->
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>SR_Stabilizer</defName>
+    <label>reactor beam stabilizer</label>
+    <description>The miniaturized cold fusion reactor circulating beam stabilizer is designed to enhance the safety of the reactor. It is regarded as part of the reactor after being powered on. The power of the stabilizer can be manually adjusted to change the suppression intensity or the activation field intensity. A decrease in durability will weaken the compensation intensity of the field.</description>
+    <tickerType>Normal</tickerType>
+    <thingClass>Building</thingClass>
+    <size>(1,2)</size>
+    <defaultPlacingRot>South</defaultPlacingRot>
+    <graphicData>
+      <texPath>Things/Buildings/SRStablizer/SRStablizer</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3.6,4.8)</drawSize>
+      <drawOffsetNorth>(-0,0,0)</drawOffsetNorth>
+      <drawOffsetSouth>(-0.1,0,0)</drawOffsetSouth>
+      <drawOffsetWest>(-0.34,0,0)</drawOffsetWest>
+      <drawOffsetEast>(0.34,0,0)</drawOffsetEast>
+      <shadowData>
+        <volume>(0.6, 0.5, 1.8)</volume>
+        <offset>(0, 0, 0.1)</offset>
+      </shadowData>
+    </graphicData>
+    <building>
+      <ai_chillDestination>false</ai_chillDestination>
+    </building>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.9</fillPercent>
+    <pathCost>50</pathCost>
+    <constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+    <designationCategory>MihoBuilding</designationCategory>
+    <uiOrder>2200</uiOrder>
+    <canOverlapZones>false</canOverlapZones>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>4000</WorkToBuild>
+      <Flammability>0.75</Flammability>
+      <Beauty>-10</Beauty>
+      <Mass>20</Mass>
+    </statBases>
+    <costList>
+      <SR_Eglin>100</SR_Eglin>
+      <SR_Fiber>25</SR_Fiber>
+      <SR_Component>5</SR_Component>
+      <ComponentSpacer>7</ComponentSpacer>
+      <ComponentIndustrial>30</ComponentIndustrial>
+    </costList>
+    <researchPrerequisites>
+      <li>SR_AdvancedConstraintDevice</li>
+    </researchPrerequisites>
+    <placeWorkers>
+      <li>SRM.PlaceWorker_NeedsReactor</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_Flickable" />
+      <li Class="SRM.CompProperties_Stabilizer">        <!-- 继承的是CompProperties_Power -->
+        <basePowerConsumption>200</basePowerConsumption>        <!-- 默认耗电量 -->
+        <transmitsPower>true</transmitsPower>
+        <soundAmbientProducingPower>ChemfuelFiredGenerator_Ambience</soundAmbientProducingPower>
+
+        <maxPowerConsumption>1750</maxPowerConsumption>        <!-- 最高耗电量 -->
+        <powerConsumePreSafePoints>1</powerConsumePreSafePoints>        <!-- 安全系数/耗电量转换比例 -->
+        <breakOddsMax>0.3</breakOddsMax>        <!-- 最大损坏概率，目前没有调用这个函数的地方，给了外部接口供事件调用 -->
+        <increments>10</increments>        <!-- 功率gizmo最小分辨率，单位为% -->
+      </li>
+      <li Class="CompProperties_Breakdownable"/>
+      <li Class="CompProperties_Stunnable">
+        <useLargeEMPEffecter>true</useLargeEMPEffecter>
+        <affectedDamageDefs>
+          <li>EMP</li>
+        </affectedDamageDefs>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>SR_AutoControlFacility</defName>
+    <label>auto control facility</label>
+    <description>The industrial computer with built-in artificial intelligence is designed to better control the operation of the cold fusion reactor. After connecting to the reactor, it will directly take over the control authority of the reactor and provide improvements in aspects such as fuel consumption and energy output.</description>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Buildings/SRReactorMainframe/SRReactorMainframe</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <damageData>
+        <rectN>(0.078125,0.46875,0.859375,0.53125)</rectN>
+        <rectS>(0.078125,0.46875,0.859375,0.53125)</rectS>
+        <rectE>(0.125,0.46875,0.625,0.296875)</rectE>
+        <rectW>(0.25,0.46875,0.625,0.296875)</rectW>
+        <cornerTR>Damage/Corner</cornerTR>
+      </damageData>
+      <drawSize>1.4</drawSize>
+    </graphicData>
+    <rotatable>false</rotatable>
+    <researchPrerequisites>
+      <li>SR_AdvancedConstraintDevice</li>
+      <li>SR_PrecisionCoreEtching</li>
+    </researchPrerequisites>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.2</fillPercent>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>6000</WorkToBuild>
+      <Mass>20</Mass>
+      <Flammability>0.7</Flammability>
+    </statBases>
+    <size>(1,1)</size>
+    <costList>
+      <SR_Eglin>20</SR_Eglin>
+      <SR_Fiber>25</SR_Fiber>
+      <SR_Component>15</SR_Component>
+      <ComponentSpacer>15</ComponentSpacer>
+      <ComponentIndustrial>30</ComponentIndustrial>
+    </costList>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+    </building>
+    <designationCategory>MihoBuilding</designationCategory>
+    <uiOrder>2300</uiOrder>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <shortCircuitInRain>true</shortCircuitInRain>
+        <basePowerConsumption>80</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Flickable"/>
+      <li Class="CompProperties_Facility">
+        <statOffsets>
+          <SR_PowerYield>0.2</SR_PowerYield>
+          <SR_FuelConsumingSpeed>-0.2</SR_FuelConsumingSpeed>
+        </statOffsets>
+        <maxSimultaneous>1</maxSimultaneous>
+      </li>
+      <li Class="SRM.CompProperties_AutoControlFacility">
+        <aimSafePointRedundancyMin>1000.0</aimSafePointRedundancyMin>        <!-- 最低安全系数冗余 -->
+        <aimSafePointRedundancyMax>1500.0</aimSafePointRedundancyMax>        <!-- 最高安全系数冗余 -->
+        <emergencyStopWhenHitPointsMultiplier>0.3</emergencyStopWhenHitPointsMultiplier>        <!-- 紧急停止条件 -->
+        <safePointControlSpeed>4.0</safePointControlSpeed>        <!-- 调节速度 -->
+      </li>
+    </comps>
+    <designationHotKey>Misc5</designationHotKey>
+    <placeWorkers>
+      <li>PlaceWorker_ShowFacilitiesConnections</li>
+    </placeWorkers>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+    <uiIconScale>0.85</uiIconScale>
+  </ThingDef>
+
+</Defs>

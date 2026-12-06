@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Bullet / arc damageDef — CE penetration display. Skip if node absent. -->
+
+<Patch>
+
+  <Operation Class="PatchOperationSequence">
+
+    <operations>
+
+
+
+        <li Class="PatchOperationConditional">
+
+          <xpath>Defs/DamageDef[defName="Bullet"]/defaultArmorPenetration</xpath>
+
+          <match Class="PatchOperationReplace">
+
+            <xpath>Defs/DamageDef[defName="Bullet"]/defaultArmorPenetration</xpath>
+
+            <value><defaultArmorPenetration>0</defaultArmorPenetration></value>
+
+          </match>
+
+          <nomatch Class="PatchOperationAdd">
+
+            <xpath>Defs/DamageDef[defName="Bullet"]</xpath>
+
+            <value><defaultArmorPenetration>0</defaultArmorPenetration></value>
+
+          </nomatch>
+
+        </li>
+
+
+
+        <li Class="PatchOperationConditional">
+
+          <xpath>Defs/DamageDef[defName="MI_Damage_ArcTurret"]/armorCategory</xpath>
+
+          <match Class="PatchOperationReplace">
+
+            <xpath>Defs/DamageDef[defName="MI_Damage_ArcTurret"]/armorCategory</xpath>
+
+            <value><armorCategory>Heat</armorCategory></value>
+
+          </match>
+
+        </li>
+
+
+
+        <li Class="PatchOperationConditional">
+
+          <xpath>Defs/DamageDef[defName="MI_Damage_ArcTurret"]/defaultArmorPenetration</xpath>
+
+          <match Class="PatchOperationReplace">
+
+            <xpath>Defs/DamageDef[defName="MI_Damage_ArcTurret"]/defaultArmorPenetration</xpath>
+
+            <value><defaultArmorPenetration>35</defaultArmorPenetration></value>
+
+          </match>
+
+          <nomatch Class="PatchOperationAdd">
+
+            <xpath>Defs/DamageDef[defName="MI_Damage_ArcTurret"]</xpath>
+
+            <value><defaultArmorPenetration>35</defaultArmorPenetration></value>
+
+          </nomatch>
+
+        </li>
+
+
+
+    </operations>
+
+  </Operation>
+
+</Patch>
+

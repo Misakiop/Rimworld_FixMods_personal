@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+    <SRM.SRGoodsDef>
+        <defName>SRGoods_CE_FSX</defName>
+        <goodsThingDef>FSX</goodsThingDef>
+        <purchaseLimit>1000</purchaseLimit>
+        <licenseLevel>SR_Intermediate</licenseLevel>
+    </SRM.SRGoodsDef>
+    <SRM.SRGoodsDef>
+        <defName>SRGoods_CE_Prometheum</defName>
+        <goodsThingDef>Prometheum</goodsThingDef>
+        <purchaseLimit>1000</purchaseLimit>
+        <licenseLevel>SR_Intermediate</licenseLevel>
+    </SRM.SRGoodsDef>
+    <SRM.SRGoodsDef>
+        <defName>SRGoods_CE_ComponentSpacer</defName>
+        <goodsThingDef>ComponentSpacer</goodsThingDef>
+        <purchaseLimit>100</purchaseLimit>
+        <licenseLevel>SR_Advanced</licenseLevel>
+    </SRM.SRGoodsDef>
+</Defs>

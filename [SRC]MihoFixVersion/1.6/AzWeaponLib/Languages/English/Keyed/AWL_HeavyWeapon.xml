@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<LanguageData>
+
+    <!-- 服装组信息 -->
+
+    <AWL_ApparelGroupDefLabel>Certain apparel needs</AWL_ApparelGroupDefLabel>
+    <AWL_ApparelGroupDefText>Only pawns wearing the following clothing could use this weapon:</AWL_ApparelGroupDefText>
+
+    <AWL_NoAvailableApparel>Not wearing the corresponding clothes</AWL_NoAvailableApparel>
+</LanguageData>

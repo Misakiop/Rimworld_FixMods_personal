@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LanguageData>
+
+    <SR_CaravanStoreEnter>Enter site</SR_CaravanStoreEnter>
+    <SR_CaravanStoreEntering>Entering</SR_CaravanStoreEntering>
+    <SR_CaravanStoreEnterDesc>Enter the site.</SR_CaravanStoreEnterDesc>
+    <SR_CaravanStoreCannotEnterNow>Cannot enter the site right now.</SR_CaravanStoreCannotEnterNow>
+    <SR_CaravanStoreSplit>Split</SR_CaravanStoreSplit>
+    <SR_CaravanStoreSplitDesc>Split this caravan into another group.</SR_CaravanStoreSplitDesc>
+    <SR_NoPawnsInInternalCaravan>No pawns in internal caravan.</SR_NoPawnsInInternalCaravan>
+    <SR_TransportPodSendLabel>Send transport pod</SR_TransportPodSendLabel>
+    <SR_TransportPodSendDesc>Send caravan via transport pod.\nCost:{COST} stamp.</SR_TransportPodSendDesc>
+    <SR_ShuttleSendLabel>Send via shuttle</SR_ShuttleSendLabel>
+    <SR_ShuttleSendDesc>Send caravan via shuttle.\nCost:{COST} stamp.</SR_ShuttleSendDesc>
+    <SR_ShuttleReceiveLabel>Receive via shuttle</SR_ShuttleReceiveLabel>
+    <SR_ShuttleReceiveDesc>Receive caravan via shuttle.\nCost:{COST} stamp.</SR_ShuttleReceiveDesc>
+    <SR_HosptalPawnHealed>{PAWN} has been healed.</SR_HosptalPawnHealed>
+    <SR_PawnLend_Progress>{CUR}/{MAX} ({PROGRESS})</SR_PawnLend_Progress>
+    <SR_PawnLend_Speed>{SPEED} work/s</SR_PawnLend_Speed>
+    <SR_PawnLend_TimeToComplete>Time to complete: {TIME}</SR_PawnLend_TimeToComplete>
+    <SR_PawnLend_Skill>Skill required: {SKILL}</SR_PawnLend_Skill>
+
+</LanguageData>

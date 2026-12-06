@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <GoodwillSituationDef>
+    <defName>SR_GoodwillIsMiho</defName>
+    <label>is faction of Miho</label>
+    <workerClass>SRM.GoodwillSituationWorker_PlayerIsMiho</workerClass>
+  </GoodwillSituationDef>
+</Defs>

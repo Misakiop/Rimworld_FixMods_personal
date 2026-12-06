@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: ceramium armor -->
+  <SR_AC.label>瓷金装甲</SR_AC.label>
+  <!-- EN: Installed ceramium armor. -->
+  <SR_AC.description>已安装的瓷金装甲</SR_AC.description>
+  
+  <!-- EN: eglin armor -->
+  <SR_AE.label>埃格林装甲</SR_AE.label>
+  <!-- EN: Installed eglin Armor. -->
+  <SR_AE.description>已安装的埃格林装甲</SR_AE.description>
+  
+  <!-- EN: explosive reactive armor -->
+  <SR_ERA.label>爆炸反应装甲</SR_ERA.label>
+  <!-- EN: Installed Explosive Reactive Armor. -->
+  <SR_ERA.description>已安装的爆炸反应装甲</SR_ERA.description>
+  
+  <!-- EN: advanced fire control system -->
+  <SR_FCS.label>先进火控系统</SR_FCS.label>
+  <!-- EN: Installed advanced fire control system. -->
+  <SR_FCS.description>已安装的先进火控系统</SR_FCS.description>
+  
+  <!-- EN: ground nail -->
+  <SR_GN.label>辅助地钉</SR_GN.label>
+  <!-- EN: Installed ground nail. -->
+  <SR_GN.description>已安装的辅助地钉</SR_GN.description>
+  
+  <!-- EN: high power load -->
+  <SR_HighPowerLoad.label>高功率负载</SR_HighPowerLoad.label>
+  <!-- EN: Some functions of this unit are significantly consuming energy allocation. -->
+  <SR_HighPowerLoad.description>这个单位的某些功能正在大幅度占用能量配给。</SR_HighPowerLoad.description>
+  
+  <!-- EN: hydraulic skeleton -->
+  <SR_HS.label>配位液压骨骼</SR_HS.label>
+  <!-- EN: Installed hydraulic skeleton. -->
+  <SR_HS.description>已安装的配位液压骨骼</SR_HS.description>
+  
+  <!-- EN: interceptor unit -->
+  <SR_IU.label>主动拦截单元</SR_IU.label>
+  <!-- EN: Installed interceptor unit. -->
+  <SR_IU.description>已安装的主动拦截单元，其擅长拦截大量低速重型射弹（如三重火箭）。</SR_IU.description>
+  
+  <!-- EN: interceptor unit (grenade) -->
+  <SR_IUG.label>主动拦截单元（榴弹）</SR_IUG.label>
+  <!-- EN: Installed interceptor unit (grenade). -->
+  <SR_IUG.description>已安装的激光拦截单元，其擅长精确拦截高威胁射弹（如业火炮）。</SR_IUG.description>
+  
+  <!-- EN: interceptor unit (laser) -->
+  <SR_IUL.label>主动拦截单元（激光）</SR_IUL.label>
+  <!-- EN: Installed interceptor unit (laser). -->
+  <SR_IUL.description>已安装的激光拦截单元，其擅长拦截高速射弹（如坦歼磁轨弹）。</SR_IUL.description>
+  
+  <!-- EN: auxiliary ammo loader -->
+  <SR_Loader.label>辅助装弹机</SR_Loader.label>
+  <!-- EN: Installed ammo loader. -->
+  <SR_Loader.description>已安装的辅助装弹机。</SR_Loader.description>
+  
+  <!-- EN: reactor super-charger -->
+  <SR_SC.label>重型动力堆增压器</SR_SC.label>
+  <!-- EN: Installed reactor super-charger. -->
+  <SR_SC.description>已安装的重型动力堆增压器</SR_SC.description>
+  
+</LanguageData>

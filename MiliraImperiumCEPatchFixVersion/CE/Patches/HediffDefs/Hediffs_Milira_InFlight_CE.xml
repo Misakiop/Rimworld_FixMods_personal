@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+
+  Milira wing flight + CE stat offsets (same as official Milira CE patch).
+
+  Flight visual height flattening (ground-level draw for CE) is handled by MiliraImperiumCE.dll.
+
+-->
+
+<Patch>
+
+  <Operation Class="PatchOperationFindMod">
+
+    <mods>
+
+      <li>Milira Race</li>
+
+    </mods>
+
+    <match Class="PatchOperationSequence">
+
+      <operations>
+
+
+
+        <li Class="PatchOperationReplace">
+
+          <xpath>Defs/HediffDef[defName="Milira_InFlight"]/stages/li/statOffsets/ShootingAccuracyPawn</xpath>
+
+          <value>
+
+            <ShootingAccuracyPawn>-1</ShootingAccuracyPawn>
+
+            <AimingAccuracy>-0.4</AimingAccuracy>
+
+          </value>
+
+        </li>
+
+
+
+        <li Class="PatchOperationReplace">
+
+          <xpath>Defs/HediffDef[defName="Milira_InFlight"]/stages/li/statOffsets/MeleeDodgeChance</xpath>
+
+          <value>
+
+            <MeleeParryChance>0.10</MeleeParryChance>
+
+            <MeleeDodgeChance>0.10</MeleeDodgeChance>
+
+          </value>
+
+        </li>
+
+
+
+      </operations>
+
+    </match>
+
+  </Operation>
+
+</Patch>
+

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: "Hercules" Infantry Combat Drone -->
+  <SR_Hercules.label>"武仙座"步戰無人機</SR_Hercules.label>
+  <!-- EN: humanoid mech combat mech designed and manufactured by the Star Ring Corp. Its name is derived from its complex composite optical sensors. The body of the mech is not heavily armored; only its mechanical arms and torso are covered with heavy protective armor. It is worth mentioning that the other parts of the mech are not as hard. -->
+  <SR_Hercules.description>由星環公司設計制造的人形作戰機械體。它的名字來源于它復雜的復合光學傳感器。機體沒有大面積覆蓋裝甲，僅有其機械手臂和軀干上覆蓋著重型的護甲。值得一提的是它的其他部分并沒有那么堅硬。</SR_Hercules.description>
+  <!-- EN: Left mech-Arm -->
+  <SR_Hercules.tools.Left_mechArm.label>左側輕型肩甲</SR_Hercules.tools.Left_mechArm.label>
+  <!-- EN: Right mech-Arm -->
+  <SR_Hercules.tools.Right_mechArm.label>右側輕型肩甲</SR_Hercules.tools.Right_mechArm.label>
+  
+  <!-- EN: "Hercules" Infantry Combat Drone -->
+  <SR_Hercules_GL.label>"武仙座"破障無人機</SR_Hercules_GL.label>
+  <!-- EN: humanoid mech combat mech designed and manufactured by the Star Ring Corp. Its name is derived from its complex composite optical sensors. The body of the mech is not heavily armored; only its mechanical arms and torso are covered with heavy protective armor. It is worth mentioning that the other parts of the mech are not as hard.\n\nThis type is equiped with grenade machine gun. -->
+  <SR_Hercules_GL.description>由星環公司設計制造的人形作戰機械體。它的名字來源于它復雜的復合光學傳感器。機體沒有大面積覆蓋裝甲，僅有其機械手臂和軀干上覆蓋著重型的護甲。值得一提的是它的其他部分并沒有那么堅硬。\n\n這種型號的無人機配備了壓制性榴彈機槍。</SR_Hercules_GL.description>
+  <!-- EN: Left mech-Arm -->
+  <SR_Hercules_GL.tools.Left_mechArm.label>左側輕型肩甲</SR_Hercules_GL.tools.Left_mechArm.label>
+  <!-- EN: Right mech-Arm -->
+  <SR_Hercules_GL.tools.Right_mechArm.label>右側輕型肩甲</SR_Hercules_GL.tools.Right_mechArm.label>
+  
+  <!-- EN: "Hercules" Precise Strike drone -->
+  <SR_Hercules_Marksman.label>"武仙座"精擊無人機</SR_Hercules_Marksman.label>
+  <!-- EN: humanoid mech combat mech designed and manufactured by the Star Ring Corp. Its name is derived from its complex composite optical sensors. The body of the mech is not heavily armored; only its mechanical arms and torso are covered with heavy protective armor. It is worth mentioning that the other parts of the mech are not as hard.\n\nThis type is equiped with anti material cannon. -->
+  <SR_Hercules_Marksman.description>由星環公司設計制造的人形作戰機械體。它的名字來源于它復雜的復合光學傳感器。機體沒有大面積覆蓋裝甲，僅有其機械手臂和軀干上覆蓋著重型的護甲。值得一提的是它的其他部分并沒有那么堅硬。\n\n這種型號的無人機配備了大口徑反器材狙擊炮。</SR_Hercules_Marksman.description>
+  <!-- EN: Left mech-Arm -->
+  <SR_Hercules_Marksman.tools.Left_mechArm.label>左側輕型肩甲</SR_Hercules_Marksman.tools.Left_mechArm.label>
+  <!-- EN: Right mech-Arm -->
+  <SR_Hercules_Marksman.tools.Right_mechArm.label>右側輕型肩甲</SR_Hercules_Marksman.tools.Right_mechArm.label>
+  
+  <!-- EN: AM27G Seginus-G Assault Drone,Guard Model -->
+  <SR_Seginus_guard.label>AM27G牧夫座Γ級突襲無人機近衛型</SR_Seginus_guard.label>
+  <!-- EN: Heavy humanoid mech designed and manufactured by Star Ring Corporation,stands only about the height of a person. This specialized variant for urban combat achieves near-complete porcelain-gold armor coverage while maintaining mobility, even featuring inert reactive armor layered atop its thick ceramic-metal plating. However, it remains vulnerable to direct hits from heavy firepower. The full-body armor configuration limits the installation of extensive targeting and surveillance equipment, making it particularly suited for close-quarters melee combat.\n\nNotably, this mechanical unit incorporates a miniaturized repulsion field shield generator within its core systems. -->
+  <SR_Seginus_guard.description>由星環公司設計制造的重型人形機械體，只有大約一人高。這種機械體是巷戰特化改型，在不影響移動能力的基礎上幾乎實現了瓷金裝甲的全覆蓋，甚至在厚厚的瓷金護甲上還擁有惰性反應裝甲，但仍無法抵御重火力直射。全覆蓋的裝甲決定了它無法安裝過多的觀瞄設備，使得它格外適合近距離白刃戰。\n\n\n特別的，這種機體內置了一個小型化的斥力場護盾發生器。</SR_Seginus_guard.description>
+  <!-- EN: left mech arm -->
+  <SR_Seginus_guard.tools.left_mech_arm.label>左側肩甲</SR_Seginus_guard.tools.left_mech_arm.label>
+  <!-- EN: right mech arm -->
+  <SR_Seginus_guard.tools.right_mech_arm.label>右側肩甲</SR_Seginus_guard.tools.right_mech_arm.label>
+  
+  <!-- EN: AM27V Seginus-G Assault Drone,Vanguard Model -->
+  <SR_Seginus_Vanguard.label>AM27V牧夫座Γ級突襲無人機尖兵型</SR_Seginus_Vanguard.label>
+  <!-- EN: Heavy humanoid mech designed and manufactured by Star Ring Corp ,stands approximately human height. This urban combat-specialized variant achieves near-complete porcelain-gold armor coverage without compromising mobility, even incorporating inert reactive armor beneath its thick ceramic-metal plating. However, it remains vulnerable to direct heavy ordnance strikes. The full-body armor configuration limits installation of advanced targeting systems, making it particularly suited for close-quarters combat.\n\nNotably, one of its mechanical arms has been replaced with a heavy porcelain-gold ballistic shield, while the unit is additionally equipped with an external shield apparatus. -->
+  <SR_Seginus_Vanguard.description>由星環公司設計制造的重型人形機械體，只有大約一人高。這種機械體是巷戰特化改型，在不影響移動能力的基礎上幾乎實現了瓷金裝甲的全覆蓋，甚至在厚厚的瓷金護甲上還擁有惰性反應裝甲，但仍無法抵御重火力直射。全覆蓋的裝甲決定了它無法安裝過多的觀瞄設備，使得它格外適合近距離交火。\n\n\n特別的，這種機體的一支機械臂被替換為重型瓷金防彈護盾，并且穿戴外置的護盾裝置。</SR_Seginus_Vanguard.description>
+  <!-- EN: left mech arm -->
+  <SR_Seginus_Vanguard.tools.left_mech_arm.label>左側輕型肩甲</SR_Seginus_Vanguard.tools.left_mech_arm.label>
+  <!-- EN: right mech arm -->
+  <SR_Seginus_Vanguard.tools.right_mech_arm.label>右側輕型肩甲</SR_Seginus_Vanguard.tools.right_mech_arm.label>
+  
+</LanguageData>

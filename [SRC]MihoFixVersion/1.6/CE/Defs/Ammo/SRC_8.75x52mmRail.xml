@@ -1,0 +1,500 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingCategoryDef>
+        <defName>AmmoCategory875x52mmRail</defName>
+        <label>8.75x52mmRail</label>
+        <parent>AmmoAdvanced</parent>
+        <iconPath>UI/Icons/ThingCategories/CaliberRailgunHighCaliber</iconPath>
+    </ThingCategoryDef>
+
+    <!-- ==================== AmmoSet ========================== -->
+
+    <CombatExtended.AmmoSetDef>
+        <defName>AmmoSet_875x52mmRail</defName>
+        <label>8.75x52mmRail</label>
+        <ammoTypes>
+            <Ammo_875x52mmRail_Sabot>Bullet_875x52mmRail_Sabot</Ammo_875x52mmRail_Sabot>
+            <Ammo_875x52mmRail_HPC>Bullet_875x52mmRail_HPC</Ammo_875x52mmRail_HPC>
+            <Ammo_875x52mmRail_EAC>Bullet_875x52mmRail_EAC</Ammo_875x52mmRail_EAC>
+            <Ammo_875x52mmRail_HECC>Bullet_875x52mmRail_HECC</Ammo_875x52mmRail_HECC>
+        </ammoTypes>
+    </CombatExtended.AmmoSetDef>
+
+    <CombatExtended.AmmoSetDef>
+        <defName>AmmoSet_72x58mmRail</defName>
+        <label>8.75x52mmRail</label>
+        <ammoTypes>
+            <Ammo_875x52mmRail_Sabot>Bullet_72x58mmRail_Sabot</Ammo_875x52mmRail_Sabot>
+            <Ammo_875x52mmRail_HPC>Bullet_72x58mmRail_HPC</Ammo_875x52mmRail_HPC>
+            <Ammo_875x52mmRail_HECC>Bullet_72x58mmRail_HECC</Ammo_875x52mmRail_HECC>
+            <Ammo_875x52mmRail_EAC>Bullet_72x58mmRail_HEI</Ammo_875x52mmRail_EAC>
+        </ammoTypes>
+    </CombatExtended.AmmoSetDef>
+
+    <!-- ==================== Ammo ========================== -->
+
+    <ThingDef Class="CombatExtended.AmmoDef" Name="Ammo_875x52mmRail_Base" ParentName="SmallAmmoBase" Abstract="True">
+        <description>小口径磁轨弹，在表面具有电荷涂层。</description>
+        <tradeTags>
+            <li>CE_AutoEnableTrade</li>
+            <li>CE_AutoEnableCrafting</li>
+            <li>CE_AutoEnableCrafting_SR_WorkBench</li>
+        </tradeTags>
+        <statBases>
+            <MarketValue>0.08</MarketValue>
+            <Mass>0.02</Mass>
+            <Bulk>0.02</Bulk>
+        </statBases>
+        <thingCategories>
+            <li>AmmoCategory875x52mmRail</li>
+        </thingCategories>
+    </ThingDef>
+
+    <ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo_875x52mmRail_Base">
+        <defName>Ammo_875x52mmRail_Sabot</defName>
+        <label>8.75x52mm Rail (Sabot)</label>
+        <graphicData>
+            <texPath>Things/Items/Ammo/8.75x52mmRail/HPC</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+        </graphicData>
+        <ammoClass>Sabot</ammoClass>
+    </ThingDef>
+
+    <ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo_875x52mmRail_Base">
+        <defName>Ammo_875x52mmRail_EAC</defName>
+        <label>8.75x52mm Rail (EAC)</label>
+        <graphicData>
+            <texPath>Things/Items/Ammo/8.75x52mmRail/EAC</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+        </graphicData>
+        <ammoClass>Ammo875x52mmRailEAC</ammoClass>
+    </ThingDef>
+
+    <CombatExtended.AmmoCategoryDef>
+        <defName>Ammo875x52mmRailEAC</defName>
+        <label>8.75x52mm Rail (EAC)</label>
+        <labelShort>EAC</labelShort>
+        <description>小口径磁轨弹，在表面具有电荷涂层。聚能涂层使其能够在命中后造成有效杀伤，但这么做会大幅降低穿深。</description>
+    </CombatExtended.AmmoCategoryDef>
+
+    <ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo_875x52mmRail_Base">
+        <defName>Ammo_875x52mmRail_HECC</defName>
+        <label>8.75x52mm Rail (HECC)</label>
+        <graphicData>
+            <texPath>Things/Items/Ammo/8.75x52mmRail/HECC</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+        </graphicData>
+        <ammoClass>Ammo875x52mmRailHECC</ammoClass>
+    </ThingDef>
+
+    <CombatExtended.AmmoCategoryDef>
+        <defName>Ammo875x52mmRailHECC</defName>
+        <label>8.75x52mm Rail (HECC)</label>
+        <labelShort>HECC</labelShort>
+        <description>小口径磁轨弹，在表面具有电荷涂层。拥有不错的后效的同时不降低本身的穿甲能力。</description>
+    </CombatExtended.AmmoCategoryDef>
+
+    <ThingDef Class="CombatExtended.AmmoDef" ParentName="Ammo_875x52mmRail_Base">
+        <defName>Ammo_875x52mmRail_HPC</defName>
+        <label>8.75x52mm Rail (HPC)</label>
+        <graphicData>
+            <texPath>Things/Items/Ammo/8.75x52mmRail/HPC</texPath>
+            <graphicClass>Graphic_StackCount</graphicClass>
+        </graphicData>
+        <ammoClass>Ammo875x52mmRailHPC</ammoClass>
+    </ThingDef>
+
+    <CombatExtended.AmmoCategoryDef>
+        <defName>Ammo875x52mmRailHPC</defName>
+        <label>8.75x52mm Rail (HPC)</label>
+        <labelShort>HPC</labelShort>
+        <description>小口径磁轨弹，在表面具有电荷涂层。普通的电荷弹，兼具穿透和杀伤。</description>
+    </CombatExtended.AmmoCategoryDef>
+
+    <!-- ================== Projectiles ================== -->
+
+    <ThingDef Name="Base875x52mmRailBullet" ParentName="BaseBulletCE" Abstract="true">
+        <graphicData>
+            <texPath>Things/Projectile/ChargeLanceShot</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageDef>Bullet</damageDef>
+            <speed>250</speed>
+            <dropsCasings>true</dropsCasings>
+        </projectile>
+    </ThingDef>
+
+    <ThingDef ParentName="Base875x52mmRailBullet">
+        <defName>Bullet_875x52mmRail_Sabot</defName>
+        <label>8.75x52mm Rail (Sabot)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>22</damageAmountBase>
+            <armorPenetrationSharp>43</armorPenetrationSharp>
+            <armorPenetrationBlunt>258</armorPenetrationBlunt>
+        </projectile>
+        <thingClass>SRMCE.PiercingProjectileCE</thingClass>
+        <modExtensions>
+			<li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+				<penetratingPower>4</penetratingPower>
+				<penetratingPowerCostByShield>0</penetratingPowerCostByShield>
+			</li>
+		</modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="Base875x52mmRailBullet">
+        <defName>Bullet_72x58mmRail_Sabot</defName>
+        <label>7.2x58mm Rail (Sabot)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>25</damageAmountBase>
+            <armorPenetrationSharp>48</armorPenetrationSharp>
+            <armorPenetrationBlunt>322</armorPenetrationBlunt>
+        </projectile>
+        <thingClass>SRMCE.PiercingProjectileCE</thingClass>
+        <modExtensions>
+			<li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+				<penetratingPower>5</penetratingPower>
+				<penetratingPowerCostByShield>0</penetratingPowerCostByShield>
+			</li>
+		</modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="Base875x52mmRailBullet">
+        <defName>Bullet_875x52mmRail_HPC</defName>
+        <label>8.75x52mm Rail (HPC)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>22</damageAmountBase>
+            <armorPenetrationSharp>43</armorPenetrationSharp>
+            <armorPenetrationBlunt>258</armorPenetrationBlunt>
+            <secondaryDamage>
+                <li>
+                    <def>EMP</def>
+                    <amount>6</amount>
+                </li>
+            </secondaryDamage>
+        </projectile>
+        <thingClass>SRMCE.PiercingProjectileCE</thingClass>
+        <modExtensions>
+			<li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+				<penetratingPower>4</penetratingPower>
+				<penetratingPowerCostByShield>0</penetratingPowerCostByShield>
+			</li>
+		</modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="Base875x52mmRailBullet">
+        <defName>Bullet_72x58mmRail_HPC</defName>
+        <label>7.2x58mm Rail (HPC)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>25</damageAmountBase>
+            <armorPenetrationSharp>48</armorPenetrationSharp>
+            <armorPenetrationBlunt>322</armorPenetrationBlunt>
+            <secondaryDamage>
+                <li>
+                    <def>EMP</def>
+                    <amount>10</amount>
+                </li>
+            </secondaryDamage>
+        </projectile>
+        <thingClass>SRMCE.PiercingProjectileCE</thingClass>
+        <modExtensions>
+			<li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+				<penetratingPower>5</penetratingPower>
+				<penetratingPowerCostByShield>0</penetratingPowerCostByShield>
+			</li>
+		</modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="Base875x52mmRailBullet">
+        <defName>Bullet_875x52mmRail_EAC</defName>
+        <label>8.75x52mm Rail (EAC)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>32</damageAmountBase>
+            <armorPenetrationSharp>15</armorPenetrationSharp>
+            <armorPenetrationBlunt>324</armorPenetrationBlunt>
+            <secondaryDamage>
+                <li>
+                    <def>EMP</def>
+                    <amount>6</amount>
+                </li>
+                <li>
+                    <def>Bomb_Secondary</def>
+                    <amount>10</amount>
+                </li>
+            </secondaryDamage>
+        </projectile>
+        <thingClass>SRMCE.PiercingProjectileCE</thingClass>
+        <modExtensions>
+			<li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+				<penetratingPower>2</penetratingPower>
+				<penetratingPowerCostByShield>0</penetratingPowerCostByShield>
+			</li>
+		</modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="Base875x52mmRailBullet">
+        <defName>Bullet_72x58mmRail_HEI</defName>
+        <label>7.2x58mm Rail (HEI)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>35</damageAmountBase>
+            <armorPenetrationSharp>18</armorPenetrationSharp>
+            <armorPenetrationBlunt>368</armorPenetrationBlunt>
+            <secondaryDamage>
+                <li>
+                    <def>OverheatedChargeShot</def>
+                    <amount>18</amount>
+                </li>
+            </secondaryDamage>
+        </projectile>
+        <thingClass>SRMCE.PiercingProjectileCE</thingClass>
+        <modExtensions>
+			<li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+				<penetratingPower>2</penetratingPower>
+				<penetratingPowerCostByShield>1</penetratingPowerCostByShield>
+			</li>
+		</modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="Base875x52mmRailBullet">
+        <defName>Bullet_875x52mmRail_HECC</defName>
+        <label>8.75x52mm Rail (HECC)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>26</damageAmountBase>
+            <armorPenetrationSharp>38</armorPenetrationSharp>
+            <armorPenetrationBlunt>324</armorPenetrationBlunt>
+            <secondaryDamage>
+                <li>
+                    <def>EMP</def>
+                    <amount>6</amount>
+                </li>
+                <li>
+                    <def>Bomb_Secondary</def>
+                    <amount>8</amount>
+                </li>
+            </secondaryDamage>
+        </projectile>
+        <thingClass>SRMCE.PiercingProjectileCE</thingClass>
+        <modExtensions>
+			<li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+				<penetratingPower>3</penetratingPower>
+				<penetratingPowerCostByShield>0</penetratingPowerCostByShield>
+			</li>
+		</modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="Base875x52mmRailBullet">
+        <defName>Bullet_72x58mmRail_HECC</defName>
+        <label>7.2x58mm Rail (HECC)</label>
+        <projectile Class="CombatExtended.ProjectilePropertiesCE">
+            <damageAmountBase>30</damageAmountBase>
+            <armorPenetrationSharp>43</armorPenetrationSharp>
+            <armorPenetrationBlunt>526</armorPenetrationBlunt>
+            <secondaryDamage>
+                <li>
+                    <def>EMP</def>
+                    <amount>8</amount>
+                </li>
+                <li>
+                    <def>Bomb_Secondary</def>
+                    <amount>10</amount>
+                </li>
+            </secondaryDamage>
+        </projectile>
+        <thingClass>SRMCE.PiercingProjectileCE</thingClass>
+        <modExtensions>
+			<li Class="AzWeaponLib.SpecialProjectile.PiercingProjectileDef">
+				<penetratingPower>4</penetratingPower>
+				<penetratingPowerCostByShield>1</penetratingPowerCostByShield>
+			</li>
+		</modExtensions>
+    </ThingDef>
+
+    <!-- ==================== Recipes ========================== -->
+
+    <RecipeDef ParentName="AmmoRecipeBase">
+        <defName>MakeAmmo_875x52mmRail_Sabot</defName>
+        <label>make 8.75x52mmRail(Sabot) x500</label>
+        <description>制造8.75*52mm磁轨弹(Sabot) x500.</description>
+        <jobString>正在制造8.75*52mm磁轨弹(Sabot).</jobString>
+        <workAmount>2700</workAmount>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Plasteel</li>
+                    </thingDefs>
+                </filter>
+                <count>23</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Steel</li>
+                    </thingDefs>
+                </filter>
+                <count>17</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>Steel</li>
+                <li>Plasteel</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <Ammo_875x52mmRail_Sabot>500</Ammo_875x52mmRail_Sabot>
+        </products>
+    </RecipeDef>
+
+    <RecipeDef ParentName="AmmoRecipeBase">
+        <defName>MakeAmmo_875x52mmRail_HPC</defName>
+        <label>make 8.75x52mmRail(HPC) x500</label>
+        <description>制造8.75*52mm磁轨弹(HPC) x500.</description>
+        <jobString>正在制造8.75*52mm磁轨弹(HPC).</jobString>
+        <workAmount>2700</workAmount>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Plasteel</li>
+                    </thingDefs>
+                </filter>
+                <count>23</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Steel</li>
+                    </thingDefs>
+                </filter>
+                <count>17</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>ComponentIndustrial</li>
+                    </thingDefs>
+                </filter>
+                <count>3</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>Steel</li>
+                <li>Plasteel</li>
+                <li>ComponentIndustrial</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <Ammo_875x52mmRail_HPC>500</Ammo_875x52mmRail_HPC>
+        </products>
+    </RecipeDef>
+
+    <RecipeDef ParentName="AmmoRecipeBase">
+        <defName>MakeAmmo_875x52mmRail_HECC</defName>
+        <label>make 8.75x52mmRail(HECC) x500</label>
+        <description>制造8.75*52mm磁轨弹(HECC) x500.</description>
+        <jobString>正在制造8.75*52mm磁轨弹(HECC).</jobString>
+        <workAmount>2100</workAmount>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Plasteel</li>
+                    </thingDefs>
+                </filter>
+                <count>18</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Steel</li>
+                    </thingDefs>
+                </filter>
+                <count>13</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>ComponentIndustrial</li>
+                    </thingDefs>
+                </filter>
+                <count>3</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FSX</li>
+                    </thingDefs>
+                </filter>
+                <count>11</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>Steel</li>
+                <li>Plasteel</li>
+                <li>ComponentIndustrial</li>
+                <li>FSX</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <Ammo_875x52mmRail_HECC>500</Ammo_875x52mmRail_HECC>
+        </products>
+    </RecipeDef>
+
+    <RecipeDef ParentName="AmmoRecipeBase">
+        <defName>MakeAmmo_875x52mmRail_EAC</defName>
+        <label>make 8.75x52mmRail(EAC) x500</label>
+        <description>制造8.75*52mm磁轨弹(EAC) x500.</description>
+        <jobString>正在制造8.75*52mm磁轨弹(EAC).</jobString>
+        <workAmount>2100</workAmount>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Plasteel</li>
+                    </thingDefs>
+                </filter>
+                <count>23</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>Steel</li>
+                    </thingDefs>
+                </filter>
+                <count>17</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>ComponentIndustrial</li>
+                    </thingDefs>
+                </filter>
+                <count>3</count>
+            </li>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FSX</li>
+                    </thingDefs>
+                </filter>
+                <count>11</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>Steel</li>
+                <li>Plasteel</li>
+                <li>ComponentIndustrial</li>
+                <li>FSX</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <Ammo_875x52mmRail_EAC>500</Ammo_875x52mmRail_EAC>
+        </products>
+    </RecipeDef>
+
+</Defs>

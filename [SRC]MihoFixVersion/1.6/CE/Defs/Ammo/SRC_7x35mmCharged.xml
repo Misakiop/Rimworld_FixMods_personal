@@ -1,0 +1,367 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ThingCategoryDef>
+		<defName>Ammo7x35mmCharged</defName>
+		<label>7x35mm Charged</label>
+		<parent>AmmoAdvanced</parent>
+		<iconPath>UI/Icons/ThingCategories/CaliberCharge</iconPath>
+	</ThingCategoryDef>
+
+	<!-- ==================== AmmoSet ========================== -->
+
+	<CombatExtended.AmmoSetDef>
+		<defName>AmmoSet_7x35mmCharged</defName>
+		<label>7x35mm Charged</label>
+		<ammoTypes>
+			<Ammo_7x35mmCharged>Bullet_7x35mmCharged</Ammo_7x35mmCharged>
+			<Ammo_7x35mmCharged_AP>Bullet_7x35mmCharged_AP</Ammo_7x35mmCharged_AP>
+			<Ammo_7x35mmCharged_Ion>Bullet_7x35mmCharged_Ion</Ammo_7x35mmCharged_Ion>
+			<Ammo_7x35mmCharged_HECC>Bullet_7x35mmCharged_HECC</Ammo_7x35mmCharged_HECC>
+		</ammoTypes>
+		<similarTo>AmmoSet_ChargedRifle</similarTo>
+	</CombatExtended.AmmoSetDef>
+
+	<!-- ==================== Ammo ========================== -->
+
+	<ThingDef Class="CombatExtended.AmmoDef" Name="7x35mmChargedBase" ParentName="SpacerSmallAmmoBase" Abstract="True">
+		<description>Charged shot ammo used by advanced assault rifle designs.</description>
+		<statBases>
+			<Mass>0.015</Mass>
+			<Bulk>0.012</Bulk>
+		</statBases>
+		<tradeTags>
+			<li>CE_AutoEnableTrade</li>
+			<li>CE_AutoEnableCrafting_FabricationBench</li>
+			<li>CE_AutoEnableCrafting_SR_WorkBench</li>
+		</tradeTags>
+		<thingCategories>
+			<li>Ammo7x35mmCharged</li>
+		</thingCategories>
+		<stackLimit>5000</stackLimit>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="7x35mmChargedBase">
+		<defName>Ammo_7x35mmCharged</defName>
+		<label>7x35mm Charged</label>
+		<graphicData>
+			<texPath>Things/Items/Ammo/7x55mmCharge/Regular</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>0.9</MarketValue>
+		</statBases>
+		<ammoClass>Charged</ammoClass>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="7x35mmChargedBase">
+		<defName>Ammo_7x35mmCharged_AP</defName>
+		<label>7x35mm Charged (Conc.)</label>
+		<graphicData>
+			<texPath>Things/Items/Ammo/7x55mmCharge/Conc</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>0.95</MarketValue>
+		</statBases>
+		<ammoClass>ChargedAP</ammoClass>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="7x35mmChargedBase">
+		<defName>Ammo_7x35mmCharged_Ion</defName>
+		<label>7x35mm Charged (Ion)</label>
+		<graphicData>
+			<texPath>Things/Items/Ammo/7x55mmCharge/Ion</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>1</MarketValue>
+		</statBases>
+		<ammoClass>Ionized</ammoClass>
+		<generateAllowChance>0.5</generateAllowChance>
+	</ThingDef>
+
+	<ThingDef Class="CombatExtended.AmmoDef" ParentName="7x35mmChargedBase">
+		<defName>Ammo_7x35mmCharged_HECC</defName>
+		<label>7x35mm Charged (HECC)</label>
+		<graphicData>
+			<texPath>Things/Items/Ammo/7x55mmCharge/HECC</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<statBases>
+			<MarketValue>1.1</MarketValue>
+		</statBases>
+		<ammoClass>HECC</ammoClass>
+		<generateAllowChance>0.5</generateAllowChance>
+	</ThingDef>
+
+	<CombatExtended.AmmoCategoryDef>
+		<defName>HECC</defName>
+		<label>HECC</label>
+		<labelShort>HECC</labelShort>
+		<description>小口径电荷弹，拥有不错的后效的同时不降低本身的穿甲能力。</description>
+	</CombatExtended.AmmoCategoryDef>
+
+	<!-- ================== Projectiles ================== -->
+
+	<ThingDef Name="Base7x35mmChargedBullet" ParentName="BaseBulletCE" Abstract="true">
+		<graphicData>
+			<texPath>Things/Projectile/Charged/ChargeShot</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>(1.1,1.1)</drawSize>
+		</graphicData>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageDef>Bullet</damageDef>
+			<speed>140</speed>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base7x35mmChargedBullet">
+		<defName>Bullet_7x35mmCharged</defName>
+		<label>7x35mm Charged bullet</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>17</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>Bomb_Secondary</def>
+					<amount>5</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>14</armorPenetrationSharp>
+			<armorPenetrationBlunt>47.6</armorPenetrationBlunt>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base7x35mmChargedBullet">
+		<defName>Bullet_7x35mmCharged_AP</defName>
+		<label>7x35mm Charged bullet (Conc.)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>13</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>Bomb_Secondary</def>
+					<amount>2</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>28</armorPenetrationSharp>
+			<armorPenetrationBlunt>47.6</armorPenetrationBlunt>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base7x35mmChargedBullet">
+		<defName>Bullet_7x35mmCharged_Ion</defName>
+		<label>7x35mm Charged bullet (Ion)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>13</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>EMP</def>
+					<amount>8</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>21</armorPenetrationSharp>
+			<armorPenetrationBlunt>47.6</armorPenetrationBlunt>
+			<empShieldBreakChance>0.33</empShieldBreakChance>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="Base7x35mmChargedBullet">
+		<defName>Bullet_7x35mmCharged_HECC</defName>
+		<label>7x35mm Charged bullet (HECC)</label>
+		<projectile Class="CombatExtended.ProjectilePropertiesCE">
+			<damageAmountBase>17</damageAmountBase>
+			<secondaryDamage>
+				<li>
+					<def>Bomb_Secondary</def>
+					<amount>5</amount>
+				</li>
+				<li>
+					<def>EMP</def>
+					<amount>5</amount>
+				</li>
+			</secondaryDamage>
+			<armorPenetrationSharp>21</armorPenetrationSharp>
+			<armorPenetrationBlunt>47.6</armorPenetrationBlunt>
+			<empShieldBreakChance>0.33</empShieldBreakChance>
+		</projectile>
+	</ThingDef>
+
+	<!-- ==================== Recipes ========================== -->
+
+	<RecipeDef ParentName="ChargeAmmoRecipeBase">
+		<defName>MakeAmmo_7x35mmCharged</defName>
+		<label>make 7x35mm Charged cartridge x500</label>
+		<description>Craft 500 7x35mm Charged cartridges.</description>
+		<jobString>Making 7x35mm Charged cartridges.</jobString>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Plasteel</li>
+					</thingDefs>
+				</filter>
+				<count>16</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>8</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Plasteel</li>
+				<li>Steel</li>
+				<li>SR_RefinedNanoDust</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_7x35mmCharged>500</Ammo_7x35mmCharged>
+		</products>
+		<workAmount>12000</workAmount>
+	</RecipeDef>
+
+	<RecipeDef ParentName="ChargeAmmoRecipeBase">
+		<defName>MakeAmmo_7x35mmCharged_AP</defName>
+		<label>make 7x35mm Charged (Conc.) cartridge x500</label>
+		<description>Craft 500 7x35mm Charged (Conc.) cartridges.</description>
+		<jobString>Making 7x35mm Charged (Conc.) cartridges.</jobString>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Plasteel</li>
+					</thingDefs>
+				</filter>
+				<count>16</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>8</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Plasteel</li>
+				<li>Steel</li>
+				<li>SR_RefinedNanoDust</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_7x35mmCharged_AP>500</Ammo_7x35mmCharged_AP>
+		</products>
+		<workAmount>12000</workAmount>
+	</RecipeDef>
+
+	<RecipeDef ParentName="ChargeAmmoRecipeBase">
+		<defName>MakeAmmo_7x35mmCharged_Ion</defName>
+		<label>make 7x35mm Charged (Ion) cartridge x500</label>
+		<description>Craft 500 7x35mm Charged (Ion) cartridges.</description>
+		<jobString>Making 7x35mm Charged (Ion) cartridges.</jobString>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Plasteel</li>
+					</thingDefs>
+				</filter>
+				<count>16</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>8</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Plasteel</li>
+				<li>Steel</li>
+				<li>SR_RefinedNanoDust</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_7x35mmCharged_Ion>500</Ammo_7x35mmCharged_Ion>
+		</products>
+		<workAmount>12000</workAmount>
+	</RecipeDef>
+
+	<RecipeDef ParentName="ChargeAmmoRecipeBase">
+		<defName>MakeAmmo_7x35mmCharged_HECC</defName>
+		<label>make 7x35mm Charged (HECC) cartridge x500</label>
+		<description>Craft 500 7x35mm Charged (HECC) cartridges.</description>
+		<jobString>Making 7x35mm Charged (HECC) cartridges.</jobString>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Plasteel</li>
+					</thingDefs>
+				</filter>
+				<count>18</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>10</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SR_RefinedNanoDust</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Plasteel</li>
+				<li>Steel</li>
+				<li>SR_RefinedNanoDust</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Ammo_7x35mmCharged_HECC>500</Ammo_7x35mmCharged_HECC>
+		</products>
+		<workAmount>12000</workAmount>
+	</RecipeDef>
+
+</Defs>

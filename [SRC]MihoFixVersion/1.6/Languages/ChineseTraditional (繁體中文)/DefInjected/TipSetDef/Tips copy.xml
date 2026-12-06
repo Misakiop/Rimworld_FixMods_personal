@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Railgun can deal damage to all the enemy in a straight line, but ally also more easier to be attacked than normal bullet. -->
+  <StarRingTips.tips.0>磁軌武器可以同時對一列的敵人造成傷害，但在射擊線上的友軍也更容易受到傷害。</StarRingTips.tips.0>
+  <!-- EN: Smart weapons ingnore shooter's shooting skill, means that anyone can use it with high acccuracy. -->
+  <StarRingTips.tips.1>智能武器的命中率無視使用者的射擊水平，這意味著無論是誰都能享受智能武器的高命中率。</StarRingTips.tips.1>
+  <!-- EN: Some weapons made by S.R.C is too heavy, your colonists need specific apparel to handle them. -->
+  <StarRingTips.tips.2>星環公司制作的有些武器過于笨重，殖民者需要穿著對應服裝才能使用。</StarRingTips.tips.2>
+  <!-- EN: Some weapons made by S.R.C has multi-mode system, means that they can dealing with complicated situation. -->
+  <StarRingTips.tips.3>星環公司制作的有些武器具有多模式系統，代表著它能夠應對多種狀況。</StarRingTips.tips.3>
+  <!-- EN: Be tired to get those blueprints? Maybe you can buy some paper from S.R.C. -->
+  <StarRingTips.tips.4>厭煩到處找藍圖了？或許購買一些星環論文可以幫助你。</StarRingTips.tips.4>
+  <!-- EN: The gases developed by S.R.C can be destroy via EMP explosion. -->
+  <StarRingTips.tips.5>星環的氣體武器能夠被EMP爆炸摧毀。</StarRingTips.tips.5>
+  <!-- EN: Heat dust can kill all "breathing" creature in it's area. only toxic-immune and nonflammable creature can survive. -->
+  <StarRingTips.tips.6>蝕燃塵可以殺死所有區域內“在呼吸”的生物，只有耐毒不可燃的生物能夠幸存。</StarRingTips.tips.6>
+  <!-- EN: Myth dust can disorder meches, but it also can occurs to colonists who have specific implants. -->
+  <StarRingTips.tips.7>秘靈塵能干擾機械體，但也會對具有特定植入物的殖民者生效。</StarRingTips.tips.7>
+  <!-- EN: Jammer dust will interfere explosive projectiles, make them unfunctional. -->
+  <StarRingTips.tips.8>干擾塵將影響爆炸投射物，使其發生不可預料的爆炸。</StarRingTips.tips.8>
+  <!-- EN: Military component's recipe is S.R.C's top secret, whoever has a demand for them should prepare some silver and contact S.R.C. -->
+  <StarRingTips.tips.9>軍用零部件的配方是星環公司的頂級機密，對它有需求的人應當準備好白銀后直接聯系星環公司。</StarRingTips.tips.9>
+  <!-- EN: Star Ring Corporation used set up some settlement on rimworld, but they disappare in a night. Maybe there're still some facility left. -->
+  <StarRingTips.tips.10>星環曾經在邊緣世界建立過基地，但卻一夜之間消失的無影無蹤。也許你能在遺留的設施找到聯系它們的方式。</StarRingTips.tips.10>
+  
+</LanguageData>
